@@ -2,7 +2,7 @@
    Championships section of each Talent File. One entry per reign: c = champion, w = date won, e = event,
    h = how, r = rating, d = days held, cur = current champion, def = defenses [date, how, rating], v = vacancy. */
 const TITLE_LEDGER = [
-{id:"uswa",name:"USWA",full:"United States Wrestling Association",home:"Memphis, TN",c:"#4f78c4",asof:"7/20/1991",url:"https://shovan123-lang.github.io/USWA/HTML/WELCOME.HTM",titles:[
+{id:"uswa",name:"USWA",full:"United States Wrestling Association",home:"Memphis, TN",c:"#4f78c4",asof:"7/24/1991",url:"https://shovan123-lang.github.io/USWA/HTML/WELCOME.HTM",titles:[
  {t:"Unified World Heavyweight",L:[
   {v:1,w:"9/1/1990",e:"Championship TV S1E1",h:"Vacant. Eddie Marlin announces a one-night tournament for October 8 at the Mid-South Coliseum."},
   {c:"Jerry Lawler",w:"10/8/1990",e:"Unified Title Tournament, Memphis",h:"Tournament final: Lawler made Terry Funk submit to a sleeperhold in 9:26.",r:"***3/4",d:105,def:[
@@ -86,14 +86,15 @@ const TITLE_LEDGER = [
    ["7/10/1991","Dundee pinned Chris Adams with the piledriver in 17:10.","**1/2"]]}
  ]}
 ]},
-{id:"wcw",name:"WCW",full:"World Championship Wrestling",home:"Atlanta, GA",c:"#6d6be0",asof:"7/23/1991",url:"https://shovan123-lang.github.io/WCW1/HTML/WELCOME.HTM",titles:[
+{id:"wcw",name:"WCW",full:"World Championship Wrestling",home:"Atlanta, GA",c:"#6d6be0",asof:"7/24/1991",url:"https://shovan123-lang.github.io/WCW1/HTML/WELCOME.HTM",titles:[
  {t:"World Heavyweight",L:[
   {v:1,w:"7/6/1991",e:"Saturday Night, Atlanta",h:"Jim Herd announces Ric Flair is gone and the title is vacant. A new belt is unveiled; the champion will be crowned in a cage at the Great American Bash."},
   {c:"Lex Luger",w:"7/14/1991",e:"Great American Bash 1991",h:"Cage match for the vacant title: Luger pinned Barry Windham after a piledriver in 23:07.",r:"****",d:4,def:[]},
   {c:"Nikita Koloff",w:"7/18/1991",e:"House show, Cleveland",h:"Koloff beat Lex Luger, who passed out in a front facelock, in 23:17.",r:"***1/2",d:5,cur:1,def:[
    ["7/19/1991","Koloff beat Lex Luger by disqualification in 15:23 when Harley Race and Mr. Hughes interfered.","**3/4"],
    ["7/22/1991", "House show, Nashville: Koloff beat Lex Luger by count-out in 16:21.", "*1/4"],
-   ["7/23/1991", "House show, Inglewood: Koloff and Lex Luger went to a double count-out in 16:56. Koloff kept the title.", "*3/4"]]}
+   ["7/23/1991", "House show, Inglewood: Koloff and Lex Luger went to a double count-out in 16:56. Koloff kept the title.", "*3/4"],
+   ["7/24/1991", "TV taping, San Diego: Koloff beat Mr. Hughes by disqualification in 12:04 when Harley Race and Lex Luger broke up the pin. Ron Simmons made the save.", "1/2*"]]}
  ]},
  {t:"United States Heavyweight",L:[
   {c:"Sting",w:null,e:null,h:null,x:"Lost 7/19/1991",def:[
@@ -166,7 +167,7 @@ const TITLE_LEDGER = [
  {t:"IWGP Junior Heavyweight",L:[{c:"Jushin Liger",cur:1,def:[
    ["7/5/1991","Liger pinned El Samurai with a moonsault in 10:55.","***3/4"]]}]}
 ]},
-{id:"cmll",name:"CMLL",full:"Consejo Mundial de Lucha Libre",home:"Arena México",c:"#3f6fd8",asof:"7/21/1991",url:"https://shovan123-lang.github.io/CMLL/HTML/WELCOME.HTM",titles:[
+{id:"cmll",name:"CMLL",full:"Consejo Mundial de Lucha Libre",home:"Arena México",c:"#3f6fd8",asof:"7/24/1991",url:"https://shovan123-lang.github.io/CMLL/HTML/WELCOME.HTM",titles:[
  {t:"Mexican National Heavyweight",L:[{c:"Konnan",cur:1,def:[
    ["7/8/1991","Konnan beat Vampiro Canadiense by disqualification in 14:30.","*1/4"],
    ["7/17/1991","Cien Caras beat Konnan by countout in 15:54 in Acapulco; the title can't change on a countout.","*3/4"]]}]},
@@ -178,10 +179,11 @@ const TITLE_LEDGER = [
  ]},
  {t:"CMLL World Trios",note:"To be crowned. No title matches in the archive yet."}
 ]},
-{id:"asw",name:"ASW",full:"All Star Wrestling",home:"Great Britain",c:"#e0202f",asof:"7/17/1991",url:"https://shovan123-lang.github.io/ASW/HTML/WELCOME.HTM",titles:[
+{id:"asw",name:"ASW",full:"All Star Wrestling",home:"Great Britain",c:"#e0202f",asof:"7/24/1991",url:"https://shovan123-lang.github.io/ASW/HTML/WELCOME.HTM",titles:[
  {t:"British Heavyweight",L:[{c:"Giant Haystacks",cur:1,def:[
    ["7/6/1991","Haystacks beat Johnny Saint by countout in 16:00.","1/2*"],
-   ["7/10/1991","Haystacks beat Robbie Brookside by disqualification when Big Daddy interfered.","*1/2"]]}]},
+   ["7/10/1991","Haystacks beat Robbie Brookside by disqualification when Big Daddy interfered.","*1/2"],
+   ["7/24/1991","Holiday camp tour, Prestatyn: Haystacks pinned Big Daddy with the elbow drop in 10:30.","-****1/4"]]}]},
  {t:"British Heavy-Middleweight",note:"To establish. No title matches in the archive yet."},
  {t:"British Tag Team",note:"To establish. No title matches in the archive yet."}
 ]},

@@ -127,6 +127,21 @@ SHOWS+=[
   people=["Eiji Ezaki","Akihito Ichihara","Kevin Sullivan","Yukihide Ueno","Megumi Kudo","Yoshika Maedomari",
    "Katsuji Ueda","Koba Kurtanidze","Sabu","Mitsuhiro Matsunaga","Mr. Pogo","Big Titan","Horace Boulder",
    "Atsushi Onita","Sambo Asako","Ricky Fuji"]),
+ dict(p="uswa",d="1991-07-24",show="Evansville · Mid-South Showcase Ep 1 (TV taping)",mult=1,gate=16000,logged=0,  # no ledger payroll yet; gate is the onesheet projection
+  people=["Jim Powers","The Spellbinder","Jamie Dundee","Scott Taylor","Paul Ellering","Rex King","Dirty White Boy",*NK,
+   "Chris Adams","Dennis Condrey","Eric Embry","Tom Prichard",*NH,"Mark Canterbury","Robert Fuller","Moondog Spot",
+   "Moondog Rex","Honky Tonk Man","Dan Spivey","Andre the Giant","Scotty Flamingo","Steve Austin","Missy Hyatt",
+   "Brickhouse Brown"]),
+ dict(p="cmll",d="1991-07-24",show="Naucalpan · Lucha Libre en Naucalpan (El Toreo)",mult=1,gate=70200,logged=0,  # payroll To establish
+  people=["Sangre Chicana","Apolo Dantes","Jerry Estrada","Javier Cruz","Kamala","Tony Arce","Toshiyo Yamada","Lola González",
+   "La Diabólica","Pantera Sureña","Cien Caras","Máscara Año 2000","Silver King","Vulcano","Octagón","The Lightning Kid",
+   "Ángel Azteca","Masakre","Pierroth Jr","Espectro Jr","Blue Panther","Negro Casas","Felino","Eddie Guerrero",
+   "Chavo Guerrero","Fuerza Guerrera","Satánico","MS-1","El Dandy","El Hijo Del Santo","Volador","Ultimo Dragón",
+   "Konnan","Rayo De Jalisco Jr","Vampiro Canadiense","Black Magic"]),
+ dict(p="asw",d="1991-07-24",show="Prestatyn · Holiday camp tour, Show 5",mult=1,gate=5000,logged=0,
+  people=["Sonny Beach","Skull Murphy","Tony St. Clair","Iron Mike Sharpe","Kendo Nagasaki","Danny Boy Collins",
+   "Ivan Putski","Gary Albright","Steve Regal","Fit Finlay","Johnny Saint","Doc Dean","Bob Backlund","Bruce Hart",
+   "Giant Haystacks","Big Daddy"]),
 ]
 
 # ---- Salaried promotions (WWF, WCW): salary accrues day by day through the world date.
