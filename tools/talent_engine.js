@@ -29,12 +29,16 @@ function build(P,E,opts){
   const byPromoTok={};              // k -> token -> Set(names)
   const allTok={};                  // token -> Set(names)
   const canon=new Map();             // norm(name) -> the first spelling seen
+  // opts.same: {gimmick: main name}. A gimmick is the same person, so it maps to the main name's file
+  // and its tokens ("Muta") still find him on that promotion's cards.
+  const SAME=opts.same||{};
+  for(const [a,m] of Object.entries(SAME)){canon.set(norm(m),canon.get(norm(m))||m);canon.set(norm(a),canon.get(norm(m)));}
   for(const k of ORDER){const p=P[k];if(!p||!p.roster)continue;byPromoTok[k]={};
     for(const [n0,note] of p.roster){
       const n=canon.get(norm(n0))||n0;canon.set(norm(n0),n);
       if(!people.has(n))people.set(n,{name:n,promos:new Set(),notes:{}});
       const x=people.get(n);x.promos.add(k);x.notes[k]=note||'';
-      for(const t of toks(n)){(byPromoTok[k][t]=byPromoTok[k][t]||new Set()).add(n);(allTok[t]=allTok[t]||new Set()).add(n);}
+      for(const t of new Set([...toks(n),...toks(n0)])){(byPromoTok[k][t]=byPromoTok[k][t]||new Set()).add(n);(allTok[t]=allTok[t]||new Set()).add(n);}
     }}
   const otherTok={};                 // k -> token -> Set(names): people tied to k who aren't on its roster
   for(const [n0,k,note] of (opts.extra||[])){
@@ -43,9 +47,10 @@ function build(P,E,opts){
     const x=people.get(n);if(!x.notes[k])x.notes[k]=note||'';
     if(byPromoTok[k]&&[...toks(n)].every(t=>byPromoTok[k][t]&&byPromoTok[k][t].has(n)))continue;   // already on k's roster
     otherTok[k]=otherTok[k]||{};
-    for(const t of toks(n)){(otherTok[k][t]=otherTok[k][t]||new Set()).add(n);(allTok[t]=allTok[t]||new Set()).add(n);}
+    for(const t of new Set([...toks(n),...toks(n0)])){(otherTok[k][t]=otherTok[k][t]||new Set()).add(n);(allTok[t]=allTok[t]||new Set()).add(n);}
   }
   const exact=new Map([...people.keys()].map(n=>[norm(n),n]));
+  for(const a of Object.keys(SAME)){const m=canon.get(norm(a));if(people.has(m))exact.set(norm(a),m);}
   const teamIdx=new Map(Object.entries(TEAMS).map(([t,m])=>[norm(t),m.map(n=>canon.get(norm(n))||n)]));
   // Who appears by full name on each promotion's cards: a lone surname can also mean one of them
   // (Kevin Sullivan left WCW's roster, but "Sullivan" on a WCW card is still him).

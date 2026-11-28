@@ -26,6 +26,9 @@ const DEPARTURES = [["July 1991", "USWA", "Moondog Cujo", "Contract ran out and 
 /* Wrestlers outside CMLL who wrestle under a mask right now (the roster pages show a mask icon beside the name).
    CMLL's come from the Apuestas tab (data/apuestas.js, status "Masked"), so a mask lost there drops the icon on its own.
    July 1991, from the real record. Not listed while To establish: The Blue Blazer, Pegasus Kid. */
+// One person, more than one name: the gimmick (key) shares the Talent File of the main name (value).
+// His cards, roster spots, earnings, draw and titles under either name all count on the one file.
+const SAME_PERSON = {"Great Muta": "Keiji Mutoh"};
 const MASKED = new Set(["The Zebra Kid", "El Samurai", "Mil Mascaras", "Dos Caras", "The Masked Avenger", "Nightmare Danny Davis", "Nightmare Ken Wayne", "Kato", "Kendo Nagasaki", "Leatherface", "The Gladiator"]);
 const WOMEN = new Set(["Miss Elizabeth", "Missy Hyatt", "Alexandra York", "La Diabólica", "Lola González", "Pantera Sureña", "Toshiyo Yamada", "Megumi Kudo", "Combat Toyoda", "Svetlana Goundarenko", "Debbie Combs", "Reggie Bennett", "Debbie Malenko", "Eriko Tsuchiya", "Yoshika Maedomari", "Keiko Iwami", "Kumiko Matsuda", "Yuki Morimatsu", "Rie Nakamura", "Yukie Nabeno"]);
 
