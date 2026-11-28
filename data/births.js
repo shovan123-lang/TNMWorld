@@ -8,7 +8,7 @@
    A wrestler who isn't listed here has no birth date on record yet, and the page
    shows "—" for the age. Add a line to fill one in. */
 const BIRTHS = {
-  /* GWF opening roster (added 2026-11-28). No public birth date found for Terry Garvin (Terry Simms), Rasta the Voodoo Mon, Randy Rhodes, Billy Black, Pvt. Terry Daniels, The Zebra Kid or Jimmy James. */
+  /* GWF opening roster (added 2026-11-28). No public birth date found for Terry Garvin (Terry Simms), Randy Rhodes, Billy Black, Pvt. Terry Daniels, The Zebra Kid or Jimmy James. Rasta the Voodoo Mon is Kamala (SAME_PERSON in world.js) and uses his birth date. */
   "The Patriot": "1961-12-21",   // Delbert Alexander Wilkes Jr. · https://en.wikipedia.org/wiki/Del_Wilkes
   "Al Perez": "1957-07-23",   // real name not given · https://en.wikipedia.org/wiki/Al_Perez
   "Stan Lane": "1953-08-05",   // Wallace Stanfield Lane · https://en.wikipedia.org/wiki/Stan_Lane
