@@ -57,6 +57,10 @@ const SPOTLIGHT = TALENT_FILES[0];
 // Headline ticker: newest first. The site shows at most 15, keeping every promotion's newest.
 const TICKER = [
  [
+  "<b>ASW</b> York Hall: Haystacks defends the British title against Brookside on 11/30; Blackpool tag tournament 11/16. Tickets on sale",
+  "asw-autumn-dates-0724"
+ ],
+ [
   "<b>GWF</b> Dallas: the Global Wrestling Federation opens at the Sportatorium Friday, with ESPN five days a week from 7/29",
   "gwf-global-comes-to-dallas-0724"
  ],
