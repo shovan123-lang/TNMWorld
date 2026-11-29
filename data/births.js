@@ -9,6 +9,21 @@
    A wrestler who isn't listed here has no birth date on record yet, and the page
    shows "—" for the age. Add a line to fill one in. */
 const BIRTHS = {
+  /* CMLL women's division signings (added 2026-11-29). No public birth date found for India Sioux, Karla Ivonne, La Arpía, La Briosa or María del Ángel. The India Sioux of 1991 is the original, not the later India Sioux born in 1984. */
+  "Cynthia Moreno": "1970-07-23",   // Flavia Antonia Moreno León · https://en.wikipedia.org/wiki/Cynthia_Moreno
+  "Diosa de Plata": "1950-08-03",   // Fabiola Placencia Morales · https://www.luchawiki.org/index.php/Diosa_de_Plata
+  "Esther Moreno": "1969-02-20",   // María Esther Moreno León · https://en.wikipedia.org/wiki/Esther_Moreno
+  "Irma Aguilar": "1957-07-13",   // Irma Eugenia Aguilar Morales · https://en.wikipedia.org/wiki/Irma_Aguilar
+  "Irma González": "1936-08-20",   // Irma Morales Muñoz · https://en.wikipedia.org/wiki/Irma_Gonz%C3%A1lez_(wrestler)
+  "La Marquesa": "1952-09-07",   // real name not given · https://www.cagematch.net/?id=2&nr=9753
+  "La Sirenita": "1962-03-17",   // Guadalupe Buye Peña · https://en.wikipedia.org/wiki/La_Sirenita
+  "Lady Apache": "1970-06-26",   // Sandra González Calderón · https://en.wikipedia.org/wiki/Lady_Apache
+  "Martha Villalobos": "1962-05-30",   // Martha García Mejía · https://en.wikipedia.org/wiki/Martha_Villalobos
+  "Neftaly": "1970-11-05",   // Maricela Neftaly Gallegos González · https://en.wikipedia.org/wiki/Neftaly
+  "Rossy Moreno": "1965-10-17",   // María del Rocío Moreno León · https://en.wikipedia.org/wiki/Rossy_Moreno
+  "Vicky Carranza": "1959-05-19",   // Angélica Hernández · https://en.wikipedia.org/wiki/Vicky_Carranza
+  "Xóchitl Hamada": "1970-05-01",   // Xóchitl Guadalupe Hamada Villarreal · https://en.wikipedia.org/wiki/X%C3%B3chitl_Hamada
+  "Zuleyma": "1964-01-13",   // Elvia Fragoso Alonso · https://en.wikipedia.org/wiki/Zuleyma
   /* GWF opening roster (added 2026-11-28). No public birth date found for Terry Garvin (Terry Simms), Randy Rhodes, Pvt. Terry Daniels or The Zebra Kid. Rasta the Voodoo Mon is Kamala (SAME_PERSON in world.js) and uses his birth date. */
   "Billy Black": "1961-06",   // June 1961: Sean, 2026-11-29 (30 at the 7/25/91 world date, born in June)
   "Jimmy James": "1967-03",   // birth month and year from Sean, 2026-11-29
