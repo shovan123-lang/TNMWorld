@@ -2876,8 +2876,9 @@ function viewPromo(k,tab){
       const isW=r=>typeof WOMEN!=='undefined'&&WOMEN.has(r[0]), isMini=r=>/^Mini\b/i.test(r[1]||'');
       const FT=p.fighters||null, isF=r=>!!(FT&&FT.list[r[0]]);
       const men=p.roster.filter(r=>!isW(r)&&!isMini(r)&&!isF(r)), isJr=r=>!!(p.juniors&&p.juniors.includes(r[0]));
-      // Junior heavyweights listed in P[k].juniors get their own section (AJPW, NJPW)
-      const groups=[...(p.juniors?[["Heavyweights",'',men.filter(r=>!isJr(r))],["Junior Heavyweights",'',men.filter(isJr)]]:[["Men's division",'',men]]),[FT?FT.title:'','ma',p.roster.filter(isF)],["Women's division",'w',p.roster.filter(isW)],["Mini's division",'mini',p.roster.filter(r=>!isW(r)&&isMini(r))]].filter(g=>g[2].length);
+      // Junior heavyweights listed in P[k].juniors get their own section, and managers theirs (AJPW, NJPW)
+      const isM=r=>ptags(r[0]).includes('mgr');
+      const groups=[...(p.juniors?[["Heavyweights",'',men.filter(r=>!isJr(r)&&!isM(r))],["Junior Heavyweights",'',men.filter(r=>isJr(r)&&!isM(r))],["Managers",'',men.filter(isM)]]:[["Men's division",'',men]]),[FT?FT.title:'','ma',p.roster.filter(isF)],["Women's division",'w',p.roster.filter(isW)],["Mini's division",'mini',p.roster.filter(r=>!isW(r)&&isMini(r))]].filter(g=>g[2].length);
       // Roster groups set by the promotion (P[k].rgroups: [title, blurb, names]), e.g. Power Pro's Staff / Veterans / Graduates / Students
       if(p.rgroups){groups.length=0;p.rgroups.forEach(([t,b,names])=>{const list=names.map(n=>p.roster.find(r=>r[0]===n)).filter(Boolean);if(list.length)groups.push([t,'',list,b]);});
         const left=p.roster.filter(r=>!p.rgroups.some(g=>g[2].includes(r[0])));if(left.length)groups.push(['Others','',left]);}
