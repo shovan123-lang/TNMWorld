@@ -772,6 +772,7 @@ const P={}, E=[], ARTICLES={}, CONTRACTS={}, FINANCE={}, SITES={}, BANNER_SVG={}
 <script src="data/ratings.js?v=59df516f"></script>
 <script src="data/draw_notes.js?v=d9c41efe"></script>
 <script src="data/draws.js?v=fce140a4"></script>
+<script src="data/rankings.js?v=1"></script>
 <script>
 /* =========================== DATA =========================== */
 const DOW = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
@@ -880,7 +881,7 @@ const TX_ON=false;
 const NAV=[['home','Front Page'],...Object.keys(REGIONS).map(r=>[r,REGIONS[r].name]),...ORDER.map(k=>[k,P[k].nav||P[k].short]),['calendar','World Calendar'],['showarchive','Show Archive'],['ratings','TV Ratings'],['storyarchive','Story Archive'],['belts','Title Belts'],['file','Talent File'],['draws','Draw Index'],['talent','Talent Exchange'],['arrivals','Arrivals'],['departures','Departures'],['money','Money'],['earnings','Talent Earnings']];
 const SERIES={observer:{label:'Observer Reports',kicker:'Wrestling Observer Newsletter',blurb:'Backstage, business and match observations after every show. Newest first.'},diary:{label:'From the Road',kicker:'Wrestler diaries',blurb:'The same night, told by someone who was there. Newest first.'}};
 function seriesOf(k,sr){return Object.keys(ARTICLES).filter(id=>aired(id)&&ARTICLES[id].p===k&&ARTICLES[id].series===sr).sort((a,b)=>(ARTICLES[b].date||'').localeCompare(ARTICLES[a].date||'')||b.localeCompare(a));}
-const TAB_LABEL={overview:'Overview',titles:'Title Histories',stories:'Stories',file:'Talent File',roster:'Roster',schedule:'Schedule',archive:'Show Archive',contracts:'Contracts',finance:'Finance',observer:'Observer Reports',diary:'From the Road',apuestas:'Apuestas',ratings:'Ratings',g1:'G1 Climax'};
+const TAB_LABEL={overview:'Overview',titles:'Title Histories',stories:'Stories',file:'Talent File',roster:'Roster',schedule:'Schedule',archive:'Show Archive',contracts:'Contracts',finance:'Finance',observer:'Observer Reports',diary:'From the Road',apuestas:'Apuestas',rankings:'Rankings',ratings:'Ratings',g1:'G1 Climax'};
 function promoTabs(k){const t=['overview',...(hasTitleHist(k)?['titles']:[]),'file','roster','schedule','stories'];if(SITES[k])t.push('archive');if(typeof CONTRACTS!=='undefined'&&CONTRACTS[k])t.push('contracts');if(hasRatings(k))t.push('ratings');if(typeof FINANCE!=='undefined'&&FINANCE[k])t.push('finance');if(typeof APUESTAS!=='undefined'&&APUESTAS[k])t.push('apuestas');if(typeof TOURNAMENTS!=='undefined'&&TOURNAMENTS[k])t.push(TOURNAMENTS[k].tab);return t;}
 function latestArticle(k){return Object.keys(ARTICLES).filter(id=>aired(id)&&ARTICLES[id].p===k).sort((a,b)=>(ARTICLES[b].date||'').localeCompare(ARTICLES[a].date||''))[0];}
 function renderNav(cur,curT){
@@ -2510,6 +2511,23 @@ function viewApuestas(k){
   <p class="mute" style="margin:6px 0 10px;font-family:var(--cond);font-size:13px">History only: these don't count toward anyone's Trophy Case, which starts in July 1991. ${A.career.length} career matches are on record; this list shows the ones where everyone involved is on a TNM roster.</p>
   <div class="tbl-wrap"><table id="acareer"><thead><tr><th>Date</th><th>Winner</th><th>Loser</th><th>Where</th></tr></thead><tbody>${apuRows(book,roster)}</tbody></table></div>`;
 }
+/* Rankings tab (data/rankings.js, written by tools/tnm_rankings.py from each promotion's TNM files:
+   CARDA.PTS overall, CARD.PTS singles, CARDT.PTS tag, CARDS.PTS trios). Refreshed only at the weekly
+   clock advance (Sean, 2026-11-29). Women ranked in their own category, apart from the men. */
+function viewRankings(k){
+  const R=RANKINGS[k], p=P[k];
+  const isW=n=>typeof WOMEN!=='undefined'&&WOMEN.has(n);
+  const fem=r=>r.f!=null?!!r.f:(r.m?r.m.every(isW):isW(r.n));
+  const link=n=>{const tf=tfAll().byName.get(n);return tf?`<a class="rlink" href="#file/${tf.slug}">${esc(n)}</a>`:esc(n);};
+  const who=r=>r.m&&r.m.length?`<b>${esc(r.n)}</b><br><span class="mute" style="font-size:13px">${r.m.map(link).join(' &amp; ')}</span>`:`<b>${link(r.n)}</b>`;
+  const rec=r=>[r.w,r.l,r.d].every(x=>x==null)?'':`${r.w??0}-${r.l??0}${r.d?'-'+r.d:''}`;
+  const table=list=>{const top=list.slice(0,25),rest=list.slice(25);const rows=l=>l.map(r=>`<tr><td class="num">${r.rk}</td><td>${who(r)}</td><td class="num">${r.pts??''}</td><td class="num">${rec(r)}</td></tr>`).join('');
+    return `<div class="tbl-wrap"><table><thead><tr><th class="num">#</th><th>Name</th><th class="num">Points</th><th class="num">W-L-D</th></tr></thead><tbody>${rows(top)}</tbody></table></div>${rest.length?`<details class="arch-dd"><summary><span class="mute" style="font-family:var(--cond)">Show the other ${rest.length}</span></summary><div class="tbl-wrap"><table><tbody>${rows(rest)}</tbody></table></div></details>`:''}`;};
+  const div=(list,label)=>{const ranked=list.map((r,i)=>({...r,rk:i+1}));return `<h3 class="rhead${label==="Women's"?' w':''}">${label} <small>${list.length}</small></h3>${list.length?table(ranked):'<div class="empty">Nobody ranked yet.</div>'}`;};
+  const cats=[['overall','Overall'],['singles','Singles'],['tag','Tag Teams'],['trios','Trios']];
+  return `<div class="box" style="margin:16px 0"><div class="kicker">${esc(p.short)} Rankings</div><p style="margin:6px 0 0;font-size:16px">The ${esc(p.short)} office's own rankings, by points earned in the ring. Women are ranked in their own division.</p><p class="mute" style="margin:6px 0 0;font-family:var(--cond);font-size:13px">As of ${fmt(RANKINGS.asOf)}. Updated once a week.</p></div>
+  ${cats.filter(([c])=>R[c]&&R[c].length).map(([c,label])=>{const all=R[c].slice().sort((a,b)=>(b.pts??0)-(a.pts??0)),wm=all.filter(fem),mn=all.filter(r=>!fem(r));return `<h2 class="sec" style="margin-top:22px">${label}</h2>${div(mn,"Men's")}${wm.length?div(wm,"Women's"):''}`;}).join('')}`;
+}
 /* Round-robin tournament tab (data/tournaments.js): block tables, night-by-night results and the final.
    Booked results stay hidden until the night has run, and the field until it is announced,
    unless "Show booked finishes" is on. */
@@ -2837,6 +2855,7 @@ function viewPromo(k,tab){
   if(hasRatings(k)) tabs.push(['ratings','Ratings']);
   if(FINANCE[k]) tabs.push(['finance','Finance']);
   if(typeof APUESTAS!=='undefined'&&APUESTAS[k]) tabs.push(['apuestas','Apuestas']);
+  if(typeof RANKINGS!=='undefined'&&RANKINGS[k]) tabs.push(['rankings','Rankings']);
   if(typeof TOURNAMENTS!=='undefined'&&TOURNAMENTS[k]) tabs.push([TOURNAMENTS[k].tab,TOURNAMENTS[k].label]);
   let body='';
   if(tab==='overview'){
@@ -2876,6 +2895,8 @@ function viewPromo(k,tab){
     body=viewTournament(k);
   } else if(tab==='apuestas'){
     body=viewApuestas(k);
+  } else if(tab==='rankings'){
+    body=viewRankings(k);
   } else if(tab==='stories'){
     body=viewStories(k);
   } else if(tab==='roster'){
