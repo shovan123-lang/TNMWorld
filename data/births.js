@@ -11,6 +11,19 @@
    A wrestler who isn't listed here has no birth date on record yet, and the page
    shows "—" for the age. Add a line to fill one in. */
 const BIRTHS = {
+  /* CMLL Mini-Estrellas signed 2026-11-29. Real dates where found; "~YYYY" lines are estimates. */
+  "Mascarita Sagrada": "1965-01-11",   // real name not public · https://en.wikipedia.org/wiki/Mascarita_Sagrada
+  "Aguilita Solitaria": "1966-10-28",   // later Super Muñequito · https://www.luchawiki.org/index.php/Super_Munequito
+  "Misteriosito": "~1966",   // est.: EMLL mini from 1990
+  "Justicierito": "~1967",   // est.: EMLL mini from 1991
+  "Fuercita Guerrera": "~1966",   // est.: 1989 original mini
+  "Espectrito": "1966-12-18",   // Mario Pérez Jiménez · https://en.wikipedia.org/wiki/Espectrito
+  "Piratita Morgan": "1969-03-15",   // Raymundo Rodríguez · https://en.wikipedia.org/wiki/Piratita_Morgan
+  "Pequeño Cobarde": "~1964",   // est.: EMLL mini from 1990
+  "Jerrito Estrada": "1966-05-28",   // Enrique Del Rio · https://en.wikipedia.org/wiki/Mini_Psicosis
+  "MS 1/2": "~1965",   // est.: EMLL mini from 1990
+  "Pierrothito": "~1968",   // est.: EMLL mini from 1991
+  "Pequeño Goliath": "~1955",   // est.: veteran from the enanitos era before the 1989 mini division
   /* Real dates found 2026-11-29 for five who had none (Big Bubba Rogers was merged into Big Boss Man the same day). */
   "Toshiaki Kawada": "1963-12-08",   // Toshiaki Kawada · https://en.wikipedia.org/wiki/Toshiaki_Kawada
   "Dutch Mantell": "1949-11-29",   // Wayne Maurice Keown · https://en.wikipedia.org/wiki/Dutch_Mantel
