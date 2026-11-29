@@ -301,6 +301,8 @@ const BIRTHS = {
   "Sangre Chicana": "1951-11-30",   // Andrés Durán Reyes · https://en.wikipedia.org/wiki/Sangre_Chicana
   "Satánico": "1949-10-26",   // Daniel López López · https://en.wikipedia.org/wiki/El_Sat%C3%A1nico
   "Satoshi Kojima": "1970-09-14",   // Satoshi Kojima · https://en.wikipedia.org/wiki/Satoshi_Kojima
+  "Osamu Nishimura": "1971-09-23",   // Osamu Nishimura · https://en.wikipedia.org/wiki/Osamu_Nishimura
+  "Michiyoshi Ohara": "1967-11-15",   // Michiyoshi Ohara · https://en.wikipedia.org/wiki/Michiyoshi_Ohara
   "Savio Vega": "1964-08-10",   // Juan Rivera · https://en.wikipedia.org/wiki/Savio_Vega
   "Scott Norton": "1961-06-15",   // Scott Norton · https://en.wikipedia.org/wiki/Scott_Norton
   "Scott Steiner": "1962-07-29",   // Scott Rechsteiner · https://en.wikipedia.org/wiki/Scott_Steiner

@@ -31,7 +31,7 @@ const DEPARTURES = [["July 1991", "USWA", "Moondog Cujo", "Contract ran out and 
 const SAME_PERSON = {"Great Muta": "Keiji Mutoh", "Rasta the Voodoo Mon": "Kamala", "Scott Anthony": "Scotty Flamingo"};  // Rasta the Voodoo Mon (GWF) is Kamala (Sean, 2026-11-28)
 /* Young Lions (Sean, 2026-11-29): NJPW, AJPW and CMLL natives early in their careers who could be asked to go on an overseas excursion now.
    Shown with the plane icon on rosters, Talent Files and the "Young Lions" Show filter. Take a name off when he goes on excursion or moves up the card. */
-const YOUNG_LIONS = new Set(["Hiroyoshi Tenzan", "Satoshi Kojima", "Masao Inoue", "Tsuyoshi Kikuchi", "Apolo Dantes", "Silver King"]);
+const YOUNG_LIONS = new Set(["Hiroyoshi Tenzan", "Satoshi Kojima", "Osamu Nishimura", "Michiyoshi Ohara", "Masao Inoue", "Tsuyoshi Kikuchi", "Apolo Dantes", "Silver King"]);
 const MASKED = new Set(["The Zebra Kid", "The Patriot", "Big Van Vader", "SATO", "Judge Dread", "Bill Watts", "El Samurai", "Mil Mascaras", "Dos Caras", "The Masked Avenger", "Nightmare Danny Davis", "Nightmare Ken Wayne", "Kato", "Kendo Nagasaki", "Leatherface", "The Gladiator"]);
 const WOMEN = new Set(["Miss Elizabeth", "Missy Hyatt", "Alexandra York", "La Diabólica", "Lola González", "Pantera Sureña", "Toshiyo Yamada", "Megumi Kudo", "Combat Toyoda", "Svetlana Goundarenko", "Debbie Combs", "Reggie Bennett", "Debbie Malenko", "Eriko Tsuchiya", "Yoshika Maedomari", "Keiko Iwami", "Kumiko Matsuda", "Yuki Morimatsu", "Rie Nakamura", "Yukie Nabeno"]);
 
