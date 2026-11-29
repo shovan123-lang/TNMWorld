@@ -11,13 +11,12 @@
    A wrestler who isn't listed here has no birth date on record yet, and the page
    shows "—" for the age. Add a line to fill one in. */
 const BIRTHS = {
-  /* Real dates found 2026-11-29 for six who had none. */
+  /* Real dates found 2026-11-29 for five who had none (Big Bubba Rogers was merged into Big Boss Man the same day). */
   "Toshiaki Kawada": "1963-12-08",   // Toshiaki Kawada · https://en.wikipedia.org/wiki/Toshiaki_Kawada
   "Dutch Mantell": "1949-11-29",   // Wayne Maurice Keown · https://en.wikipedia.org/wiki/Dutch_Mantel
   "Jos LeDuc": "1944-08-31",   // Michel Pigeon · https://en.wikipedia.org/wiki/Jos_LeDuc
   "Les Thornton": "1934-04-09",   // Les Thornton · https://en.wikipedia.org/wiki/Les_Thornton
   "Duane Gill": "1959-07-10",   // Duane Gill · https://en.wikipedia.org/wiki/Gillberg_(wrestler)
-  "Big Bubba Rogers": "1963-05-02",   // Ray Traylor, the Big Boss Man's earlier name; same date as his Big Boss Man line
   /* ESTIMATES (2026-11-29, at Sean's request): "~YYYY" is a guessed birth year from career history, shown as "about N (estimated)". Replace with a real date when one turns up. */
   "Espectro Jr": "~1955",   // est.: working since the 1970s; mask win over El Vengador 1981
   "Vulcano": "~1955",   // est.: career since the mid-1970s; lost a mask in 1978
