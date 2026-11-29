@@ -2525,6 +2525,9 @@ function viewRankings(k){
   if(!viewRankings._m){viewRankings._m=new Map();tfAll().byName.forEach((tf,n)=>viewRankings._m.set(nk(n),[n,tf]));viewRankings._w=new Set([...(typeof WOMEN!=='undefined'?WOMEN:[])].map(nk));}
   const isW=n=>viewRankings._w.has(nk(n));
   const fem=r=>!!r.f||(r.m?r.m.every(isW):isW(r.n));
+  // Minis (roster or pay-scale note "Mini", same as the icons) get their own division
+  const isMi=n=>{const hit=viewRankings._m.get(nk(n));return ptags(hit?hit[0]:n).includes('mini');};
+  const mini=r=>r.m&&r.m.length?r.m.every(isMi):isMi(r.n);
   const link=n=>{const hit=viewRankings._m.get(nk(n));return hit?`<a class="rlink" href="#file/${hit[1].slug}">${esc(hit[0])}</a>`:esc(n);};
   const who=r=>r.m&&r.m.length?`<b>${esc(r.n)}</b><br><span class="mute" style="font-size:13px">${r.m.map(link).join(' &amp; ')}</span>`:`<b>${link(r.n)}</b>`;
   const rec=r=>[r.w,r.l,r.d].every(x=>x==null)?'':`${r.w??0}-${r.l??0}${r.d?'-'+r.d:''}`;
@@ -2532,8 +2535,8 @@ function viewRankings(k){
   const table=list=>`<div class="tbl-wrap"><table><thead><tr><th class="num">#</th><th>Name</th><th class="num">W-L-D</th></tr></thead><tbody>${list.map((r,i)=>`<tr><td class="num">${i+1}</td><td>${who(r)}</td><td class="num">${rec(r)}</td></tr>`).join('')}</tbody></table></div>`;
   const div=(list,label)=>`<details class="arch-dd arch-city" style="max-width:none"><summary><div class="arch-ch"><span>${label}</span><small>${list.length} ranked</small><span class="arch-tog"></span></div></summary>${table(list)}</details>`;
   const cats=[['overall','Overall'],['singles','Singles'],['tag','Tag Teams'],['trios','Trios']];
-  return `<div class="box" style="margin:16px 0"><div class="kicker">${esc(p.short)} Rankings</div><p style="margin:6px 0 0;font-size:16px">The ${esc(p.short)} office's own rankings, by what each wrestler has done in the ring. Women are ranked in their own division.</p><p class="mute" style="margin:6px 0 0;font-family:var(--cond);font-size:13px">As of ${fmt(RANKINGS.asOf)}. Updated once a week.</p></div>
-  ${cats.filter(([c])=>R[c]&&R[c].length).map(([c,label])=>{const all=R[c].slice().sort((a,b)=>(b.pts??0)-(a.pts??0)),wm=all.filter(fem),mn=all.filter(r=>!fem(r));return `<details class="arch-dd" style="margin-top:14px"><summary><h2 class="sec"><span>${label}</span><small>${all.length} ranked</small><span class="arch-tog"></span></h2></summary>${mn.length?div(mn,"Men's division"):''}${wm.length?div(wm,"Women's division"):''}</details>`;}).join('')}`;
+  return `<div class="box" style="margin:16px 0"><div class="kicker">${esc(p.short)} Rankings</div><p style="margin:6px 0 0;font-size:16px">The ${esc(p.short)} office's own rankings, by what each wrestler has done in the ring. ${(p.roster||[]).some(r=>ptags(r[0]).includes('mini'))?'Women and minis are ranked in their own divisions.':'Women are ranked in their own division.'}</p><p class="mute" style="margin:6px 0 0;font-family:var(--cond);font-size:13px">As of ${fmt(RANKINGS.asOf)}. Updated once a week.</p></div>
+  ${cats.filter(([c])=>R[c]&&R[c].length).map(([c,label])=>{const all=R[c].slice().sort((a,b)=>(b.pts??0)-(a.pts??0)),mi=all.filter(r=>!fem(r)&&mini(r)),wm=all.filter(r=>fem(r)),mn=all.filter(r=>!fem(r)&&!mini(r));return `<details class="arch-dd" style="margin-top:14px"><summary><h2 class="sec"><span>${label}</span><small>${all.length} ranked</small><span class="arch-tog"></span></h2></summary>${mn.length?div(mn,"Men's division"):''}${wm.length?div(wm,"Women's division"):''}${mi.length?div(mi,"Minis division"):''}</details>`;}).join('')}`;
 }
 /* Round-robin tournament tab (data/tournaments.js): block tables, night-by-night results and the final.
    Booked results stay hidden until the night has run, and the field until it is announced,
