@@ -28,7 +28,7 @@ const DEPARTURES = [["July 1991", "USWA", "Moondog Cujo", "Contract ran out and 
    July 1991, from the real record. Not listed while To establish: The Blue Blazer, Pegasus Kid. */
 // One person, more than one name: the gimmick (key) shares the Talent File of the main name (value).
 // His cards, roster spots, earnings, draw and titles under either name all count on the one file.
-const SAME_PERSON = {"Great Muta": "Keiji Mutoh", "Rasta the Voodoo Mon": "Kamala", "Scott Anthony": "Scotty Flamingo"};  // Rasta the Voodoo Mon (GWF) is Kamala (Sean, 2026-11-28)
+const SAME_PERSON = {"Great Muta": "Keiji Mutoh", "Rasta the Voodoo Mon": "Kamala", "Scott Anthony": "Scotty Flamingo", "The Blue Blazer": "Owen Hart"};  // The Blue Blazer (NJPW, CMLL) is Owen Hart (Sean, 2026-11-29)  // Rasta the Voodoo Mon (GWF) is Kamala (Sean, 2026-11-28)
 /* Young Lions (Sean, 2026-11-29): NJPW, AJPW and CMLL natives early in their careers who could be asked to go on an overseas excursion now.
    Shown with the plane icon on rosters, Talent Files and the "Young Lions" Show filter. Take a name off when he goes on excursion or moves up the card. */
 const YOUNG_LIONS = new Set(["Hiroyoshi Tenzan", "Satoshi Kojima", "Osamu Nishimura", "Michiyoshi Ohara", "Masao Inoue", "Tsuyoshi Kikuchi", "Apolo Dantes", "Silver King"]);
