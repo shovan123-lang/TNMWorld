@@ -41,12 +41,12 @@ SHOWS=[
 ]
 BRAZOS=["Brazo De Oro","Brazo De Plata","El Brazo"]; INTO=["Jaque Mate","Masakre","Pierroth Jr"]
 SHOWS+=[
- dict(p="uswa",d="1991-07-20",show="Dallas · Championship TV Special (Sportatorium)",mult=2,gate=49500,logged=0,  # no ledger payroll yet
+ dict(p="uswa",d="1991-07-20",show="Dallas · Championship TV Special (Sportatorium)",mult=2,gate=49500,logged=16865,extra_label="guest fee",extra={"Volador":400,"Ultimo Dragón":400,"Black Magic":400,"Pierroth Jr":400},  # payroll = per-appearance total + CMLL guest fees
   main=[(0.10,["Ric Flair","Terry Funk"])],semi=[(0.05,["Sam Houston","Scotty Flamingo"])],
   people=["Jamie Dundee","Jimmy Valiant","Kevin Von Erich","Eric Embry","Tom Prichard",*NH,"Dennis Condrey",
    "Scott Steiner","Tully Blanchard","Dirty White Boy","Rex King","Dan Spivey","Diamond Studd","Brickhouse Brown",
    "Doug Gilbert","Eddie Gilbert","El Hijo Del Santo","Rob Zakowski","Sam Houston","Scotty Flamingo","Ric Flair",
-   "Terry Funk","Chris Adams","Kerry Von Erich","Bret Hart","Paul Ellering","Missy Hyatt"]),  # CMLL guests Volador, Ultimo Dragón, Black Magic, Pierroth Jr.: fees To establish
+   "Terry Funk","Chris Adams","Kerry Von Erich","Bret Hart","Paul Ellering","Missy Hyatt"]),  # CMLL guests Volador, Ultimo Dragón, Black Magic, Pierroth Jr.: $400 each (Sean, 2026-11-29)
  dict(p="cmll",d="1991-07-05",show="Mexico City · Viernes Espectacular",mult=2,gate=189000,logged=44780,
   main=[(0.08,["Konnan","Atlantis","Rayo De Jalisco Jr","Vampiro Canadiense","Cien Caras","Universo 2000"])],
   semi=[(0.04,["Blue Panther","Kamala"])],
@@ -64,7 +64,7 @@ SHOWS+=[
  dict(p="cmll",d="1991-07-10",show="Naucalpan · Lucha Libre en Naucalpan",mult=1,gate=64800,logged=7050,
   people=["Ángel Azteca","El Hijo Del Santo","Negro Casas","Espectro Jr","Masakre","MS-1","La Diabólica","Lola González",
    "Volador","Rayo De Jalisco Jr","Silver King","Satánico","Atlantis","Black Magic","Konnan","Apolo Dantes"]),
- dict(p="cmll",d="1991-07-12",show="Mexico City · Viernes Espectacular",mult=2,gate=135000,logged=40400,
+ dict(p="cmll",d="1991-07-12",show="Mexico City · Viernes Espectacular",mult=2,gate=120000,logged=40400,
   main=[(0.08,["Vampiro Canadiense","Kamala","Konnan","Blue Panther"])],semi=[(0.04,["Eddie Guerrero","Brazo De Plata"])],
   people=["Negro Casas","Felino","Jerry Estrada","Javier Cruz","Art Barr","The Lightning Kid","Atlantis","Rayo De Jalisco Jr",
    "Ángel Azteca",*INTO,"Octagón","El Hijo Del Santo","Volador","Ultimo Dragón","Satánico","MS-1","El Dandy",
@@ -89,10 +89,10 @@ SHOWS+=[
    "Octagón","The Lightning Kid","Vulcano","Masakre","Pierroth Jr","Sangre Chicana","Apolo Dantes","Silver King","Felino",
    "Konnan","Blue Panther","Negro Casas","Vampiro Canadiense","Kamala","Black Magic"],
   extra={"Rob Zakowski":50},extra_label="USWA guest, flat fee"),
- dict(p="cmll",d="1991-07-20",show="Mexico City · Sábado de Lucha Libre (Arena Coliseo)",mult=1,gate=45360,logged=0,  # no ledger payroll yet
+ dict(p="cmll",d="1991-07-20",show="Mexico City · Sábado de Lucha Libre (Arena Coliseo)",mult=1,gate=45360,logged=4250,  # per-appearance total
   people=["Ángel Azteca","Jerry Estrada","Silver King","Apolo Dantes","Eddie Guerrero","Chavo Guerrero","Fuerza Guerrera",
    *BRAZOS,"La Diabólica","Pantera Sureña","Toshiyo Yamada","Lola González"]),
- dict(p="cmll",d="1991-07-21",show="Puebla · Domingo de Coliseo (Arena Puebla)",mult=1,gate=27216,logged=0,  # payroll To establish
+ dict(p="cmll",d="1991-07-21",show="Puebla · Domingo de Coliseo (Arena Puebla)",mult=1,gate=27216,logged=6750,  # per-appearance total
   people=["Jerry Estrada","Javier Cruz","Tony Arce","Vulcano","The Lightning Kid","Pierroth Jr","Art Barr","Ángel Azteca",
    "Toshiyo Yamada","Lola González","Negro Casas","Felino","MS-1","Satánico","Blue Panther","El Dandy","Octagón","Masakre"]),
  dict(p="asw",d="1991-07-03",show="Southport · Holiday camp tour, Show 1",mult=1,gate=5000,logged=2070,
@@ -120,10 +120,10 @@ SHOWS+=[
    "Svetlana Goundarenko","Debbie Combs","Atsushi Onita","Leon Spinks","Masashi Honda","Kevin Sullivan",
    "Yukihide Ueno","The Sheik","Sabu","Mitsuhiro Matsunaga","Katsuji Ueda","Mr. Pogo","Big Titan",
    "Horace Boulder","Sambo Asako","Ricky Fuji"]),  # Tarzan Goto on tape only (NJPW Sapporo), not paid
- dict(p="fmw",d="1991-07-20",show="Konan · Summer tour, Night 2",mult=1,gate=26540,logged=0,  # no ledger payroll yet
+ dict(p="fmw",d="1991-07-20",show="Konan · Summer tour, Night 2",mult=1,gate=26540,logged=6580,  # per-appearance total
   people=["Masashi Honda","Yukihide Ueno","Eriko Tsuchiya","Rie Nakamura","Keiko Iwami","Yukie Nabeno","The Sheik",
    "Horace Boulder","Sabu","Ricky Fuji","Big Titan","Sambo Asako","Atsushi Onita","Grigory Verichev","Tarzan Goto","Mr. Pogo"]),
- dict(p="fmw",d="1991-07-22",show="Kochi · Summer tour, Night 3",mult=1,gate=22150,logged=0,  # no ledger payroll yet
+ dict(p="fmw",d="1991-07-22",show="Kochi · Summer tour, Night 3",mult=1,gate=22150,logged=5810,  # per-appearance total
   people=["Eiji Ezaki","Akihito Ichihara","Kevin Sullivan","Yukihide Ueno","Megumi Kudo","Yoshika Maedomari",
    "Katsuji Ueda","Koba Kurtanidze","Sabu","Mitsuhiro Matsunaga","Mr. Pogo","Big Titan","Horace Boulder",
    "Atsushi Onita","Sambo Asako","Ricky Fuji"]),
@@ -132,7 +132,7 @@ SHOWS+=[
    "Chris Adams","Dennis Condrey","Eric Embry","Tom Prichard",*NH,"Mark Canterbury","Robert Fuller","Moondog Spot",
    "Moondog Rex","Honky Tonk Man","Dan Spivey","Andre the Giant","Scotty Flamingo","Steve Austin","Missy Hyatt",
    "Brickhouse Brown"]),
- dict(p="cmll",d="1991-07-24",show="Naucalpan · Lucha Libre en Naucalpan (El Toreo)",mult=1,gate=70200,logged=0,  # payroll To establish
+ dict(p="cmll",d="1991-07-24",show="Naucalpan · Lucha Libre en Naucalpan (El Toreo)",mult=1,gate=70200,logged=14850,  # per-appearance total
   people=["Sangre Chicana","Apolo Dantes","Jerry Estrada","Javier Cruz","Kamala","Tony Arce","Toshiyo Yamada","Lola González",
    "La Diabólica","Pantera Sureña","Cien Caras","Máscara Año 2000","Silver King","Vulcano","Octagón","The Lightning Kid",
    "Ángel Azteca","Masakre","Pierroth Jr","Espectro Jr","Blue Panther","Negro Casas","Felino","Eddie Guerrero",

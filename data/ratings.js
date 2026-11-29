@@ -57,8 +57,8 @@
    FINANCE.<key>.other for that date (its `buys` field, or "N buys" in its note), else "N buys" in that day's
    Finance row note. A PPV that has run with nothing logged shows as "Not yet reported". A PPV is a card whose type
    matches RATINGS.ppv (put "(PPV)" in the type of a new one). A line with est: 1 is a number made up to fit
-   (USWA Star Wars 1991: 15,000 buys, sized against the USWA's regional reach and the WWF's and WCW's July buys;
-   Sean, 2026-11-26), and the pages then don't say "nothing here is estimated". */
+   (USWA Star Wars 1991 was one until Sean confirmed 15,000 buys and a $120,000 USWA share on 2026-11-29),
+   and the pages then don't say "nothing here is estimated". */
 
 const RATINGS = {
   units: {
