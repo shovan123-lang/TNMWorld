@@ -772,7 +772,7 @@ const P={}, E=[], ARTICLES={}, CONTRACTS={}, FINANCE={}, SITES={}, BANNER_SVG={}
 <script src="data/ratings.js?v=59df516f"></script>
 <script src="data/draw_notes.js?v=d9c41efe"></script>
 <script src="data/draws.js?v=fce140a4"></script>
-<script src="data/rankings.js?v=1"></script>
+<script src="data/rankings.js?v=0f28be0b"></script>
 <script>
 /* =========================== DATA =========================== */
 const DOW = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
@@ -2516,9 +2516,12 @@ function viewApuestas(k){
    clock advance (Sean, 2026-11-29). Women ranked in their own category, apart from the men. */
 function viewRankings(k){
   const R=RANKINGS[k], p=P[k];
-  const isW=n=>typeof WOMEN!=='undefined'&&WOMEN.has(n);
-  const fem=r=>r.f!=null?!!r.f:(r.m?r.m.every(isW):isW(r.n));
-  const link=n=>{const tf=tfAll().byName.get(n);return tf?`<a class="rlink" href="#file/${tf.slug}">${esc(n)}</a>`:esc(n);};
+  // TNM's names drop the site's accents (La Diabolica), so names are matched accent-blind
+  const nk=n=>String(n).normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+  if(!viewRankings._m){viewRankings._m=new Map();tfAll().byName.forEach((tf,n)=>viewRankings._m.set(nk(n),[n,tf]));viewRankings._w=new Set([...(typeof WOMEN!=='undefined'?WOMEN:[])].map(nk));}
+  const isW=n=>viewRankings._w.has(nk(n));
+  const fem=r=>!!r.f||(r.m?r.m.every(isW):isW(r.n));
+  const link=n=>{const hit=viewRankings._m.get(nk(n));return hit?`<a class="rlink" href="#file/${hit[1].slug}">${esc(hit[0])}</a>`:esc(n);};
   const who=r=>r.m&&r.m.length?`<b>${esc(r.n)}</b><br><span class="mute" style="font-size:13px">${r.m.map(link).join(' &amp; ')}</span>`:`<b>${link(r.n)}</b>`;
   const rec=r=>[r.w,r.l,r.d].every(x=>x==null)?'':`${r.w??0}-${r.l??0}${r.d?'-'+r.d:''}`;
   const table=list=>{const top=list.slice(0,25),rest=list.slice(25);const rows=l=>l.map(r=>`<tr><td class="num">${r.rk}</td><td>${who(r)}</td><td class="num">${r.pts??''}</td><td class="num">${rec(r)}</td></tr>`).join('');
