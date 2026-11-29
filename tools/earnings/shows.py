@@ -264,6 +264,12 @@ TOURS = {"ajpw":("1991-07-01","1991-07-27","Summer Action Series tour fee"),
 # ---- Tour wrestlers switched to per-appearance pay (taken out of the tour fee).
 # rate per night worked; add each night once it has run.
 PER_NIGHT = {
+ "njpw": {
+  # Sean, 2026-11-29: Inoki (founder, select dates) is an A-tier competitor paid per night, $2,500 a date.
+  # Add each night once it has run. Sumo Hall 7/30 (vs. Mutoh) is booked.
+  "Antonio Inoki": (2500, [("1991-07-04","Korakuen Hall · Night 1"),("1991-07-05","Niigata · Night 2"),
+     ("1991-07-22","Sendai · Night 9")]),
+ },
  "ajpw": {
   # Kawada gave notice 7/13; last date Okayama 7/15. Sean, 2026-11-11: paid per appearance, not the tour fee.
   # $1,000 a night = his $14,000 tour fee ÷ 14 nights. Okayama 7/15 was his last night (6 total).
