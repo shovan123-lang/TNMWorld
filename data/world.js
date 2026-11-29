@@ -179,6 +179,11 @@ FINANCE._recurring = [
  {p:"wwf",stream:"Licensing",amt:40000,note:"Merlin stickers and cards (UK and Europe)"},
  {p:"wwf",stream:"Licensing",amt:350000,note:"Apparel, posters, costumes, school supplies and other retail licensees"},
  /* Power Pro academy tuition (Sean, 2026-11-27): class of 10 at $2,500, a new intake every 6 months = $25,000 an intake (raised from 8 the same day). See booking-sheets/indie-revenue-twa-powerpro-1991.md in the project. */
+ /* NJPW (Sean, 2026-11-29): magazines and Young Lion dojo fees. Amounts are Claude's estimates; programs are logged show by show in FINANCE.njpw.other. */
+ {p:"njpw",stream:"Programs & magazines",amt:8000,note:"Magazine rights: photo and editorial access for Weekly Pro Wrestling and Weekly Gong, plus the New Japan fan club bulletin (estimate)"},
+ {p:"njpw",stream:"Tuition",amt:2000,note:"New Japan Dojo fees: Young Lions pay $500 a month for room, board and training (Tenzan, Kojima, Nishimura, Ohara; estimate)"},
+ /* CMLL (Sean, 2026-11-29): magazines; programs are logged show by show in FINANCE.cmll.other. Claude's estimate. */
+ {p:"cmll",stream:"Programs & magazines",amt:3000,note:"Magazine rights: photo and editorial access for Box y Lucha and Lucha Libre, plus CMLL's posters and photo cards sold at newsstands (estimate)"},
  {p:"pp",stream:"Tuition",amt:4167,note:"USWA Wrestling Academy tuition (class of 10 at $2,500 = $25,000, a new intake every 6 months)"}
 ];
 /* Signed sponsorship and licensing deals, shown on each Finance tab under "Signed deals" (set 2026-11-27).

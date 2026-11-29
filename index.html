@@ -750,7 +750,7 @@ table.tf-reigns tr.now td{background:color-mix(in srgb,#b8862b 10%,transparent)}
 const P={}, E=[], ARTICLES={}, CONTRACTS={}, FINANCE={}, SITES={}, BANNER_SVG={};
 </script>
 <script src="data/titles.js?v=65e8da9d"></script>
-<script src="data/world.js?v=e5e9cc1e"></script>
+<script src="data/world.js?v=37fac98d"></script>
 <script src="data/births.js?v=6c59314bt"></script>
 <script src="tools/talent_engine.js?v=fe0dcefa"></script>
 <script src="data/wcw.js?v=29f33f63"></script>
@@ -758,8 +758,8 @@ const P={}, E=[], ARTICLES={}, CONTRACTS={}, FINANCE={}, SITES={}, BANNER_SVG={}
 <script src="data/uswa.js?v=e6be4cb9fg"></script>
 <script src="data/pp.js?v=2be8d456"></script>
 <script src="data/ajpw.js?v=ab8bd80a"></script>
-<script src="data/njpw.js?v=427ec038"></script>
-<script src="data/cmll.js?v=4d0a1309"></script>
+<script src="data/njpw.js?v=914b273b"></script>
+<script src="data/cmll.js?v=612c71ef"></script>
 <script src="data/asw.js?v=aa4ae883"></script>
 <script src="data/twa.js?v=035b6ed4"></script>
 <script src="data/fmw.js?v=bf90fb8b"></script>
@@ -2845,8 +2845,8 @@ function viewPromo(k,tab){
       <div>
         <p class="leadstory" style="font-size:18px;font-style:italic;margin:14px 0">${LOGO[k]?`<img class="lead-logo" src="${LOGO[k]}" alt="${esc(p.short)}">`:''}${esc(p.status)}</p>
         <h2 class="sec">Top Storylines</h2>
-        ${(()=>{const recent=p.stories.filter(st=>{const id=storyId(k,st),d=id&&ARTICLES[id].date;return !d||d>=LAST_WEEK});const older=p.stories.length-recent.length;return (recent.length?'':`<div class="empty">No new storylines this week or last.</div>`)+recent.map(s=>{const aid=storyId(k,s);return `<div class="story sm" style="margin-bottom:12px"><h4 style="font-size:21px;color:${p.c}">${aid?`<a href="#${aid}" style="text-decoration:none">${esc(s[0])}</a>`:esc(s[0])}</h4><p>${esc(s[1])}${aid?` <a href="#${aid}" style="font-family:var(--cond);font-weight:700;font-size:14px">Read the full story →</a>`:''}</p></div>`}).join('')+(older||pubArticles(k).some(id=>ARTICLES[id].date<LAST_WEEK)?`<p style="font-family:var(--cond);font-weight:700;font-size:14px;margin:4px 0 0"><a href="#${k}/stories">Earlier stories this month →</a></p>`:'')})()}
-        ${p.earlier&&p.earlier.length?`<h2 class="sec">Earlier coverage</h2><ul style="padding-left:18px;margin:0 0 10px;font-family:var(--cond);font-size:15px">${p.earlier.filter(id=>ARTICLES[id]).map(id=>`<li><a href="#${id}">${esc(ARTICLES[id].title)}</a> <span class="mute">· ${fmt(ARTICLES[id].date)}</span></li>`).join('')}</ul>`:''}
+        ${(()=>{/* Sean, 2026-11-29: only the 5 most recent storylines here; the rest go under Earlier coverage */const sd=st=>{const id=storyId(k,st);return (id&&ARTICLES[id].date)||''};const ord=p.stories.map((st,i)=>[st,i]).sort((a,b)=>sd(b[0]).localeCompare(sd(a[0]))||a[1]-b[1]).map(x=>x[0]);const recent=ord.slice(0,5);p._olderStories=ord.slice(5);const older=p._olderStories.length;return (recent.length?'':`<div class="empty">No storylines yet.</div>`)+recent.map(s=>{const aid=storyId(k,s);return `<div class="story sm" style="margin-bottom:12px"><h4 style="font-size:21px;color:${p.c}">${aid?`<a href="#${aid}" style="text-decoration:none">${esc(s[0])}</a>`:esc(s[0])}</h4><p>${esc(s[1])}${aid?` <a href="#${aid}" style="font-family:var(--cond);font-weight:700;font-size:14px">Read the full story →</a>`:''}</p></div>`}).join('')+(older||pubArticles(k).some(id=>ARTICLES[id].date<LAST_WEEK)?`<p style="font-family:var(--cond);font-weight:700;font-size:14px;margin:4px 0 0"><a href="#${k}/stories">Earlier stories this month →</a></p>`:'')})()}
+        ${(()=>{const os=p._olderStories||[],ids=new Set(),items=[];os.forEach(st=>{const id=storyId(k,st);if(id){if(ids.has(id))return;ids.add(id);items.push(`<li><a href="#${id}">${esc(st[0])}</a> <span class="mute">· ${fmt(ARTICLES[id].date)}</span></li>`)}else items.push(`<li><b>${esc(st[0])}</b> <span class="mute">· ${esc(st[1])}</span></li>`)});(p.earlier||[]).filter(id=>ARTICLES[id]&&!ids.has(id)).forEach(id=>{ids.add(id);items.push(`<li><a href="#${id}">${esc(ARTICLES[id].title)}</a> <span class="mute">· ${fmt(ARTICLES[id].date)}</span></li>`)});return items.length?`<h2 class="sec">Earlier coverage</h2><ul style="padding-left:18px;margin:0 0 10px;font-family:var(--cond);font-size:15px">${items.join('')}</ul>`:''})()}
         ${p.factions.length?`<h2 class="sec">Factions</h2>${p.factions.map(f=>`<div class="fac" style="--c:${p.c}"><b>${esc(f[0])}</b><p>${esc(f[1])}</p></div>`).join('')}`:''}
       </div>
       <aside>
@@ -2886,7 +2886,7 @@ function viewPromo(k,tab){
       const men=p.roster.filter(r=>!isW(r)&&!isMini(r)&&!isF(r)&&!isYL(r)), isJr=r=>!!(p.juniors&&p.juniors.includes(r[0]));
       // Junior heavyweights listed in P[k].juniors get their own section, and managers theirs (AJPW, NJPW)
       const isM=r=>ptags(r[0]).includes('mgr');
-      const groups=[...(p.juniors?[["Heavyweights",'',men.filter(r=>!isJr(r)&&!isM(r))],[p.juniorsLabel||"Junior Heavyweights",'',men.filter(r=>isJr(r)&&!isM(r))],["Managers",'',men.filter(isM)]]:[["Men's division",'',men]]),["Young Lions",'',yls,'Dojo graduates in their first years: the opening-match roster and the candidates for an excursion overseas.'],[FT?FT.title:'','ma',p.roster.filter(isF)],["Women's division",'w',p.roster.filter(isW)],["Mini's division",'mini',p.roster.filter(r=>!isW(r)&&isMini(r))]].filter(g=>g[2].length);
+      const groups=[...(p.juniors?[["Heavyweights",'',men.filter(r=>!isJr(r)&&!isM(r))],[p.juniorsLabel||"Junior Heavyweights",'',men.filter(r=>isJr(r)&&!isM(r))],["Young Lions",'',yls,'Dojo graduates in their first years: the opening-match roster and the candidates for an excursion overseas.'],["Managers",'',men.filter(isM)]]:[["Men's division",'',men],["Young Lions",'',yls,'Dojo graduates in their first years: the opening-match roster and the candidates for an excursion overseas.']]),[FT?FT.title:'','ma',p.roster.filter(isF)],["Women's division",'w',p.roster.filter(isW)],["Mini's division",'mini',p.roster.filter(r=>!isW(r)&&isMini(r))]].filter(g=>g[2].length);
       // Roster groups set by the promotion (P[k].rgroups: [title, blurb, names]), e.g. Power Pro's Staff / Veterans / Graduates / Students
       if(p.rgroups){groups.length=0;p.rgroups.forEach(([t,b,names])=>{const list=names.map(n=>p.roster.find(r=>r[0]===n)).filter(Boolean);if(list.length)groups.push([t,'',list,b]);});
         const left=p.roster.filter(r=>!p.rgroups.some(g=>g[2].includes(r[0])));if(left.length)groups.push(['Others','',left]);}
