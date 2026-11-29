@@ -146,7 +146,7 @@ SHOWS+=[
 
 # ---- Salaried promotions (WWF, WCW): salary accrues day by day through the world date.
 MONTH = "1991-07"; DAYS_IN_MONTH = 31
-SALARY_START = {"Tom Zenk": 11}   # day of the month a salary starts (signed mid-month)
+SALARY_START = {"Tom Zenk": 11, "Colonel Mustafa": 25}   # day of the month a salary starts (signed mid-month)
 # On the pay scale but gone mid-month: the salary stops on this day (the row stays in CONTRACTS).
 SALARY_END = {
  "wcw": {"Sting": ("1991-07-19", "left for New Japan")},   # Sean, 2026-11-26: stop it at 7/19
