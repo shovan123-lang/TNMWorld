@@ -4,6 +4,31 @@
    title, text. Sections: rise (on the rise), cool (cooling off / lower than the name), watch (ones to watch).
    The numbers on the page (ranks, parts, risers and fallers) come from data/draws.js on their own. */
 const DRAW_NOTES = {
+  "1991-07-26": {
+    title: "Osaka Lifts Jumbo and Misawa",
+    dek: "A sold-out Osaka and the angle of the All Japan tour move Jumbo Tsuruta and Mitsuharu Misawa up the list. SATO and Tito Santana climb off the WWF's Texas swing, and Stan Hansen and the Undertaker slip after losses.",
+    paras: [
+      "Two nights before the Budokan, All Japan sold 6,000 tickets in Osaka for $210,000, the best gate of its summer tour, and the men at the top of that card rose with it. Jumbo Tsuruta beat Stan Hansen clean with the backdrop driver and was then driven onto his own belts by Steve Williams; he jumps from 70th to 52nd. Misawa pinned Terry Gordy in the ****3/4 match of the night and climbs from 79th to 65th. Hansen took the loss and drops from 19th to 31st.",
+      "In Texas, the WWF's B crew drew 3,050 in Amarillo, and two men did well out of it. SATO beat Rick Martel clean and moves from 89th to 67th, and Tito Santana beat the Berzerker and goes from 57th to 42nd. The Undertaker won a ** main event by countout and slips to 35th; the Big Boss Man, hurt in that match, falls to 48th and won't wrestle again until SummerSlam. The top of the list holds: Hogan, Garvin, Negro Casas, Michael Hayes and Atlantis, with Barry Windham up to eighth after beating the Great Muta in San Bernardino."
+    ],
+    rise: [
+      {n: "Jumbo Tsuruta", title: "The champion in the biggest angle of the tour", text: "Jumbo beat Stan Hansen clean in front of a sold-out Osaka, then took two Doctor Bombs from Steve Williams, the second onto the Triple Crown belts, and got up with his fist in the air. Nobody in All Japan has the fans behind him like that going into Saturday at the Budokan."},
+      {n: "Mitsuharu Misawa", title: "A clean pin on the champions", text: "Misawa pinned Terry Gordy with the running elbow in a ****3/4 non-title match, two nights after Super Generation lost their title shot in Yokohama. He also ran Abdullah off after the fork attack on Rusher Kimura, which sets up Saturday's Texas Death match."},
+      {n: "SATO", title: "Even with Martel", text: "Martel went for the ropes again in Amarillo, and SATO kicked his feet off and beat him with a superplex in a ***1/2 match. Add the ****1/4 match with Mr. Perfect in Toronto on 7/21, and SATO has had two of the best WWF matches of the past five days."},
+      {n: "Dean Malenko", title: "Three good nights with Ogawa", text: "Dean made Yoshinari Ogawa tap to the Texas cloverleaf in Osaka at ****1/4, with Joe helping from the floor. It's the third excellent match the Malenkos have had with Ogawa in two weeks, and the crowds have started to boo them like they mean it."},
+      {n: "Bobby Eaton", title: "His night with Pillman", text: "Eaton pinned Brian Pillman with the Alabama Jam in San Bernardino, the best match on the card at ***1/4, one night after losing to him by DQ. Paul E. was in the middle of both. Eaton moves from 90th to 80th."}
+    ],
+    cool: [
+      {n: "Stan Hansen", title: "Pinned clean by the champion", text: "Hansen went 18 minutes with Jumbo in Osaka and lost to the backdrop driver, after Misawa pinned him with the Tiger Driver in Sapporo 7/21. He's still a top-35 draw on both sides of the Pacific, but the losses have taken him out of the top 25."},
+      {n: "Big Boss Man", title: "Out until SummerSlam", text: "Boss Man hurt his left knee landing on the floor in the Amarillo main event and lost to the Undertaker by countout. He's off every card until SummerSlam, and a wrestler who isn't working can't hold his place on the list."},
+      {n: "The Undertaker", title: "A countout and a ** main event", text: "The Undertaker won in Amarillo, but by countout in a ** match on a show that drew 3,050."}
+    ],
+    watch: [
+      {n: "Steve Williams", title: "Still unpinned, and Jumbo's next", text: "Williams hasn't been pinned on the whole Summer Action Series, he laid Jumbo out on the belts in Osaka, and he gets the Triple Crown match at the Budokan on Saturday. A win there would make him the biggest gaijin draw in Japan."},
+      {n: "Shane Douglas", title: "A bad loss at the wrong time", text: "Jimmy Hart got involved and IRS made Douglas submit in Amarillo, the night before Douglas gets Mr. Perfect for the Intercontinental title in San Francisco. Douglas still climbed nine places on the strength of his ****1/4 match with the Mountie in Toronto, but the title match will decide which way he goes."},
+      {n: "Eddie Gilbert", title: "His Memphis deal is almost up", text: "Eddie walked out on his brother in Dallas and Hot Stuff International has been coming apart in public ever since. His USWA deal is down to its last dates, and whether he stays is the question in Memphis."}
+    ]
+  },
   "1991-07-24": {
     title: "TV Makes the Star",
     dek: "The first Draw Index says what promoters have known for years: the wrestlers on television every week, and on the big pay-per-views, are the ones who draw. Hulk Hogan tops the list, with the Freebirds right behind him.",
