@@ -4,11 +4,68 @@
    Format: "YYYY-MM-DD"; "YYYY-MM" when only the month is on record (exact age except
    during the birth month); or "YYYY" when only the year is on record (the page then
    shows both possible ages, e.g. "29 or 30").
+   "~YYYY" is an ESTIMATED birth year (no date on record, guessed from career history); the page
+   shows "~30" in lists and "Age about 30 · born around 1961 (estimated)" on the Talent File.
    Real-world birth dates from public sources; the comment on each line names the
    person and the source. Where sources disagree, the date most of them give is used.
    A wrestler who isn't listed here has no birth date on record yet, and the page
    shows "—" for the age. Add a line to fill one in. */
 const BIRTHS = {
+  /* Real dates found 2026-11-29 for six who had none. */
+  "Toshiaki Kawada": "1963-12-08",   // Toshiaki Kawada · https://en.wikipedia.org/wiki/Toshiaki_Kawada
+  "Dutch Mantell": "1949-11-29",   // Wayne Maurice Keown · https://en.wikipedia.org/wiki/Dutch_Mantel
+  "Jos LeDuc": "1944-08-31",   // Michel Pigeon · https://en.wikipedia.org/wiki/Jos_LeDuc
+  "Les Thornton": "1934-04-09",   // Les Thornton · https://en.wikipedia.org/wiki/Les_Thornton
+  "Duane Gill": "1959-07-10",   // Duane Gill · https://en.wikipedia.org/wiki/Gillberg_(wrestler)
+  "Big Bubba Rogers": "1963-05-02",   // Ray Traylor, the Big Boss Man's earlier name; same date as his Big Boss Man line
+  /* ESTIMATES (2026-11-29, at Sean's request): "~YYYY" is a guessed birth year from career history, shown as "about N (estimated)". Replace with a real date when one turns up. */
+  "Espectro Jr": "~1955",   // est.: working since the 1970s; mask win over El Vengador 1981
+  "Vulcano": "~1955",   // est.: career since the mid-1970s; lost a mask in 1978
+  "La Briosa": "~1958",   // est.: debuted in the mid-1970s; mask wins from 1979
+  "India Sioux": "~1960",   // est.: the original India Sioux; took a mask in 1982; her daughter was born in 1984
+  "Karla Ivonne": "~1965",   // est.: CMLL from 1988; lost her hair in 1988
+  "La Arpía": "~1965",   // est.: CMLL from 1989, UWA women's division 1991
+  "María del Ángel": "~1965",   // est.: debuted with EMLL's women's revival, December 1986
+  "Sambo Asako": "~1964",   // est.: FMW original from 1989; amateur grappling background first
+  "Boris Gogichashvili": "~1959",   // est.: European junior judo champion 1978
+  "The Shooter": "~1963",   // est.: shoot-style specialist; no record of age
+  "Keiko Iwami": "~1971",   // est.: FMW women's rookie class
+  "Kumiko Matsuda": "~1971",   // est.: FMW women's rookie class
+  "Yukie Nabeno": "~1972",   // est.: FMW women's rookie class, opener level
+  "Skull Murphy": "~1958",   // est.: British journeyman; no record of age
+  "Sonny Beach": "~1968",   // est.: new to the business in 1991
+  "Pvt. Terry Daniels": "~1965",   // est.: Texas independent, early in his career
+  "Randy Rhodes": "~1962",   // est.: Texas independent; no record of age
+  "Terry Garvin": "~1960",   // est.: Terry Simms of Louisville; working since the 1980s
+  "The Zebra Kid": "~1963",   // est.: masked GWF opener; no record of age
+  "Leatherface": "~1960",   // est.: masked; no record of age
+  "Judge Dread": "~1960",   // est.: masked; no record of age
+  "Action Jackson": "~1962",   // est.: Memphis-area regular since the 1980s
+  "Sweet Daddy Falcone": "~1955",   // est.: Memphis preliminary veteran since the 1970s
+  "Tony Williams": "~1965",   // est.: USWA preliminary wrestler
+  "Rob Zakowski": "~1966",   // est.: young USWA prospect
+  "The Masked Avenger": "~1960",   // est.: masked veteran; no record of age
+  "Oliver Peters": "~1965",   // est.: USWA preliminary wrestler
+  "Red Tyler": "~1965",   // est.: USWA preliminary wrestler
+  "Alan Martin": "~1960",   // est.: USWA preliminary wrestler
+  "Ronnie P. Gossett": "~1950",   // est.: started in Memphis at 14 as a ring announcer; lead Memphis manager by the late 1980s
+  "The Dirty White Girl": "~1968",   // est.: valet, new to the business around 1990
+  "Jerry Simmons": "~1960",   // est.: WWF enhancement talent
+  "Moondog Cujo": "~1958",   // est.: Memphis Moondog since the late 1980s
+  "Johnny Rich": "~1955",   // est.: Tommy Rich's cousin, working since the 1970s
+  "Jan Vang": "~1965",   // est.: USWA enhancement talent
+  "Jody Burt": "~1965",   // est.: USWA enhancement talent
+  "Lino Ingram": "~1965",   // est.: USWA enhancement talent
+  "Dana McKinney": "~1962",   // est.: WCW enhancement talent
+  "Duke Myers": "~1960",   // est.: WCW enhancement talent
+  "Eli the Eliminator": "~1965",   // est.: WCW enhancement talent
+  "Dong Phillips": "~1962",   // est.: WWF enhancement talent
+  "Elisha McGuire": "~1962",   // est.: WWF enhancement talent
+  "Lindsay Snyder": "~1962",   // est.: WWF enhancement talent
+  "Edward James": "~1962",   // est.: WWF enhancement talent
+  "Corey Sweet": "~1965",   // est.: WWF enhancement talent
+  "Dick Osborne": "~1960",   // est.: WWF enhancement talent
+  "Willard Moody": "~1960",   // est.: WWF enhancement talent
   /* CMLL women's division signings (added 2026-11-29). No public birth date found for India Sioux, Karla Ivonne, La Arpía, La Briosa or María del Ángel. The India Sioux of 1991 is the original, not the later India Sioux born in 1984. */
   "Cynthia Moreno": "1970-07-23",   // Flavia Antonia Moreno León · https://en.wikipedia.org/wiki/Cynthia_Moreno
   "Diosa de Plata": "1950-08-03",   // Fabiola Placencia Morales · https://www.luchawiki.org/index.php/Diosa_de_Plata

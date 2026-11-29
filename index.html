@@ -1061,14 +1061,18 @@ function tfDied(f){const n=tfNorm(f.name),all=[...(typeof DEATHS!=='undefined'?D
   const x=all.find(r=>tfNorm(r[1])===n); if(!x) return null; const d=tfDeathISO(x[0]); return d<=WORLD_DATE?d:null;}
 function tfAge(f){
   const b=tfBorn(f); if(!b) return null;
-  const died=tfDied(f), on=died||WORLD_DATE, y=+on.slice(0,4)-+b.slice(0,4);
+  const died=tfDied(f), on=died||WORLD_DATE;
+  // "~YYYY" in BIRTHS is an estimated birth year (no date on record): shown as "~30", "about 30" on the file
+  if(b[0]==='~'){const n=+on.slice(0,4)-+b.slice(1,5);return {born:b,died,est:1,sort:n,txt:`~${n}`};}
+  const y=+on.slice(0,4)-+b.slice(0,4);
   if(b.length===4) return {born:b,died,sort:y-.5,txt:`${y-1} or ${y}`};
   if(b.length===7){const om=on.slice(5,7),bm=b.slice(5,7); if(om===bm) return {born:b,died,sort:y-.5,txt:`${y-1} or ${y}`}; const n=om>bm?y:y-1; return {born:b,died,sort:n,txt:String(n)};}
   const n=on.slice(5)>=b.slice(5)?y:y-1; return {born:b,died,sort:n,txt:String(n)};
 }
-const tfDay=s=>s.length===4?s:s.length===7?`${MONTH_L[+s.slice(5,7)-1]} ${s.slice(0,4)}`:`${MONTH_L[+s.slice(5,7)-1]} ${+s.slice(8,10)}, ${s.slice(0,4)}`;
+const tfDay=s=>s[0]==='~'?`around ${s.slice(1)}`:s.length===4?s:s.length===7?`${MONTH_L[+s.slice(5,7)-1]} ${s.slice(0,4)}`:`${MONTH_L[+s.slice(5,7)-1]} ${+s.slice(8,10)}, ${s.slice(0,4)}`;
 function tfAgeLine(f){
   const a=tfAge(f); if(!a) return '';
+  if(a.est) return `<div class="tf-age">${a.died?`Died at about <b>${a.txt.slice(1)}</b>`:`Age about <b>${a.txt.slice(1)}</b>`} · born ${tfDay(a.born)} <span class="mute">(estimated; no birth date on record)</span></div>`;
   return `<div class="tf-age">${a.died?`Died at <b>${a.txt}</b> · born ${tfDay(a.born)}, died ${tfDay(a.died)}`:`Age <b>${a.txt}</b> · born ${tfDay(a.born)}`}</div>`;
 }
 function tfStats(f){
