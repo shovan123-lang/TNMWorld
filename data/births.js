@@ -361,5 +361,20 @@ const BIRTHS = {
   "Yoshika Maedomari": "1972-12-19",   // Yoshika Maedomari · https://www.imdb.com/name/nm1122811/
   "Yoshinari Ogawa": "1966-11-02",   // Yoshinari Ogawa · https://en.wikipedia.org/wiki/Yoshinari_Ogawa
   "Yuki Morimatsu": "1970-08-21",   // Yuki Morimatsu · https://joshicity.com/joshi-wrestler-profiles/drake-morimatsu
-  "Yukihide Ueno": "1970-07-19"   // Yukihide Ueno · https://www.luchawiki.org/index.php/Yukihide_Ueno
+  "Yukihide Ueno": "1970-07-19",   // Yukihide Ueno · https://www.luchawiki.org/index.php/Yukihide_Ueno
+  "SATO": "1953-02-13",   // Akio Sato · https://en.wikipedia.org/wiki/Akio_Sato_(wrestler),
+  "The Genius": "1954-12-28",   // Lanny Poffo · https://en.wikipedia.org/wiki/Lanny_Poffo,
+  "Alexandra York": "1966-10-05",   // Terri Runnels · https://en.wikipedia.org/wiki/Terri_Runnels,
+  "Kimberly": "1970-01-01",   // Kimberly Page (Kimberly Lynne Bacon) · https://en.wikipedia.org/wiki/Kimberly_Page,
+  "Scott Taylor": "1973-07-02",   // Scott Garland (Scotty 2 Hotty) · https://en.wikipedia.org/wiki/Scotty_2_Hotty,
+  "Miss Texas": "1964-01-06",   // Jacqueline Moore · https://en.wikipedia.org/wiki/Jacqueline_Moore,
+  "Tojo Yamamoto": "1927-01-06",   // Harold Watanabe · https://en.wikipedia.org/wiki/Tojo_Yamamoto,
+  "Afa": "1942-11-21",   // Afa Anoa'i · https://en.wikipedia.org/wiki/Afa_Anoa%CA%BBi (most sources 1942; current Wikipedia says 1943),
+  "Dave Finlay": "1958-01-31",   // David John Finlay Jr. (Fit Finlay) · https://en.wikipedia.org/wiki/Fit_Finlay,
+  "Tammy Lynn Sytch": "1972-12-07",   // Tamara Lynn Sytch · https://en.wikipedia.org/wiki/Tammy_Lynn_Sytch,
+  "Glenn Gilbertti": "1967-11-12",   // Glenn Gilbertti (Disco Inferno) · https://en.wikipedia.org/wiki/Disco_Inferno_(wrestler) (IMDb/TMDB say 1968),
+  "Mike Quackenbush": "1976-03-18",   // Michael Spillane · https://en.wikipedia.org/wiki/Mike_Quackenbush,
+  "Tony DeVito": "1972-01-20",   // Anthony DeVito · https://en.wikipedia.org/wiki/Tony_DeVito,
+  "The Nightstalker": "1964-03-14",   // Bryan Clark · https://en.wikipedia.org/wiki/Bryan_Clark,
+  "The Spellbinder": "1972-09-17",   // Harry Del Rios · https://en.wikipedia.org/wiki/Harry_Del_Rios
 };
