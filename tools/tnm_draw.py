@@ -60,7 +60,7 @@ ENC = "cp1252"
 WEIGHTS = {"draw": 0.30, "tv": 0.25, "heat": 0.20, "star": 0.15,
            "quality": 0.10}
 FREE_AGENT_CARDS = 10
-PPV_BONUS = 8.0   # index points for a full trailing PPV credit (extra.csv "ppv", 0-1)
+PPV_BONUS = 8.0   # index points for a full trailing big-show credit: PPVs, plus CMLL Fridays/supercards and Japanese tour finales (extra.csv "ppv", 0-1)
 MISSING = 20.0
 # Folders that are not promotions.
 SKIP = {"DATA", "SHOWDUMPS", "_BACKUPS", "PLUGINS", "NEWPLUGS", "PLUGDOCS"}

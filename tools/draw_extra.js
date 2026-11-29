@@ -12,7 +12,9 @@
 //           each PPV match = place on the card (main event 1, other title match or semi-main .75, undercard .5,
 //           pre-show .25) x the PPV's size (sqrt of buys / 125,000), then it fades: x .6 for every PPV his
 //           promotions have run since without him, and halved every 60 days. Capped at 1.
-//   ppv_on  the PPV that gives most of it
+//           Big shows in promotions with no PPV (CMLL Fridays and supercards, Japanese tour finales and
+//           Budokan / Sumo Hall / Tokyo Dome cards) count the same way; see BIG_SIZE below.
+//   ppv_on  the PPV or big show that gives most of it
 // Usage: node tools/draw_extra.js > extra.csv
 const fs = require('fs'), vm = require('vm'), path = require('path');
 const ROOT = path.join(__dirname, '..');
@@ -50,6 +52,7 @@ const lastBy = {};
 for (const f of files.values()) {const t = norm(f.name).split(' '); const l = t[t.length - 1]; if (l && l.length >= 5) (lastBy[l] = lastBy[l] || []).push(f.name);}
 const surname = {}; for (const l in lastBy) if (lastBy[l].length === 1) surname[lastBy[l][0]] = ' ' + l + ' ';
 const csv = v => /[",]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v;
+const days = (a, b) => (new Date(b) - new Date(a)) / 864e5;
 // PPVs that have run, with buys (Finance), and each match's place on the card
 const TOP = /World Title|WWF Title|Unified Title|World Heavyweight|Triple Crown|IWGP Heavyweight|World Championship/i;
 const ppvs = T.ppvs.filter(p => p.d <= W).map(p => {
@@ -58,8 +61,46 @@ const ppvs = T.ppvs.filter(p => p.d <= W).map(p => {
   const place = new Map(ms.map((m, i) => [m, /^Pre-show/i.test(m[0]) ? .25 : i === mainIdx ? 1 :
     (/Title|Championship/i.test(m[0]) || Math.abs(i - mainIdx) === 1) ? .75 : .5]));
   return {p: p.p, d: p.d, name: p.name, size: Math.sqrt(Math.min(1, (p.buys || 0) / 125000)), place};
-}).sort((a, b) => a.d.localeCompare(b.d));
-const days = (a, b) => (new Date(b) - new Date(a)) / 864e5;
+});
+// Big shows where a promotion has no PPV (Sean, 2026-11-28): they count like a PPV, sized by the gate
+// instead of buys (sqrt of gate / $600,000), times a tier:
+//   CMLL supercards (Verano, Aniversario, Juicio Final, Gran Prix) 1, Arena México Fridays .6
+//   Japan (AJPW, NJPW, FMW): the last date of each tour (next date 8+ days away) and any card at the
+//   Nippon Budokan, Sumo Hall / Ryogoku Kokugikan, Tokyo Dome or Yokohama Arena, or billed as a final, 1
+//   Any card with e.drawBig = <tier> in the data counts too (e.drawBig = 0 switches a card off).
+//   (Not the calendar's e.big flag, which marks many US house shows.)
+const BIG_SIZE = 600000, JAPAN = new Set(['ajpw', 'njpw', 'fmw']);
+const gate$ = e => {const m = String(e.gate || '').match(/\$([\d,]+)/); return m ? +m[1].replace(/,/g, '') : 0;};
+const dayOf = d => new Date(d + 'T12:00:00Z').getUTCDay();
+const byP = {}; for (const e of ctx.E) (byP[e.p] = byP[e.p] || []).push(e);
+for (const k in byP) byP[k].sort((a, b) => a.d.localeCompare(b.d));
+const tierOf = e => {
+  if (e.drawBig != null) return +e.drawBig || 0;
+  const t = e.type || '', v = e.venue || '';
+  if (e.p === 'cmll') {
+    if (/Verano de Esc|Aniversario|Anniversary|Juicio Final|Gran Prix|supercard/i.test(t) && !/go-home|fallout/i.test(t)) return 1;
+    if (/Arena M[eé]xico/i.test(v) && dayOf(e.d) === 5) return .6;
+    return 0;
+  }
+  if (JAPAN.has(e.p)) {
+    if (/Nippon Budokan|Sumo Hall|Ryogoku|Kokugikan|Tokyo Dome|Yokohama Arena/i.test(v) || (/\bfinal(e)?\b/i.test(e.type || '') && !/pre-?final/i.test(e.type || ''))) return 1;
+    const list = byP[e.p], i = list.indexOf(e), nx = list.slice(i + 1).find(x => x.d > e.d);
+    if (!nx || days(e.d, nx.d) >= 8) return 1;
+  }
+  return 0;
+};
+const PP = new Set(ppvs.map(x => x.p + x.d));
+for (const e of ctx.E) {
+  if (!past(e) || e.d > W || e.d < '1991-07-01' || PP.has(e.p + e.d)) continue;
+  const tier = tierOf(e); if (!tier) continue;
+  const ms = (e.m || []).filter(m => m && /\bvs\.?\s/i.test(m[0])); if (!ms.length) continue;
+  const mainIdx = (() => {let i = ms.findIndex(m => /^Main\b/i.test(m[0])); if (i < 0) i = ms.findIndex(m => TOP.test(m[0])); return i >= 0 ? i : ms.length - 1;})();
+  const place = new Map(ms.map((m, i) => [m, i === mainIdx ? 1 : (/^Semi/i.test(m[0]) || /Title|Championship/i.test(m[0]) || i === mainIdx - 1) ? .75 : .5]));
+  const g = gate$(e), size = g ? Math.sqrt(Math.min(1, g / BIG_SIZE)) : .5;
+  ppvs.push({p: e.p, d: e.d, name: `${P[e.p].short} ${e.city || e.venue || ''}${e.type ? ' (' + e.type.split(' · ')[0] + ')' : ''}`, size: size * tier, place});
+}
+ppvs.sort((a, b) => a.d.localeCompare(b.d));
+if (process.argv.includes('--big')) {for (const x of ppvs) console.error(x.d, x.p, x.name, x.size.toFixed(2));}
 console.log('wrestler,tv,w,l,d,titles,worked,ppv,ppv_on');
 for (const f of files.values()) {
   let tv = 0; const key = ' ' + norm(f.name) + ' ';
