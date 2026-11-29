@@ -4,6 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The TNM World Wrestling Report</title>
+<meta name="description" content="A shared-universe wrestling newspaper covering the TNM World, 1991: WWF, WCW, USWA, All Japan, New Japan, CMLL and more.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="The TNM World Wrestling Report">
+<meta property="og:title" content="The TNM World Wrestling Report"><meta property="og:image" content="https://shovan123-lang.github.io/TNMWorld/img/og/world.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@500;600&family=Courier+Prime:wght@400;700&family=Roboto+Condensed:wght@400;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
@@ -722,6 +726,7 @@ table.tf-reigns tr.now td{background:color-mix(in srgb,#b8862b 10%,transparent)}
 .g1-trophy{margin-left:26px;border-left:4px solid var(--c2,var(--c));padding:6px 14px;max-width:260px}.g1-trophy b{font-family:var(--head);font-weight:400;font-size:26px;text-transform:uppercase;display:block}.g1-trophy p{font-size:13px;margin:4px 0 0}
 .g1-night ul{list-style:none;padding:0;margin:8px 0 0}.g1-night li{padding:6px 0;border-top:1px solid var(--rule,#ddd);font-size:15px}.g1-nv{font-family:var(--cond);font-size:15px}.g1-tag{display:inline-block;background:var(--c);color:#fff;font-family:var(--cond);font-size:11px;text-transform:uppercase;padding:1px 6px;border-radius:2px;margin-right:4px}.g1-res{font-family:var(--cond);font-size:13px;color:#555}
 @media(max-width:640px){.g1-bracket{flex-direction:column;align-items:stretch}.g1-join,.g1-mid::before{display:none}.g1-mid{padding-left:0;margin-top:14px}.g1-trophy{margin:14px 0 0}.g1-slot{min-width:0}}
+.sharebtn{float:right;font-family:var(--cond);font-size:13px;letter-spacing:.04em;background:none;border:1px solid var(--ink);color:var(--ink);padding:2px 10px;cursor:pointer;border-radius:2px}.sharebtn:hover{background:var(--ink);color:var(--paper)}
 </style>
 </head>
 <body>
@@ -849,6 +854,15 @@ function bindStoryArchive(){
   const q=$('#sasearch');if(q)q.oninput=apply;bindKindBar('storyarchive');
 }
 const isPast = s=>dt(s)<W, isToday = s=>s===WORLD_DATE;
+/* Share a story: the link is its share page (s/<id>.html, built by tools/share/build.js),
+   which carries the headline and promotion card for link previews and forwards to the article. */
+function shareStory(id,btn){
+  const a=ARTICLES[id]||{}, url=new URL('s/'+id+'.html',location.href.split('#')[0]).href;
+  const done=t=>{if(!btn)return;const o=btn.textContent;btn.textContent=t;setTimeout(()=>btn.textContent=o,1800);};
+  if(navigator.share&&matchMedia('(pointer:coarse)').matches){navigator.share({title:a.title||document.title,text:a.dek||'',url}).catch(()=>{});return;}
+  const fall=()=>{const ta=document.createElement('textarea');ta.value=url;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done('Link copied ✓');}catch(e){prompt('Copy this link:',url);}ta.remove();};
+  if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(url).then(()=>done('Link copied ✓'),fall);else fall();
+}
 const aired = id=>{const a=ARTICLES[id];return !(a&&a.airs&&dt(a.airs)>W)||spoilers};
 const pastE = e=>e.ran ? true : (P[e.p].asOf ? dt(e.d)<=dt(P[e.p].asOf) : dt(e.d)<W);
 const LOGO = {njpw:'img/njpw-logo.svg?v=df09466d',wwf:'img/wwf-logo.webp?v=81c1e15d',wcw:'img/wcw-logo.png?v=9d5ac90c',cmll:'img/cmll-logo.png?v=62af0a6b',fmw:'img/fmw-logo.png?v=ad8b0729',uswa:'img/uswa-logo.png?v=504eb8f3',ajpw:'img/ajpw-logo.png?v=0e4c9c64',asw:'img/asw-logo.png?v=761e67a7',pp:'img/pp-logo.jpg?v=fcfe09b5',twa:'img/tsw-logo.png?v=0a5ea135',gwf:'img/gwf-logo.png?v=3568abf2'};
@@ -3033,7 +3047,7 @@ function viewDepartures(){
 function viewArticle(id){
   const a=ARTICLES[id], p=P[a.p];
   return `<article style="--c:${p.c};max-width:760px;margin:0 auto">
-    <p style="font-family:var(--cond);font-size:13px;margin:14px 0 0"><a href="#${a.p}">← Back to ${p.short}</a>${a.series&&SERIES[a.series]?` · <a href="#${a.p}/stories/${a.series}">All ${esc(SERIES[a.series].label)}</a>`:''}</p>
+    <p style="font-family:var(--cond);font-size:13px;margin:14px 0 0"><a href="#${a.p}">← Back to ${p.short}</a>${a.series&&SERIES[a.series]?` · <a href="#${a.p}/stories/${a.series}">All ${esc(SERIES[a.series].label)}</a>`:''}<button class="sharebtn" onclick="shareStory('${id}',this)" title="Share this story">Share ↗</button></p>
     ${a.series==='diary'?`<div style="margin-top:10px;border-top:3px solid var(--ink);border-bottom:1px solid var(--ink);padding:8px 2px;display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap"><span style="font-family:var(--head);font-size:28px;letter-spacing:.04em;text-transform:uppercase">From the Road</span><span style="font-family:var(--cond);font-size:13px;letter-spacing:.08em;text-transform:uppercase">${esc(a.place||'')}</span></div>`:''}
     ${(a.p==='ajpw'||a.p==='twa'||a.news)?`<div style="margin-top:10px;border:3px double var(--ink);padding:8px 12px;display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;font-family:'Courier Prime',monospace"><span style="font-weight:700;font-size:22px;letter-spacing:.02em">THE TNM WRESTLING NEWSLETTER</span><span style="font-size:13px">${a.region||(a.p==='twa'?'Northeast Report':'Japan Report')} · ${fmtWeek(a.date)}</span></div>`:''}
     ${(a.p==='wcw'&&!a.news)?`<div style="margin-top:10px;background:var(--wcw);color:#fff;display:flex;justify-content:space-between;align-items:baseline;padding:6px 12px"><span style="font-family:var(--head);font-size:26px;letter-spacing:.04em">WCW MAGAZINE</span><span style="font-family:var(--cond);font-size:12px;letter-spacing:.1em;text-transform:uppercase">Summer 1991 · The official magazine of WCW</span></div>`:''}
@@ -3043,7 +3057,7 @@ function viewArticle(id){
     <div style="font-family:var(--cond);font-size:13px;text-transform:uppercase;letter-spacing:.08em;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:6px 0;margin-bottom:18px">${esc(a.by)} · ${fmtLong(a.date)}</div>
     <div class="box" style="float:right;width:260px;margin:0 0 14px 20px;font-family:var(--cond);font-size:14px" id="factbox"><div class="kicker">${esc(a.factTitle||'Tale of the Tape')}</div>${a.facts.map(f=>`<div style="border-bottom:1px dotted var(--soft);padding:4px 0"><span class="mute" style="font-size:12px;text-transform:uppercase;letter-spacing:.06em">${esc(f[0])}</span><br><b>${esc(f[1])}</b></div>`).join('')}</div>
     <div class="story" style="font-size:18px;line-height:1.6;${(a.p==='ajpw'||a.p==='twa'||a.news)?"font-family:'Courier Prime',monospace;font-size:16.5px":''}${a.series==='diary'?';font-style:italic':''}">${a.img?`<figure class="abadge photo"><img src="${esc(a.img[0])}" alt="${esc(a.img[1]||a.title)}"><figcaption>${esc(a.img[1]||'')}</figcaption></figure>`:`<figure class="abadge" style="--c:${p.c}">${LOGO[a.p]?`<img src="${LOGO[a.p]}" alt="${esc(p.short)}">`:`<b>${esc(p.short)}</b>`}<figcaption>${esc(p.short)}<br>${fmt(a.date)}</figcaption></figure>`}${a.body.map((b,i)=>b[0]==='h'?`<h3 style="font-size:18px;color:${p.c};margin-top:22px;clear:none">${esc(b[1])}</h3>`:`<p class="${i===0?'drop':''}">${esc(b[1])}</p>`).join('')}</div>
-    <div style="clear:both;border-top:4px double var(--ink);margin-top:24px;padding-top:10px;font-family:var(--cond);font-size:14px">${a.series&&SERIES[a.series]?`<a href="#${a.p}/stories/${a.series}">More ${esc(SERIES[a.series].label)} →</a> · `:''}${a.series==='diary'?(()=>{const f=tfAll().list.find(x=>tfNorm(x.name)===tfNorm(a.by));return f?`<a href="#file/${f.slug}">${esc(f.name)}'s Talent File →</a> · `:''})():''}<a href="#${a.p}">More from ${p.short} →</a> · <a href="#calendar">World Calendar →</a></div>
+    <div style="clear:both;border-top:4px double var(--ink);margin-top:24px;padding-top:10px;font-family:var(--cond);font-size:14px">${a.series&&SERIES[a.series]?`<a href="#${a.p}/stories/${a.series}">More ${esc(SERIES[a.series].label)} →</a> · `:''}${a.series==='diary'?(()=>{const f=tfAll().list.find(x=>tfNorm(x.name)===tfNorm(a.by));return f?`<a href="#file/${f.slug}">${esc(f.name)}'s Talent File →</a> · `:''})():''}<a href="#${a.p}">More from ${p.short} →</a> · <a href="#calendar">World Calendar →</a><button class="sharebtn" onclick="shareStory('${id}',this)" title="Share this story">Share ↗</button></div>
   </article>`;
 }
 /* =========================== ROUTER =========================== */

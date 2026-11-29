@@ -4,6 +4,7 @@
    1. sets WORLD_DATE in data/world.js
    2. trims the ticker to 15 (every promotion keeps its newest)
    3. rebuilds the Talent Earnings tracker (tools/earnings/build.py)
+   (real run also rebuilds the story share pages, tools/share/build.js)
       and, when the clock passes a month end, files that month's profit and loss (tools/finance/close_month.js)
    4. prints a report: who's behind or ahead of the world, shows run but not in the
       earnings tracker, Japan tour fees now payable, injuries, and double bookings
@@ -40,6 +41,8 @@ if(dry){ // put the earnings file back the way it was
   try{execFileSync('git',['checkout','--','data/earnings.js','tools/earnings/earnings.md','tools/earnings/tracker_doc.md','tools/earnings/ledger_summary.md','tools/earnings/lifetime.json'],{cwd:ROOT});}catch(e){}
 } else {
   try{say(execFileSync('python3',[path.join(ROOT,'tools','cache_bust.py')],{encoding:'utf8'}).trim());}catch(e){say('!! cache_bust failed: '+e.message);}
+  // share pages (s/<id>.html) for every story that is out by the new date
+  try{say(execFileSync('node',[path.join(ROOT,'tools','share','build.js')],{encoding:'utf8'}).trim());}catch(e){say('!! share pages failed: '+e.message);}
 }
 say('Earnings: '+(eb.split('\n')[0]||'(no output)'));
 D=load();

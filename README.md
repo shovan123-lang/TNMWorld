@@ -66,3 +66,13 @@ Each promotion's archive site has `HTML/TITLES.HTM` (linked at the top of its `W
 - Always pull right before editing and again right before pushing (`git fetch` then rebase onto `origin/main`). Never force-push. More than one session may be updating the site.
 - Test before pushing: open `index.html` in a browser (Playwright is fine), visit the promotion's tabs and any new articles, and make sure there are no page errors.
 - The repository's canonical address is `https://github.com/shovan123-lang/TNMWorld.git` (the lowercase `tnmworld` address redirects).
+
+## Sharing stories
+Every story has a share page at `s/<article id>.html` (e.g.
+`https://shovan123-lang.github.io/TNMWorld/s/ajpw-observer-tour-summary-0725.html`).
+It shows the headline, dek and promotion card as a link preview on social sites
+and forwards readers to the article. The Share button on every article copies
+that link (on a phone it opens the share sheet). `node tools/share/build.js`
+builds the pages; the clock advance runs it automatically. Only stories that are
+out by the World Clock get a page. Preview cards are in `img/og/`
+(`tools/share/og_images.py`).
