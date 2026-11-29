@@ -14,7 +14,7 @@ const BIRTHS = {
   /* CMLL Mini-Estrellas signed 2026-11-29. Real dates where found; "~YYYY" lines are estimates. */
   "Mascarita Sagrada": "1965-01-11",   // real name not public · https://en.wikipedia.org/wiki/Mascarita_Sagrada
   "Aguilita Solitaria": "1966-10-28",   // later Super Muñequito · https://www.luchawiki.org/index.php/Super_Munequito
-  "Misteriosito": "~1966",   // est.: EMLL mini from 1990
+  "Misteriosito": "1972-08-08",   // Miguel Ángel Arciniega Peña, later Último Dragoncito · https://www.luchawiki.org/index.php/Ultimo_Dragoncito
   "Justicierito": "~1967",   // est.: EMLL mini from 1991
   "Fuercita Guerrera": "~1966",   // est.: 1989 original mini
   "Espectrito": "1966-12-18",   // Mario Pérez Jiménez · https://en.wikipedia.org/wiki/Espectrito

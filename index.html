@@ -3054,7 +3054,7 @@ function viewDepartures(){
   const here=ORDER.flatMap(k=>(P[k].departures||[]).map(d=>[k,d[0],d[1]]));
   const star=f=>f?` <span class="chip" style="--c:#b8862b">On a roster here</span>`:'';
   const row=(cells)=>`<tr>${cells.map((c,i)=>`<td${i===0?' style="white-space:nowrap"':''}>${c}</td>`).join('')}</tr>`;
-  return `<h2 class="sec">Departures Board <small>Retirements · deaths · exits, July to December 1991</small></h2>
+  return `<h2 class="sec">Departures Board <small>Retirements · deaths · exits, July 1991 to January 1992</small></h2>
   <p style="max-width:760px">Real-world exits from the back half of 1991, retirements first so their exports can be retired, then deaths so tribute shows can be booked. <span class="chip" style="--c:#b8862b">On a roster here</span> marks anyone who is on a roster in this world.</p>
   <h2 class="sec" style="font-size:24px">Retirements <small>retire the export</small></h2>
   <div class="tbl-wrap"><table><thead><tr><th>Date</th><th>Where</th><th>Wrestler</th><th>Type</th><th>Notes</th></tr></thead><tbody>
