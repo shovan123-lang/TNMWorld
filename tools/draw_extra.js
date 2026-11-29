@@ -12,7 +12,7 @@
 //           each PPV match = place on the card (main event 1, other title match or semi-main .75, undercard .5,
 //           pre-show .25) x the PPV's size (sqrt of buys / 125,000), then it fades: x .6 for every PPV his
 //           promotions have run since without him, and halved every 60 days. Capped at 1.
-//           Big shows in promotions with no PPV (CMLL Fridays and supercards, Japanese tour finales and
+//           Big shows in promotions with no PPV (CMLL supercards, Japanese tour finales and
 //           Budokan / Sumo Hall / Tokyo Dome cards) count the same way; see BIG_SIZE below.
 //   ppv_on  the PPV or big show that gives most of it
 // Usage: node tools/draw_extra.js > extra.csv
@@ -64,14 +64,14 @@ const ppvs = T.ppvs.filter(p => p.d <= W).map(p => {
 });
 // Big shows where a promotion has no PPV (Sean, 2026-11-28): they count like a PPV, sized by the gate
 // instead of buys (sqrt of gate / $600,000), times a tier:
-//   CMLL supercards (Verano, Aniversario, Juicio Final, Gran Prix) 1, Arena México Fridays .6
+//   CMLL supercards only (Verano, Aniversario, Juicio Final, Gran Prix), 1. Regular Arena México Fridays
+//   don't count: they're weekly and already earn Televisa TV credit (Sean, 2026-11-29).
 //   Japan (AJPW, NJPW, FMW): the last date of each tour (next date 8+ days away) and any card at the
 //   Nippon Budokan, Sumo Hall / Ryogoku Kokugikan, Tokyo Dome or Yokohama Arena, or billed as a final, 1
 //   Any card with e.drawBig = <tier> in the data counts too (e.drawBig = 0 switches a card off).
 //   (Not the calendar's e.big flag, which marks many US house shows.)
 const BIG_SIZE = 600000, JAPAN = new Set(['ajpw', 'njpw', 'fmw']);
 const gate$ = e => {const m = String(e.gate || '').match(/\$([\d,]+)/); return m ? +m[1].replace(/,/g, '') : 0;};
-const dayOf = d => new Date(d + 'T12:00:00Z').getUTCDay();
 const byP = {}; for (const e of ctx.E) (byP[e.p] = byP[e.p] || []).push(e);
 for (const k in byP) byP[k].sort((a, b) => a.d.localeCompare(b.d));
 const tierOf = e => {
@@ -79,7 +79,6 @@ const tierOf = e => {
   const t = e.type || '', v = e.venue || '';
   if (e.p === 'cmll') {
     if (/Verano de Esc|Aniversario|Anniversary|Juicio Final|Gran Prix|supercard/i.test(t) && !/go-home|fallout/i.test(t)) return 1;
-    if (/Arena M[eé]xico/i.test(v) && dayOf(e.d) === 5) return .6;
     return 0;
   }
   if (JAPAN.has(e.p)) {
