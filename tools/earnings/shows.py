@@ -269,6 +269,10 @@ PER_NIGHT = {
   # Add each night once it has run. Sumo Hall 7/30 (vs. Mutoh) is booked.
   "Antonio Inoki": (2500, [("1991-07-04","Korakuen Hall · Night 1"),("1991-07-05","Niigata · Night 2"),
      ("1991-07-22","Sendai · Night 9")]),
+  # Sean, 2026-11-29: Young Lions signed 7/25 are paid per night, $275 a date ($3,000 tour fee ÷ 11).
+  # Both debut at Sumo Hall 7/30; add the night once it has run.
+  "Osamu Nishimura": (275, []),
+  "Michiyoshi Ohara": (275, []),
  },
  "ajpw": {
   # Kawada gave notice 7/13; last date Okayama 7/15. Sean, 2026-11-11: paid per appearance, not the tour fee.
