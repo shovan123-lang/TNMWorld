@@ -750,7 +750,7 @@ table.tf-reigns tr.now td{background:color-mix(in srgb,#b8862b 10%,transparent)}
 const P={}, E=[], ARTICLES={}, CONTRACTS={}, FINANCE={}, SITES={}, BANNER_SVG={};
 </script>
 <script src="data/titles.js?v=65e8da9d"></script>
-<script src="data/world.js?v=3f3875e2"></script>
+<script src="data/world.js?v=dfc3cd4e"></script>
 <script src="data/births.js?v=6c59314bt"></script>
 <script src="tools/talent_engine.js?v=fe0dcefa"></script>
 <script src="data/wcw.js?v=29f33f63"></script>
@@ -767,7 +767,7 @@ const P={}, E=[], ARTICLES={}, CONTRACTS={}, FINANCE={}, SITES={}, BANNER_SVG={}
 <script src="data/history.js?v=8be05e77"></script>
 <script src="data/fin_archive.js?v=401ccb9a"></script>
 <script src="data/earnings.js?v=9eac51c8"></script>
-<script src="data/apuestas.js?v=9006aede"></script>
+<script src="data/apuestas.js?v=5b804c96"></script>
 <script src="data/tournaments.js?v=c094dd90"></script>
 <script src="data/ratings.js?v=59df516f"></script>
 <script src="data/draw_notes.js?v=d9c41efe"></script>
@@ -1062,9 +1062,10 @@ function tfAge(f){
   const b=tfBorn(f); if(!b) return null;
   const died=tfDied(f), on=died||WORLD_DATE, y=+on.slice(0,4)-+b.slice(0,4);
   if(b.length===4) return {born:b,died,sort:y-.5,txt:`${y-1} or ${y}`};
+  if(b.length===7){const om=on.slice(5,7),bm=b.slice(5,7); if(om===bm) return {born:b,died,sort:y-.5,txt:`${y-1} or ${y}`}; const n=om>bm?y:y-1; return {born:b,died,sort:n,txt:String(n)};}
   const n=on.slice(5)>=b.slice(5)?y:y-1; return {born:b,died,sort:n,txt:String(n)};
 }
-const tfDay=s=>s.length===4?s:`${MONTH_L[+s.slice(5,7)-1]} ${+s.slice(8,10)}, ${s.slice(0,4)}`;
+const tfDay=s=>s.length===4?s:s.length===7?`${MONTH_L[+s.slice(5,7)-1]} ${s.slice(0,4)}`:`${MONTH_L[+s.slice(5,7)-1]} ${+s.slice(8,10)}, ${s.slice(0,4)}`;
 function tfAgeLine(f){
   const a=tfAge(f); if(!a) return '';
   return `<div class="tf-age">${a.died?`Died at <b>${a.txt}</b> · born ${tfDay(a.born)}, died ${tfDay(a.died)}`:`Age <b>${a.txt}</b> · born ${tfDay(a.born)}`}</div>`;

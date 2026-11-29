@@ -29,7 +29,7 @@ const DEPARTURES = [["July 1991", "USWA", "Moondog Cujo", "Contract ran out and 
 // One person, more than one name: the gimmick (key) shares the Talent File of the main name (value).
 // His cards, roster spots, earnings, draw and titles under either name all count on the one file.
 const SAME_PERSON = {"Great Muta": "Keiji Mutoh", "Rasta the Voodoo Mon": "Kamala", "Scott Anthony": "Scotty Flamingo"};  // Rasta the Voodoo Mon (GWF) is Kamala (Sean, 2026-11-28)
-const MASKED = new Set(["The Zebra Kid", "El Samurai", "Mil Mascaras", "Dos Caras", "The Masked Avenger", "Nightmare Danny Davis", "Nightmare Ken Wayne", "Kato", "Kendo Nagasaki", "Leatherface", "The Gladiator"]);
+const MASKED = new Set(["The Zebra Kid", "The Patriot", "Big Van Vader", "SATO", "Judge Dread", "Bill Watts", "El Samurai", "Mil Mascaras", "Dos Caras", "The Masked Avenger", "Nightmare Danny Davis", "Nightmare Ken Wayne", "Kato", "Kendo Nagasaki", "Leatherface", "The Gladiator"]);
 const WOMEN = new Set(["Miss Elizabeth", "Missy Hyatt", "Alexandra York", "La Diabólica", "Lola González", "Pantera Sureña", "Toshiyo Yamada", "Megumi Kudo", "Combat Toyoda", "Svetlana Goundarenko", "Debbie Combs", "Reggie Bennett", "Debbie Malenko", "Eriko Tsuchiya", "Yoshika Maedomari", "Keiko Iwami", "Kumiko Matsuda", "Yuki Morimatsu", "Rie Nakamura", "Yukie Nabeno"]);
 
 // Tag teams and stables as they're written on cards -> roster names. The Talent File credits each member.

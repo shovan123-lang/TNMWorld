@@ -1,14 +1,17 @@
 /* TNM World Wrestling Report: birth dates for the Talent Files.
    The page works out each wrestler's age from WORLD_DATE (data/world.js), so ages
    move on their own every time the world clock moves. Nothing to update by hand.
-   Format: "YYYY-MM-DD", or "YYYY" when only the year is on record (the page then
+   Format: "YYYY-MM-DD"; "YYYY-MM" when only the month is on record (exact age except
+   during the birth month); or "YYYY" when only the year is on record (the page then
    shows both possible ages, e.g. "29 or 30").
    Real-world birth dates from public sources; the comment on each line names the
    person and the source. Where sources disagree, the date most of them give is used.
    A wrestler who isn't listed here has no birth date on record yet, and the page
    shows "—" for the age. Add a line to fill one in. */
 const BIRTHS = {
-  /* GWF opening roster (added 2026-11-28). No public birth date found for Terry Garvin (Terry Simms), Randy Rhodes, Billy Black, Pvt. Terry Daniels, The Zebra Kid or Jimmy James. Rasta the Voodoo Mon is Kamala (SAME_PERSON in world.js) and uses his birth date. */
+  /* GWF opening roster (added 2026-11-28). No public birth date found for Terry Garvin (Terry Simms), Randy Rhodes, Pvt. Terry Daniels or The Zebra Kid. Rasta the Voodoo Mon is Kamala (SAME_PERSON in world.js) and uses his birth date. */
+  "Billy Black": "1961-06",   // June 1961: Sean, 2026-11-29 (30 at the 7/25/91 world date, born in June)
+  "Jimmy James": "1967-03",   // birth month and year from Sean, 2026-11-29
   "The Patriot": "1961-12-21",   // Delbert Alexander Wilkes Jr. · https://en.wikipedia.org/wiki/Del_Wilkes
   "Al Perez": "1957-07-23",   // real name not given · https://en.wikipedia.org/wiki/Al_Perez
   "Stan Lane": "1953-08-05",   // Wallace Stanfield Lane · https://en.wikipedia.org/wiki/Stan_Lane
