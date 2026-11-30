@@ -1127,7 +1127,10 @@ function tfSpots(){
   _TFS={day,list:out};return out;
 }
 const tfIsSpot=f=>tfSpots().includes(f);
-let tfFilter=new Set(), tfSort='matches', tfTag='', tfDir=1, tfTop=false;
+let tfFilter=new Set(), tfSort='matches', tfTag='', tfDir=1, tfTop=false, tfYoung=false;
+/* "25 & under": living wrestlers who are (or, with only a birth year on record, could be) 25 or younger on the World Clock */
+const TF_YOUNG=25;
+const tfIsYoung=f=>{const a=tfAge(f);return !!a&&!a.died&&Math.floor(a.sort)<=TF_YOUNG;};
 /* Draw Index (data/draws.js, written by tools/tnm_draw.py at each World Clock advance) */
 const HAS_DRAWS=typeof DRAWS!=='undefined'&&!!DRAWS.rows;
 const tfDraw=f=>HAS_DRAWS?tfNames(f).map(n=>DRAWS.rows[tfNorm(n)]).filter(Boolean).sort((a,b)=>b.idx-a.idx)[0]||null:null;
@@ -1144,7 +1147,7 @@ function viewTalentFileIndex(){
   <div class="tf-grid">${spots.map(card).join('')}</div>
   <h3 class="amonth" style="font-size:22px">Every wrestler <small>${T.list.length}</small></h3>
   <div class="efilters tffilters">${ORDER.map(k=>`<button data-f="${k}" class="${!tfFilter.size||tfFilter.has(k)?'':'off'}${LOGO[k]?' logo':''}" style="--c:${P[k].c}" title="${P[k].short}">${plabel(k)}</button>`).join('')}</div>
-  <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 6px"><input class="search" id="tfsearch" placeholder="Find a wrestler…"><span class="mute" style="font-family:var(--cond);font-size:13px">Sort by <select id="tfsort" class="tfsort">${[['matches','Matches'],['wins','Wins'],['stars','Star Rating'],['earn','Career $'],['bonus','Bonuses'],['titles','Title reigns'],['trophies','Mask & hair'],['age','Age'],['name','Name']].concat(HAS_DRAWS?[['draw','Draw Index']]:[]).map(([v,l])=>`<option value="${v}"${tfSort===v?' selected':''}>${l}</option>`).join('')}</select> <button type="button" id="tfdir" class="tfsort tfdir" title="Flip the sort">${tfDirLabel(tfSort,tfDir)}</button>${HAS_DRAWS?` <button type="button" id="tftop" class="tfsort${tfTop?' on':''}" aria-pressed="${tfTop}" title="Only the world's top ${TF_TOP} draws">Top draws</button>`:''}</span>${ptagShow('tftag',T.list.map(f=>f.name),tfTag)}</div>
+  <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 6px"><input class="search" id="tfsearch" placeholder="Find a wrestler…"><span class="mute" style="font-family:var(--cond);font-size:13px">Sort by <select id="tfsort" class="tfsort">${[['matches','Matches'],['wins','Wins'],['stars','Star Rating'],['earn','Career $'],['bonus','Bonuses'],['titles','Title reigns'],['trophies','Mask & hair'],['age','Age'],['name','Name']].concat(HAS_DRAWS?[['draw','Draw Index']]:[]).map(([v,l])=>`<option value="${v}"${tfSort===v?' selected':''}>${l}</option>`).join('')}</select> <button type="button" id="tfdir" class="tfsort tfdir" title="Flip the sort">${tfDirLabel(tfSort,tfDir)}</button>${HAS_DRAWS?` <button type="button" id="tftop" class="tfsort${tfTop?' on':''}" aria-pressed="${tfTop}" title="Only the world's top ${TF_TOP} draws">Top draws</button>`:''} <button type="button" id="tfyoung" class="tfsort${tfYoung?' on':''}" aria-pressed="${tfYoung}" title="Only wrestlers ${TF_YOUNG} and under (wrestlers with no birth date on record are left out)">${TF_YOUNG} &amp; under</button></span>${ptagShow('tftag',T.list.map(f=>f.name),tfTag)}</div>
   ${ptagLegend(T.list.map(f=>f.name))}
   <div class="tbl-wrap"><table id="tftbl"><thead><tr><th>Wrestler</th><th>Promotions</th><th class="num">Age</th><th class="num">Record</th><th class="num">Matches</th><th class="num">Star Rating</th><th class="num" id="tfmoneyh">${tfColHead()}</th></tr></thead><tbody>${tfRows()}</tbody></table></div>
   <p class="mute" style="font-family:var(--cond);font-size:13px">Every name on every roster, plus wrestlers who have left, anyone else on a pay scale, and named enhancement talent. Records are worked out from the results on the cards (tag matches count for every member); "undecided" results don't count either way. Ages are worked out from each wrestler's date of birth and the World Clock, so they move as the clock does; "—" means no date of birth on record. Career earnings count everything paid in this world since ${hasE?esc(EARNINGS.lifeFrom||'July 1991'):'July 1991'} and add up as the World Clock advances. Bonuses are champions' pool shares (3% of each card's gate, split among that promotion's champions on the card) plus main-event bonuses.</p>`;
@@ -1155,7 +1158,7 @@ const tfCash=(x,srt,f)=>srt==='draw'?(d=>d?`${d.idx} <span class="mute">#${d.ran
 function tfRows(){
   const T=tfAll(), q=(($('#tfsearch')||{}).value||'').toLowerCase();
   const val=f=>tfSort==='name'?0:tfSort==='age'?((tfAge(f)||{}).sort??null):tfSort==='wins'?f.w:tfSort==='stars'?tfStars(f):tfSort==='earn'?((tfEarn(f)||{}).life??null):tfSort==='bonus'?tfBonus(tfEarn(f)):tfSort==='titles'?tfBelts(f).length*10+tfBelts(f).filter(x=>x.cur).length:tfSort==='trophies'?(t=>t?t.masks.length*2+t.hair.length:0)(tfTroph(f)):tfSort==='draw'?((tfDraw(f)||{}).idx??null):f.run.length;
-  return T.list.filter(f=>(!tfTop||(tfDraw(f)&&tfDraw(f).rank<=TF_TOP))&&(!tfFilter.size||f.promos.some(k=>tfFilter.has(k)))&&(!tfTag||ptags(f.name).includes(tfTag))&&f.find.includes(q))
+  return T.list.filter(f=>(!tfTop||(tfDraw(f)&&tfDraw(f).rank<=TF_TOP))&&(!tfYoung||tfIsYoung(f))&&(!tfFilter.size||f.promos.some(k=>tfFilter.has(k)))&&(!tfTag||ptags(f.name).includes(tfTag))&&f.find.includes(q))
     .sort(tfCmp(val,tfDir,tfSort==='name'))
     .map(f=>{const x=tfEarn(f),best=tfBest(f);return `<tr><td><a href="#file/${f.slug}"><b>${esc(f.name)}</b></a>${ptagIcons(f.name)} ${tfBeltBadge(f)}${tfTrophyBadges(f)}${tfDiaryBadge(f)}${tfDrawBadge(f)}${tfIsSpot(f)?' <span class="flag" style="color:var(--red)">spotlight</span>':''}</td><td>${f.promos.map(pchip).join('')}</td><td class="num">${(a=>a?(a.died?'†':'')+a.txt:'—')(tfAge(f))}</td><td class="num">${f.run.length?esc(f.record):'—'}</td><td class="num">${f.run.length}</td><td class="num">${best?esc(best.m[2]):'—'}</td><td class="num">${tfCash(x,tfSort,f)}</td></tr>`}).join('')
     || '<tr><td colspan="7" class="mute">No one matches.</td></tr>';
@@ -1169,6 +1172,7 @@ function bindTalentFile(){
   const g=$('#tftag');if(g)g.onchange=()=>{tfTag=g.value;redraw();};
   const tp=$('#tftop');if(tp)tp.onclick=()=>{tfTop=!tfTop;tp.classList.toggle('on',tfTop);tp.setAttribute('aria-pressed',tfTop);
     if(tfTop&&tfSort!=='draw'){tfSort='draw';tfDir=1;const o=$('#tfsort');if(o)o.value='draw';const d=$('#tfdir');if(d)d.textContent=tfDirLabel(tfSort,tfDir);}redraw();};
+  const yg=$('#tfyoung');if(yg)yg.onclick=()=>{tfYoung=!tfYoung;yg.classList.toggle('on',tfYoung);yg.setAttribute('aria-pressed',tfYoung);redraw();};
 }
 function tfEarnBlock(f){
   const x=tfEarn(f); if(!x){
