@@ -759,7 +759,7 @@ const P={}, E=[], ARTICLES={}, CONTRACTS={}, FINANCE={}, SITES={}, BANNER_SVG={}
 <script src="data/uswa.js?v=e6be4cb9fg"></script>
 <script src="data/pp.js?v=2be8d456"></script>
 <script src="data/ajpw.js?v=b3b1c120"></script>
-<script src="data/njpw.js?v=c4d6b032"></script>
+<script src="data/njpw.js?v=188bd23e"></script>
 <script src="data/cmll.js?v=df065c76"></script>
 <script src="data/asw.js?v=aa4ae883"></script>
 <script src="data/twa.js?v=035b6ed4"></script>
@@ -782,6 +782,9 @@ const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','
 const siteLink=(k,f,t)=>`<a href="#${k}/page/${f}">${t}</a>`;
 /* TV show logos (SITES.<key>.icons, keyed by show name): the logo for a section, archive label or event whose name starts with that show's name. Tapings and live cards get none. An icon path starting img/ is the hub's own file. */
 const showIcon=(k,name)=>{const S=SITES[k];if(!S||!S.icons||!name||/taping|live card/i.test(name))return '';const n=String(name),key=Object.keys(S.icons).find(x=>n===x||(n.startsWith(x)&&/^[\s,:(\u00b7]/.test(n.slice(x.length))));return key?(/^(img\/|https?:)/.test(S.icons[key])?'':S.base)+S.icons[key]:''};
+/* A tour's own logo (SITES.<key>.tours: {name: {icon, from, to}}) for any show inside its dates, and for archive pages filed under the tour */
+const tourIcon=(k,d)=>{const T=((SITES[k]||{}).tours)||{};for(const n in T){const t=T[n];if(t.from&&d>=t.from&&d<=(t.to||t.from))return t.icon}return ''};
+const evIcon=e=>showIcon(e.p,e.type)||tourIcon(e.p,e.d);
 /* Show Archive tab: one show list, and the same list split into a drop-down per city (city = the label's part before the first ' · ', newest first inside, cities A to Z) */
 const archList=(k,items,ic)=>`<div class="arch">${items.map(([t,f])=>{const own=showIcon(k,t),li=own||ic;return siteLink(k,f,(li?`<img class="sicon${own?' own':''}" src="${li}" alt="">`:'')+esc(t)+archTV(k,f))}).join('')}</div>`;
 const archCities=(k,items,ic)=>{const m=new Map();items.forEach(([t,f])=>{const x=String(t).indexOf(' · '),c=x>0?t.slice(0,x):t,r=x>0?t.slice(x+3):t;if(!m.has(c))m.set(c,[]);m.get(c).push([r,f])});return [...m].sort((a,b)=>a[0].localeCompare(b[0])).map(([c,its])=>`<details class="arch-dd arch-city"><summary><h3 class="arch-ch"><span>${esc(c)}</span><small>${its.length} show${its.length===1?'':'s'}</small><span class="arch-tog"></span></h3></summary>${archList(k,its,ic)}</details>`).join('')};
@@ -944,7 +947,7 @@ function showCard(e,opts={}){
     return `<tr><td>${esc(mt)}</td><td>${resCell}</td>${opts.ratings!==false?`<td class="stars">${esc(r||'')}</td>`:''}</tr>`;
   }).join('');
   return `<article class="show" style="--c:${P[e.p].c}">
-    <header><div>${opts.chip?chip(e.p)+' ':''}${showIcon(e.p,e.type)?`<img class="evicon" src="${showIcon(e.p,e.type)}" alt="">`:''}<b>${esc(e.type)}</b>${e.plan?'<span class="flag plan">plan</span>':''}</div>
+    <header><div>${opts.chip?chip(e.p)+' ':''}${evIcon(e)?`<img class="evicon" src="${evIcon(e)}" alt="">`:''}<b>${esc(e.type)}</b>${e.plan?'<span class="flag plan">plan</span>':''}</div>
     <span>${fmt(e.d)} · ${esc([e.city,e.venue].filter(Boolean).join(', '))}${e.gate?' · '+esc(e.gate):''}${e.rate&&past?' · Card '+esc(e.rate):''}${past&&tvLabel(e)?' · '+tvLabel(e):''} · <b style="font-family:var(--cond);font-size:13px;color:${past?'var(--mute)':'var(--red)'}">${label}</b></span></header>
     ${rows?`<div class="tbl-wrap"><table><thead><tr><th>Match</th><th>${past?'Result':'Finish'}</th>${opts.ratings!==false?'<th>Rating</th>':''}</tr></thead><tbody>${rows}</tbody></table></div>`:''}
     ${e.taped?`<div class="notes"><b>${esc(e.taped)}</b></div>`:''}
@@ -2828,6 +2831,7 @@ async function loadArcPage(k,id){
 /* A show with its own logo (the Bash, WrestleFest, Star Wars) gets it above the page's headline */
 /* ...and every other show gets its section's badge (Worldwide, Championship TV, Supercards & Specials, House Shows...) */
 function avPageLogo(k,id){
+  const T=SITES[k].tours||{};for(const g of SITES[k].arch||[]) for(const [t,f] of g[1]||[]) if(f===id){const c=String(t).split(' · ')[0];if(T[c]&&T[c].icon)return [T[c].icon,false];}
   for(const g of SITES[k].arch||[]) for(const [t,f] of g[1]||[]) if(f===id){const own=showIcon(k,t);if(own)return [own,false];const sec=showIcon(k,g[0]);if(sec)return [sec,true];}
   return null;}
 function avShowLogo(box,k,id){
@@ -3006,7 +3010,7 @@ function viewCalendar(){
 
 function showRow(e,withDate,withIcon){
   const best=e=>(e.m||[]).filter(x=>x[2]).map(x=>[x,starVal(x[2])]).filter(x=>x[1]!==null).sort((a,b)=>b[1]-a[1])[0];
-  return (()=>{const b=best(e);return `<div class="ev ${e.big?'big':''}">${withDate?`<span class="lwd">${fmt(e.d)}</span>`:''}${chip(e.p)}${withIcon&&showIcon(e.p,e.type)?`<img class="evicon" src="${showIcon(e.p,e.type)}" alt="">`:''}<b>${esc(e.type)}</b> <span class="mute">· ${esc([e.city,e.venue].filter(Boolean).join(', '))}</span>${e.rate?` <span class="num arate">${esc(e.rate)}</span>`:''}
+  return (()=>{const b=best(e);return `<div class="ev ${e.big?'big':''}">${withDate?`<span class="lwd">${fmt(e.d)}</span>`:''}${chip(e.p)}${withIcon&&evIcon(e)?`<img class="evicon" src="${evIcon(e)}" alt="">`:''}<b>${esc(e.type)}</b> <span class="mute">· ${esc([e.city,e.venue].filter(Boolean).join(', '))}</span>${e.rate?` <span class="num arate">${esc(e.rate)}</span>`:''}
     <div class="adet">${e.gate?`<span>${esc(e.gate)}</span>`:''}${tvLabel(e)?`<span>${tvLabel(e)}</span>`:''}${b?`<span>Best: ${esc(b[0][0])} ${esc(b[0][2])}</span>`:''}${(e.reads||[]).filter(r=>ARTICLES[r[1]]).map(r=>`<a href="#${r[1]}">${esc(r[0])}</a>`).join('')}${e.link&&SITES[e.p]?siteLink(e.p,e.link,'Full show →'):''}</div></div>`})();
 }
 /* Shows grouped by month, then by day, newest first (the Show Archive format). */
