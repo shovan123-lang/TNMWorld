@@ -1,19 +1,19 @@
-**July 1991, world date 7/26 (rebuilt 2026-11-29):** paid out so far $2,457,406 · Japan tour fees still due $71,926 · July projected $2,529,332 · 363 people.
+**July 1991, world date 7/27 (rebuilt 2026-11-30):** paid out so far $2,619,716 · Japan tour fees still due $43,667 · July projected $2,663,383 · 405 people.
 
 | # | Name | Promotions | Paid so far | Tour fees due | July projected |
 |---|---|---|---|---|---|
-| 1 | Hulk Hogan | WWF | $150,306 (incl. $45,467 bonus) | — | $150,306 |
-| 2 | The Ultimate Warrior | WWF | $75,484 | — | $75,484 |
-| 3 | Sgt. Slaughter | WWF | $59,227 (incl. $25,678 bonus) | — | $59,227 |
-| 4 | Mr. Perfect | WWF | $52,575 (incl. $27,414 bonus) | — | $52,575 |
-| 5 | Sting | WCW, NJPW | $48,498 (incl. $20,398 bonus) | $1,667 | $50,165 |
-| 6 | Jumbo Tsuruta | AJPW | $37,063 (incl. $8,174 bonus) | $1,111 | $38,174 |
-| 7 | Roddy Piper | WWF | $33,548 | — | $33,548 |
-| 8 | Sid Justice | WWF | $33,548 | — | $33,548 |
-| 9 | The Undertaker | WWF | $33,548 | — | $33,548 |
-| 10 | Riki Chōshu | NJPW | $33,519 (incl. $9,667 bonus) | $4,148 | $37,667 |
-| 11 | Konnan | CMLL | $32,577 (incl. $13,767 bonus) | — | $32,577 |
-| 12 | Brian Knobbs | WWF | $32,509 (incl. $19,090 bonus) | — | $32,509 |
-| 13 | Jerry Sags | WWF | $32,509 (incl. $19,090 bonus) | — | $32,509 |
-| 14 | Rick Rude | WCW, AJPW | $30,329 (incl. $1,254 bonus) | $667 | $30,996 |
-| 15 | Stan Hansen | USWA, AJPW | $30,239 | $1,111 | $31,350 |
+| 1 | Hulk Hogan | WWF | $156,834 (incl. $47,963 bonus) | — | $156,834 |
+| 2 | The Ultimate Warrior | WWF | $78,387 | — | $78,387 |
+| 3 | Sgt. Slaughter | WWF | $60,517 (incl. $25,678 bonus) | — | $60,517 |
+| 4 | Mr. Perfect | WWF | $56,039 (incl. $29,910 bonus) | — | $56,039 |
+| 5 | Sting | WCW, NJPW | $49,054 (incl. $20,398 bonus) | $1,111 | $50,165 |
+| 6 | Konnan | CMLL | $46,042 (incl. $15,112 bonus) | — | $46,042 |
+| 7 | Jumbo Tsuruta | AJPW | $38,174 (incl. $8,174 bonus) | — | $38,174 |
+| 8 | Roddy Piper | WWF | $34,839 | — | $34,839 |
+| 9 | Sid Justice | WWF | $34,839 | — | $34,839 |
+| 10 | The Undertaker | WWF | $34,839 | — | $34,839 |
+| 11 | Riki Chōshu | NJPW | $34,556 (incl. $9,667 bonus) | $3,111 | $37,667 |
+| 12 | Brian Knobbs | WWF | $33,025 (incl. $19,090 bonus) | — | $33,025 |
+| 13 | Jerry Sags | WWF | $33,025 (incl. $19,090 bonus) | — | $33,025 |
+| 14 | Rick Rude | WCW, AJPW | $31,448 (incl. $1,254 bonus) | — | $31,448 |
+| 15 | Stan Hansen | USWA, AJPW | $31,350 | — | $31,350 |

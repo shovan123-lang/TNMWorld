@@ -1,13 +1,13 @@
 /* TNM World Wrestling Report: world-wide data (world date, ticker, talent exchange, arrivals, departures). */
 
-const WORLD_DATE = "1991-07-26";   // move this forward as the world advances
+const WORLD_DATE = "1991-07-27";   // move this forward as the world advances
 
 const SHARED = [["Bruise Brothers (Ron & Don Harris)", "WCW", "TWA", "Working both for now. WCW Dark Circle. Lost to Landell & Armstrong at Super Summer Sizzler '91."], ["Billy Joe Travis", "TWA", "AJPW", "On the AJPW Summer Action Series (7/5–7/27). Out of the TWA for July."], ["Bam Bam Bigelow", "TWA", "NJPW", "TWA main eventer. Signed with NJPW 7/4 and on the Summer Crush tour through 7/30. Back for TWA 8/2."], ["Rick Rude", "WCW", "AJPW", "Works both. AJPW 7/1, 7/5, 7/9, 7/11 so far. Flew back for Richmond 7/7. Greenville 7/13 and the Bash 7/14 next."], ["Abdullah the Butcher", "WCW", "AJPW", "AJPW 7/1, 7/3, 7/5, 7/9, 7/11. ⚠ Conflict: worked WCW Columbus 7/8 and AJPW Kanazawa 7/9. Pulled from the Bash."], ["Stan Hansen", "USWA", "AJPW", "Shuttles between them. Missed AJPW Niigata 7/7 while in USWA."], ["Dan Spivey", "USWA", "AJPW", "Same shuttle as Hansen. Both join Ellering's USWA stable 7/27."], ["Toshiaki Kawada", "AJPW", "USWA", "USWA deal over: wanted to re-sign, but All Japan asked for him back full-time. Turned down Ellering."], ["Eddie Guerrero", "CMLL", "USWA", "4–0 in CMLL. Not on the USWA July plan after 7/3."], ["El Hijo Del Santo", "CMLL", "USWA", "On both rosters."], ["Jushin Liger", "WCW", "NJPW", "Guest in CMLL Acapulco 7/17, so he misses NJPW Fukuoka 7/18. IWGP Junior Champion. ⚠ Worked NJPW 7/5 and 7/6 while booked in WCW Philly and Atlanta. Sumo Hall title defense vs. El Samurai (replacing the injured Pegasus Kid) depends on WCW dates."], ["Brian Pillman", "WCW", "NJPW", "⚠ Worked NJPW 7/4 and 7/6 around WCW Philly 7/5. Kept off NJPW while he has U.S. dates."], ["Mike Rotunda (IRS)", "WWF", "NJPW", "CMLL Acapulco 7/17 vs. Atlantis. ⚠ IRS in the WWF. Worked NJPW Osaka 7/6, the same night as WWF Anaheim."], ["Owen Hart (Blue Blazer)", "WWF", "NJPW", "CMLL Acapulco 7/17 as the Blazer, then WWF Richfield 7/18. ⚠ Blue Blazer in NJPW 7/4, 7/5, 7/10 around WWF Calgary 7/8 and Edmonton 7/9."], ["Sting", "WCW", "Gave notice to WCW 7/18. Going to NJPW full-time at New Japan's request: G1 Climax in August as the top babyface foreigner, building to Wrestle Kingdom (January 4, 1992, Tokyo Dome). WCW agreed. Last WCW date To establish.", "Listed in NJPW as \"Sting 1992.\" No NJPW dates."], ["El Gigante", "WCW", "NJPW", "NJPW 7/4 and 7/5, WCW Atlanta 7/6. Tight but doable."], ["Great Muta", "WCW", "NJPW", "Same man as Keiji Mutoh (one Talent File). Never booked in both at once: in Japan for New Japan 7/29–8/11 (Morioka, Sumo Hall, G1), off WCW from 7/26. Last WCW date before the trip: San Bernardino 7/25."], ["Big Van Vader", "WCW", "NJPW", "On the NJPW roster. No NJPW dates booked."], ["Masanobu Fuchi", "AJPW", "(NJPW, released)", "Worked NJPW 7/4 and 7/5, then released. AJPW only."], ["Toshiyo Yamada", "CMLL", "Joshi", "Touring CMLL. 2–0, beat Ultimo Dragón and La Diabólica."], ["Black Magic", "CMLL", "ASW", "Foreign rudo in CMLL. Unused by ASW so far; keep him off July ASW Wednesdays."], ["The Lightning Kid", "CMLL", "Power Pro", "CMLL debut 7/12. Power Pro's Power Hour is 7/28."], ["Kevin Sullivan", "FMW", "CMLL?", "Walked out of WCW 7/8 and signed with FMW (50 cards). Debuted on the Summer tour in Sagamihara 7/19: tombstoned Yukihide Ueno and Ricky Fuji, then shook Mr. Pogo's hand. Still talking to CMLL about Gran Prix dates; check before booking him past July."]];
 
 // Arrivals Board (World → Arrivals), April 1991 to January 1992. Women and minis are searched as well as the men (Sean, 2026-11-29). [date, where, wrestler, kind, notes, 1 if on a roster in this world, export file if one is built].
 // kind: "debut" (career debut: build an export), "arrival" (new promotion: hire or move the export), "gimmick" (new gimmick or return: update the export).
 // In-world arrivals come from each promotion's own `arrivals` list, if it has one.
-const ARRIVALS = [["4/16/91", "WWF", "Beverly Brothers (Beau & Blake)", "gimmick", "Tryout as the Destruction Crew at a Challenge taping in Cedar Rapids. Repackaged as the Beverlys in May. In this world they're on the WWF roster.", 1, ""], ["April '91", "NJPW", "Osamu Nishimura", "debut", "Career debut out of the NJPW dojo.", 1, "NJPW Young Lions 1991.tnm"], ["5/5/91", "FMW", "Eiji Ezaki", "debut", "FMW debut out of the FMW dojo. Future Hayabusa.", 1, "FMW 1991.tnm"], ["5/13/91", "WCW", "Steve Austin", "arrival", "WCW debut vs. Chuck Coates, Fayetteville. In this world he stayed with the USWA.", 1, ""], ["5/19/91", "WCW", "Oz (Kevin Nash)", "gimmick", "Gimmick debut at SuperBrawl, with the Great Wizard. In this world he's on the WCW roster as Ozz.", 1, ""], ["5/19/91", "WCW", "Johnny B. Badd", "arrival", "TV debut at SuperBrawl. In this world he's on USWA's Power Pro roster.", 1, ""], ["5/28/91", "WWF", "Sid Justice", "arrival", "Untelevised debut at a Superstars taping in Tucson. Vignettes from June. In this world he's in the WWF with Harvey Wippleman.", 1, ""], ["6/18/91", "WWF", "Mike Stone (Michael Modest)", "arrival", "WWF TV taping as Mike Stone, in his first year. In this world he's on USWA's Power Pro roster.", 1, ""], ["6/22/91", "FMW", "Masashi Honda", "debut", "FMW debut vs. Akihito Ichihara. Future Mr. Gannosuke.", 1, "FMW 1991.tnm"], ["8/1/91", "Shoot", "Mitsuya Nagai", "debut", "RINGS debut vs. Herman Renting.", 0, ""], ["8/4/91", "Joshi", "Mizuki Endo", "debut", "LLPW debut.", 0, ""], ["9/5/91", "WCW", "Bill Kazmaier", "arrival", "Arrival. \"World's Strongest Man.\"", 0, "Bill Kazmaier.tnm"], ["9/9/91", "WWF", "Scott Taylor", "debut", "Career debut. In this world he's already in the USWA.", 1, ""], ["Sept '91", "WCW", "Van Hammer", "debut", "Career debut. Heavy-metal rocker.", 0, ""], ["9/20/91", "Japan", "Masayoshi Motegi", "debut", "Career debut. W*ING junior.", 0, ""], ["10/4/91", "Joshi", "Kumiko Maekawa", "debut", "AJW debut. Karate background.", 0, ""], ["10/4/91", "Joshi", "Chikako Shiratori", "debut", "AJW debut.", 0, ""], ["10/21/91", "WWF", "Chris Chavis (Tatanka)", "arrival", "Vignettes first. TV in Feb '92. Also on USWA's Power Pro roster.", 1, ""], ["11/5/91", "WCW", "Marcus Alexander Bagwell", "arrival", "Young babyface. Also on USWA's Power Pro roster.", 1, ""], ["11/10/91", "Indies", "Rick Michaels", "debut", "Georgia.", 0, ""], ["11/10/91", "Indies", "Stevie Richards", "debut", "Philadelphia (date disputed).", 0, ""], ["11/11/91", "WWF", "Chris Walker", "arrival", "Jumps from GWF.", 1, "GWF 1991.tnm"], ["11/18/91", "CMLL", "Rey Bucanero Jr.", "debut", "Age 17, nephew of Pirata Morgan.", 0, "Rey Bucanero Jr 1991.tnm"], ["11/20/91", "Indies", "Glenn Gilbertti", "debut", "Career debut. In this world he's back at the Power Pro academy as a student, re-enrolled with Tony DeVito and Mike Quackenbush.", 1, "Power Pro Rookies 1991.tnm"], ["Late '91", "WWF", "Repo Man", "gimmick", "Gimmick debut for Barry Darsow, after his last match as Demolition Smash (8/24). In this world he's still Smash in Demolition.", 1, ""], ["12/1/91", "WWF", "Owen Hart", "gimmick", "Return to the WWF. In this world he's already in the WWF, and works NJPW and CMLL too.", 1, ""], ["12/2/91", "WWF", "Brian Lee", "arrival", "Arrival.", 0, ""], ["12/7/91", "Shoot", "Volk Han", "debut", "RINGS debut vs. Akira Maeda.", 0, ""], ["12/7/91", "Shoot", "Hans Nijman", "debut", "RINGS, karate bout.", 0, ""], ["12/22/91", "Shoot", "Hiromitsu Kanehara", "debut", "UWF-i, vs. Masakazu Maeda.", 0, ""], ["12/22/91", "Shoot", "Masakazu Maeda", "debut", "UWF-i.", 0, ""], ["1991", "Indies", "Little Guido", "debut", "NJ. Shoot-style base.", 0, ""], ["1991", "Europe", "Alex Wright", "debut", "CWA, age 16. Son of Steve Wright.", 0, ""], ["1991", "Joshi", "Rie Tamada", "debut", "AJW class of '91.", 0, ""], ["1/11/92", "Joshi", "Michiko Omukai", "debut", "AJW. Delayed by injury.", 0, ""], ["7/31/91", "CMLL", "Pierrothito", "debut", "Career debut as a Mini-Estrella. In this world he's already on CMLL's minis roster.", 1, "CMLL 1991.tnm"], ["8/7/91", "Japan", "Hideki Hosaka", "debut", "Career debut (date not certain).", 0, ""], ["Oct '91", "WCW", "Madusa", "arrival", "Back from All Japan Women. Joins Paul E. Dangerously's Dangerous Alliance at Halloween Havoc (10/27) as Rick Rude's valet. In this world she isn't on a roster yet.", 0, "Women 1991.tnm"], ["11/25/91", "Joshi", "Command Bolshoi", "debut", "Career debut (date not certain).", 0, ""], ["1991", "Mexico", "La Parkita", "debut", "Mini-Estrella debut under a ring name never revealed. Later AAA's La Parkita.", 0, ""]];
+const ARRIVALS = [["4/16/91", "WWF", "Beverly Brothers (Beau & Blake)", "gimmick", "Tryout as the Destruction Crew at a Challenge taping in Cedar Rapids. Repackaged as the Beverlys in May. In this world they're on the WWF roster.", 1, ""], ["April '91", "NJPW", "Osamu Nishimura", "debut", "Career debut out of the NJPW dojo.", 1, "NJPW Young Lions 1991.tnm"], ["5/5/91", "FMW", "Eiji Ezaki", "debut", "FMW debut out of the FMW dojo. Future Hayabusa.", 1, "FMW 1991.tnm"], ["5/13/91", "WCW", "Steve Austin", "arrival", "WCW debut vs. Chuck Coates, Fayetteville. In this world he stayed with the USWA.", 1, ""], ["5/19/91", "WCW", "Oz (Kevin Nash)", "gimmick", "Gimmick debut at SuperBrawl, with the Great Wizard. In this world he's on the WCW roster as Ozz.", 1, ""], ["5/19/91", "WCW", "Johnny B. Badd", "arrival", "TV debut at SuperBrawl. In this world he's on USWA's Power Pro roster.", 1, ""], ["5/28/91", "WWF", "Sid Justice", "arrival", "Untelevised debut at a Superstars taping in Tucson. Vignettes from June. In this world he's in the WWF with Harvey Wippleman.", 1, ""], ["6/18/91", "WWF", "Mike Stone (Michael Modest)", "arrival", "WWF TV taping as Mike Stone, in his first year. In this world he's on USWA's Power Pro roster.", 1, ""], ["6/22/91", "FMW", "Masashi Honda", "debut", "FMW debut vs. Akihito Ichihara. Future Mr. Gannosuke.", 1, "FMW 1991.tnm"], ["8/1/91", "Shoot", "Mitsuya Nagai", "debut", "RINGS debut vs. Herman Renting.", 0, ""], ["8/4/91", "Joshi", "Mizuki Endo", "debut", "LLPW debut.", 0, ""], ["9/5/91", "WCW", "Bill Kazmaier", "arrival", "Arrival. \"World's Strongest Man.\"", 0, "Bill Kazmaier.tnm"], ["9/9/91", "WWF", "Scott Taylor", "debut", "Career debut. In this world he's already in the USWA.", 1, ""], ["Sept '91", "WCW", "Van Hammer", "debut", "Career debut. Heavy-metal rocker.", 0, ""], ["9/20/91", "Japan", "Masayoshi Motegi", "debut", "Career debut. W*ING junior.", 0, ""], ["10/4/91", "Joshi", "Kumiko Maekawa", "debut", "AJW debut. Karate background.", 0, ""], ["10/4/91", "Joshi", "Chikako Shiratori", "debut", "AJW debut.", 0, ""], ["10/21/91", "WWF", "Chris Chavis (Tatanka)", "arrival", "Vignettes first. TV in Feb '92. Also on USWA's Power Pro roster.", 1, ""], ["11/5/91", "WCW", "Marcus Alexander Bagwell", "arrival", "Young babyface. Also on USWA's Power Pro roster.", 1, ""], ["11/10/91", "Indies", "Rick Michaels", "debut", "Georgia.", 0, ""], ["11/10/91", "Indies", "Stevie Richards", "debut", "Philadelphia (date disputed).", 0, ""], ["11/11/91", "WWF", "Chris Walker", "arrival", "Jumps from GWF.", 1, "GWF 1991.tnm"], ["11/18/91", "CMLL", "Rey Bucanero Jr.", "debut", "Age 17, nephew of Pirata Morgan.", 0, "Rey Bucanero Jr 1991.tnm"], ["11/20/91", "Indies", "Glenn Gilbertti", "debut", "Career debut. In this world he's back at the Power Pro academy as a student, re-enrolled with Tony DeVito and Mike Quackenbush.", 1, "Power Pro Rookies 1991.tnm"], ["Late '91", "WWF", "Repo Man", "gimmick", "Gimmick debut for Barry Darsow, after his last match as Demolition Smash (8/24). In this world he's still Smash in Demolition.", 1, ""], ["12/1/91", "WWF", "Owen Hart", "gimmick", "Return to the WWF. In this world he's already in the WWF, and works NJPW and CMLL too.", 1, ""], ["12/2/91", "WWF", "Brian Lee", "arrival", "Arrival.", 0, ""], ["12/7/91", "Shoot", "Volk Han", "debut", "RINGS debut vs. Akira Maeda.", 0, ""], ["12/7/91", "Shoot", "Hans Nijman", "debut", "RINGS, karate bout.", 0, ""], ["12/22/91", "Shoot", "Hiromitsu Kanehara", "debut", "UWF-i, vs. Masakazu Maeda.", 0, ""], ["12/22/91", "Shoot", "Masakazu Maeda", "debut", "UWF-i.", 0, ""], ["1991", "Indies", "Little Guido", "debut", "NJ. Shoot-style base.", 0, ""], ["1991", "Europe", "Alex Wright", "debut", "CWA, age 16. Son of Steve Wright.", 0, ""], ["1991", "Joshi", "Rie Tamada", "debut", "AJW class of '91.", 0, ""], ["1/11/92", "Joshi", "Michiko Omukai", "debut", "AJW. Delayed by injury.", 0, ""], ["7/31/91", "CMLL", "Pierrothito", "debut", "Career debut as a Mini-Estrella. In this world he's already on CMLL's minis roster.", 1, "CMLL 1991.tnm"], ["8/7/91", "Japan", "Hideki Hosaka", "debut", "Career debut (date not certain).", 0, ""], ["Oct '91", "WCW", "Madusa", "arrival", "Back from All Japan Women. Joins Paul E. Dangerously's Dangerous Alliance at Halloween Havoc (10/27) as Rick Rude's valet. In this world she isn't on a roster yet.", 0, "Women 1991.tnm"], ["11/25/91", "Joshi", "Command Bolshoi", "debut", "Career debut (date not certain).", 0, ""], ["1991", "Mexico", "La Parkita", "debut", "Mini-Estrella debut under a ring name never revealed. Later AAA's La Parkita.", 0, ""], ["8/9/91", "CMLL", "El Hijo del Solitario", "debut", "Arena México debut, teaming with Atlantis and Rayo de Jalisco Jr. to beat Los Brazos two falls to one. Not on CMLL's roster in this world.", 0, ""], ["8/9/91", "CMLL", "El Hijo del Lizmark", "gimmick", "Unmasked as Lizmark's son at Arena México after working as the masked \"El Hijo de ?\" from the Arena Coliseo card of 8/1. Not on CMLL's roster in this world.", 0, ""]];
 
 // Departures Board (World → Departures). Retirements first (so exports can be retired), then deaths (for tribute shows), then other exits.
 // RETIREMENTS: [date, where, wrestler, "Retired" or "Stepped away", notes, 1 if on a roster in this world]. July 1991 to January 1992.
@@ -62,6 +62,34 @@ const SPOTLIGHT = TALENT_FILES[0];
 // Headline ticker: newest first. The site shows at most 15, keeping every promotion's newest.
 const TICKER = [
  [
+  "<b>CMLL</b> Verano: Konnan shaves Vampiro, Guerreros crowned first World Trios Champions at Verano",
+  "cmll-verano-konnan-shaves-vampiro-0726"
+ ],
+ [
+  "<b>WWF</b> Cow Palace: Hogan takes the flag from Slaughter before 6,200; Tito beats the Mountie on a restart, ****1/4",
+  "wwf-hogan-flag-sf-0726"
+ ],
+ [
+  "<b>WCW</b> Oakland: Koloff keeps the gold by DQ, then Luger lays him out with the belt; Zbyszko hands Zenk his first loss",
+  "wcw-koloff-keeps-gold-oakland-0726"
+ ],
+ [
+  "<b>WCW</b> WorldWide debuts with Chris Cruise and Eric Bischoff; Windham superplexes Zbyszko",
+  "wcw-worldwide-ep1-0726"
+ ],
+ [
+  "<b>FMW</b> Tokuyama: Toyoda keeps the WWA Women's title over Kudo, ****1/4; Goto and Pogo whip Onita with a strap",
+  "fmw-toyoda-breaks-kudo-0726"
+ ],
+ [
+  "<b>GWF</b> Dallas: the Global Dome opens before 3,060; Red Zone premieres Sunday, ESPN Monday",
+  "gwf-global-dome-opens-0726"
+ ],
+ [
+  "<b>ASW</b> Blackpool: All Star returns to the Tower Circus for the tag title tournament 11/16. Tickets on sale",
+  "asw-tower-returns-0727"
+ ],
+ [
   "<b>AJPW</b> Osaka: Super Generation beat MVC; Williams lays Jumbo out on the Triple Crown belts two nights before the Budokan",
   "ajpw-super-generation-beat-mvc-0725"
  ],
@@ -90,32 +118,12 @@ const TICKER = [
   "asw-haystacks-flattens-big-daddy-0724"
  ],
  [
-  "<b>ASW</b> York Hall: Haystacks defends the British title against Brookside on 11/30; Blackpool tag tournament 11/16. Tickets on sale",
-  "asw-autumn-dates-0724"
- ],
- [
-  "<b>GWF</b> Dallas: the Global Wrestling Federation opens at the Sportatorium Friday, with ESPN five days a week from 7/29",
-  "gwf-global-comes-to-dallas-0724"
- ],
- [
   "<b>WCW</b> Inglewood: Pillman beats Liger to win the series; Koloff and Luger go to a double count-out before 10,400",
   "wcw-no-winner-inglewood-0723"
  ],
  [
-  "<b>AJPW</b> Yokohama: MVC keep the World Tag titles; Misawa wants them again in Osaka. Bulldogs & Ace ****1/2",
-  "ajpw-mvc-hold-on-0723"
- ],
- [
   "<b>NJPW</b> Sendai: Mutoh makes Inoki tap to the STF; Inoki accepts him for Sumo Hall",
   "njpw-mutoh-taps-inoki-0722"
- ],
- [
-  "<b>FMW</b> Kochi: Pogo, Titan & Boulder win a 35-minute bunkhouse brawl, *****1/4",
-  "fmw-war-in-kochi-0722"
- ],
- [
-  "<b>WCW</b> Nashville: Koloff keeps the title when Luger is counted out; Paul E. helps Zbyszko beat Pillman",
-  "wcw-koloff-keeps-it-0722"
  ],
  [
   "<b>TWA</b> Idol wins with his feet on the ropes",
@@ -217,4 +225,141 @@ FINANCE._deals = [
  {p:"pp",kind:"Tuition",partner:"USWA Wrestling Academy students",what:"Training at the academy (trainers Rocky Johnson, Ron Bass and Buzz Sawyer), with students moving on to excursions or syndicated TV after 6 months",terms:"$2,500 a student, class of 10, a new intake every 6 months ($25,000 a class, about $4,167 a month)",from:"1991-07-01"}
 ];
 // Front page: lead, rest of the world, backstage, breaking, booker's desk. Refreshed each time the world clock advances.
-const FRONT = {"asOf": "1991-07-26", "lead": {"p": "ajpw", "kicker": "AJPW · Osaka · July 25", "id": "ajpw-super-generation-beat-mvc-0725", "title": "Super Generation Beat the Champions, and Williams Lays Jumbo Out on the Belts", "dek": "Misawa pinned Gordy in the best tag match of the tour, Jumbo beat Hansen clean, and Steve Williams drove the champion onto his own belts two nights before the Budokan.", "paras": ["All Japan sold out the Osaka Prefectural Gymnasium on Thursday, and Mitsuharu Misawa and Kenta Kobashi beat the Miracle Violence Connection in a non-title match that went 22:49 and rated ****3/4. Misawa dropped Terry Gordy with two tiger suplexes and pinned him with the running elbow, two nights after Williams pinned Kobashi to keep the tag titles in Yokohama. Williams was never the legal man, and he goes into the Budokan still unpinned on the tour. In the main event Jumbo Tsuruta beat Stan Hansen clean with the backdrop driver.", "Then Williams came out alone, Doctor Bombed Jumbo twice, the second time onto the three Triple Crown belts, clotheslined Akira Taue over the top and left the International belt on the champion's chest. Jumbo got up and raised his fist without a word. Earlier, Abdullah forked Rusher Kimura and Misawa ran him off. Saturday's Budokan has Jumbo vs. Williams for the Triple Crown and Misawa vs. Abdullah in a Texas Death match. Osaka drew 6,000 for $210,000, the best gate of a tour that is now past $1.3 million."]}, "rest": [["wwf", "WWF · Amarillo", "wwf-amarillo-rockers-0725", "The Rockers Steal Amarillo, and the Boss Man Goes Down", "The Rockers beat Power & Glory at ****1/4 and SATO beat Martel clean. The Big Boss Man hurt his knee losing to the Undertaker and is out until SummerSlam."], ["cmll", "CMLL · Naucalpan", "cmll-vampiro-twice-0724", "Vampiro Pins the Champion Twice", "Vampiro pinned Konnan twice at El Toreo, and Konnan's title meets Vampiro's hair at Verano de Escándalo on Friday."], ["wcw", "WCW · San Bernardino", "wcw-windham-superplexes-muta-0725", "Windham Superplexes the Great Muta", "Barry Windham beat the Great Muta clean in an 18-minute main event, and Bobby Eaton evened his series with Brian Pillman on another Paul E. run-in."], ["asw", "ASW · Prestatyn", "asw-haystacks-flattens-big-daddy-0724", "Haystacks Flattens Big Daddy", "Giant Haystacks pinned Big Daddy with the elbow drop and kept the British title. Kendo Nagasaki finally debuted."]], "backstage": [["wwf", "WWF · Backstage", "wwf-observer-amarillo-0725", "Amarillo: A Rockers Classic and a Boss Man Scare", "Boss Man is out until SummerSlam, and Hogan needs new partners for Chicago and Hartford. Shane Douglas lost the night before his title shot."], ["ajpw", "AJPW · Backstage", "ajpw-observer-osaka-0725", "Osaka: A Sellout, a Classic and the Angle of the Tour", "$210,000 is the best gate of the tour, and the Budokan is expected to sell out too. Kobashi is the story of the summer."], ["wcw", "WCW · Backstage", "wcw-observer-san-bernardino-0725", "San Bernardino: Windham's Audition", "A B-show with no title match drew $35,000. Windham is getting Sting's spot, but he's drawing house-show money."], ["cmll", "CMLL · News", "cmll-caras-walks-0724", "Cien Caras Walks Out", "Caras worked the Dinamitas tag at El Toreo and left before the main event. Nobody in the office will say why."], ["cmll", "CMLL · Backstage", "cmll-observer-naucalpan-0724", "Naucalpan: The Go-Home Goes Off Script", "Two pins on the champion two days before Title vs. Hair, and CMLL's first sponsors are lined up for Verano."], ["uswa", "USWA · Backstage", "uswa-observer-evansville-0724", "Evansville: A New Name and a Lot of Sponsors", "About $1,000 a night in sponsors on a Wednesday TV taping. Condrey turns babyface for his last dates."], ["asw", "ASW · Backstage", "asw-observer-prestatyn-0724", "Match Observations: Prestatyn", "Word is Big Daddy agreed to the loss himself to give the title program somewhere to go."], ["njpw", "NJPW · Backstage", "njpw-observer-sendai-0722", "Inoki Taps, and the Undercard Steals It", "Sendai drew $92,500, the fourth-best gate of the tour. Aoyagi-Goto was meant to be a blow-off and went to a draw."]], "breaking": [["wwf-observer-amarillo-0725", "Boss Man out until SummerSlam", "The Big Boss Man hurt his left knee in Amarillo. He's off this weekend's cards in Chicago and Hartford, and the Jailhouse Match with the Mountie is still planned for Madison Square Garden."], ["ajpw-super-generation-beat-mvc-0725", "Williams lays Jumbo out on the belts", "Two nights before their Triple Crown match at the Budokan, Steve Williams Doctor Bombed Jumbo Tsuruta onto his own belts in Osaka."]], "desk": ["<b>Jumbo vs. Williams</b> for the Triple Crown at the Budokan 7/27, after Williams laid Jumbo out on the belts in Osaka. Williams is still unpinned on the tour.", "<b>Misawa vs. Abdullah,</b> Texas Death, Budokan 7/27, after the fork attack on Rusher Kimura. <b>Super Generation</b> beat MVC clean in Osaka; their title shot comes in the fall.", "<b>Big Boss Man</b> is out until SummerSlam with the knee. Who partners Hogan in Chicago and Hartford, and is the Jailhouse Match still on?", "<b>Shane Douglas</b> lost to IRS when Jimmy Hart got involved, the night before his Intercontinental title shot at Mr. Perfect in San Francisco 7/26.", "<b>Koloff vs. Luger</b> again in Oakland 7/26. <b>Eaton vs. Pillman</b> is 1-1, and Paul E. decided both. <b>Zenk</b> takes his unbeaten streak into Zbyszko.", "<b>Konnan vs. Vampiro</b> at Verano 7/26, title vs. hair, after Vampiro pinned Konnan twice at El Toreo. Konnan says the count was fast.", "<b>Cien Caras</b> walked out before the El Toreo main event. Why, and where he turns up next, is To establish.", "<b>Simmons vs. Race's men:</b> Simmons wants Hughes and Luger. What he asks for next is the next step.", "<b>Haystacks vs. Big Daddy:</b> Big Daddy wants a rematch. Big Daddy & Parsons vs. Haystacks & Albright at Minehead 7/31.", "<b>Backlund vs. Nagasaki:</b> Nagasaki debuted and stared Backlund down in the corridor.", "<b>Ellering's group:</b> Spivey is in with Andre and Jamie. Will Stan Hansen \"think about it\"?", "<b>Rude vs. Windham:</b> Rude laid Windham out with the U.S. belt after the Inglewood tag; Rude is in Japan for Budokan 7/27.", "<b>Mutoh vs. Inoki</b> at Sumo Hall 7/30, after Mutoh made Inoki tap in Sendai.", "<b>Onita vs. Pogo:</b> Kochi went *****1/4. Where and how the blow-off happens is To establish.", "<b>Animal's elbow:</b> LOD kept the tag titles in Toronto, but Animal is out about a card. Chicago 7/27 and the SummerSlam tag plans need checking.", "<b>Sid</b> watched Hogan beat the Warlord from Wippleman's corner. Hogan vs. Sid at SummerSlam?", "<b>Arn & Zbyszko:</b> Paul E. made his pitch. Arn is listening; Zbyszko wants to know his cut.", "<b>Octagón vs. Masakre:</b> the mask match is on the table, but Masakre's stakes are To establish.", "<b>Blue Panther</b> made El Dandy submit non-title in Puebla. When does he get the Light Heavyweight title shot?", "<b>Ric Flair</b> has no USWA date after his Dallas win, and the Texas Outlaws want him.", "<b>Verano 7/26:</b> the first CMLL World Trios title and Yamada vs. Diabólica, hair vs. hair. <b>Jumbo vs. Williams</b> at Budokan 7/27; <b>Chōshu vs. Chono</b> at Sumo Hall 7/30.", "<b>SummerSlam vs. the Omni:</b> WWF and WCW go head to head again on 8/25."]};
+const FRONT = {
+ "asOf": "1991-07-27",
+ "lead": {
+  "p": "cmll",
+  "kicker": "CMLL · Verano de Escándalo · July 26",
+  "id": "cmll-verano-konnan-shaves-vampiro-0726",
+  "title": "Konnan Keeps His Gold, and Vampiro Loses His Hair",
+  "dek": "A sellout at Arena México: Konnan made Vampiro submit and shaved him, the Guerreros became the first CMLL World Trios Champions, and Toshiyo Yamada shaved La Diabólica.",
+  "paras": [
+   "Two nights after Vampiro pinned him twice at El Toreo, Konnan made him submit to the Tequila Sunrise at 26:34 of the Verano de Escándalo main event and kept the National Heavyweight title. The commission held Vampiro in the barber's chair while Konnan made the first cut, and Vampiro walked out bald, carrying his own hair over his head, to something close to applause. Earlier, Eddie, Chavo and Fuerza Guerrera beat El Hijo del Santo, Volador and Último Dragón in straight falls in 30:16 to become the first CMLL World Trios Champions, Chavo taking both falls, and Toshiyo Yamada beat La Diabólica 2-1 and cut her hair herself.",
+   "It was the best night CMLL has had all summer: 16,200, a sellout, at a $12 average for $194,400, plus $36,450 in merchandise and $18,250 from Llantas Centauro and Cerveza Montealto on the night. Televisa airs it Sunday. What Vampiro does after the haircut is the open question, and Masakre tore Octagón's mask to beat him, which points straight at the August mask match. The Coliseo is Saturday, where Cien Caras is expected back."
+  ]
+ },
+ "rest": [
+  [
+   "wwf",
+   "WWF · San Francisco",
+   "wwf-hogan-flag-sf-0726",
+   "Hogan Takes the Flag, and Tito Gets His Win Back",
+   "Hogan beat Slaughter in a Flag Match before 6,200 at the Cow Palace. Tito beat the Mountie at ****1/4 after the referee threw out the megaphone pin and restarted it."
+  ],
+  [
+   "wcw",
+   "WCW · Oakland",
+   "wcw-koloff-keeps-gold-oakland-0726",
+   "Koloff Keeps the Gold, but Race Keeps Coming",
+   "Koloff beat Luger by DQ when Race and Hughes hit the ring, and Luger laid him out with the belt anyway. Zbyszko ended Zenk's unbeaten run."
+  ],
+  [
+   "fmw",
+   "FMW · Tokuyama",
+   "fmw-toyoda-breaks-kudo-0726",
+   "Toyoda Breaks Kudo",
+   "Combat Toyoda kept the WWA Women's title with an abdominal stretch at ****1/4. Goto and Pogo beat Onita and Sabu and whipped Onita with a strap."
+  ],
+  [
+   "gwf",
+   "GWF · Dallas",
+   "gwf-global-dome-opens-0726",
+   "The Global Dome Opens",
+   "3,060 saw the GWF's first night at the Sportatorium. Red Zone premieres Sunday, ESPN starts Monday."
+  ]
+ ],
+ "backstage": [
+  [
+   "wwf",
+   "WWF · Backstage",
+   "wwf-observer-sf-0726",
+   "San Francisco: Hogan Can't Half-Fill the Cow Palace",
+   "A Hogan main event drew 6,200 in a building that holds close to 13,000. Tito keeps having the best match on the card from the middle of it."
+  ],
+  [
+   "cmll",
+   "CMLL · Backstage",
+   "cmll-observer-verano-0726",
+   "Verano: Sold Out, Shaved and Crowned",
+   "The biggest crowd of the summer and $21,250 in sponsorship on one card for a company that had none a week ago."
+  ],
+  [
+   "wcw",
+   "WCW · Backstage",
+   "wcw-observer-oakland-0726",
+   "Oakland: Koloff-Luger, Night Four",
+   "$72,300 and another DQ finish. Robert Gibson hurt his knee and is out until Roanoke 8/11."
+  ],
+  [
+   "wcw",
+   "WCW · TV",
+   "wcw-observer-worldwide-ep1",
+   "WorldWide Ep. 1: A New Voice for Syndication",
+   "Chris Cruise and Eric Bischoff take over the syndicated hour."
+  ],
+  [
+   "fmw",
+   "FMW · Backstage",
+   "fmw-observer-tokuyama-0726",
+   "Tokuyama: Toyoda Gives Notice",
+   "The women's champion told the office she was leaving. FMW doubled her pay to keep her."
+  ],
+  [
+   "gwf",
+   "GWF · Backstage",
+   "gwf-observer-dallas-0726",
+   "The Global Dome Opens",
+   "A $7 ticket filled 68 percent of the building. The USWA has moved its Dallas Fridays across town."
+  ],
+  [
+   "ajpw",
+   "AJPW · Backstage",
+   "ajpw-observer-osaka-0725",
+   "Osaka: A Sellout, a Classic and the Angle of the Tour",
+   "$210,000 is the best gate of the tour, and the Budokan is expected to sell out too."
+  ],
+  [
+   "asw",
+   "ASW · News",
+   "asw-tower-returns-0727",
+   "All Star Returns to the Tower",
+   "The Blackpool tag title tournament 11/16 is at the Tower Circus, 2,000 seats."
+  ]
+ ],
+ "breaking": [
+  [
+   "cmll-verano-konnan-shaves-vampiro-0726",
+   "Vampiro shaved, Guerreros crowned",
+   "Konnan kept his title and shaved Vampiro at a sold-out Verano de Escándalo; Eddie, Chavo and Fuerza are the first CMLL World Trios Champions."
+  ],
+  [
+   "fmw-observer-tokuyama-0726",
+   "Toyoda stays at double pay",
+   "FMW's women's champion gave notice this week. The office doubled her money to keep her."
+  ]
+ ],
+ "desk": [
+  "<b>Vampiro after the haircut:</b> the crowd cheered him on the way out. Turn, rematch or something else is To establish.",
+  "<b>Octagón vs. Masakre:</b> Masakre tore the mask to beat Octagón at Verano. Arena Mexico Street Fight 8/16, then the mask match.",
+  "<b>Koloff vs. Luger:</b> Luger laid the champion out with the belt in Oakland. Race's help keeps costing Luger the title.",
+  "<b>Zbyszko and Paul E.:</b> Zbyszko took Paul E.'s help to beat Zenk, then lost to Windham on WorldWide.",
+  "<b>Combat Toyoda</b> stays in FMW at double pay. <b>Onita vs. Pogo</b> after the strap whipping in Tokuyama.",
+  "<b>Jumbo vs. Williams</b> for the Triple Crown at the Budokan 7/27, after Williams laid Jumbo out on the belts in Osaka. Williams is still unpinned on the tour.",
+  "<b>Misawa vs. Abdullah,</b> Texas Death, Budokan 7/27, after the fork attack on Rusher Kimura. <b>Super Generation</b> beat MVC clean in Osaka; their title shot comes in the fall.",
+  "<b>Big Boss Man</b> is out until SummerSlam with the knee. Who partners Hogan in Chicago and Hartford, and is the Jailhouse Match still on?",
+  "<b>Cien Caras</b> walked out before the El Toreo main event. Why, and where he turns up next, is To establish.",
+  "<b>Simmons vs. Race's men:</b> Simmons wants Hughes and Luger. What he asks for next is the next step.",
+  "<b>Haystacks vs. Big Daddy:</b> Big Daddy wants a rematch. Big Daddy & Parsons vs. Haystacks & Albright at Minehead 7/31.",
+  "<b>Backlund vs. Nagasaki:</b> Nagasaki debuted and stared Backlund down in the corridor.",
+  "<b>Ellering's group:</b> Spivey is in with Andre and Jamie. Will Stan Hansen \"think about it\"?",
+  "<b>Rude vs. Windham:</b> Rude laid Windham out with the U.S. belt after the Inglewood tag; Rude is in Japan for Budokan 7/27.",
+  "<b>Mutoh vs. Inoki</b> at Sumo Hall 7/30, after Mutoh made Inoki tap in Sendai.",
+  "<b>Onita vs. Pogo:</b> Kochi went *****1/4. Where and how the blow-off happens is To establish.",
+  "<b>Animal's elbow:</b> LOD kept the tag titles in Toronto, but Animal is out about a card. Chicago 7/27 and the SummerSlam tag plans need checking.",
+  "<b>Sid</b> watched Hogan beat the Warlord from Wippleman's corner. Hogan vs. Sid at SummerSlam?",
+  "<b>Arn & Zbyszko:</b> Paul E. made his pitch. Arn is listening; Zbyszko wants to know his cut.",
+  "<b>Blue Panther</b> made El Dandy submit non-title in Puebla. When does he get the Light Heavyweight title shot?",
+  "<b>Ric Flair</b> has no USWA date after his Dallas win, and the Texas Outlaws want him.",
+  "<b>SummerSlam vs. the Omni:</b> WWF and WCW go head to head again on 8/25."
+ ]
+};

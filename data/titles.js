@@ -167,17 +167,20 @@ const TITLE_LEDGER = [
  {t:"IWGP Junior Heavyweight",L:[{c:"Jushin Liger",cur:1,def:[
    ["7/5/1991","Liger pinned El Samurai with a moonsault in 10:55.","***3/4"]]}]}
 ]},
-{id:"cmll",name:"CMLL",full:"Consejo Mundial de Lucha Libre",home:"Arena México",c:"#3f6fd8",asof:"7/24/1991",url:"https://shovan123-lang.github.io/CMLL/HTML/WELCOME.HTM",titles:[
+{id:"cmll",name:"CMLL",full:"Consejo Mundial de Lucha Libre",home:"Arena México",c:"#3f6fd8",asof:"7/26/1991",url:"https://shovan123-lang.github.io/CMLL/HTML/WELCOME.HTM",titles:[
  {t:"Mexican National Heavyweight",L:[{c:"Konnan",cur:1,def:[
    ["7/8/1991","Konnan beat Vampiro Canadiense by disqualification in 14:30.","*1/4"],
-   ["7/17/1991","Cien Caras beat Konnan by countout in 15:54 in Acapulco; the title can't change on a countout.","*3/4"]]}]},
+   ["7/17/1991","Cien Caras beat Konnan by countout in 15:54 in Acapulco; the title can't change on a countout.","*3/4"],
+   ["7/26/1991","Verano de Escándalo, title vs. hair: Konnan made Vampiro Canadiense submit to the Tequila Sunrise in 26:34. Vampiro was shaved.","***3/4"]]}]},
  {t:"Mexican National Light Heavyweight",L:[{c:"El Dandy",cur:1,def:[
    ["7/6/1991","El Dandy pinned Blue Panther with the Dandina cradle in 13:03.","****1/4"]]}]},
  {t:"Mexican National Tag Team",L:[
   {c:"Volador & El Hijo del Santo",w:"7/5/1991",e:"Viernes Espectacular",h:"Two out of three falls for the vacant titles, captain's rules: beat Los Infernales (MS-1 & Satánico) 3 falls to 0.",r:"***1/2",d:16,cur:1,def:[
    ["7/13/1991","Beat Jerry Estrada & Javier Cruz.","****"]]}
  ]},
- {t:"CMLL World Trios",note:"To be crowned. No title matches in the archive yet."}
+ {t:"CMLL World Trios",L:[
+  {c:"Eddie Guerrero, Chavo Guerrero & Fuerza Guerrera",w:"7/26/1991",e:"Verano de Escándalo, Arena México",h:"Torneo de Tercias final, two out of three falls, for the new titles: beat El Hijo del Santo, Volador & Último Dragón 2 falls to 0. Chavo pinned Dragón with the moonsault, then Santo, 30:16.",r:"****",d:1,cur:1,def:[]}
+ ]}
 ]},
 {id:"asw",name:"ASW",full:"All Star Wrestling",home:"Great Britain",c:"#e0202f",asof:"7/24/1991",url:"https://shovan123-lang.github.io/ASW/HTML/WELCOME.HTM",titles:[
  {t:"British Heavyweight",L:[{c:"Giant Haystacks",cur:1,def:[
@@ -186,6 +189,12 @@ const TITLE_LEDGER = [
    ["7/24/1991","Holiday camp tour, Prestatyn: Haystacks pinned Big Daddy with the elbow drop in 10:30.","-****1/4"]]}]},
  {t:"British Heavy-Middleweight",note:"To establish. No title matches in the archive yet."},
  {t:"British Tag Team",note:"To establish. No title matches in the archive yet."}
+]},
+{id:"fmw",name:"FMW",full:"Frontier Martial-Arts Wrestling",home:"Tokyo",c:"#1f55a6",asof:"7/26/1991",url:"https://shovan123-lang.github.io/FMW/",titles:[
+ {t:"WWA World Martial Arts Heavyweight",note:"Vacant. No champion yet."},
+ {t:"WWA World Women's",L:[{c:"Combat Toyoda",cur:1,def:[
+   ["7/26/1991","Summer tour, Tokuyama: Toyoda made Megumi Kudo submit to an abdominal stretch in 17:20.","****1/4"]]}]},
+ {t:"WWA World Martial Arts Tag Team",note:"Vacant. No champions yet."}
 ]},
 {id:"twa",name:"TWA",full:"Tri-State Wrestling Alliance",home:"Philadelphia, PA",c:"#c93a46",asof:"7/19/1991",url:"https://shovan123-lang.github.io/TriState/HTML/WELCOME.HTM",titles:[
  {t:"TWA Heavyweight",note:"Vacant. A tournament is under way."},

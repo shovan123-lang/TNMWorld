@@ -142,6 +142,24 @@ SHOWS+=[
   people=["Sonny Beach","Skull Murphy","Tony St. Clair","Iron Mike Sharpe","Kendo Nagasaki","Danny Boy Collins",
    "Ivan Putski","Gary Albright","Steve Regal","Fit Finlay","Johnny Saint","Doc Dean","Bob Backlund","Bruce Hart",
    "Giant Haystacks","Big Daddy"]),
+ dict(p="cmll",d="1991-07-26",show="Mexico City · Verano de Escándalo (supershow, Televisa taping)",mult=3,gate=194400,logged=68310,  # per-appearance total
+  main=[(0.10,["Konnan","Vampiro Canadiense"])],
+  semi=[(0.05,["Eddie Guerrero","Chavo Guerrero","Fuerza Guerrera","El Hijo Del Santo","Volador","Ultimo Dragón"])],
+  people=["Mascarita Sagrada","Aguilita Solitaria","Octagoncito","Espectrito","Piratita Morgan","Pequeño Cobarde",
+   "Esther Moreno","Cynthia Moreno","La Sirenita","María del Ángel","India Sioux","Karla Ivonne",
+   "The Lightning Kid","Rayo De Jalisco Jr","Art Barr","Jerry Estrada","Octagón","Atlantis","Masakre","Pierroth Jr",
+   *BRAZOS,"Satánico","MS-1","El Dandy","Toshiyo Yamada","La Diabólica",
+   "Eddie Guerrero","Chavo Guerrero","Fuerza Guerrera","El Hijo Del Santo","Volador","Ultimo Dragón",
+   "Konnan","Vampiro Canadiense"]),
+ dict(p="fmw",d="1991-07-26",show="Tokuyama · Summer tour, Night 4",mult=1,gate=20120,logged=6580,  # per-appearance total
+  people=["Yukihide Ueno","Masashi Honda","Kevin Sullivan","Sambo Asako","Yuki Morimatsu","Yukie Nabeno","Rie Nakamura",
+   "Eriko Tsuchiya","The Sheik","Boris Gogichashvili","Combat Toyoda","Megumi Kudo","Tarzan Goto","Mr. Pogo",
+   "Atsushi Onita","Sabu"]),
+ dict(p="gwf",d="1991-07-26",show="Dallas · Global Dome debut (TV taping: MLW Eps 1-5, Red Zone Ep 1)",mult=1,gate=21420,logged=5035,  # per-appearance total
+  people=["The Patriot","Al Perez","Stan Lane","Chris Walker","Steve Simpson","Makhan Singh","Terry Garvin","Gary Young",
+   "Brian Adias","Adrian Street","Jerry Lynn","Doug Somers","John Hawk","Booker T","Stevie Ray","Axl Rotten",
+   "Barry Horowitz","Rasta the Voodoo Mon","Randy Rhodes","Billy Black","Pvt. Terry Daniels","The Zebra Kid",
+   "Jimmy James","Big Bully Busick","Craig Johnson","Scott Hudson","Boni Blackstone"]),
 ]
 
 # ---- Salaried promotions (WWF, WCW): salary accrues day by day through the world date.
@@ -169,6 +187,7 @@ NOT_ON_SCALE = ["Sting (WCW, NJPW): WCW's $25,000 a month stops at 7/19, when he
 # ---- Rate changes: shows before the date pay the old base rate (CONTRACTS has the new one).
 RATE_BEFORE = {
  "uswa": {"Rob Zakowski": ("1991-07-22", 30)},   # re-signed 7/22/91 at $45 (was $30). Sean, 2026-11-26.
+ "fmw": {"Combat Toyoda": ("1991-07-27", 400)},   # gave notice; the office doubled her pay to $800 to keep her, from 7/27. Sean, 2026-11-30.
 }
 
 # ---- Rates for wrestlers who worked the cards before July 1991 but aren't on the roster's CONTRACTS list.
