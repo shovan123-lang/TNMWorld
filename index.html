@@ -753,7 +753,7 @@ table.tf-reigns tr.now td{background:color-mix(in srgb,#b8862b 10%,transparent)}
 const P={}, E=[], ARTICLES={}, CONTRACTS={}, FINANCE={}, SITES={}, BANNER_SVG={};
 </script>
 <script src="data/titles.js?v=65e8da9d"></script>
-<script src="data/world.js?v=5bed837b"></script>
+<script src="data/world.js?v=3549a010"></script>
 <script src="data/births.js?v=6c59314bt"></script>
 <script src="tools/talent_engine.js?v=fe0dcefa"></script>
 <script src="data/wcw.js?v=97dc5ea2"></script>
@@ -2939,6 +2939,8 @@ function viewPromo(k,tab){
       const fcard=([n,note])=>card([n,note],'ma').replace('<span>',`<span><em class="disc">${esc(FT.list[n])}</em> `);
       return groups.length>1?groups.map(([t,c,list,blurb])=>`<h3 class="rhead ${c}">${t} <small>${list.length}</small></h3>${c==='ma'&&FT.blurb?`<p class="mute rblurb">${esc(FT.blurb)}</p>`:blurb?`<p class="mute rblurb">${esc(blurb)}</p>`:''}<div class="roster rgrid ${c}">${list.map(r=>c==='ma'?fcard(r):card(r,c)).join('')}</div>`).join(''):`<div class="roster rgrid">${p.roster.map(r=>card(r,'')).join('')}</div>`})()}`
       : `<div class="empty" style="margin-top:20px">No roster on file. Build it as you go.</div>`;
+    /* Referees (REFEREES in data/world.js, from TNM's REFEREES.DAT) get their own section at the bottom of the roster */
+    {const rf=(typeof REFEREES!=='undefined'&&REFEREES[k])||[];if(rf.length)body+=`<h3 class="rhead">Referees <small>${rf.length}</small></h3><div class="roster rgrid">${rf.map(n=>`<div data-n="${esc(n.toLowerCase())}"><b>${esc(n)}</b><span>Referee</span></div>`).join('')}</div>`;}
   } else {
     const ran=e=>isPast(e.d)&&pastE(e), sch=ev.filter(e=>!ran(e)), done=ev.filter(ran).sort((a,b)=>b.d.localeCompare(a.d));
     body = `<h2 class="sec">Schedule <small>${sch.length} date${sch.length===1?'':'s'}</small></h2>${sch.length?(()=>{const mo={};sch.forEach(e=>(mo[e.d.slice(0,7)]=mo[e.d.slice(0,7)]||[]).push(e));return Object.entries(mo).map(([m,list])=>`<h3 class="amonth">${MONTH_L[+m.slice(5)-1]} ${m.slice(0,4)} <small>${list.length} date${list.length===1?'':'s'}</small></h3><div class="tbl-wrap"><table><thead><tr><th>Date</th><th>City</th><th>Venue</th><th>Show</th><th>Gate</th></tr></thead><tbody>${list.map(e=>`<tr class="${e.big?'big':''}"><td>${fmt(e.d)}</td><td>${esc(e.city)}</td><td>${esc(e.venue)}</td><td>${esc(e.type)}${isToday(e.d)?' <span class="flag" style="color:var(--red)">tonight</span>':isPast(e.d)?' <span class="flag" style="color:var(--red)">overdue</span>':pastE(e)?' <span class="flag" style="color:var(--mute)">ran</span>':''}</td><td class="num">${esc(e.gate||'')}</td></tr>`).join('')}</tbody></table></div>`).join('')})():'<div class="empty">Nothing on the schedule yet.</div>'}
