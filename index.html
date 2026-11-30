@@ -386,7 +386,7 @@ footer{margin:40px 0 0;border-top:4px double var(--ink);padding:14px 0 30px;font
 .arch{columns:3 240px;column-gap:24px;font-family:var(--cond);font-size:14px}
 .arch a{display:block;break-inside:avoid;padding:4px 0;border-bottom:1px dotted var(--soft);text-decoration:none}
 .arch a:hover{color:var(--c);text-decoration:underline}
-.aicon-h{display:inline-flex;align-items:center;gap:12px}h2.sec .aicon{display:block;height:44px;width:auto}
+.aicon-h{display:inline-flex;align-items:center;gap:12px}.tour-ic{height:56px;width:auto;border-radius:4px}.arch-city>summary .arch-ch .tour-dates{display:block;font-size:12px;font-weight:400;letter-spacing:.06em;color:var(--mute);text-transform:none}.arch a .tv-ic{height:18px;width:auto;vertical-align:middle;margin:-2px 0 0 8px;border-radius:2px}h2.sec .aicon{display:block;height:44px;width:auto}
 .arch a .sicon{height:24px;width:auto;vertical-align:middle;margin:-2px 8px 0 0}
 .arch a .sicon.own{height:44px;max-width:150px;object-fit:contain;margin:-4px 10px 0 0}
 /* Show page banner: the show's (or its section's) logo on a full-width band in the promotion's colours */
@@ -759,7 +759,7 @@ const P={}, E=[], ARTICLES={}, CONTRACTS={}, FINANCE={}, SITES={}, BANNER_SVG={}
 <script src="data/uswa.js?v=e6be4cb9fg"></script>
 <script src="data/pp.js?v=2be8d456"></script>
 <script src="data/ajpw.js?v=b3b1c120"></script>
-<script src="data/njpw.js?v=c4fb6078"></script>
+<script src="data/njpw.js?v=c4d6b032"></script>
 <script src="data/cmll.js?v=df065c76"></script>
 <script src="data/asw.js?v=aa4ae883"></script>
 <script src="data/twa.js?v=035b6ed4"></script>
@@ -785,6 +785,8 @@ const showIcon=(k,name)=>{const S=SITES[k];if(!S||!S.icons||!name||/taping|live 
 /* Show Archive tab: one show list, and the same list split into a drop-down per city (city = the label's part before the first ' · ', newest first inside, cities A to Z) */
 const archList=(k,items,ic)=>`<div class="arch">${items.map(([t,f])=>{const own=showIcon(k,t),li=own||ic;return siteLink(k,f,(li?`<img class="sicon${own?' own':''}" src="${li}" alt="">`:'')+esc(t)+archTV(k,f))}).join('')}</div>`;
 const archCities=(k,items,ic)=>{const m=new Map();items.forEach(([t,f])=>{const x=String(t).indexOf(' · '),c=x>0?t.slice(0,x):t,r=x>0?t.slice(x+3):t;if(!m.has(c))m.set(c,[]);m.get(c).push([r,f])});return [...m].sort((a,b)=>a[0].localeCompare(b[0])).map(([c,its])=>`<details class="arch-dd arch-city"><summary><h3 class="arch-ch"><span>${esc(c)}</span><small>${its.length} show${its.length===1?'':'s'}</small><span class="arch-tog"></span></h3></summary>${archList(k,its,ic)}</details>`).join('')};
+/* Tours (SITES.<key>.byTour): one drop-down per tour (the label's part before the first ' · '), headed by the tour's own logo and dates from SITES.<key>.tours; shows that also aired on TV (ids in the SITES.<key>.tourTV section) get that show's logo beside them */
+const archTours=(k,items,ic)=>{const S=SITES[k],T=S.tours||{},tvG=(S.arch.find(g=>g[0]===S.tourTV)||[0,[]])[1],tvIds=new Set(tvG.map(x=>x[1])),tvIc=S.tourTV?showIcon(k,S.tourTV):'';const m=new Map();items.forEach(([t,f])=>{const x=String(t).indexOf(' · '),c=x>0?t.slice(0,x):t,r=x>0?t.slice(x+3):t;if(!m.has(c))m.set(c,[]);m.get(c).push([r,f])});return [...m].map(([c,its])=>{const meta=T[c]||{},ti=meta.icon||ic;return `<details class="arch-dd arch-city" open><summary><h3 class="arch-ch">${ti?`<img class="tour-ic" src="${ti}" alt="">`:''}<span>${esc(c)}${meta.dates?`<span class="tour-dates">${esc(meta.dates)}</span>`:''}</span><small>${its.length} show${its.length===1?'':'s'}</small><span class="arch-tog"></span></h3></summary><div class="arch">${its.map(([t,f])=>siteLink(k,f,(ti?`<img class="sicon" src="${ti}" alt="">`:'')+esc(t)+(tvIds.has(f)&&tvIc?` <img class="tv-ic" src="${tvIc}" alt="${esc(S.tourTV)}" title="Aired on ${esc(S.tourTV)}">`:'')+archTV(k,f))).join('')}</div></details>`}).join('')};
 const uswaLink=(f,t)=>siteLink('uswa',f,t);
 const AJPW_BANNER='img/ajpw-banner.webp';
 const BANNERS={};
@@ -2897,9 +2899,9 @@ function viewPromo(k,tab){
   } else if(tab==='file'){
     body=viewPromoTalent(k);
   } else if(tab==='archive'){
-    const S=SITES[k], n=S.arch.reduce((a,g)=>a+g[1].length,0);
+    const S=SITES[k], n=new Set(S.arch.flatMap(g=>g[1].map(x=>x[1]))).size;
     body=`<div class="box" style="margin:16px 0;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><div><div class="kicker">${p.short} Official Archive</div><b style="font-family:var(--head);font-weight:400;font-size:24px;text-transform:uppercase">${S.label}</b><div class="mute" style="font-family:var(--cond);font-size:14px">${n} show pages. They open here, read live from the ${p.short} site.</div></div><a class="ext" href="#${k}/page/WELCOME">Open the ${p.short} site</a></div><div id="av-new"></div>
-    ${S.arch.map(([g,items])=>{const ic=showIcon(k,g);return `<details class="arch-dd"><summary><h2 class="sec">${ic?`<span class="aicon-h"><img class="aicon" src="${ic}" alt="">${g}</span>`:`<span>${g}</span>`}<small>${items.length} show${items.length===1?'':'s'}</small><span class="arch-tog"></span></h2></summary>${!items.length?'<div class="empty">Nothing archived here yet.</div>':(S.byCity||[]).includes(g)?archCities(k,items,ic):archList(k,items,ic)}</details>`;}).join('')}`;
+    ${S.arch.map(([g,items])=>{const ic=showIcon(k,g);return `<details class="arch-dd"><summary><h2 class="sec">${ic?`<span class="aicon-h"><img class="aicon" src="${ic}" alt="">${g}</span>`:`<span>${g}</span>`}<small>${items.length} show${items.length===1?'':'s'}</small><span class="arch-tog"></span></h2></summary>${!items.length?'<div class="empty">Nothing archived here yet.</div>':(S.byTour||[]).includes(g)?archTours(k,items,ic):(S.byCity||[]).includes(g)?archCities(k,items,ic):archList(k,items,ic)}</details>`;}).join('')}`;
   } else if(tab==='contracts'){
     body=viewContracts(k);
   } else if(tab==='ratings'){
