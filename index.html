@@ -759,7 +759,7 @@ const P={}, E=[], ARTICLES={}, CONTRACTS={}, FINANCE={}, SITES={}, BANNER_SVG={}
 <script src="data/uswa.js?v=e6be4cb9fg"></script>
 <script src="data/pp.js?v=2be8d456"></script>
 <script src="data/ajpw.js?v=b3b1c120"></script>
-<script src="data/njpw.js?v=5a433781"></script>
+<script src="data/njpw.js?v=346a58c0"></script>
 <script src="data/cmll.js?v=df065c76"></script>
 <script src="data/asw.js?v=aa4ae883"></script>
 <script src="data/twa.js?v=035b6ed4"></script>
@@ -2831,14 +2831,15 @@ async function loadArcPage(k,id){
 /* A show with its own logo (the Bash, WrestleFest, Star Wars) gets it above the page's headline */
 /* ...and every other show gets its section's badge (Worldwide, Championship TV, Supercards & Specials, House Shows...) */
 function avPageLogo(k,id){
-  const T=SITES[k].tours||{};for(const g of SITES[k].arch||[]) for(const [t,f] of g[1]||[]) if(f===id){const c=String(t).split(' · ')[0];if(T[c]&&T[c].icon)return [T[c].icon,false];}
+  const T=SITES[k].tours||{};for(const g of SITES[k].arch||[]) for(const [t,f] of g[1]||[]) if(f===id){const c=String(t).split(' · ')[0];if(T[c]&&T[c].icon)return [T[c].crest||T[c].icon,false,T[c].band||''];}
   for(const g of SITES[k].arch||[]) for(const [t,f] of g[1]||[]) if(f===id){const own=showIcon(k,t);if(own)return [own,false];const sec=showIcon(k,g[0]);if(sec)return [sec,true];}
   return null;}
 function avShowLogo(box,k,id){
-  const lg=avPageLogo(k,id);if(!lg)return;const [src,sec]=lg;
+  const lg=avPageLogo(k,id);if(!lg)return;const [src,sec,band]=lg;
   const fig=document.createElement('div');fig.className='av-logo'+(sec?' sec':'');fig.style.cssText=`--k:var(--${k});--k-2:var(--${k}-2)`;fig.innerHTML=`<img src="${src}" alt="">`;
   // band colour = the logo's own background (black for most, the white card for AJPW), so the badge runs edge to edge
-  const im=fig.querySelector('img');im.addEventListener('load',()=>{try{const c=document.createElement('canvas');c.width=c.height=1;const x=c.getContext('2d');x.drawImage(im,1,1,1,1,0,0,1,1);const [r,g,b,a]=x.getImageData(0,0,1,1).data;if(a>200)fig.style.setProperty('--bb',`rgb(${r},${g},${b})`);}catch(e){}},{once:true});
+  if(band){fig.style.background=`url("${band}") center/cover no-repeat`;fig.classList.add('band');}
+  const im=fig.querySelector('img');if(!band)im.addEventListener('load',()=>{try{const c=document.createElement('canvas');c.width=c.height=1;const x=c.getContext('2d');x.drawImage(im,1,1,1,1,0,0,1,1);const [r,g,b,a]=x.getImageData(0,0,1,1).data;if(a>200)fig.style.setProperty('--bb',`rgb(${r},${g},${b})`);}catch(e){}},{once:true});
   const h=box.querySelector('.av-doc h2.av-h');
   if(h) h.parentNode.insertBefore(fig,h); else box.insertBefore(fig,box.firstChild);}
 /* Show Archive tab: pages on the official site the World Report doesn't list yet */
