@@ -1590,7 +1590,7 @@ function tfDrawWhy(f,row,last,prev){
   if(last.v<40) s2=s2.replace(/^(His|Her) strength is /,`What ${he} has going for ${him} is `).replace(/^(His|Her) star power carries (him|her)/,`What ${he} has going for ${him} is star power`).replace(/^(His|Her) matches carry (him|her)/,`What ${he} has going for ${him} is ${his} matches`).replace(/^The crowds are (his|her) strength/,`What ${he} has going for ${him} is the crowd`).replace(/^Television is what makes (him|her)/,`What ${he} has going for ${him} is television`);
   return `<p class="tf-draw-why">${esc(s1)} ${esc(s2)} ${esc(s3)}</p>`;
 }
-let tfDrawOpen=false;   // the Draw Index chart starts closed; stays open between files once opened
+let tfDrawOpen=true;   // starts open (Sean, 2026-11-30: every collapsible section starts open); stays as left between files
 function tfDrawChart(f){
   if(!HAS_DRAWS||!(DRAWS.snaps||[]).length) return '';
   const k=tfNorm((tfDraw(f)||{}).n||f.name), pts=DRAWS.snaps.filter(x=>x.d<=WORLD_DATE&&x.rows[k]!=null).map(x=>{const v=x.rows[k];
@@ -1619,7 +1619,7 @@ function tfDrawChart(f){
 }
 /* Draw Index page (#draws): the latest edition of data/draws.js, the write-ups in data/draw_notes.js,
    risers and fallers against the previous edition, and how the Index works. All copy is in-world. */
-let diTopOpen=false;   // the top 25 starts closed; stays as left while browsing
+let diTopOpen=true;   // starts open; stays as left while browsing
 function viewDraws(){
   if(!HAS_DRAWS) return `<h2 class="sec">Draw Index</h2><div class="empty">The first Draw Index hasn't been published yet.</div>`;
   const T=tfAll(), byKey=new Map(T.list.map(f=>[tfNorm(f.name),f]));
@@ -3229,6 +3229,13 @@ setSpoil(spoilers);
 let keepScroll=false;
 window.addEventListener('hashchange',()=>{route();if(!keepScroll)window.scrollTo(0,0);keepScroll=false;});
 route();
+
+/* Every collapsible section starts open, and can be closed (Sean, 2026-11-30). Each <details> the page draws is opened once
+   when it first appears; the reader's own close sticks until that section is drawn again. Sections that remember their
+   own state (data-keep, the Draw Index chart and top 25) are left to it. */
+(function(){const openNew=root=>{const list=root.matches&&root.matches('details')?[root]:[];if(root.querySelectorAll)list.push(...root.querySelectorAll('details'));for(const d of list){if(d.dataset.seen||d.hasAttribute('data-keep')||d.matches('.tf-draw-chart,.di-top'))continue;d.dataset.seen='1';d.open=true;}};
+const start=()=>{openNew(document.body);new MutationObserver(ms=>{for(const m of ms)for(const n of m.addedNodes)if(n.nodeType===1)openNew(n);}).observe(document.body,{childList:true,subtree:true});};
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();})();
 </script>
 </body>
 </html>
