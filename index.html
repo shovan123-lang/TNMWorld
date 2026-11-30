@@ -2101,7 +2101,7 @@ function viewRatings(k){
     <figcaption><ul class="rlegend">${legend}</ul></figcaption>
     <div id="rchart-svg"></div><div class="rtip" id="rtip"></div>
   </figure>
-  <p class="mute" style="font-family:var(--cond);font-size:13px;margin:6px 0 0">${esc(U.long)}. Worked out from each show's card (card rating, headliners, title matches, go-home hype and the crowd), with part of last week's number carried over. <a href="#rhow" onclick="document.getElementById('rhow').open=true">How the ratings work ↓</a> · <a href="#ratings">Every show in the TNM World →</a></p>
+  <p class="mute" style="font-family:var(--cond);font-size:13px;margin:6px 0 0">${esc(U.long)}. Worked out from each show's card (card rating, headliners, title matches, go-home hype and the crowd), with part of last week's number carried over. <a href="#rhow" onclick="event.preventDefault();const d=document.getElementById('rhow');if(d){d.open=true;d.scrollIntoView({behavior:'smooth',block:'start'});}">How the ratings work ↓</a> · <a href="#ratings">Every show in the TNM World →</a></p>
   ${showTables}
   ${un.length?`<h3 class="amonth">Not rated yet <small>${un.length}</small></h3><ul class="tf-last">${un.slice().sort((a,b)=>b.e.d.localeCompare(a.e.d)).map(x=>`<li><span class="d">${fmt(x.e.d)}</span>${esc(x.show.name)} <span class="mute">· ${x.e.d===WORLD_DATE?'airs today; rated once its results are logged':'aired, but no results are logged yet'}</span></li>`).join('')}</ul>`:''}`:''}
   <h2 class="sec">PPV Buys <small>From the Finance tab</small></h2>
