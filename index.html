@@ -594,6 +594,7 @@ nav.main .menu a:hover{background:var(--paper2);color:var(--c,var(--ink));box-sh
 @media(max-width:520px){.kfilters{display:grid;grid-template-columns:1fr 1fr}.kfilters button{justify-content:space-between}}
 .ptag{display:inline-flex;align-items:center;justify-content:center;width:17px;height:17px;border-radius:50%;color:#fff;margin-left:4px;vertical-align:middle;line-height:1;flex:none}
 .ptag svg{width:12px;height:12px}
+.roster div span.algn,.algn{display:inline-block!important;width:auto!important;line-height:1.5;font-family:var(--cond);font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:#fff;border-radius:3px;padding:1px 5px;margin-left:6px;vertical-align:2px}.roster div span.algn.t,.algn.t{background:#1f5fa8;color:#fff!important}.roster div span.algn.r,.algn.r{background:#b3261e;color:#fff!important}
 .ptag.mgr{background:#4b4234}.ptag.w{background:var(--women)}.ptag.mini{background:var(--minis)}.ptag.mask{background:#7a1f2b}.ptag.yl{background:#b8860b}
 .tf-name .ptag{width:26px;height:26px;vertical-align:6px}.tf-name .ptag svg{width:18px;height:18px}
 .ptag-legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-family:var(--cond);font-size:13px;color:var(--mute);margin:4px 0 8px}
@@ -2910,7 +2911,7 @@ function viewPromo(k,tab){
   } else if(tab==='stories'){
     body=viewStories(k);
   } else if(tab==='roster'){
-    body = p.roster.length? `<div style="display:flex;justify-content:space-between;align-items:center;margin:14px 0;gap:10px;flex-wrap:wrap"><input class="search" id="rsearch" placeholder="Search ${p.roster.length} names…"><span class="mute" style="font-family:var(--cond);font-size:13px">Number = age on the World Clock date · names open the Talent File</span></div>${ptagLegend(p.roster.map(r=>r[0]))}${(()=>{const card=([n,note],cls)=>{const tf=tfAll().byName.get(n);{const a=tfAge(tf||{name:n});if(a&&!a.died){const inj=note.startsWith('INJ:'),rest=(inj?note.slice(4):note).replace(/^\d{2}(?: · |$)/,'');note=(inj?'INJ:':'')+a.txt+(rest?' · '+rest:'');}}/* Ages come from BIRTHS and move with the World Clock; names link to the Talent File */const inj=note.startsWith('INJ:');return `<div data-n="${esc(n.toLowerCase())}"${cls?` class="${cls}"`:''}>${tf?`<a class="rlink" href="#file/${tf.slug}"><b>${esc(n)}</b></a>`:`<b>${esc(n)}</b>`}${ptagIcons(n)}${inj?'<span class="flag inj">INJ</span>':''}<span>${esc(inj?note.slice(4):note)||'&nbsp;'}</span></div>`};
+    body = p.roster.length? `<div style="display:flex;justify-content:space-between;align-items:center;margin:14px 0;gap:10px;flex-wrap:wrap"><input class="search" id="rsearch" placeholder="Search ${p.roster.length} names…"><span class="mute" style="font-family:var(--cond);font-size:13px">Number = age on the World Clock date · names open the Talent File</span></div>${ptagLegend(p.roster.map(r=>r[0]))}${(()=>{const card=([n,note],cls)=>{const tf=tfAll().byName.get(n);{const a=tfAge(tf||{name:n});if(a&&!a.died){const inj=note.startsWith('INJ:'),rest=(inj?note.slice(4):note).replace(/^\d{2}(?: · |$)/,'');note=(inj?'INJ:':'')+a.txt+(rest?' · '+rest:'');}}/* Ages come from BIRTHS and move with the World Clock; names link to the Talent File */const inj=note.startsWith('INJ:');return `<div data-n="${esc(n.toLowerCase())}"${cls?` class="${cls}"`:''}>${tf?`<a class="rlink" href="#file/${tf.slug}"><b>${esc(n)}</b></a>`:`<b>${esc(n)}</b>`}${ptagIcons(n)}${alignTag(p,n)}${inj?'<span class="flag inj">INJ</span>':''}<span>${esc(inj?note.slice(4):note)||'&nbsp;'}</span></div>`};
       const isW=r=>typeof WOMEN!=='undefined'&&WOMEN.has(r[0]), isMini=r=>/^Mini\b/i.test(r[1]||'');
       const FT=p.fighters||null, isF=r=>!!(FT&&FT.list[r[0]]);
       const isYL=r=>ptags(r[0]).includes('yl'), yls=p.roster.filter(r=>isYL(r)&&!isW(r)&&!isMini(r)&&!isF(r));
@@ -3028,6 +3029,8 @@ function viewTalent(){
 }
 function tagFor(s){const k=ORDER.find(k=>P[k].short===s);return k?chip(k):`<span class="chip" style="--c:#6a645a">${esc(s)}</span>`}
 
+/* Técnico / rudo badge on the roster (P[k].align: {name: 'T'|'R'}; CMLL, Sean 2026-11-29) */
+function alignTag(p,n){const a=p&&p.align&&p.align[n];return a?`<span class="algn ${a==='T'?'t':'r'}" title="${a==='T'?'Técnico':'Rudo'}">${a==='T'?'Técnico':'Rudo'}</span>`:'';}
 function viewArrivals(){
   const here=ORDER.flatMap(k=>(P[k].arrivals||[]).map(d=>[k,d[0],d[1]]));
   const star=f=>f?` <span class="chip" style="--c:#b8862b">On a roster here</span>`:'';
