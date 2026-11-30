@@ -15,3 +15,6 @@ CONTRACTS.gwf = {"basis": "Per show", "unit": "per appearance", "revenue": "No s
 FINANCE.gwf = {"period": "Per show", "payBasis": "Per show", "rows": [], "note": "No shows run yet."};
 
 BANNER_SVG.gwf = "<img src=\"img/gwf-banner.png?v=2\" alt=\"GWF Major League Wrestling. Live from the Global Dome, Dallas, Texas.\" style=\"display:block;width:100%;height:auto\">";
+
+/* Show Archive: GWF Red Zone (syndicated, Sunday mornings), Major League Wrestling (ESPN) and the Friday tapings. Show pages link in when the official GWF site is up. */
+SITES.gwf = {"base": "https://shovan123-lang.github.io/GWF/", "arch": [["GWF Red Zone", []], ["Major League Wrestling", []], ["TV Tapings", []]], "label": "Show pages from the official GWF site", "icons": {"GWF Red Zone": "img/gwfrz-logo.png?v=1326010b"}};
