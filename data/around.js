@@ -68,7 +68,7 @@ const AROUND = [
     ]
    },
    {
-    "tag": "Japan",
+    "tag": "W*ING",
     "title": "W*ING Opens Its Doors",
     "body": [
      "The new W*ING promotion opens at Korakuen Hall on 8/17 with cheap tickets, $37 ringside and $22 everywhere else. It signed the Great Wojo, a many-time AAU Greco-Roman champion, hoping to make him a legitimate tough-guy attraction."
@@ -123,7 +123,7 @@ const AROUND = [
     ]
    },
    {
-    "tag": "Japan",
+    "tag": "W*ING",
     "title": "W*ING Books Its Fall Tour",
     "body": [
      "W*ING's next tour runs 9/11 to 9/20 with Mr. Pogo, The Water Man, Gypsy Joe, the Head Hunters and Tom Prichard. It will also bring in UWA women Zuleyma, Vicky Carranza, Pantera Sureña and Martha Villalobos and tape matches in a Tokyo cable TV studio."
@@ -178,7 +178,7 @@ const AROUND = [
     ]
    },
    {
-    "tag": "Japan",
+    "tag": "W*ING",
     "title": "W*ING on the Road",
     "body": [
      "W*ING drew 1,021 on 8/14, with Mr. Pogo and the Great Wojo against Mitsuteru Tokuda and Koichi Kimura ending in a no contest. Its 8/17 amusement park show had Pogo beating Tokuda in a bunkhouse match."
@@ -236,7 +236,7 @@ const AROUND = [
     ]
    },
    {
-    "tag": "Japan",
+    "tag": "W*ING",
     "title": "Quiñones Goes All In on W*ING",
     "body": [
      "Victor Quiñones has left the Puerto Rico office to work full time with W*ING as owner and heel manager. USWA light heavyweight champion Danny Davis is headed in."
@@ -384,7 +384,7 @@ const AROUND = [
     ]
    },
    {
-    "tag": "Japan",
+    "tag": "W*ING",
     "title": "W*ING Puts Wrestling in a TV Studio",
     "body": [
      "W*ING taped Japan's first studio wrestling show in Roppongi on 9/9, where Mr. Pogo won three matches, none longer than about a minute. Masaru Toi beat Danny Davis for the USWA light heavyweight title in Yokkaichi before 2,283."
@@ -481,7 +481,7 @@ const AROUND = [
     ]
    },
    {
-    "tag": "Japan",
+    "tag": "W*ING",
     "title": "Lucha Comes to W*ING",
     "body": [
      "W*ING's 10/25 to 10/30 tour brings Super Ratón, Super Pinocchio, Super Muñeco and both Tinieblas from Mexico."
@@ -600,7 +600,7 @@ const AROUND = [
     ]
    },
    {
-    "tag": "Japan",
+    "tag": "W*ING",
     "title": "W*ING Rookies Face Pogo",
     "body": [
      "W*ING's tour opens 10/25 at Korakuen Hall with Mr. Pogo in a handicap match against three rookies, Masaru Toi, Yukihiro Kanemura and Hideki Hosaka, plus lucha six-mans with Kahos I, El Indómito and Cassandro."
@@ -704,7 +704,7 @@ const AROUND = [
     ]
    },
    {
-    "tag": "Japan",
+    "tag": "W*ING",
     "title": "W*ING's Round-Robin Opens",
     "body": [
      "W*ING drew 1,200 to Korakuen Hall on 10/25. Mr. Pogo went 3-0 to open its singles round-robin, and the UWA luchadores filled out the card."
@@ -843,7 +843,7 @@ const AROUND = [
     ]
    },
    {
-    "tag": "Japan",
+    "tag": "W*ING",
     "title": "Texano and Silver King Reach the Final; W*ING in Trouble",
     "body": [
      "Universal opened its tour at Korakuen Hall on 11/7. El Texano and Silver King and Punish and Crush won their semifinals in the UWA Intercontinental tag tournament.",
@@ -914,7 +914,7 @@ const AROUND = [
   "d": "1991-12-09",
   "items": [
    {
-    "tag": "Japan",
+    "tag": "W*ING",
     "title": "W*ING Splits in Two",
     "body": [
      "W*ING has broken up. One side, still called W*ING Promotion and run by former magazine photographer Mickey Ibaragi, opens at Korakuen Hall on 12/10 with Mil Mascaras and Tom Prichard against Mr. Pogo and TNT. The other, the World Martial Arts Association, plans a brawling style. The tour that was underway was canceled. JWP is also said to be in money trouble."
@@ -1029,7 +1029,7 @@ const AROUND = [
     ]
    },
    {
-    "tag": "Japan",
+    "tag": "W*ING",
     "title": "The New W*ING Opens Behind Mascaras",
     "body": [
      "The new W*ING drew 1,535 to Korakuen Hall on 12/10 for Mil Mascaras's first Japan match since 1986. He teamed with The Water Man to beat Miguelito Pérez and Mr. Pogo, and Pogo broke with manager Victor Quiñones and turns babyface. Mitsuteru Tokuda beat Yukihiro Kanemura. The other half, WMA, runs a TV studio card on 12/23 and Korakuen Hall on 12/26."
