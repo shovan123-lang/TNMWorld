@@ -7,7 +7,7 @@ E.push(...[{"d": "1991-07-04", "p": "njpw", "link": "SUMMER_C", "city": "Tokyo",
 
 /* Aug–Dec 1991 schedule (dates and venues from the NJPW onesheet; cards not set yet). */
 E.push(...[
-{"d": "1991-08-01", "p": "njpw", "city": "Shimonoseki, Yamaguchi", "venue": "Shimonoseki Motorboat Racecourse", "type": "Motorboat Memorial Race Eve Festival (outdoor)"},
+{"d": "1991-08-01", "p": "njpw", "city": "Tokyo", "venue": "Korakuen Hall", "type": "Korakuen Hall"},
 {"d": "1991-08-07", "p": "njpw", "city": "Nagoya, Aichi", "venue": "Aichi Prefectural Gymnasium", "type": "G1 Climax 1991, Night 1 · World Pro Wrestling TV taping (TV Asahi)"},
 {"d": "1991-08-09", "p": "njpw", "city": "Tokyo", "venue": "Ryogoku Kokugikan", "type": "G1 Climax 1991, Night 2 · World Pro Wrestling TV taping", "big": 1},
 {"d": "1991-08-10", "p": "njpw", "city": "Tokyo", "venue": "Ryogoku Kokugikan", "type": "G1 Climax 1991, Night 3", "big": 1},
