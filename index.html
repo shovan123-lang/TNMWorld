@@ -3064,7 +3064,7 @@ function arrKey(t){t=String(t).trim();let m=t.match(/^(\d{1,2})\/(\d{1,2})\/(\d{
   m=t.match(/^(\d{4})$/);if(m)return Date.UTC(+m[1],11,31);
   return 9e15;}
 /* Around the World (#around): weekly news from promotions outside this world (data/around.js), newest week first. */
-let aroundTag=null;
+var aroundTag=null;
 function viewAround(){
   const W=(typeof AROUND!=='undefined'?AROUND:[]).slice().sort((a,b)=>b.d.localeCompare(a.d));
   const MON=['January','February','March','April','May','June','July','August','September','October','November','December'];
