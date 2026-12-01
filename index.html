@@ -3052,16 +3052,26 @@ function tagFor(s){const k=ORDER.find(k=>P[k].short===s);if(k)return chip(k);if(
 
 /* Técnico / rudo badge on the roster (P[k].align: {name: 'T'|'R'}; CMLL, Sean 2026-11-29) */
 function alignTag(p,n){const a=p&&p.align&&p.align[n];return a?`<span class="algn ${a==='T'?'t':'r'}" title="${a==='T'?'Técnico':'Rudo'}">${a==='T'?'Técnico':'Rudo'}</span>`:'';}
+// Sort key for an Arrivals Board date: "8/9/91", "Sept '91" (mid-month), "Late '91" (Nov 15), "1991" (end of the year).
+function arrKey(t){t=String(t).trim();let m=t.match(/^(\d{1,2})\/(\d{1,2})\/(\d{2,4})$/);
+  const yr=y=>{y=+y;return y<100?1900+y:y};
+  if(m)return Date.UTC(yr(m[3]),+m[1]-1,+m[2]);
+  const MO=['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'];
+  m=t.match(/^([A-Za-z]+)\.?\s+'?(\d{2,4})$/);
+  if(m){const k=m[1].slice(0,3).toLowerCase();if(k==='lat')return Date.UTC(yr(m[2]),10,15);if(k==='ear')return Date.UTC(yr(m[2]),1,15);if(k==='mid')return Date.UTC(yr(m[2]),5,15);
+    const i=MO.indexOf(k);if(i>=0)return Date.UTC(yr(m[2]),i,15);}
+  m=t.match(/^(\d{4})$/);if(m)return Date.UTC(+m[1],11,31);
+  return 9e15;}
 function viewArrivals(){
   const here=ORDER.flatMap(k=>(P[k].arrivals||[]).map(d=>[k,d[0],d[1]]));
   const star=f=>f?` <span class="chip" style="--c:#b8862b">On a roster here</span>`:'';
   const exp=f=>f?` <span class="chip" style="--c:#3f6e4a" title="${esc(f)}">Export built</span>`:'';
   const row=cells=>`<tr>${cells.map((c,i)=>`<td${i===0?' style="white-space:nowrap"':''}>${c}</td>`).join('')}</tr>`;
   const tbl=(kind)=>`<div class="tbl-wrap"><table><thead><tr><th>Date</th><th>Where</th><th>Wrestler</th><th>Notes</th></tr></thead><tbody>
-  ${ARRIVALS.filter(a=>a[3]===kind).map(a=>row([esc(a[0]),tagFor(a[1]),`<b>${esc(a[2])}</b>${star(a[5])}${exp(a[6])}`,esc(a[4])])).join('')}
+  ${ARRIVALS.filter(a=>a[3]===kind).map((a,i)=>[arrKey(a[0]),i,a]).sort((x,y)=>x[0]-y[0]||x[1]-y[1]).map(x=>x[2]).map(a=>row([esc(a[0]),tagFor(a[1]),`<b>${esc(a[2])}</b>${star(a[5])}${exp(a[6])}`,esc(a[4])])).join('')}
   </tbody></table></div>`;
   return `<h2 class="sec">Arrivals Board <small>Debuts · arrivals · new gimmicks · exports to build, April 1991 to January 1992</small></h2>
-  <p style="max-width:760px">Real-world debuts and promotion arrivals around the world's first year, career debuts first so their exports can be built. The spring class (April to June) arrived before the world began in July; the rest are ready to drop in as the calendar gets there. <span class="chip" style="--c:#b8862b">On a roster here</span> marks anyone already on a roster in this world, and <span class="chip" style="--c:#3f6e4a">Export built</span> anyone with an export file ready.</p>
+  <p style="max-width:760px">Real-world debuts and promotion arrivals around the world's first year, career debuts first so their exports can be built. Each list runs in date order; a date with only a month sorts to the middle of that month, and one with only a year to the end of it. The spring class (April to June) arrived before the world began in July; the rest are ready to drop in as the calendar gets there. <span class="chip" style="--c:#b8862b">On a roster here</span> marks anyone already on a roster in this world, and <span class="chip" style="--c:#3f6e4a">Export built</span> anyone with an export file ready.</p>
   <h2 class="sec" style="font-size:24px">Seen in the Observer, August to December 1991 <small>no export yet: build one</small></h2>
   <p style="max-width:760px;font-size:14px">Active wrestlers, managers and referees named in the Wrestling Observer from the 8/5/91 issue to the 12/23/91 issue who aren't in the TNM database or the export files yet. The date is the first issue that mentions them.</p>
   ${tbl('export')}
