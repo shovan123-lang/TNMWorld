@@ -66,6 +66,10 @@ const SPOTLIGHT = TALENT_FILES[0];
 // Headline ticker: newest first. The site shows at most 15, keeping every promotion's newest.
 const TICKER = [
  [
+  "<b>WCW</b> Power Hour debuts: Solie profiles Vader, Simmons saves Koloff again",
+  "wcw-power-hour-ep1-0727"
+ ],
+ [
   "<b>CMLL</b> Verano: Konnan shaves Vampiro, Guerreros crowned first World Trios Champions at Verano",
   "cmll-verano-konnan-shaves-vampiro-0726"
  ],
@@ -110,20 +114,8 @@ const TICKER = [
   "wcw-simmons-saves-koloff-0724"
  ],
  [
-  "<b>CMLL</b> El Toreo: Vampiro pins Konnan twice two nights before Title vs. Hair; Cien Caras walks out before the main",
-  "cmll-vampiro-twice-0724"
- ],
- [
   "<b>USWA</b> Evansville: Spivey joins Ellering on the first Mid-South Showcase; Condrey leaves with the Nightmares",
   "uswa-showcase-opens-0724"
- ],
- [
-  "<b>ASW</b> Prestatyn: Haystacks pins Big Daddy and keeps the British title; Kendo Nagasaki debuts",
-  "asw-haystacks-flattens-big-daddy-0724"
- ],
- [
-  "<b>WCW</b> Inglewood: Pillman beats Liger to win the series; Koloff and Luger go to a double count-out before 10,400",
-  "wcw-no-winner-inglewood-0723"
  ],
  [
   "<b>NJPW</b> Sendai: Mutoh makes Inoki tap to the STF; Inoki accepts him for Sumo Hall",
