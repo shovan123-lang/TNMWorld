@@ -629,5 +629,435 @@ const AROUND = [
     ]
    }
   ]
+ },
+ {
+  "d": "1991-10-28",
+  "items": [
+   {
+    "tag": "SWS",
+    "title": "Warlord and the Barbarian Join the Fall Tour",
+    "body": [
+     "SWS's Kyushu swing starts 10/28 in Nagasaki with Tenryu against Haku, Warlord and the Barbarian against the Takano brothers, and Pat Tanaka and Paul Diamond in the junior mix. Tenryu faces Yatsu in Fukuoka and George Takano in Kumamoto. Great Kabuki made a business trip to Mexico this week.",
+     "Fujiwara Gumi's Funaki, Fujiwara and Suzuki will be on the 12/12 Tokyo Dome card. It was tried in March, and shoot-style didn't mix well with the WWF style then."
+    ]
+   },
+   {
+    "tag": "UWA",
+    "title": "Mask vs. Mask at El Toreo",
+    "body": [
+     "El Toreo's 10/20 card was headlined by The Canadian Tiger against Villano IV, mask vs. mask. UWA boss Carlos Maynes is due to meet with GWF's Joe Pedicino about trading talent. In Japan, the Universal group's November tour is in trouble after losing its biggest draw."
+    ]
+   },
+   {
+    "tag": "Joshi",
+    "title": "Bull Nakano, the Best in the Business?",
+    "body": [
+     "JWP drew 2,365 in Towada on 10/17. The former Scorpion now works unmasked as Tomoko Hoshino, and Terri Power is a regular. AJW drew 2,100 in Takamatsu, where Manami Toyota pinned Debbie Malenko. Readers are calling Bull Nakano the best worker in the business, and the big worry is that AJW's age rules push her out within a year or two."
+    ]
+   },
+   {
+    "tag": "Europe",
+    "title": "Bremen Tournament Set; Valentine Coming In",
+    "body": [
+     "The CWA's last tournament of the year runs 11/14 to 12/21 in Bremen. The final night has Fujinami against Vader for the IWGP title and Rambo against Ken Patera for the CWA title, and Greg Valentine faces the tournament winner."
+    ]
+   },
+   {
+    "tag": "Puerto Rico",
+    "title": "Castillo Takes the TV Title",
+    "body": [
+     "Hurricane Castillo Jr. beat TNT for the WWC TV title in Bayamón on 10/19, then went 30 minutes with Miguelito Pérez the same night. Invader #1 and El Bronco beat the Heartbreakers by DQ."
+    ]
+   },
+   {
+    "tag": "Indies",
+    "title": "Porto Wins in Texas; LPWA Set to Return",
+    "body": [
+     "Alex Porto, fresh from Puerto Rico, beat Tiger Conway Jr. for the Texas All Pro title in Tomball. The LPWA looks set to resume tapings on 11/30 in Jackson, TN. Georgia All-Star Wrestling is losing its syndication and becomes Pro Wrestling This Week on Channel 69 in Atlanta."
+    ]
+   }
+  ]
+ },
+ {
+  "d": "1991-11-04",
+  "items": [
+   {
+    "tag": "Shoot",
+    "title": "Takada vs. Trevor Berbick at Sumo Hall",
+    "body": [
+     "UWFI is lining up former heavyweight boxing contender Trevor Berbick against Nobuhiko Takada in a mixed match on 12/22 at Sumo Hall, with Billy Scott against an American kickboxing champion on the same show. Akira Maeda is in the Soviet Union trying to start a RINGS USSR with sambo and judo champions.",
+     "Fujiwara Gumi runs Hamamatsu on 12/3 with Minoru Suzuki against Yoshiaki Fujiwara and Masakatsu Funaki against Duane Koslowski."
+    ]
+   },
+   {
+    "tag": "SWS",
+    "title": "Tenryu vs. Kerry Von Erich and Hara",
+    "body": [
+     "Tenryu has singles matches set with Kerry Von Erich on 11/8 and Ashura Hara on 11/10. Emilio Charles Jr. tours for SWS in November. The 10/6 TV was rough: Kitahara beat Orihara in the best match, Valentine and Niikura was terrible, and Davey Boy Smith again did little. Kenichi Oya beat Akira Katayama in the junior tournament."
+    ]
+   },
+   {
+    "tag": "Joshi",
+    "title": "Kaisei Wins in Sapporo",
+    "body": [
+     "JWP drew 2,350 in Sapporo on 10/23, where Dynamite Kaisei made Harley Saito submit, and Terri Power and Reggie Bennett have become a regular team. AJW's 10/21 TV drew a 3.1 for Kong and Kimura against Kyoko Inoue and Yamada. Toyota beat Kimura in Tsuruga, and Kimura beat Toyota with the STF in Nagano."
+    ]
+   },
+   {
+    "tag": "Japan",
+    "title": "W*ING's Round-Robin Opens",
+    "body": [
+     "W*ING drew 1,200 to Korakuen Hall on 10/25. Mr. Pogo went 3-0 to open its singles round-robin, and the UWA luchadores filled out the card."
+    ]
+   },
+   {
+    "tag": "UWA",
+    "title": "Carlos Chávez Returns",
+    "body": [
+     "Carlos Chávez, out since a 1988 car accident, returns in November. He once had famous El Toreo feuds with Abdullah Tamba and Fishman."
+    ]
+   },
+   {
+    "tag": "Puerto Rico",
+    "title": "Colón Wins Another Cage Match",
+    "body": [
+     "Carlos Colón beat Fidel Sierra in a cage again on 10/25, the Giant Warrior beat Dick Murdoch, and Miguelito Pérez beat Hurricane Castillo Jr. by DQ."
+    ]
+   },
+   {
+    "tag": "Indies",
+    "title": "IWCCW Gets Cable TV",
+    "body": [
+     "IWCCW starts on SportsChannel America on Monday nights after Thanksgiving. Its New Jersey shows featured Tito Santana, Koko B. Ware, the Tasmaniac, Ray Odyssey and Tyree Pride.",
+     "Suncoast Pro drew 375 in Palmetto, where Tommy Rogers kept the Southern title against Jerry Flynn and Jumbo Barretta kept the Florida title. A World Wrestling Superstars tour of Vienna, Austria has Volkoff, Tony Atlas, the Cheetah Kid, Heidi Lee Morgan, Peggy Lee Leather and Bambi."
+    ]
+   }
+  ]
+ },
+ {
+  "d": "1991-11-11",
+  "items": [
+   {
+    "tag": "UWA",
+    "title": "El Toreo Goes on Television",
+    "body": [
+     "The UWA taped its first El Toreo show for Imavision's Channel 13, airing Saturdays from noon to 2. Villano III kept the light heavyweight title against El Signo on 10/31, and Canek defends against Dos Caras in Guanajuato this month. Ricky Santana, El Signo and Negro Navarro beat the trios champions, Los Villanos, in a non-title match."
+    ]
+   },
+   {
+    "tag": "Shoot",
+    "title": "Maeda Brings Seven Soviets to Ariake",
+    "body": [
+     "RINGS runs Ariake Coliseum on 12/7 with seven Soviet sambo and freestyle fighters. Maeda faces former sambo champion Magomedkhan Gamzatkhanov in the main event. Gary Albright, who works for UWFI, is coaching the heavyweights at the University of Nebraska."
+    ]
+   },
+   {
+    "tag": "SWS",
+    "title": "SWS Lands Weekly TV for April",
+    "body": [
+     "SWS looks set for a weekly show on Tokyo's Channel 12 from next April. For now it gets a two-hour special each month on the WOWOW pay channel. The week of 12/6 to 12/12 in Tokyo is packed: AJW's tag league final, JWP, RINGS at Ariake and the SWS/WWF Dome show."
+    ]
+   },
+   {
+    "tag": "Japan",
+    "title": "Universal Books January",
+    "body": [
+     "Universal's January tour has Perro Aguayo, Kendo, El Texano, Silver King, Los Brazos, Villanos IV and V, Gran Hamada, and women Kaoru Maeda and Xóchitl Hamada."
+    ]
+   },
+   {
+    "tag": "Puerto Rico",
+    "title": "Castillo Charged After Fan Attack",
+    "body": [
+     "Hurricane Castillo Jr., WWC's top heel, was indicted for allegedly beating up a fan in Moca on 9/15. He was released without bail."
+    ]
+   },
+   {
+    "tag": "Indies",
+    "title": "ICWA Starts TV in Tampa; Abrams Threatens Lawsuits",
+    "body": [
+     "ICWA taped its first TV at the Tampa Sportatorium before 150, with Ted Webb and Sir Oliver Humperdink calling it. Jimmy Backlund drew Pat Tanaka to keep the light heavyweight title. The Terminator and Master Blaster are the Florida tag champions, and Tex Sallinger is managed by Billy Mack.",
+     "Herb Abrams is threatening to sue over newsletter coverage. Florida legislators heard testimony on regulating wrestling, including Suncoast promoter Henry Raines."
+    ]
+   },
+   {
+    "tag": "Joshi",
+    "title": "Kyoko and Yamada Work Mexico",
+    "body": [
+     "Kyoko Inoue and Toshiyo Yamada worked Mexico against the Moreno sisters before heading home."
+    ]
+   }
+  ]
+ },
+ {
+  "d": "1991-11-25",
+  "items": [
+   {
+    "tag": "SWS",
+    "title": "The Tokyo Dome Card Takes Shape",
+    "body": [
+     "The 12/12 SWS, WWF and PWF show at the Tokyo Egg Dome is nearly set: Hulk Hogan against Genichiro Tenryu, the Legion of Doom against the Natural Disasters for the WWF tag titles, Bulldog and Ashura Hara against Yatsu and Haku, and Naoki Sano against Rick Martel to crown the first WWF junior heavyweight champion. Also on the card are Fujiwara against Ishinriki, Funaki against Suzuki, Kerry Von Erich and Fuyuki against DiBiase and Kabuki, and the Rockers against George Takano and Masao Orihara."
+    ]
+   },
+   {
+    "tag": "UWA",
+    "title": "Canek Defends Against Pérez",
+    "body": [
+     "Canek defends the UWA heavyweight title against Miguelito Pérez at El Toreo on 11/24, and Pérez and the Giant Warrior are both leaving Mexico after that. Negro Casas defends the middleweight title against Rubén García. Gran Hamada and Perro Aguayo defend the UWA tag titles against Black Power and El Signo soon. Danny Davis, Tony Anthony and Kokina debuted at El Toreo."
+    ]
+   },
+   {
+    "tag": "Indies",
+    "title": "The Long Riders Keep the Florida Tag Titles",
+    "body": [
+     "ICWA drew 200 in Tampa on 11/14. The Long Riders, Billy Mack and Tex Sallinger, kept the Florida tag titles, Pat Tanaka kept the light heavyweight title against Jimmy Backlund, and Dick Slater beat Hurricane Walker. The LPWA tapes 11/30 in Jackson, TN and 12/28 in Panama City, FL, with four JWP wrestlers expected for Panama City."
+    ]
+   }
+  ]
+ },
+ {
+  "d": "1991-11-18",
+  "items": [
+   {
+    "tag": "UWA",
+    "title": "El Signo Wins the Light Heavyweight Title",
+    "body": [
+     "El Signo won the UWA World Light Heavyweight title from Villano III in Mexico City on 10/31. Canek kept the heavyweight title over Enrique Vera in Guanajuato after Dos Caras no-showed, and Los Villanos held the trios belts against The England, Dr. Wagner Jr. and Rambo in Puebla.",
+     "The UWA's November rankings have Kokina, Miguelito Pérez and Mil Mascaras behind Canek at heavyweight and Dr. Wagner Jr. as No. 1 contender at junior heavyweight. Black Power and El Signo lead the tag rankings. A U.S. television documentary on lucha libre featured Fray Tormenta, the wrestler who supports an orphanage of 90 children."
+    ]
+   },
+   {
+    "tag": "SWS",
+    "title": "Tenryu Beats Kerry and Hara; Kitahara Turns on Fuyuki",
+    "body": [
+     "Tenryu pinned Kerry Von Erich in Hakodate before 3,050 and beat Ashura Hara in Sapporo before 5,100. After that match, Yatsu and Haku attacked Hara and dared him to pick a partner for the Tokyo Dome. Tatsumi Kitahara turned on Samson Fuyuki to start a feud, and Rick Martel pinned Sano and George Takano.",
+     "Most SWS tickets are still giveaways, but the 10/3 Korakuen Hall show was a legitimate sellout, and the Tokyo crowds are warming to the group."
+    ]
+   },
+   {
+    "tag": "Shoot",
+    "title": "Takada Taps Backlund in Osaka",
+    "body": [
+     "UWFI drew a near-sellout 6,200 in Osaka on 11/7. Takada made Bob Backlund submit to an armlock, Kazuo Yamazaki beat Billy Scott, and Gary Albright put Tatsuo Nakano to sleep. Kiyoshi Tamura's improvement has made him a name in Tokyo. The October Korakuen show sold out in 15 minutes.",
+     "Fujiwara and Minoru Suzuki went to a 30-minute draw on 11/3, Funaki knocked out Duane Koslowski, and Ken Shamrock, the group's top star, crushed Kazuo Takahashi. RINGS's Ariake card has Maeda against Volk Han, a Soviet sambo fighter, and Chris Dolman in action."
+    ]
+   },
+   {
+    "tag": "Japan",
+    "title": "Texano and Silver King Reach the Final; W*ING in Trouble",
+    "body": [
+     "Universal opened its tour at Korakuen Hall on 11/7. El Texano and Silver King and Punish and Crush won their semifinals in the UWA Intercontinental tag tournament.",
+     "W*ING is said to be in financial trouble and may split in two, one side brawling and the other lucha. Its last tour runs 11/27 to 12/7, and Mil Mascaras makes his first Japan appearance in years for W*ING at Korakuen Hall on 12/10."
+    ]
+   },
+   {
+    "tag": "Joshi",
+    "title": "Harley Saito Keeps the UWA Intercontinental Title",
+    "body": [
+     "Harley Saito pinned Dynamite Kansai at Korakuen Hall on 11/2 to keep JWP's UWA Intercontinental women's title."
+    ]
+   },
+   {
+    "tag": "Puerto Rico",
+    "title": "Colón Keeps the WWC Title",
+    "body": [
+     "Carlos Colón kept the WWC title against Manny Fernandez by DQ in Caguas on 11/9, Invader #1 and El Bronco #1 kept the tag titles against the Heartbreakers, and Hurricane Castillo Jr. held the Puerto Rican title against Ray González."
+    ]
+   },
+   {
+    "tag": "Indies",
+    "title": "Coal Miner's Glove in Portland",
+    "body": [
+     "Portland cracked 1,000 on 11/9, helped by free admission for kids. Billy Jack Haynes and Demolition Crush fought in a coal miner's glove match, and Haynes was suspended until a rematch on 11/23 for flattening referee Sandy Barr. The Harris Brothers covered Doll and the Grappler in syrup and feathers.",
+     "In Tampa, Pat Tanaka beat Jimmy Backlund for ICWA's light heavyweight title and Kevin Sullivan had a wild brawl with Kenny Kendall. South Atlantic Pro drew 75 after Chris Chavis left for the WWF. The LPWA's next taping is confirmed for 12/1."
+    ]
+   }
+  ]
+ },
+ {
+  "d": "1991-12-02",
+  "items": [
+   {
+    "tag": "Joshi",
+    "title": "Nakano Survives Two Cage Matches in One Night",
+    "body": [
+     "All Japan Women's Wrestlemarinpiad III in Kawasaki on 11/21 was an endurance test. Bull Nakano and Monster Ripper beat Aja Kong and Bison Kimura in a 45-minute Texas death match in a cage, ending with Kimura knocked out and Kong bleeding heavily.",
+     "Then Ripper turned on Nakano, and they went back into the cage to settle the title. Nakano won after 33 minutes, putting Ripper out with a sleeper. Kyoko Inoue and Toshiyo Yamada, just back from Mexico, beat Akira Hokuto and Manami Toyota in 32 minutes, and Takako Inoue kept the Japanese title over Debbie Malenko."
+    ]
+   },
+   {
+    "tag": "UWA",
+    "title": "Canek Keeps the Title Over Pérez",
+    "body": [
+     "Canek beat Miguelito Pérez with a small package in the third fall at El Toreo on 11/24 to keep the UWA World title. Kokina unmasked Dos Caras to set up a feud. Dr. Wagner Jr., Killer and Fishman beat Silver King, El Texano and Transformer in the best match on the card, with brothers Wagner and King on opposite sides.",
+     "Negro Casas kept the middleweight title over Rubén García before leaving for a New Japan tour. Universal's tour closed before 1,950 at Korakuen Hall, where El Hijo del Santo made Casas submit to keep the welterweight title. Mascaras and Santo return to El Toreo in December."
+    ]
+   },
+   {
+    "tag": "Indies",
+    "title": "AWF Loses Two Stars to an Abrams Threat",
+    "body": [
+     "Steve Williams and Danny Spivey pulled out of Gordon Scozzari's AWF shows in New Jersey on 12/14 and 12/15 after Herb Abrams claimed both are under contract to him. The cards still have Nikita Koloff, Paul Orndorff, The Sheik and Sabu, Eddie Gilbert, and Stan Lane with Jim Cornette.",
+     "ICWA drew all of 22 fans in Bradenton. Suncoast Pro taped before 300, where Dean Malenko beat The Superstar by count-out and Jerry Flynn and Fire Cat won the tag titles. A high school show in Marietta, GA drew 375 for Junkyard Dog and Ranger Ross against Lane and Cornette."
+    ]
+   },
+   {
+    "tag": "Europe",
+    "title": "Fan Convention in Dortmund",
+    "body": [
+     "Germany's first wrestling fan convention drew 100 to Dortmund on 11/9, with Rambo, Steve Wright, Tony St. Clair, Larry Cameron, Otto Wanz and others signing for fans."
+    ]
+   }
+  ]
+ },
+ {
+  "d": "1991-12-09",
+  "items": [
+   {
+    "tag": "Japan",
+    "title": "W*ING Splits in Two",
+    "body": [
+     "W*ING has broken up. One side, still called W*ING Promotion and run by former magazine photographer Mickey Ibaragi, opens at Korakuen Hall on 12/10 with Mil Mascaras and Tom Prichard against Mr. Pogo and TNT. The other, the World Martial Arts Association, plans a brawling style. The tour that was underway was canceled. JWP is also said to be in money trouble."
+    ]
+   },
+   {
+    "tag": "SWS",
+    "title": "Asai Hurts His Knee but Steals the Show",
+    "body": [
+     "On the 11/17 SWS card, Yoshihiro Asai tore up his left knee 30 seconds into a dive against Bestia Salvaje and kept going anyway. Fans filled the ring with money afterward, and it was rated the best match on the card. Tenryu pinned Yatsu with a powerbomb, and Pat Tanaka and Paul Diamond beat Sano and Orihara.",
+     "SWS shows outside Tokyo still draw mostly giveaway crowds with little heat, but the Tokyo fans have come around as the workrate improved. Universal's January tour will crown a middleweight champion, likely Kendo, now that the company is building around him."
+    ]
+   },
+   {
+    "tag": "UWA",
+    "title": "The UWA on Satellite",
+    "body": [
+     "The UWA's weekly El Toreo show now airs Saturday afternoons on Morelos 1, so fans with satellite dishes can see it in the U.S."
+    ]
+   },
+   {
+    "tag": "Joshi",
+    "title": "Ripper Pins Hokuto",
+    "body": [
+     "Monster Ripper pinned Akira Hokuto in Soka on 11/23, and Kyoko Inoue and Toshiyo Yamada beat Bull Nakano and Bat Yoshinaga."
+    ]
+   },
+   {
+    "tag": "Puerto Rico",
+    "title": "WWC Title Reversed After a Blood Stoppage",
+    "body": [
+     "Manny Fernandez briefly won the WWC title from Carlos Colón in Carolina on 11/28 when a doctor stopped the match for blood. WWC officials reversed it, ruling the doctor had no authority over a title change. Wahoo McDaniel, Dick Murdoch and Mark and Chris Youngblood all worked the card."
+    ]
+   },
+   {
+    "tag": "Indies",
+    "title": "Portland Talks Race; the LPWA Tapes Again",
+    "body": [
+     "Portland drew 1,300 on 11/30. Al Madril now wears a mask after losing his hair, and Don Owen put a bounty on it. Mike Miller turned heel, and Billy Jack Haynes cut a promo accusing the promotion and its fans of racism, setting up Miller and Haynes against Jesse Barr and Brickhouse Brown. In the off-TV main event, Demolition Crush beat Haynes in a cage.",
+     "The LPWA taped in Jackson, TN before about 300, mostly freebies, with Jim Cornette on commentary and Rockin' Robin and Wendi Richter as a team. South Atlantic Pro drew 90 when Wahoo McDaniel and Manny Fernandez were both in Puerto Rico."
+    ]
+   }
+  ]
+ },
+ {
+  "d": "1991-12-16",
+  "items": [
+   {
+    "tag": "Indies",
+    "title": "Portland Wrestling Canceled After 38 Years",
+    "body": [
+     "KPTV is canceling Portland Wrestling, a Saturday night tradition in Oregon for 38 years. The last episode airs 12/28. The station blamed falling ratings and production costs, its sponsor Tom Peterson is in bankruptcy, and it has been talking with WCW and the WWF about filling the slot. Promoter Don Owen, 79, whose family company dates to the 1920s, says Saturday nights at the Portland Sports Arena will go on, but without TV the spot-show circuit is unlikely to last. If it closes, Tennessee's Jarrett Promotions will be the last full-time territory left.",
+     "Smoky Mountain Wrestling debuted on TV with a Jim Cornette promo against the big two, cartoon wrestling and steroids. In Tampa, ICWA drew 125 and is now running Thursdays. South Atlantic Pro drew 560 for a TV taping and holds a title tournament on 1/11. Windy City packed 450 into a Chicago hall, with Steve Regal on the undercard."
+    ]
+   },
+   {
+    "tag": "SWS",
+    "title": "The Dome Lineup Is Set",
+    "body": [
+     "The full 12/12 card: Hogan against Tenryu, the Legion of Doom against the Natural Disasters, Sano against Martel for the WWF junior title, Kerry Von Erich against DiBiase, the Rockers against the Takanos, and Hara and Davey Boy Smith against Haku and Yatsu. Funaki faces Jerry Flynn and Suzuki faces Wellington Wilkins Jr. SWS hopes for about 30,000, most of them on free tickets.",
+     "Some reporters are upset that SWS advertised Hogan as champion against Tenryu after the title was held up in San Antonio. The WWF sends Davey Boy Smith, the Barbarian, the Berzerker and Shawn Michaels in January, and Haku is now a regular."
+    ]
+   },
+   {
+    "tag": "Shoot",
+    "title": "RINGS Draws 10,250 at Ariake",
+    "body": [
+     "RINGS drew 10,250 to Ariake Coliseum on 12/7, very few of them on free tickets, and Maeda beat Volk Han, a Soviet military sambo champion, in 12 minutes. Gerard Gordeau beat Mitsuya Nagai, Dirk Leon-Vrij knocked out Willie Peters, and Koichi Kimura, who quit W*ING, lost his debut. Maeda and Leon-Vrij meet again on 1/19 at NK Hall.",
+     "UWFI's 12/22 Sumo Hall show with Takada against Trevor Berbick should sell out, and Lou Thesz will referee."
+    ]
+   },
+   {
+    "tag": "Joshi",
+    "title": "Kyoko and Yamada Win the Tag League",
+    "body": [
+     "Kyoko Inoue and Toshiyo Yamada won All Japan Women's tag league before a sellout 2,100 at Korakuen Hall on 12/8, beating Aja Kong and Bison Kimura in 23 minutes. Kong and Kimura had beaten Nakano and Hokuto in the semifinal, where Hokuto took a dropkick off the top rope to the floor.",
+     "JWP's January tour adds Dementia, Cheryl Russo, Pink Cadillac and Magnificent Mimi. Rumors say Cutie Suzuki and Itsuki Yamazaki will retire next year. Kansai, Harley Saito, Yamazaki and Devil Masami work the LPWA taping in Panama City, FL on 12/28, and the LPWA plans a pay-per-view on 2/23/92."
+    ]
+   },
+   {
+    "tag": "UWA",
+    "title": "Aguayo Given a Deadline",
+    "body": [
+     "The UWA gave Perro Aguayo until 1/30 to defend his junior light heavyweight title and his share of the tag titles with Gran Hamada, or be stripped. Kokina and Fatu are back together as a team and are building toward Kokina challenging Canek. Universal's January shows include Aguayo and Hamada defending the UWA tag titles against Silver King and El Texano."
+    ]
+   },
+   {
+    "tag": "Puerto Rico",
+    "title": "Murdoch Takes Over the Book",
+    "body": [
+     "Dick Murdoch is booking WWC now. He won the TV title from TNT, Colón beat Manny Fernandez in an I Quit match, and Miguelito Pérez won the Caribbean title from Fidel Sierra."
+    ]
+   }
+  ]
+ },
+ {
+  "d": "1991-12-23",
+  "items": [
+   {
+    "tag": "SWS",
+    "title": "Over 40,000 at the Dome; Sano Is the First Junior Champion",
+    "body": [
+     "The SWS Super Wrestle show drew more than 40,000 to the Tokyo Egg Dome on 12/12. About 30,000 paid, for a gate estimated near $1.5 million, and SWS announced 61,500. Hulk Hogan pinned Genichiro Tenryu with two clotheslines in the main event. Many reporters had been tipped that Tenryu would win and had already filed their stories when Hogan got the pin.",
+     "Naoki Sano pinned Rick Martel with a German suplex to become the first WWF/SWS junior heavyweight champion. The Takano brothers beat the Rockers. Yoshiaki Fujiwara made Ishinriki submit in a shoot-style vs. pro-style match, and afterward Ishinriki announced his retirement because of injuries and kidney trouble. Funaki and Suzuki won quick submissions in the Fujiwara Gumi matches."
+    ]
+   },
+   {
+    "tag": "Shoot",
+    "title": "UWFI's Mixed-Match Show Heads for U.S. Pay-Per-View",
+    "body": [
+     "UWFI's 12/22 Sumo Hall card is billed in the U.S. as \"Battle of the Champions\" and will air on tape-delayed pay-per-view, with a network sale planned. Takada faces former WBC heavyweight champion Trevor Berbick, Billy Scott faces IBF cruiserweight champion James Warring, and Kiyoshi Tamura faces Bob Backlund. Fujiwara Gumi plans a Miami show on March 21, 1992."
+    ]
+   },
+   {
+    "tag": "Japan",
+    "title": "The New W*ING Opens Behind Mascaras",
+    "body": [
+     "The new W*ING drew 1,535 to Korakuen Hall on 12/10 for Mil Mascaras's first Japan match since 1986. He teamed with The Water Man to beat Miguelito Pérez and Mr. Pogo, and Pogo broke with manager Victor Quiñones and turns babyface. Mitsuteru Tokuda beat Yukihiro Kanemura. The other half, WMA, runs a TV studio card on 12/23 and Korakuen Hall on 12/26."
+    ]
+   },
+   {
+    "tag": "Joshi",
+    "title": "Itsuki Yamazaki Retires",
+    "body": [
+     "Itsuki Yamazaki, half of the Jumping Bomb Angels, retires to get married. Her last match is 12/22 at Korakuen Hall, teaming with Harley Saito against Dynamite Kansai and Eagle Sawai. JWP's January tour has Rockin' Robin, Pink Cadillac, Cheryl Russo, Dementia and Magnificent Mimi.",
+     "AJW opens 1992 at Korakuen Hall on 1/4 with Nakano and Yoshinaga against Kong and Kimura, Toyota against Yamada, and Kyoko Inoue defending the IWA title against Akira Hokuto. Final tag league standings had Yamada and Kyoko Inoue first at 5-1-1."
+    ]
+   },
+   {
+    "tag": "UWA",
+    "title": "Canek Defends Against Kokina",
+    "body": [
+     "Canek defended the UWA heavyweight title against Kokina in Mexico City on 12/13. Mil Mascaras won the WWA heavyweight title from Scorpio in Tijuana, and El Hijo de Black Shadow won the WWA lightweight title."
+    ]
+   },
+   {
+    "tag": "Indies",
+    "title": "The AWF's Chaotic Debut",
+    "body": [
+     "Gordon Scozzari's American Wrestling Federation, bankrolled with an inheritance, debuted to 275 in Asbury Park and 450 at a TV taping in Lowell. It was plagued by no-shows, starting with booker Eddie Gilbert, who was sent a ticket from the wrong city. Paul Orndorff beat Stan Lane in a good final to become the first AWF champion, and TNT made a strong U.S. debut. Everyone was paid in full, and a second taping is planned for January in Manhattan.",
+     "In Tampa, the Terminators took ICWA's tag titles from the Long Riders. Buddy Rose returned to Portland. Windy City has Bob Backlund booked for 1/10 in Chicago, and Jimmy Snuka has left the WWF, which may make Herb Abrams' signing claim true for once."
+    ]
+   }
+  ]
  }
 ];
