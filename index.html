@@ -754,7 +754,7 @@ const P={}, E=[], ARTICLES={}, CONTRACTS={}, FINANCE={}, SITES={}, BANNER_SVG={}
 </script>
 <script src="data/titles.js?v=bb424e3e"></script>
 <script src="data/world.js?v=88b1d69e"></script>
-<script src="data/around.js?v=060d6dcd"></script>
+<script src="data/around.js?v=75b5b31f"></script>
 <script src="data/births.js?v=6c59314bt"></script>
 <script src="tools/talent_engine.js?v=61bf1489"></script>
 <script src="data/wcw.js?v=4a7dbe7f"></script>
@@ -3063,20 +3063,25 @@ function arrKey(t){t=String(t).trim();let m=t.match(/^(\d{1,2})\/(\d{1,2})\/(\d{
     const i=MO.indexOf(k);if(i>=0)return Date.UTC(yr(m[2]),i,15);}
   m=t.match(/^(\d{4})$/);if(m)return Date.UTC(+m[1],11,31);
   return 9e15;}
-/* Around the World (#around): weekly news from promotions outside this world (data/around.js), newest week first. */
+/* Around the World (#around): weekly news from promotions outside this world (data/around.js), by month and week, oldest first. */
 var aroundTag=null;
 function viewAround(){
-  const W=(typeof AROUND!=='undefined'?AROUND:[]).slice().sort((a,b)=>b.d.localeCompare(a.d));
+  const W=(typeof AROUND!=='undefined'?AROUND:[]).slice().sort((a,b)=>a.d.localeCompare(b.d));
   const MON=['January','February','March','April','May','June','July','August','September','October','November','December'];
-  const wk=d=>{const [y,m,dd]=d.split('-').map(Number);return `Week of ${MON[m-1]} ${dd}, ${y}`};
+  const wk=d=>{const [y,m,dd]=d.split('-').map(Number);return `Week of ${MON[m-1]} ${dd}`};
   const tags=[...new Set(W.flatMap(w=>w.items.map(i=>i.tag)))];
   const btn=t=>`<button data-around="${esc(t)}" class="${aroundTag&&aroundTag!==t?'off':''}">${esc(t)}</button>`;
-  const weeks=W.map(w=>{const items=w.items.filter(i=>!aroundTag||i.tag===aroundTag);if(!items.length)return '';
-    return `<section class="around-week"><h3 class="amonth">${wk(w.d)}</h3>${items.map(i=>`<article class="around-item" style="margin:0 0 18px;max-width:780px"><div style="margin-bottom:4px">${tagFor(i.tag)}</div><h4 style="margin:2px 0 6px;font-size:19px">${esc(i.title)}</h4>${i.body.map(p=>`<p style="margin:0 0 8px">${esc(p)}</p>`).join('')}</article>`).join('')}</section>`}).join('');
-  return `<h2 class="sec">Around the World <small>What the rest of the wrestling world did this week</small></h2>
-  <p style="max-width:760px">Weekly news from the promotions outside this world: SWS, the UWA, the women's promotions, the shoot-style groups, W*ING, Puerto Rico, Europe and the independents. Newest week first.</p>
+  const months={};
+  for(const w of W){const items=w.items.filter(i=>!aroundTag||i.tag===aroundTag);if(!items.length)continue;const k=w.d.slice(0,7);(months[k]=months[k]||[]).push({...w,items});}
+  const weekHtml=w=>`<details open class="around-week" style="margin:0 0 14px"><summary style="cursor:pointer;font-family:var(--cond);font-size:20px;font-weight:700;margin:6px 0 10px">${wk(w.d)} <small style="font-weight:400;opacity:.7">${w.items.length} stor${w.items.length>1?'ies':'y'}</small></summary>
+    ${w.items.map(i=>`<article class="around-item" style="margin:0 0 18px 6px;max-width:780px"><div style="margin-bottom:4px">${tagFor(i.tag)}</div><h4 style="margin:2px 0 6px;font-size:19px">${esc(i.title)}</h4>${i.body.map(p=>`<p style="margin:0 0 8px">${esc(p)}</p>`).join('')}</article>`).join('')}</details>`;
+  const monthHtml=Object.entries(months).map(([k,ws])=>{const [y,m]=k.split('-').map(Number);
+    return `<details open class="around-month" style="margin:0 0 22px"><summary style="cursor:pointer"><h3 class="amonth" style="display:inline">${MON[m-1]} ${y} <small>${ws.length} week${ws.length>1?'s':''}</small></h3></summary>
+    <div style="margin-top:10px">${ws.map(weekHtml).join('')}</div></details>`}).join('');
+  return `<h2 class="sec">Around the World <small>What the rest of the wrestling world did, week by week</small></h2>
+  <p style="max-width:760px">Weekly news from the promotions outside this world: SWS, the UWA, the women's promotions, the shoot-style groups, W*ING, Puerto Rico, Europe and the independents. Arranged by month and week, starting in August 1991.</p>
   <div class="filters" id="around-filters"><button data-around="" class="${aroundTag?'off':''}">All</button>${tags.map(btn).join('')}</div>
-  ${weeks||'<div class="empty">Nothing yet.</div>'}`;
+  ${monthHtml||'<div class="empty">Nothing yet.</div>'}`;
 }
 document.addEventListener('click',e=>{const b=e.target.closest('[data-around]');if(!b)return;const t=b.getAttribute('data-around');aroundTag=t&&aroundTag!==t?t:null;keepScroll=true;route();});
 function viewArrivals(){

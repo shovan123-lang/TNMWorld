@@ -1,6 +1,6 @@
 /* TNM World Wrestling Report: Around the World.
    Weekly news from promotions outside the TNM world (SWS, UWA, the women's groups, the shoot-style groups,
-   W*ING, Puerto Rico, Europe and the U.S. independents), one entry per week, newest shown first.
+   W*ING, Puerto Rico, Europe and the U.S. independents), one entry per week, shown by month and week, oldest first.
    Each week: {d: 'YYYY-MM-DD' (week of), items: [{tag, title, body: [paragraphs]}]}. Tags with a logo use TAG_LOGO in index.html.
    Promotions in this world (WWF, WCW, USWA, CMLL, AJPW, NJPW, FMW, GWF, ASW, Tri-State, Power Pro) are left out here. */
 const AROUND = [
