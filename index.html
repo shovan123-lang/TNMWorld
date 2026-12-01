@@ -3047,7 +3047,7 @@ function viewTalent(){
   <ul class="tl">${[['1991-07-01','ajpw','Korakuen: beats Rusher Kimura'],['1991-07-05','ajpw','Sendai: upset loss to Bobby Fulton'],['1991-07-06','wcw','Atlanta: pre-taped promo from Japan'],['1991-07-07','wcw','Richmond: beats Dustin Rhodes by count-out'],['1991-07-09','ajpw','Kanazawa: six-man loss to the Bulldogs & Misawa'],['1991-07-11','ajpw','Nagoya: w/ Abdullah, loses to Misawa & Kawada'],['1991-07-13','wcw','Greenville: the Dustin ambush (plan)'],['1991-07-14','wcw','The Bash: vs. Rick Steiner'],['1991-07-17','ajpw','Kumamoto: vs. Kawada (plan)'],['1991-07-27','ajpw','Budokan: vs. Johnny Ace']].map(([d,k,t])=>`<li class="${isPast(d)?'past':''}"><div class="d">${fmt(d)}</div><div>${chip(k)} ${esc(t)}</div></li>`).join('')}</ul>`;
 }
 // Logos for tags that aren't promotions in this world (Arrivals Board "Where" column)
-const TAG_LOGO = {SWS:'img/sws-logo.png?v=661c3435',UWA:'img/uwa-logo.png?v=bbfa562a'};
+const TAG_LOGO = {SWS:'img/sws-logo.png?v=661c3435',UWA:'img/uwa-logo.png?v=bbfa562a',Joshi:'img/joshi-logo.png?v=e0dfb1b6'};
 function tagFor(s){const k=ORDER.find(k=>P[k].short===s);if(k)return chip(k);if(TAG_LOGO[s])return `<span class="chip logo" style="--c:#1d1d1d" title="${esc(s)}"><img class="plogo" src="${TAG_LOGO[s]}" alt="${esc(s)}"></span>`;return `<span class="chip" style="--c:#6a645a">${esc(s)}</span>`}
 
 /* Técnico / rudo badge on the roster (P[k].align: {name: 'T'|'R'}; CMLL, Sean 2026-11-29) */
