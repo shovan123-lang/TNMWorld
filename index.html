@@ -1020,15 +1020,17 @@ const TF_SAME=typeof SAME_PERSON!=='undefined'?SAME_PERSON:{};
 // [[gimmick, [promotions whose roster lists it]], ...] for a main name
 const tfAka=n=>Object.entries(TF_SAME).filter(([a,m])=>tfNorm(m)===tfNorm(n)).map(([a])=>[a,ORDER.filter(k=>(P[k].roster||[]).some(r=>tfNorm(r[0])===tfNorm(a)))]);
 const tfNames=f=>[f.name,...(f.aka||[]).map(a=>a[0])];
+// Free agent tag on a Talent File (FREE_AGENTS in data/world.js)
+const tfFA=f=>f&&f.fa!=null?`<span class="pc" style="--c:var(--mute)" title="Free agent: not signed anywhere">FA</span>`:'';
 function tfAll(){
   if(_TF) return _TF;
-  const extra=TalentEngine.extras(P,typeof CONTRACTS!=='undefined'?CONTRACTS:{},typeof TALENT_EXTRA!=='undefined'?TALENT_EXTRA:[],ORDER);
+  const extra=TalentEngine.extras(P,typeof CONTRACTS!=='undefined'?CONTRACTS:{},typeof TALENT_EXTRA!=='undefined'?TALENT_EXTRA:[],ORDER,typeof FREE_AGENTS!=='undefined'?FREE_AGENTS:[]);
   const built=TalentEngine.build(P,(typeof HIST!=='undefined'?HIST:[]).concat(E),{order:ORDER,past:pastE,world:WORLD_DATE,teams:typeof TEAMS!=='undefined'?TEAMS:{},extra,same:TF_SAME});
   const byName=new Map(), list=[];
   for(const x of built.values()){
     const cur=TFILES.find(f=>f.name===x.name);
     const aka=tfAka(x.name);
-    const f={...x,slug:tfSlug(cur||x),spot:cur||null,earn:cur&&cur.earn||x.name,promos:ORDER.filter(k=>x.promos.has(k)),aka,find:[x.name,...aka.map(a=>a[0])].join(' | ').toLowerCase()};
+    const f={...x,slug:tfSlug(cur||x),spot:cur||null,earn:cur&&cur.earn||x.name,promos:ORDER.filter(k=>x.promos.has(k)),fa:x.notes&&x.notes.fa!==undefined&&x.promos.has('fa')?x.notes.fa:null,aka,find:[x.name,...aka.map(a=>a[0])].join(' | ').toLowerCase()};
     list.push(f);byName.set(f.name,f);aka.forEach(([a])=>byName.set(a,f));
   }
   list.sort((a,b)=>a.name.localeCompare(b.name));
@@ -1098,6 +1100,7 @@ function tfBlurb(f){
   else bits.push('Hasn\'t worked a match on the cards yet.');
   if(last) bits.push(`Last time out, ${fmt(last.e.d)}: ${esc(last.m[1])}.`);
   if(next) bits.push(`Next booked: ${fmt(next.e.d)}, ${esc(next.e.city||P[next.e.p].short)}.`);
+  if(f.fa!=null) bits.push('Free agent'+(f.fa?': '+esc(f.fa.replace(/\.\s*$/,'')):'')+'. Not signed with any promotion.');
   if(notes.length) bits.push('Roster notes: '+notes.map(esc).join('; ')+'.');
   return bits.join(' ');
 }
@@ -1107,7 +1110,7 @@ function talentFileBox(){
   const last=f.run.slice(-3).reverse();
   return `<h2 class="sec">Talent File <small>In the spotlight today</small></h2>
   <div class="tfile">
-    <div class="tf-name">${esc(f.name)}${ptagIcons(f.name)} ${f.promos.map(pchip).join('')}</div>
+    <div class="tf-name">${esc(f.name)}${ptagIcons(f.name)} ${f.promos.map(pchip).join('')}${tfFA(f)}</div>
     ${tfAgeLine(f)}
     ${tfStats(f)}
     <p class="tf-blurb">${tfBlurb(f)}</p>
@@ -1146,7 +1149,7 @@ const tfDrawBadge=f=>{const d=tfDraw(f);return d&&d.rank<=TF_TOP?` <span class="
 function viewTalentFileIndex(){
   const T=tfAll(), hasE=typeof EARNINGS!=='undefined';
   const spots=tfSpots();
-  const card=f=>{const x=tfEarn(f),best=tfBest(f),last=f.run[f.run.length-1];return `<a class="tf-card" href="#file/${f.slug}"><div class="tf-name">${esc(f.name)}${ptagIcons(f.name)}</div><div class="tf-chips">${f.promos.map(pchip).join('')}</div>
+  const card=f=>{const x=tfEarn(f),best=tfBest(f),last=f.run[f.run.length-1];return `<a class="tf-card" href="#file/${f.slug}"><div class="tf-name">${esc(f.name)}${ptagIcons(f.name)}</div><div class="tf-chips">${f.promos.map(pchip).join('')}${tfFA(f)}</div>
       <div class="tf-mini"><div><b>${esc(f.spot&&f.spot.record||f.record)}</b><span>Record</span></div><div><b>${f.run.length}</b><span>Matches</span></div><div><b>${best?esc(best.m[2]):'—'}</b><span>Star Rating</span></div><div class="tf-cash"><b>${x?tfMoney(x.life):'—'}</b><span>Career $</span></div></div>
       ${last?`<div class="tf-lastline"><span class="mute">Last:</span> ${fmt(last.e.d)} · ${esc(last.m[1])}</div>`:''}</a>`};
   return `<h2 class="sec">Talent File <small>${T.list.length} wrestlers${hasE?` · career earnings through ${fmt(EARNINGS.world)}`:''}</small></h2>
@@ -1167,7 +1170,7 @@ function tfRows(){
   const val=f=>tfSort==='name'?0:tfSort==='age'?((tfAge(f)||{}).sort??null):tfSort==='wins'?f.w:tfSort==='stars'?tfStars(f):tfSort==='earn'?((tfEarn(f)||{}).life??null):tfSort==='bonus'?tfBonus(tfEarn(f)):tfSort==='titles'?tfBelts(f).length*10+tfBelts(f).filter(x=>x.cur).length:tfSort==='trophies'?(t=>t?t.masks.length*2+t.hair.length:0)(tfTroph(f)):tfSort==='draw'?((tfDraw(f)||{}).idx??null):f.run.length;
   return T.list.filter(f=>(!tfTop||(tfDraw(f)&&tfDraw(f).rank<=TF_TOP))&&(!tfYoung||tfIsYoung(f))&&(!tfFilter.size||f.promos.some(k=>tfFilter.has(k)))&&(!tfTag||ptags(f.name).includes(tfTag))&&f.find.includes(q))
     .sort(tfCmp(val,tfDir,tfSort==='name'))
-    .map(f=>{const x=tfEarn(f),best=tfBest(f);return `<tr><td><a href="#file/${f.slug}"><b>${esc(f.name)}</b></a>${ptagIcons(f.name)} ${tfBeltBadge(f)}${tfTrophyBadges(f)}${tfDiaryBadge(f)}${tfDrawBadge(f)}${tfIsSpot(f)?' <span class="flag" style="color:var(--red)">spotlight</span>':''}</td><td>${f.promos.map(pchip).join('')}</td><td class="num">${(a=>a?(a.died?'†':'')+a.txt:'—')(tfAge(f))}</td><td class="num">${f.run.length?esc(f.record):'—'}</td><td class="num">${f.run.length}</td><td class="num">${best?esc(best.m[2]):'—'}</td><td class="num">${tfCash(x,tfSort,f)}</td></tr>`}).join('')
+    .map(f=>{const x=tfEarn(f),best=tfBest(f);return `<tr><td><a href="#file/${f.slug}"><b>${esc(f.name)}</b></a>${ptagIcons(f.name)} ${tfBeltBadge(f)}${tfTrophyBadges(f)}${tfDiaryBadge(f)}${tfDrawBadge(f)}${tfIsSpot(f)?' <span class="flag" style="color:var(--red)">spotlight</span>':''}</td><td>${f.promos.map(pchip).join('')}${tfFA(f)}</td><td class="num">${(a=>a?(a.died?'†':'')+a.txt:'—')(tfAge(f))}</td><td class="num">${f.run.length?esc(f.record):'—'}</td><td class="num">${f.run.length}</td><td class="num">${best?esc(best.m[2]):'—'}</td><td class="num">${tfCash(x,tfSort,f)}</td></tr>`}).join('')
     || '<tr><td colspan="7" class="mute">No one matches.</td></tr>';
 }
 function bindTalentFile(){
@@ -1685,7 +1688,7 @@ function viewTalentFile(slug){
   return `<p class="tf-back"><a href="#file">← Talent File home</a></p>
   <h2 class="sec">Talent File <small><a href="#file" class="tf-allbtn">All ${T.list.length} files</a>${tfIsSpot(f)?' · spotlight':''}</small></h2>
   <div class="tfile big">
-    <div class="tf-name">${esc(f.name)}${ptagIcons(f.name)} ${f.promos.map(pchip).join('')} ${tfBeltBadge(f)}${tfTrophyBadges(f)}${tfDiaryBadge(f)}</div>
+    <div class="tf-name">${esc(f.name)}${ptagIcons(f.name)} ${f.promos.map(pchip).join('')}${tfFA(f)} ${tfBeltBadge(f)}${tfTrophyBadges(f)}${tfDiaryBadge(f)}</div>
     ${(f.aka||[]).length?`<div class="tf-aka">Also works as ${f.aka.map(([a,ks])=>`<b>${esc(a)}</b>${ks.length?' ('+ks.map(k=>esc(P[k].short)).join(', ')+')':''}`).join(', ')}</div>`:''}
     ${tfAgeLine(f)}
     ${tfStats(f)}
@@ -3134,7 +3137,7 @@ let curTab={};
     const L=tfAll().list;
     hits=L.map(f=>[score(f,s),f]).filter(x=>x[0]<9).sort((a,b)=>a[0]-b[0]||((tfDraw(a[1])||{}).rank||9999)-((tfDraw(b[1])||{}).rank||9999)||a[1].name.localeCompare(b[1].name)).slice(0,8).map(x=>x[1]);
     sel=0;
-    ul.innerHTML=hits.length?hits.map((f,i)=>{const d=tfDraw(f);return `<li role="option" class="${i===sel?'on':''}"><a href="#file/${f.slug}"><b>${esc(f.name)}</b><span class="chips">${f.promos.slice(0,3).map(pchip).join('')}${d?` <span class="rk">#${d.rank} draw</span>`:''}</span></a></li>`}).join(''):'<li class="none">No Talent File by that name.</li>';
+    ul.innerHTML=hits.length?hits.map((f,i)=>{const d=tfDraw(f);return `<li role="option" class="${i===sel?'on':''}"><a href="#file/${f.slug}"><b>${esc(f.name)}</b><span class="chips">${f.promos.slice(0,3).map(pchip).join('')}${tfFA(f)}${d?` <span class="rk">#${d.rank} draw</span>`:''}</span></a></li>`}).join(''):'<li class="none">No Talent File by that name.</li>';
     q.setAttribute('aria-expanded',hits.length>0);};
   const mark=()=>ul.querySelectorAll('li[role=option]').forEach((li,i)=>li.classList.toggle('on',i===sel));
   btn.onclick=e=>{e.stopPropagation();open(pop.hidden);};

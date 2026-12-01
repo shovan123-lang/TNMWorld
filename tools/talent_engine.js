@@ -145,8 +145,8 @@ function build(P,E,opts){
 }
 // Everyone who should have a file but isn't on a roster: [name, promotion, note].
 // Departures first (their note says why they left), then pay-scale rows (not announcers,
-// tier O) for names on no roster, then the enhancement talent in TALENT_EXTRA.
-function extras(P,CONTRACTS,EXTRA,order){
+// tier O) for names on no roster, then the enhancement talent in TALENT_EXTRA, then the free agents.
+function extras(P,CONTRACTS,EXTRA,order,FA){
   const ORDER=order||Object.keys(P), out=[], seen=new Set(), onRoster=new Set();
   for(const k of ORDER)for(const [n] of ((P[k]||{}).roster||[]))onRoster.add(norm(n));
   const add=(n,k,note)=>{const key=norm(n)+'|'+k;if(seen.has(key))return;seen.add(key);out.push([n,k,note]);};
@@ -156,6 +156,8 @@ function extras(P,CONTRACTS,EXTRA,order){
     if(onRoster.has(norm(n))||onRoster.has(norm(n.replace(/\s+(19|20)\d\d$/,''))))continue;   // "Sting 1992" is Sting
     add(n,k,r[3]||'On the pay scale');}
   for(const [n,k,note] of (EXTRA||[]))add(n,k,note||'Enhancement talent');
+  // Free agents (FREE_AGENTS in data/world.js) under the key 'fa', which is no promotion: skipped if already filed above or on a roster.
+  for(const [n,note] of (FA||[])){if(onRoster.has(norm(n))||out.some(x=>norm(x[0])===norm(n)))continue;add(n,'fa',note||'Free agent');}
   return out;
 }
 root.TalentEngine={build,extras,norm,toks};

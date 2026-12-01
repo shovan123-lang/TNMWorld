@@ -14,6 +14,10 @@ Live site: https://shovan123-lang.github.io/TNMWorld/
 | `img/` | Banner images. |
 | `USWA/`, `WCW/`, `WWF/`, `AJPW/`, `NJPW/`, `CMLL/`, `ASW/`, `TriState/`, `Powerpro/` | Old copies of the archive sites. **Not used.** Since 2026-11-11 every `SITES.<key>.base` points at the promotion's own repository (`shovan123-lang/WWF`, `USWA`, `AJPW`, `NJPW`, `CMLL`, `ASW`, `TriState`, `Powerpro`, `WCW1`), which Sean uploads to. New show pages there only need a link added to `SITES.<key>.arch` and the card's `link`. |
 
+## Free agents
+
+`FREE_AGENTS` in `data/world.js` lists people in the TNM database who aren't signed anywhere: `[name, note]`. Each gets a Talent File tagged **FA**, with the note as its status line (tools/talent_engine.js, `extras`). When someone signs, add him to the promotion's roster as usual: the roster wins and the FA tag drops off on its own; his `FREE_AGENTS` line can then be removed. Birth years for them are in `data/births.js` (Sean, 2026-11-30).
+
 ## Updating
 
 - To move the world forward, change `WORLD_DATE` in `data/world.js` (only when the world week closes).

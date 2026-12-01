@@ -11,6 +11,45 @@
    A wrestler who isn't listed here has no birth date on record yet, and the page
    shows "—" for the age. Add a line to fill one in. */
 const BIRTHS = {
+  /* Free agents added 2026-11-30. Birth years from career histories, not yet checked against a source; refine to full dates when one is found. */
+  "Mike Graham": "1951",   // Mike Graham
+  "David Heath": "1969",   // David Heath
+  "Kantaro Hoshino": "1943",   // Kantaro Hoshino
+  "Takayuki Iizuka": "1966",   // Takayuki Iizuka
+  "Mighty Inoue": "1949",   // Mighty Inoue
+  "Motoshi Okuma": "1941",   // Motoshi Okuma
+  "Mitsuo Momota": "1948",   // Mitsuo Momota
+  "Brad Rheingans": "1953",   // Brad Rheingans
+  "Fatu": "1965",   // Fatu
+  "Billy Gunn": "1963",   // Billy Gunn
+  "Bob Holly": "1963",   // Bob Holly
+  "Ahmed Johnson": "1963",   // Ahmed Johnson
+  "Erik Watts": "1967",   // Erik Watts
+  "Alex Wright": "1975",   // Alex Wright
+  "Billy Kidman": "1974",   // Billy Kidman
+  "The Giant": "1972-02-08",   // The Giant
+  "The Tazmaniac": "1967",   // The Tazmaniac
+  "Stevie Richards": "1971",   // Stevie Richards
+  "D-Von Dudley": "1972",   // D-Von Dudley
+  "Manabu Nakanishi": "1967",   // Manabu Nakanishi
+  "Yuji Nagata": "1968",   // Yuji Nagata
+  "Shinjiro Otani": "1972",   // Shinjiro Otani
+  "Koji Kanemoto": "1966",   // Koji Kanemoto
+  "Tatsuhito Takaiwa": "1972",   // Tatsuhito Takaiwa
+  "Great Sasuke": "1969",   // Great Sasuke
+  "Gedo": "1969",   // Gedo
+  "Jado": "1968",   // Jado
+  "Jun Akiyama": "1969",   // Jun Akiyama
+  "Takao Omori": "1969",   // Takao Omori
+  "Tamon Honda": "1963",   // Tamon Honda
+  "Rey Misterio Jr.": "1974",   // Rey Misterio Jr.
+  "La Parka": "1965",   // La Parka
+  "Hector Garza": "1969",   // Hector Garza
+  "Dr. Wagner Jr.": "1965",   // Dr. Wagner Jr.
+  "Canek": "1952",   // Canek
+  "Hijo del Perro Aguayo": "1979",   // Hijo del Perro Aguayo
+  "Villano III": "1952",   // Villano III
+
   /* CMLL Mini-Estrellas signed 2026-11-29. Real dates where found; "~YYYY" lines are estimates. */
   "Mascarita Sagrada": "1965-01-11",   // real name not public · https://en.wikipedia.org/wiki/Mascarita_Sagrada
   "Aguilita Solitaria": "1966-10-28",   // later Super Muñequito · https://www.luchawiki.org/index.php/Super_Munequito
