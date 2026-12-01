@@ -753,7 +753,7 @@ table.tf-reigns tr.now td{background:color-mix(in srgb,#b8862b 10%,transparent)}
 const P={}, E=[], ARTICLES={}, CONTRACTS={}, FINANCE={}, SITES={}, BANNER_SVG={};
 </script>
 <script src="data/titles.js?v=bb424e3e"></script>
-<script src="data/world.js?v=6b3677a2"></script>
+<script src="data/world.js?v=88b1d69e"></script>
 <script src="data/births.js?v=6c59314bt"></script>
 <script src="tools/talent_engine.js?v=61bf1489"></script>
 <script src="data/wcw.js?v=4a7dbe7f"></script>
@@ -3058,8 +3058,11 @@ function viewArrivals(){
   const tbl=(kind)=>`<div class="tbl-wrap"><table><thead><tr><th>Date</th><th>Where</th><th>Wrestler</th><th>Notes</th></tr></thead><tbody>
   ${ARRIVALS.filter(a=>a[3]===kind).map(a=>row([esc(a[0]),tagFor(a[1]),`<b>${esc(a[2])}</b>${star(a[5])}${exp(a[6])}`,esc(a[4])])).join('')}
   </tbody></table></div>`;
-  return `<h2 class="sec">Arrivals Board <small>Debuts · arrivals · new gimmicks, April 1991 to January 1992</small></h2>
+  return `<h2 class="sec">Arrivals Board <small>Debuts · arrivals · new gimmicks · exports to build, April 1991 to January 1992</small></h2>
   <p style="max-width:760px">Real-world debuts and promotion arrivals around the world's first year, career debuts first so their exports can be built. The spring class (April to June) arrived before the world began in July; the rest are ready to drop in as the calendar gets there. <span class="chip" style="--c:#b8862b">On a roster here</span> marks anyone already on a roster in this world, and <span class="chip" style="--c:#3f6e4a">Export built</span> anyone with an export file ready.</p>
+  <h2 class="sec" style="font-size:24px">Seen in the Observer, August to December 1991 <small>no export yet: build one</small></h2>
+  <p style="max-width:760px;font-size:14px">Active wrestlers, managers and referees named in the Wrestling Observer from the 8/5/91 issue to the 12/23/91 issue who aren't in the TNM database or the export files yet. The date is the first issue that mentions them.</p>
+  ${tbl('export')}
   <h2 class="sec" style="font-size:24px">Career Debuts <small>build the export</small></h2>
   ${tbl('debut')}
   <h2 class="sec" style="font-size:24px">Promotion Arrivals <small>hire or move the export</small></h2>
