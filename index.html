@@ -385,6 +385,14 @@ details.bk summary{cursor:pointer;font-family:var(--cond);font-weight:700;text-t
 #around-filters button{--c:#2a241c;box-shadow:0 2px 5px rgba(0,0,0,.45);text-shadow:0 1px 2px rgba(0,0,0,.6);font-size:13px;padding:4px 11px}
 #around-filters button.off{background:#f3efe6;color:#2a241c;text-shadow:none;box-shadow:0 2px 4px rgba(0,0,0,.3)}
 #around-filters button:hover{filter:brightness(1.25)}
+#around-filters{gap:10px;align-items:center}
+#around-filters button{font-size:16px;padding:8px 16px}
+#around-filters button.logo{background:#fff;border:2px solid #2a241c;padding:4px 8px;line-height:0;box-shadow:0 2px 6px rgba(0,0,0,.4)}
+#around-filters button.logo .plogo{height:44px;filter:drop-shadow(0 1px 2px rgba(0,0,0,.45))}
+#around-filters button.logo.off{background:#f3efe6;border-color:#bdb4a4}
+#around-filters button.logo.off .plogo{opacity:.45;filter:grayscale(1)}
+.chip.logo.tagl .plogo{height:34px;filter:drop-shadow(0 2px 3px rgba(0,0,0,.45))}
+.around-item .chip.logo.tagl .plogo{height:52px}
 footer{margin:40px 0 0;border-top:4px double var(--ink);padding:14px 0 30px;font-family:var(--cond);font-size:13px;color:var(--mute);text-align:center}
 .arch{columns:3 240px;column-gap:24px;font-family:var(--cond);font-size:14px}
 .arch a{display:block;break-inside:avoid;padding:4px 0;border-bottom:1px dotted var(--soft);text-decoration:none}
@@ -3052,7 +3060,7 @@ function viewTalent(){
 }
 // Logos for tags that aren't promotions in this world (Arrivals Board "Where" column)
 const TAG_LOGO = {SWS:'img/sws-logo.png?v=661c3435',UWA:'img/uwa-logo.png?v=bbfa562a',Joshi:'img/joshi-logo.png?v=e0dfb1b6'};
-function tagFor(s){const k=ORDER.find(k=>P[k].short===s);if(k)return chip(k);if(TAG_LOGO[s])return `<span class="chip logo" style="--c:#1d1d1d" title="${esc(s)}"><img class="plogo" src="${TAG_LOGO[s]}" alt="${esc(s)}"></span>`;return `<span class="chip" style="--c:#6a645a">${esc(s)}</span>`}
+function tagFor(s){const k=ORDER.find(k=>P[k].short===s);if(k)return chip(k);if(TAG_LOGO[s])return `<span class="chip logo tagl" style="--c:#1d1d1d" title="${esc(s)}"><img class="plogo" src="${TAG_LOGO[s]}" alt="${esc(s)}"></span>`;return `<span class="chip" style="--c:#6a645a">${esc(s)}</span>`}
 
 /* Técnico / rudo badge on the roster (P[k].align: {name: 'T'|'R'}; CMLL, Sean 2026-11-29) */
 function alignTag(p,n){const a=p&&p.align&&p.align[n];return a?`<span class="algn ${a==='T'?'t':'r'}" title="${a==='T'?'Técnico':'Rudo'}">${a==='T'?'Técnico':'Rudo'}</span>`:'';}
@@ -3073,7 +3081,7 @@ function viewAround(){
   const MON=['January','February','March','April','May','June','July','August','September','October','November','December'];
   const wk=d=>{const [y,m,dd]=d.split('-').map(Number);return `Week of ${MON[m-1]} ${dd}`};
   const tags=[...new Set(W.flatMap(w=>w.items.map(i=>i.tag)))];
-  const btn=t=>`<button data-around="${esc(t)}" class="${aroundTag&&aroundTag!==t?'off':''}">${esc(t)}</button>`;
+  const btn=t=>(typeof TAG_LOGO!=='undefined'&&TAG_LOGO[t])?`<button data-around="${esc(t)}" title="${esc(t)}" class="logo${aroundTag&&aroundTag!==t?' off':''}"><img class="plogo" src="${TAG_LOGO[t]}" alt="${esc(t)}"></button>`:`<button data-around="${esc(t)}" class="${aroundTag&&aroundTag!==t?'off':''}">${esc(t)}</button>`;
   const months={};
   for(const w of W){const items=w.items.filter(i=>!aroundTag||i.tag===aroundTag);if(!items.length)continue;const k=w.d.slice(0,7);(months[k]=months[k]||[]).push({...w,items});}
   const weekHtml=w=>`<details open class="around-week" style="margin:0 0 14px"><summary style="cursor:pointer;font-family:var(--cond);font-size:20px;font-weight:700;margin:6px 0 10px">${wk(w.d)} <small style="font-weight:400;opacity:.7">${w.items.length} stor${w.items.length>1?'ies':'y'}</small></summary>
