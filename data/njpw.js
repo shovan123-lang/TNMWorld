@@ -7,13 +7,13 @@ E.push(...[{"d": "1991-07-04", "p": "njpw", "link": "SUMMER_C", "city": "Tokyo",
 
 /* Aug–Dec 1991 schedule (dates and venues from the NJPW onesheet; cards not set yet). */
 E.push(...[
-{"d": "1991-08-01", "p": "njpw", "city": "Tokyo", "venue": "Korakuen Hall", "type": "Korakuen Hall"},
+{"d": "1991-08-01", "p": "njpw", "city": "Shimonoseki, Yamaguchi", "venue": "Beach special ring", "type": "Free beach show"},
 {"d": "1991-08-07", "p": "njpw", "city": "Nagoya, Aichi", "venue": "Aichi Prefectural Gymnasium", "type": "G1 Climax 1991, Night 1 · World Pro Wrestling TV taping (TV Asahi)"},
 {"d": "1991-08-09", "p": "njpw", "city": "Tokyo", "venue": "Ryogoku Kokugikan", "type": "G1 Climax 1991, Night 2 · World Pro Wrestling TV taping", "big": 1},
 {"d": "1991-08-10", "p": "njpw", "city": "Tokyo", "venue": "Ryogoku Kokugikan", "type": "G1 Climax 1991, Night 3", "big": 1},
 {"d": "1991-08-11", "p": "njpw", "city": "Tokyo", "venue": "Ryogoku Kokugikan", "type": "G1 Climax 1991 Final · World Pro Wrestling TV taping", "big": 1},
 {"d": "1991-08-25", "p": "njpw", "city": "Kawasaki, Kanagawa", "venue": "Yomiuri-Land EAST", "type": "EAST LIVE '91 · World Pro Wrestling TV taping (TV Asahi)"},
-{"d": "1991-09-10", "p": "njpw", "city": "Osaka", "venue": "Osaka Prefectural Gymnasium", "type": "Battle Autumn 1991, Night 1"},
+{"d": "1991-09-10", "p": "njpw", "city": "Osaka", "venue": "Osaka Castle Hall", "type": "Battle Autumn 1991, Night 1"},
 {"d": "1991-09-11", "p": "njpw", "city": "Okayama", "venue": "Okayama Budokan", "type": "Battle Autumn 1991, Night 2"},
 {"d": "1991-09-12", "p": "njpw", "city": "Tokushima", "venue": "City Gymnasium", "type": "Battle Autumn 1991, Night 3 · World Pro Wrestling TV taping (TV Asahi)"},
 {"d": "1991-09-14", "p": "njpw", "city": "Onoda, Yamaguchi", "venue": "Civic Gymnasium", "type": "Battle Autumn 1991, Night 4"},
