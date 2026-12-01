@@ -360,6 +360,6 @@ const FRONT = {
   "<b>Arn & Zbyszko:</b> Paul E. made his pitch. Arn is listening; Zbyszko wants to know his cut.",
   "<b>Blue Panther</b> made El Dandy submit non-title in Puebla. When does he get the Light Heavyweight title shot?",
   "<b>Ric Flair</b> has no USWA date after his Dallas win, and the Texas Outlaws want him.",
-  "<b>SummerSlam and the Omni:</b> WCW closes the Bash tour at the Omni on Sunday 8/25; SummerSlam is the next night, Monday 8/26, at the Garden."
+  "<b>SummerSlam vs. the Omni:</b> WWF and WCW go head to head again on 8/25."
  ]
 };
