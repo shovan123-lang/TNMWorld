@@ -160,6 +160,22 @@ SHOWS+=[
    "Brian Adias","Adrian Street","Jerry Lynn","Doug Somers","John Hawk","Booker T","Stevie Ray","Axl Rotten",
    "Barry Horowitz","Rasta the Voodoo Mon","Randy Rhodes","Billy Black","Pvt. Terry Daniels","The Zebra Kid",
    "Jimmy James","Big Bully Busick","Craig Johnson","Scott Hudson","Boni Blackstone"]),
+ dict(p="uswa",d="1991-07-27",show="Nashville · Championship TV taping (Fairgrounds)",mult=1,gate=19800,logged=4235,  # per-appearance total
+  people=["Jim Powers","Rob Zakowski","Diamond Studd","Doug Gilbert","Scotty Flamingo","Tony Williams","Rex King","Dirty White Boy",
+   *NH,"Steve Austin","Brickhouse Brown","Missy Hyatt","Ric Flair","Tom Prichard","Eric Embry","Kevin Von Erich",
+   "Scott Steiner","Tully Blanchard","Bill Dundee","Jimmy Valiant","Kerry Von Erich","Chris Adams","Bret Hart","Jeff Jarrett",
+   "Paul Ellering","Jamie Dundee","Andre the Giant","Dan Spivey","Sam Houston"]),
+ dict(p="fmw",d="1991-07-27",show="Himeji · Summer tour",mult=1,gate=19520,logged=6460,  # per-appearance total
+  people=["Akihito Ichihara","Eiji Ezaki","Kevin Sullivan","Mark Starr","Eriko Tsuchiya","Keiko Iwami","Grigory Verichev",
+   "Katsuji Ueda","Leon Spinks","Koba Kurtanidze","Big Titan","The Gladiator","Sambo Asako","Ricky Fuji","Atsushi Onita",
+   "Mr. Pogo","Tarzan Goto"]),
+ dict(p="cmll",d="1991-07-27",show="Mexico City · Sábado de Lucha Libre (Arena Coliseo)",mult=1,gate=45360,logged=10250,  # per-appearance total
+  people=["Mascarita Sagrada","Misteriosito","Aguilita Solitaria","Espectrito","Pequeño Cobarde","Piratita Morgan",
+   "Irma Aguilar","Irma González","Vicky Carranza","Karla Ivonne","La Arpía","La Briosa","Blue Panther","MS-1",
+   "Jerrito Estrada","MS 1/2","Pierrothito","Octagoncito","Justicierito","Fuercita Guerrera",
+   "Martha Villalobos","Neftaly","Rossy Moreno","Lady Apache","Xóchitl Hamada","Zuleyma",
+   "Konnan","Atlantis","Rayo De Jalisco Jr","Vampiro Canadiense","Kamala","Black Magic",
+   "Cien Caras","Máscara Año 2000","Universo 2000"]),
 ]
 
 # ---- Salaried promotions (WWF, WCW): salary accrues day by day through the world date.
