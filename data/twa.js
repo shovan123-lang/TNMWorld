@@ -36,3 +36,6 @@ P.twa.stories.unshift(["The Semifinals Are Set", "Snow beat Landell, Jackson bea
 P.twa.desk.unshift("Trenton 7/27: 759 at $10 = $7,590 (estimate, Sean to confirm), payroll $2,350. Card ***. MOTN Idol vs. Buck ****; worst Jackson vs. Bad News -*1/4. Idol neck injury, about 4 cards.");
 (function(){const t=P.twa.titles.find(x=>x[0]==="TWA Heavyweight");if(t)t[2]="Tournament: quarterfinals Trenton 7/27 won by Al Snow, Action Jackson, J.T. Smith and Chris Candido. Semifinals Snow vs. Jackson and Candido vs. Smith (Allentown 8/15), final at McGonigle Hall 8/31.";})();
 (function(){const r=P.twa.roster.find(x=>x[0]==="Austin Idol");if(r)r[1]="INJ:Neck (Trenton 7/27), out about 4 cards · "+r[1];})();
+
+/* Archive link (2026-12-04): Trenton 7/27, title tournament quarterfinals, on the official Tri-State site. */
+(function(){const g=SITES.twa.arch.find(x=>x[0]==="House Shows");if(g&&!g[1].some(l=>l[1]==="TSW_CYO_"))g[1].push(["TSW CYO Center · Trenton · 7.27","TSW_CYO_"]);const e=E.find(x=>x.p==="twa"&&x.d==="1991-07-27");if(e)e.link="TSW_CYO_";})();
