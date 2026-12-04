@@ -65,6 +65,7 @@ const SPOTLIGHT = TALENT_FILES[0];
 
 // Headline ticker: newest first. The site shows at most 15, keeping every promotion's newest.
 const TICKER = [
+["<b>WWF</b> Worcester: Jimmy Hart saves Rick Martel against SATO; Davey Boy Smith is back", "wwf-worcester-martel-hart-0729"],
 ["<b>TWA</b> Trenton: Idol beats Buck in the match of the night but hurts his neck; Snow, Jackson, Smith and Candido advance", "twa-idol-wins-pays-0727"],
  [
   "<b>WCW</b> El Paso: Zenk & Pillman beat the Freebirds by DQ, but DDP saves the belts; Koloff keeps his again",
