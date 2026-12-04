@@ -83,3 +83,6 @@ P.fmw.asOf = "1991-07-27";
 P.fmw.status = "POGO BURNS ONITA. Himeji 7/27 drew 1,952 for $19,520, the third straight drop. Atsushi Onita beat Mr. Pogo by DQ when Pogo threw fire in his face (19:36), and Tarzan Goto came out and challenged Onita to a barbed-wire test; Onita nodded. Big Titan and the Gladiator beat Asako and Fuji in the match of the night (****1/4). Card 3/4*. Next: Settsu 7/29, Pogo & Boulder vs. Onita & Fuji in a street fight.";
 P.fmw.stories.unshift(["Goto Wants the Wire", "After Pogo threw fire at Onita in Himeji 7/27, Tarzan Goto said Pogo can't beat Onita and he can, and challenged Onita to a barbed-wire test. Onita nodded. Goto still teams with Pogo.", "fmw-pogo-burns-onita-0727"]);
 P.fmw.desk.unshift("Himeji 7/27: 1,952 at $10 = $19,520, merch $976. Card 3/4*. MOTN: Titan & Gladiator vs. Asako & Fuji, ****1/4. Worst: Verichev & Ueda vs. Spinks & Kurtanidze, -****1/4. No injuries.");
+
+/* Archive link (2026-12-04): Summer Tour '91 Night 5, Himeji 7/27, on the official FMW site. */
+(function(){const g=SITES.fmw.arch.find(x=>x[0]==="Annual Tours");if(g&&!g[1].some(l=>l[1]==="FMW_HIME"))g[1].push(["Summer Tour '91 · Night 5 · Himeji City Welfare Hall · 7.27","FMW_HIME"]);const e=E.find(x=>x.p==="fmw"&&x.d==="1991-07-27");if(e)e.link="FMW_HIME";})();
