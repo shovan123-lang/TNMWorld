@@ -368,10 +368,10 @@ const FRONT = {
    cover (date printed on the cover, optional), dek, pages (number of pages)}. Newest first. */
 /* The TNM World Wrestling Observer: the weekly newsletter archive on the front page (observerSection in index.html).
    Each issue: observer/<id>.pdf plus page images observer/pg/<id>_<n>.webp (pdftoppm -r 150, then WebP).
-   An issue stays hidden until the World Clock reaches its date d. To add one, add an entry here; no page code changes. */
+   An issue stays hidden until the World Clock reaches its date d. To add one, add an entry here; no page code changes. Bump v when an issue's files are replaced. */
 const OBSERVER = [
- {id:"OBS_19910729", issue:"July 29, 1991", week:"Week of July 22–28, 1991", title:"All Japan Draws $890,000 in Three Nights; Hogan Can't Half-Fill Buildings", d:"1991-07-29", pages:19,
-  dek:"The Budokan sellout and the Summer Action Series totals, Owen Hart and the Boss Man hurt, the Rockers, Simmons pins Luger in 63 seconds, the Worldwide cease-and-desist, the GWF's ESPN deal, Verano de Escándalo, TV ratings, gates, the Draw Index, and results from all eleven promotions."}
+ {id:"OBS_19910729", issue:"July 29, 1991", week:"Week of July 22–28, 1991", title:"All Japan Draws $890,000 in Three Nights; Konnan Passes Hogan on the Draw Index", d:"1991-07-29", pages:20, v:2,
+  dek:"The Budokan sellout and the Summer Action Series totals, Owen Hart and the Boss Man hurt, the Rockers, Simmons pins Luger in 63 seconds, the Worldwide cease-and-desist, the GWF's ESPN deal, Verano de Escándalo, TV ratings and gates, a Draw Index feature on why Konnan took the top spot from Hogan, and results from all eleven promotions."}
 ];
 
 const MAGS = {
