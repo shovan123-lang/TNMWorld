@@ -360,3 +360,19 @@ const FRONT = {
   "<b>SummerSlam vs. the Omni:</b> WWF and WCW go head to head again on 8/25."
  ]
 };
+
+/* Magazines (Sean, 2026-12-04): each promotion's magazine issues, archived at the bottom of its Overview in a drop-down,
+   each previewable (its pages inline) and downloadable (PDF). The files live on the promotion's official site
+   (SITES[k].base): the page view <id>.HTM, the PDF <id>.pdf and the page images mag/<id>_<n>.webp.
+   One entry per issue: {id, mag (magazine name), issue, title, d (last in-game date it covers; hidden until the world reaches it),
+   cover (date printed on the cover, optional), dek, pages (number of pages)}. Newest first. */
+const MAGS = {
+ ajpw: [
+  {id:"MAG_SAS91", mag:"Weekly Report", issue:"Summer Action Series '91 Tour Special", title:"Misawa Gets Baba's Revenge", d:"1991-07-27", cover:"8/6", pages:5,
+   dek:"The tour special on the Summer Action Series: Jumbo knees Dr. Death to keep the Triple Crown, Misawa beats Abdullah three falls to none in the Texas Death match, Rude vs. Ace at *****1/4, and fourteen nights for $1,883,507."}
+ ],
+ cmll: [
+  {id:"MAG_DDT01", mag:"Dos de Tres", issue:"Año I, No. 1", title:"¡Pelón! Konnan Retiene", d:"1991-07-28", cover:"24 al 28 de julio, 1991", pages:6,
+   dek:"The first issue covers the week of July 24 to 28: Konnan keeps the title and shaves Vampiro at Verano de Escándalo, the Guerreros become the first World Trios Champions, Cien Caras says he's next, and the week from El Toreo to Arena Neza."}
+ ]
+};
