@@ -366,6 +366,14 @@ const FRONT = {
    (SITES[k].base): the page view <id>.HTM, the PDF <id>.pdf and the page images mag/<id>_<n>.webp.
    One entry per issue: {id, mag (magazine name), issue, title, d (last in-game date it covers; hidden until the world reaches it),
    cover (date printed on the cover, optional), dek, pages (number of pages)}. Newest first. */
+/* The TNM World Wrestling Observer: the weekly newsletter archive on the front page (observerSection in index.html).
+   Each issue: observer/<id>.pdf plus page images observer/pg/<id>_<n>.webp (pdftoppm -r 150, then WebP).
+   An issue stays hidden until the World Clock reaches its date d. To add one, add an entry here; no page code changes. */
+const OBSERVER = [
+ {id:"OBS_19910729", issue:"July 29, 1991", week:"Week of July 22–28, 1991", title:"All Japan Draws $890,000 in Three Nights; Hogan Can't Half-Fill Buildings", d:"1991-07-29", pages:19,
+  dek:"The Budokan sellout and the Summer Action Series totals, Owen Hart and the Boss Man hurt, the Rockers, Simmons pins Luger in 63 seconds, the Worldwide cease-and-desist, the GWF's ESPN deal, Verano de Escándalo, TV ratings, gates, the Draw Index, and results from all eleven promotions."}
+];
+
 const MAGS = {
  ajpw: [
   {id:"MAG_SAS91", mag:"Weekly Report", issue:"Summer Action Series '91 Tour Special", title:"Misawa Gets Baba's Revenge", d:"1991-07-27", cover:"8/6", pages:5,

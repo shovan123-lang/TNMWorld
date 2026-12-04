@@ -785,7 +785,7 @@ table.tf-reigns tr.now td{background:color-mix(in srgb,#b8862b 10%,transparent)}
 const P={}, E=[], ARTICLES={}, CONTRACTS={}, FINANCE={}, SITES={}, BANNER_SVG={};
 </script>
 <script src="data/titles.js?v=18d5f7ef"></script>
-<script src="data/world.js?v=2ecf5d9e"></script>
+<script src="data/world.js?v=obs0729a"></script>
 <script src="data/around.js?v=4c89bd90"></script>
 <script src="data/births.js?v=6c59314bt"></script>
 <script src="tools/talent_engine.js?v=61bf1489"></script>
@@ -1830,6 +1830,7 @@ function viewHome(){
     <div class="cb-btns">${ORDER.map(k=>{const t=P[k].titles[0];return `<button type="button" class="cb-btn" data-k="${k}" style="--c:${P[k].c}" aria-expanded="false"><span class="cb-top">${pchip(k)}<span class="cb-t">${esc(t[0])}</span></span><span class="cb-h">${esc(t[1])}</span></button>`}).join('')}</div>
     <div class="cb-panel" id="cbpanel" hidden></div>
   </div>
+  ${observerSection()}
 
   <section class="grid g2 col-rule">
     <div>
@@ -2672,6 +2673,16 @@ function bindPromoTalent(k){
   const dr=$('#ptfdir');if(dr)dr.onclick=()=>{ptfDir=-ptfDir;dr.textContent=tfDirLabel(ptfSort,ptfDir);redraw();};
   const g=$('#ptftag');if(g)g.onchange=()=>{ptfTag=g.value;redraw();};
 }
+/* The Observer archive on the front page (OBSERVER in data/world.js): every issue up to the World Clock, newest first, collapsed until opened */
+function observerSection(){
+  if(typeof OBSERVER==='undefined')return '';
+  const list=OBSERVER.filter(m=>m.d<=WORLD_DATE).sort((a,b)=>b.d.localeCompare(a.d));if(!list.length)return '';
+  const img=(m,n)=>`observer/pg/${m.id}_${n}.webp`,pdf=m=>`observer/${m.id}.pdf`;
+  return `<details class="arch-dd mags obs-arch"><summary><h2 class="sec"><span>The Observer Archive</span><small>TNM World Wrestling Observer · ${list.length} issue${list.length===1?'':'s'}</small><span class="arch-tog"></span></h2></summary>
+  ${list.map(m=>`<div class="mag"><a class="mcov" href="${pdf(m)}" target="_blank" rel="noopener"><img src="${img(m,1)}" alt="Observer, ${esc(m.issue)}, page 1" loading="lazy"></a>
+    <div><div class="mk">${esc(m.issue)} · ${esc(m.week)}</div><h3>${esc(m.title)}</h3><p>${esc(m.dek)}</p>
+    <div class="mact"><a class="mbtn" href="${pdf(m)}" target="_blank" rel="noopener">Read it here</a><a class="mbtn" href="${pdf(m)}" download="TNM World Wrestling Observer ${esc(m.d)}.pdf">Download PDF</a><span class="mute" style="font-family:var(--cond);font-size:13px">${m.pages} pages</span></div></div>
+    <details class="mprev" data-keep><summary class="mbtn"></summary><div class="mpages">${Array.from({length:m.pages},(_,i)=>`<a href="${img(m,i+1)}" target="_blank" rel="noopener"><img src="${img(m,i+1)}" alt="Page ${i+1}" loading="lazy"></a>`).join('')}</div></details></div>`).join('')}</details>`;}
 /* Magazines archive at the bottom of a promotion's Overview (MAGS in data/world.js); issues the world hasn't reached stay hidden */
 function magSection(k){
   if(typeof MAGS==='undefined'||!MAGS[k]||!SITES[k])return '';
