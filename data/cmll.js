@@ -140,3 +140,6 @@ FINANCE.cmll.other.push({"d":"1991-07-28","stream":"Sponsorships","amt":3000,"no
 
 /* Magazine (2026-12-04): Dos de Tres No. 1, on the official CMLL site. */
 (function(){let g=SITES.cmll.arch.find(x=>x[0]==="Magazines");if(!g){g=["Magazines",[]];SITES.cmll.arch.push(g);}if(!g[1].some(l=>l[1]==="MAG_DDT01"))g[1].push(["Dos de Tres · Año I, No. 1 · 7.24 to 7.28","MAG_DDT01"]);})();
+
+/* Archive link (2026-12-04): Arena Neza 7/28, fan appreciation, on the official CMLL site. */
+(function(){const g=SITES.cmll.arch.find(x=>x[0]==="House Shows");if(g&&!g[1].some(l=>l[1]==="ARENA_NE"))g[1].unshift(["Día del Aficionado · Arena Neza · 7.28","ARENA_NE"]);const e=E.find(x=>x.p==="cmll"&&x.d==="1991-07-28");if(e)e.link="ARENA_NE";})();
