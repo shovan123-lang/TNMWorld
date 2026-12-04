@@ -176,6 +176,11 @@ SHOWS+=[
    "Martha Villalobos","Neftaly","Rossy Moreno","Lady Apache","Xóchitl Hamada","Zuleyma",
    "Konnan","Atlantis","Rayo De Jalisco Jr","Vampiro Canadiense","Kamala","Black Magic",
    "Cien Caras","Máscara Año 2000","Universo 2000"]),
+ dict(p="cmll",d="1991-07-28",show="Nezahualcóyotl · Fan appreciation (Arena Neza)",mult=1,gate=25056,logged=9100,  # per-appearance total
+  people=["Mascarita Sagrada","Octagoncito","Justicierito","Espectrito","Pierrothito","Pequeño Goliath",
+   "Lola González","Pantera Sureña","Negro Casas","Satánico",
+   "Atlantis","Rayo De Jalisco Jr","Ángel Azteca","Cien Caras","Máscara Año 2000","Universo 2000",
+   "Konnan",*BRAZOS,"Eddie Guerrero","Chavo Guerrero","Art Barr"]),
 ]
 
 # ---- Salaried promotions (WWF, WCW): salary accrues day by day through the world date.

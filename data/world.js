@@ -65,6 +65,9 @@ const SPOTLIGHT = TALENT_FILES[0];
 
 // Headline ticker: newest first. The site shows at most 15, keeping every promotion's newest.
 const TICKER = [
+["<b>CMLL</b> Neza: Guerreros win without Fuerza; Konnan tells Cien Caras he's next", "cmll-guerreros-without-fuerza-0728"],
+["<b>WCW</b> Pro: Orndorff and Steiner win the semis; TV Title final set for 8/4", "wcw-pro-ep3-0728"],
+["<b>WWF</b> Challenge: the Mountie stalls on the Jailhouse challenge; LOD beat the Orient Express", "wwf-challenge-ep2-0728"],
  [
   "<b>AJPW</b> Budokan sellout: Jumbo pins Williams to keep the Triple Crown; Rude and Ace go *****1/4",
   "ajpw-budokan-jumbo-knees-williams-0727"
