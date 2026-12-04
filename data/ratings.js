@@ -76,6 +76,7 @@ const RATINGS = {
     {id: "saturday", p: "wcw", name: "WCW Saturday Night", short: "Saturday Night", match: /^WCW Saturday Night\b/i, outlet: "TBS, Saturday evening", base: 2.9, min: 2.0, max: 3.8, unit: "nielsen"},
     {id: "pro", p: "wcw", name: "WCW Pro", short: "WCW Pro", match: /^WCW Pro\b/i, outlet: "Syndication, Saturday morning", base: 1.7, min: 1.1, max: 2.5, unit: "nielsen"},
     {id: "championship", p: "uswa", name: "USWA Championship TV", short: "Championship TV", match: /^Championship (Wrestling|TV)\b/i, outlet: "WMC-TV Memphis, Saturday morning, live", base: 9.5, min: 6.0, max: 14.0, sameDay: 1, unit: "local"},
+    {id: "mlw", p: "gwf", name: "GWF Major League Wrestling", short: "MLW (ESPN)", match: /^GWF Major League Wrestling\b/i, outlet: "ESPN, weekdays 4:00 pm ET (from 7/29/91)", base: 0.9, min: 0.5, max: 1.4, sameDay: 1, unit: "nielsen"},
     {id: "redzone", p: "gwf", name: "GWF Red Zone", short: "Red Zone", match: /^GWF Red Zone\b/i, outlet: "Syndication, Sunday morning (from 7/28/91)", base: 0.8, min: 0.4, max: 1.4, unit: "nielsen"},
     {id: "worldwide", p: "uswa", name: "USWA Mid-South Showcase", short: "Mid-South Showcase", match: /^(Worldwide|Mid-South Showcase)\b/i, outlet: "Regional syndication · called Worldwide through 7/17/91", base: 3.5, min: 2.0, max: 5.5, sameDay: 1, unit: "local"},
     {id: "wpw", p: "njpw", name: "World Pro Wrestling", short: "World Pro Wrestling", match: /TV Asahi|World Pro Wrestling|TV taping/i, tour: 1, outlet: "TV Asahi", base: 6.2, min: 4.0, max: 9.0, unit: "vr"},

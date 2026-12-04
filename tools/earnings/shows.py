@@ -172,6 +172,10 @@ SHOWS+=[
   people=["Akihito Ichihara","Eiji Ezaki","Kevin Sullivan","Mark Starr","Eriko Tsuchiya","Keiko Iwami","Grigory Verichev",
    "Katsuji Ueda","Leon Spinks","Koba Kurtanidze","Big Titan","The Gladiator","Sambo Asako","Ricky Fuji","Atsushi Onita",
    "Mr. Pogo","Tarzan Goto"]),
+ dict(p="fmw",d="1991-07-29",show="Settsu · Summer tour (parking lot)",mult=1,gate=17520,logged=6530,  # per-appearance total
+  people=["Eiji Ezaki","Masashi Honda","Akihito Ichihara","Yukihide Ueno","Kevin Sullivan","Jimmy Backlund","Megumi Kudo",
+   "Yukie Nabeno","Combat Toyoda","Eriko Tsuchiya","Sabu","Boris Gogichashvili","Mitsuhiro Matsunaga","Sambo Asako",
+   "Mr. Pogo","Horace Boulder","Atsushi Onita","Ricky Fuji"]),
  dict(p="cmll",d="1991-07-27",show="Mexico City · Sábado de Lucha Libre (Arena Coliseo)",mult=1,gate=45360,logged=10250,  # per-appearance total
   people=["Mascarita Sagrada","Misteriosito","Aguilita Solitaria","Espectrito","Pequeño Cobarde","Piratita Morgan",
    "Irma Aguilar","Irma González","Vicky Carranza","Karla Ivonne","La Arpía","La Briosa","Blue Panther","MS-1",
