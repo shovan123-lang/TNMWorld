@@ -79,3 +79,6 @@ Object.assign(ARTICLES, {"njpw-young-lions-0725": {"p": "njpw", "news": 1, "by":
 
 /* Published at the 7/28/1991 clock advance: shows run 7/27/1991. */
 (function(){const r=P.njpw.roster.find(x=>x[0]==="The Blue Blazer");if(r)r[1]="INJ:Owen Hart tore his right biceps (WWF Rosemont 7/27). Off the Sumo Hall trip; return To establish · also WWF";})();
+
+/* Archive link (2026-12-04): Summer Crush '91 Night 9, Sendai 7/22, on the official NJPW site. */
+(function(){const g=SITES.njpw.arch.find(x=>x[0]==="Annual Tours");if(g&&!g[1].some(l=>l[1]==="SUMMER-8"))g[1].push(["Summer Crush '91 · Night 9 · Sendai, Miyagi Gymnasium · 7.22","SUMMER-8"]);const e=E.find(x=>x.p==="njpw"&&x.d==="1991-07-22");if(e)e.link="SUMMER-8";})();
