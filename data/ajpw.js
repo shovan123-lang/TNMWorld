@@ -106,3 +106,6 @@ P.ajpw.desk.unshift("Budokan 7/27: 14,000 at $40 = $560,000 (sellout), merch $28
 (function(){const r=P.ajpw.roster.find(x=>x[0]==="Steve Williams");if(r)r[1]="INJ:Sprained ankle (Budokan 7/27), out ~1 AJPW card. Returns at the fall tour (date To establish) · 31 · Miracle Violence, World Tag Champ";})();
 (function(){const r=P.ajpw.roster.find(x=>x[0]==="Davey Boy Smith");if(r)r[1]="British Bulldogs · Last AJPW date Budokan 7/27 (lost to Kobashi); back to the WWF 7/29";})();
 P.ajpw.departures.push(["Davey Boy Smith","Last All Japan date Budokan 7/27 (lost to Kobashi, ****). Back in the WWF 7/29."]);
+
+/* Magazine (2026-12-04): the Summer Action Series '91 tour special, on the official AJPW site. */
+(function(){let g=SITES.ajpw.arch.find(x=>x[0]==="Magazines");if(!g){g=["Magazines",[]];SITES.ajpw.arch.push(g);}if(!g[1].some(l=>l[1]==="MAG_SAS91"))g[1].push(["Weekly Report · Summer Action Series '91 Tour Special · finale 7.27","MAG_SAS91"]);})();

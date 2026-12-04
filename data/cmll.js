@@ -137,3 +137,6 @@ P.cmll.desk.unshift("Arena Neza 7/28: 2,320 (58%) at $10.80 = $25,056, merch $5,
 
 /* Site to-do, clock advance to 7/29/1991: Cerveza Montealto's Televisa presenting fee for the Verano episode (rated 10.7, so the $1,000 bonus is due). */
 FINANCE.cmll.other.push({"d":"1991-07-28","stream":"Sponsorships","amt":3000,"note":"Cerveza Montealto, Televisa presenting fee, Verano episode"},{"d":"1991-07-28","stream":"Sponsorships","amt":1000,"note":"Cerveza Montealto, ratings bonus: Verano episode rated 10.7 (10.0 or more)"});
+
+/* Magazine (2026-12-04): Dos de Tres No. 1, on the official CMLL site. */
+(function(){let g=SITES.cmll.arch.find(x=>x[0]==="Magazines");if(!g){g=["Magazines",[]];SITES.cmll.arch.push(g);}if(!g[1].some(l=>l[1]==="MAG_DDT01"))g[1].push(["Dos de Tres · Año I, No. 1 · 7.24 to 7.28","MAG_DDT01"]);})();
