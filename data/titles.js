@@ -2,7 +2,7 @@
    Championships section of each Talent File. One entry per reign: c = champion, w = date won, e = event,
    h = how, r = rating, d = days held, cur = current champion, def = defenses [date, how, rating], v = vacancy. */
 const TITLE_LEDGER = [
-{id:"uswa",name:"USWA",full:"United States Wrestling Association",home:"Memphis, TN",c:"#4f78c4",asof:"7/24/1991",url:"https://shovan123-lang.github.io/USWA/HTML/WELCOME.HTM",titles:[
+{id:"uswa",name:"USWA",full:"United States Wrestling Association",home:"Memphis, TN",c:"#4f78c4",asof:"7/27/1991",url:"https://shovan123-lang.github.io/USWA/HTML/WELCOME.HTM",titles:[
  {t:"Unified World Heavyweight",L:[
   {v:1,w:"9/1/1990",e:"Championship TV S1E1",h:"Vacant. Eddie Marlin announces a one-night tournament for October 8 at the Mid-South Coliseum."},
   {c:"Jerry Lawler",w:"10/8/1990",e:"Unified Title Tournament, Memphis",h:"Tournament final: Lawler made Terry Funk submit to a sleeperhold in 9:26.",r:"***3/4",d:105,def:[
@@ -16,11 +16,12 @@ const TITLE_LEDGER = [
    ["1/19/1991","Lawler beat Robert Fuller by countout in 14:45.","***1/4"]]},
   {c:"Andre the Giant",w:"Jan. 1991",e:"Gauntlet For The Gold",h:"Andre pinned Jerry Lawler with the elbowdrop in 5:23.",r:"**1/2",d:42,def:[
    ["2/23/1991","Andre beat Robert Fuller by disqualification in 7:25.","*3/4"]]},
-  {c:"Bret Hart",w:"3/4/1991",e:"Fully Loaded, Memphis",h:"No-countout, no-DQ: Hart pinned Andre the Giant with an inside cradle in 27:50.",r:"**1/4",d:135,cur:1,def:[
+  {c:"Bret Hart",w:"3/4/1991",e:"Fully Loaded, Memphis",h:"No-countout, no-DQ: Hart pinned Andre the Giant with an inside cradle in 27:50.",r:"**1/4",d:145,cur:1,def:[
    ["4/8/1991","Hart made Jacques Rougeau submit to the Sharpshooter in 21:22.","*****"],
    ["4/13/1991","Hart and Eddie Gilbert went to a draw in 1:00:11.","****1/4"],
    ["4/27/1991","Hart made Toshiaki Kawada submit to a scorpion deathlock in 34:12.","*****3/4"],
-   ["7/1/1991","Hart made Kerry Von Erich submit to the Sharpshooter in 30:16.","****1/4"]]}
+   ["7/1/1991","Hart made Kerry Von Erich submit to the Sharpshooter in 30:16.","****1/4"],
+   ["7/27/1991", "Nashville: Hart made Jeff Jarrett submit to the Sharpshooter in 20:14, then shoved Kerry Von Erich with the belt and started a brawl.", "****1/4"]]}
  ]},
  {t:"Southern Heavyweight",L:[
   {v:1,w:"9/1/1990",e:"Championship TV S1E1",h:"The title is vacant when the USWA archive begins."},
@@ -44,7 +45,7 @@ const TITLE_LEDGER = [
    ["2/1/1991","Jarrett beat Eddie Gilbert by countout in 9:10.","**3/4"],
    ["2/2/1991","Jarrett beat Scotty Flamingo by disqualification in 23:41.","**3/4"],
    ["2/9/1991","Eddie Gilbert beat Jarrett by countout in 14:15.","***1/2"]]},
-  {c:"Steve Austin",w:"2/11/1991",e:"Memphis, TN",h:"Austin pinned Jeff Jarrett after hitting him with a fire extinguisher in 8:03.",r:"**3/4",d:156,cur:1,def:[
+  {c:"Steve Austin",w:"2/11/1991",e:"Memphis, TN",h:"Austin pinned Jeff Jarrett after hitting him with a fire extinguisher in 8:03.",r:"**3/4",d:166,cur:1,def:[
    ["3/1/1991","Austin pinned Jeff Jarrett with the Stun Gun in 15:33.","***1/4"],
    ["3/4/1991","No-countout, no-DQ: Austin pinned Jeff Jarrett in 13:54.","***1/4"],
    ["3/29/1991","Austin pinned Sweet Daddy Falcone in 6:12.","*1/4"],
@@ -54,7 +55,8 @@ const TITLE_LEDGER = [
    ["5/24/1991","Austin pinned Nightmare Danny Davis with the Stun Gun in 10:26.","**3/4"],
    ["6/1/1991","Managers banned from ringside: Austin pinned The Spellbinder with the Stun Gun.","***1/2"],
    ["7/1/1991","Austin pinned Brickhouse Brown with the Stun Gun in 15:05.","***"],
-   ["7/13/1991","Austin and Diamond Studd went to a double countout in 21:15.","****"]]}
+   ["7/13/1991","Austin and Diamond Studd went to a double countout in 21:15.","****"],
+   ["7/27/1991", "Nashville: Austin pinned Brickhouse Brown with the Stun Gun in 14:09 after Missy Hyatt's brass knuckles.", "***"]]}
  ]},
  {t:"World Tag Team",L:[
   {v:1,w:"9/1/1990",e:"Championship TV S1E1",h:"Stripped from Don Harris & Brian Lee after they refused to sign exclusive USWA contracts."},
@@ -86,15 +88,17 @@ const TITLE_LEDGER = [
    ["7/10/1991","Dundee pinned Chris Adams with the piledriver in 17:10.","**1/2"]]}
  ]}
 ]},
-{id:"wcw",name:"WCW",full:"World Championship Wrestling",home:"Atlanta, GA",c:"#6d6be0",asof:"7/24/1991",url:"https://shovan123-lang.github.io/WCW1/HTML/WELCOME.HTM",titles:[
+{id:"wcw",name:"WCW",full:"World Championship Wrestling",home:"Atlanta, GA",c:"#6d6be0",asof:"7/28/1991",url:"https://shovan123-lang.github.io/WCW1/HTML/WELCOME.HTM",titles:[
  {t:"World Heavyweight",L:[
   {v:1,w:"7/6/1991",e:"Saturday Night, Atlanta",h:"Jim Herd announces Ric Flair is gone and the title is vacant. A new belt is unveiled; the champion will be crowned in a cage at the Great American Bash."},
   {c:"Lex Luger",w:"7/14/1991",e:"Great American Bash 1991",h:"Cage match for the vacant title: Luger pinned Barry Windham after a piledriver in 23:07.",r:"****",d:4,def:[]},
-  {c:"Nikita Koloff",w:"7/18/1991",e:"House show, Cleveland",h:"Koloff beat Lex Luger, who passed out in a front facelock, in 23:17.",r:"***1/2",d:5,cur:1,def:[
+  {c:"Nikita Koloff",w:"7/18/1991",e:"House show, Cleveland",h:"Koloff beat Lex Luger, who passed out in a front facelock, in 23:17.",r:"***1/2",d:10,cur:1,def:[
    ["7/19/1991","Koloff beat Lex Luger by disqualification in 15:23 when Harley Race and Mr. Hughes interfered.","**3/4"],
    ["7/22/1991", "House show, Nashville: Koloff beat Lex Luger by count-out in 16:21.", "*1/4"],
    ["7/23/1991", "House show, Inglewood: Koloff and Lex Luger went to a double count-out in 16:56. Koloff kept the title.", "*3/4"],
-   ["7/24/1991", "TV taping, San Diego: Koloff beat Mr. Hughes by disqualification in 12:04 when Harley Race and Lex Luger broke up the pin. Ron Simmons made the save.", "1/2*"]]}
+   ["7/24/1991", "TV taping, San Diego: Koloff beat Mr. Hughes by disqualification in 12:04 when Harley Race and Lex Luger broke up the pin. Ron Simmons made the save.", "1/2*"],
+   ["7/26/1991", "House show, Oakland: Koloff beat Lex Luger by disqualification in 20:54 when Harley Race and Mr. Hughes interfered. Luger laid Koloff out with the belt afterward.", "*3/4"],
+   ["7/28/1991", "House show, El Paso: Koloff beat Lex Luger by disqualification in 18:05 when Harley Race broke up the piledriver pin.", "**1/2"]]}
  ]},
  {t:"United States Heavyweight",L:[
   {c:"Sting",w:null,e:null,h:null,x:"Lost 7/19/1991",def:[
@@ -108,25 +112,31 @@ const TITLE_LEDGER = [
  ]},
  {t:"World Tag Team",L:[
   {v:1,w:"7/2/1991",e:"Ritz-Epps Center, Ft. Bragg, NC",h:"The tag titles are vacant. A one-night tournament is advertised for Johnson City on 7/20."},
-  {c:"The Fabulous Freebirds",m:"Michael Hayes & Jimmy Garvin",w:"7/20/1991",e:"Saturday Night, Johnson City",h:"Won the one-night tournament: beat the Bruise Brothers (Hayes victory roll on Don Harris, 10:49), then the Young Pistols in the final when Hayes pinned Tracy Smothers with a DDT after Diamond Dallas Page tripped him, 12:44.",r:"***",d:3,cur:1,def:[
+  {c:"The Fabulous Freebirds",m:"Michael Hayes & Jimmy Garvin",w:"7/20/1991",e:"Saturday Night, Johnson City",h:"Won the one-night tournament: beat the Bruise Brothers (Hayes victory roll on Don Harris, 10:49), then the Young Pistols in the final when Hayes pinned Tracy Smothers with a DDT after Diamond Dallas Page tripped him, 12:44.",r:"***",d:8,cur:1,def:[
    ["7/21/1991","House show, Knoxville: Michael Hayes pinned Jim Brunzell of the Killer Bees with the DDT in 10:07.","**1/2"],
    ["7/22/1991", "House show, Nashville: the Young Pistols won by disqualification in 18:51 when Paul E. Dangerously interfered against Tracy Smothers. The Freebirds kept the titles.", "**1/2"],
-   ["7/23/1991", "House show, Inglewood: Michael Hayes pinned the Junk Yard Dog with the DDT in 12:42 to beat Tracy Smothers & JYD.", "*"]]}
+   ["7/23/1991", "House show, Inglewood: Michael Hayes pinned the Junk Yard Dog with the DDT in 12:42 to beat Tracy Smothers & JYD.", "*"],
+   ["7/26/1991", "House show, Oakland: Michael Hayes pinned Steve Armstrong with the DDT in 15:46 to beat the Young Pistols.", "***3/4"],
+   ["7/28/1991", "House show, El Paso: Tom Zenk & Brian Pillman won by disqualification in 14:06 when Diamond Dallas Page broke up Zenk's pin on Hayes. The Freebirds kept the titles.", "**1/2"]]}
  ]},
  {t:"World Television",L:[
   {v:1,w:"7/9/1991",e:"WCW Pro TV taping",h:"The title is vacant. A tournament on WCW Pro will crown the new champion; it is under way."}
  ]}
 ]},
-{id:"wwf",name:"WWF",full:"World Wrestling Federation",home:"Stamford, CT",c:"#3b9be0",asof:"7/21/1991",url:"https://shovan123-lang.github.io/WWF/HTML/WELCOME.HTM",titles:[
+{id:"wwf",name:"WWF",full:"World Wrestling Federation",home:"Stamford, CT",c:"#3b9be0",asof:"7/28/1991",url:"https://shovan123-lang.github.io/WWF/HTML/WELCOME.HTM",titles:[
  {t:"World Heavyweight",L:[{c:"Hulk Hogan",cur:1,def:[
    ["7/14/1991","Special referee Jim Duggan: Hogan pinned Sgt. Slaughter with the big leg drop.","**3/4"],
-   ["7/21/1991","Hogan pinned the Warlord with the big leg drop in 13:44. Harvey Wippleman interfered; Sid Justice in the Warlord's corner. Maple Leaf Gardens, Toronto.","-*1/2"]]}]},
+   ["7/21/1991","Hogan pinned the Warlord with the big leg drop in 13:44. Harvey Wippleman interfered; Sid Justice in the Warlord's corner. Maple Leaf Gardens, Toronto.","-*1/2"],
+   ["7/26/1991", "Flag match: Hogan beat Sgt. Slaughter by taking down the American flag in 20:00. Cow Palace, San Francisco.", "**3/4"]]}]},
  {t:"Intercontinental Heavyweight",L:[{c:"Mr. Perfect",cur:1,def:[
    ["7/5/1991","Perfect pinned Davey Boy Smith with the Perfect-Plex in 17:35.","***1/2"],
    ["7/8/1991","Perfect pinned Tito Santana after outside interference in 24:16.","**1/4"],
    ["7/14/1991","Perfect pinned Owen Hart with a roll-up in 15:14.","***"],
    ["7/20/1991","Perfect pinned Dino Bravo with the Perfect-Plex in 12:09 after Bobby Heenan tripped Bravo.","**"],
-   ["7/21/1991","Perfect pinned SATO with the Perfect-Plex in 14:03 after Bobby Heenan grabbed SATO's foot on the top rope. Maple Leaf Gardens, Toronto.","****1/4"]]}]},
+   ["7/21/1991","Perfect pinned SATO with the Perfect-Plex in 14:03 after Bobby Heenan grabbed SATO's foot on the top rope. Maple Leaf Gardens, Toronto.","****1/4"],
+   ["7/26/1991", "Perfect pinned Shane Douglas with the Perfect-Plex in 12:07. Cow Palace, San Francisco.", "***1/2"],
+   ["7/27/1991", "Perfect pinned Owen Hart with the Perfect-Plex in 14:04 after Bobby Heenan pulled Owen off the top rope. Owen tore his right biceps. Rosemont Horizon.", "****"],
+   ["7/28/1991", "Perfect beat Jake Roberts by count-out in 14:16. New Haven Coliseum.", "*1/4"]]}]},
  {t:"World Tag Team",L:[{c:"The Nasty Boys",m:"Brian Knobbs & Jerry Sags",x:"Lost 7/20/1991",def:[
    ["7/1/1991","Beat the Rockers.","**1/4"],
    ["7/10/1991","Beat the Legion of Doom.","*1/2"],
@@ -134,11 +144,12 @@ const TITLE_LEDGER = [
   {c:"The Legion of Doom",m:"Road Warrior Hawk & Road Warrior Animal",w:"7/20/1991",e:"Broadcast house show, the Spectrum, Philadelphia",h:"Death Match, first to seven falls: LOD beat the Nasty Boys 7 falls to 4 in 55:59. Hawk took all seven, two by disqualification for Jimmy Hart's interference.",r:"**1/2",d:1,cur:1,def:[["7/21/1991","Hawk pinned Hercules with a flying clothesline in 11:40 to beat Power & Glory. Animal hurt his elbow. Maple Leaf Gardens, Toronto.","**3/4"]]}]},
  {t:"Million Dollar Championship",holder:"Ted DiBiase",note:"No title matches in the archive yet."}
 ]},
-{id:"ajpw",name:"AJPW",full:"All Japan Pro Wrestling",home:"Tokyo",c:"#e8252d",asof:"7/23/1991",url:"https://shovan123-lang.github.io/AJPW/HTML/WELCOME.HTM",titles:[
+{id:"ajpw",name:"AJPW",full:"All Japan Pro Wrestling",home:"Tokyo",c:"#e8252d",asof:"7/27/1991",url:"https://shovan123-lang.github.io/AJPW/HTML/WELCOME.HTM",titles:[
  {t:"Triple Crown Heavyweight",L:[{c:"Jumbo Tsuruta",cur:1,def:[
    ["7/3/1991","Jumbo pinned Toshiaki Kawada with the Jumbo knee in 9:13.","***"],
    ["7/15/1991","Jumbo pinned Kenta Kobashi with a backdrop driver in 18:55.","****1/4"],
-   ["7/19/1991","Jumbo pinned Dory Funk Jr. with a backdrop driver in 16:40.","***3/4"]]}]},
+   ["7/19/1991","Jumbo pinned Dory Funk Jr. with a backdrop driver in 16:40.","***3/4"],
+   ["7/27/1991", "Nippon Budokan (Night 14): Jumbo pinned Steve Williams with the Jumbo Knee in 17:36. Williams sprained his ankle.", "****"]]}]},
  {t:"World Tag Team",L:[
   {c:"Misawa & Kawada",m:"Mitsuharu Misawa & Toshiaki Kawada",x:"Lost 7/15/1991",def:[
    ["7/11/1991","Beat Rick Rude & Abdullah the Butcher.","***1/2"]]},
@@ -151,7 +162,8 @@ const TITLE_LEDGER = [
    ["7/5/1991","Retained in a match alongside the Miracle Violence Connection.","**3/4"],
    ["7/9/1991","Beat Kenta Kobashi & Akira Taue.","****1/4"],
    ["7/11/1991","Beat Yoshinari Ogawa & Masao Inoue.","***1/4"],
-   ["7/17/1991","Kroffat pinned Davey Boy Smith with a tiger driver to beat the British Bulldogs in 15:06.","***1/4"]]}]},
+   ["7/17/1991","Kroffat pinned Davey Boy Smith with a tiger driver to beat the British Bulldogs in 15:06.","***1/4"],
+   ["7/27/1991", "Nippon Budokan (Night 14): Bobby Fulton passed out in Dan Kroffat's Fujiwara armbar in 7:15 to give Can-Am the win over the Fantastics.", "**3/4"]]}]},
  {t:"World Junior Heavyweight",note:"To confirm. No title matches in the archive yet."}
 ]},
 {id:"njpw",name:"NJPW",full:"New Japan Pro Wrestling",home:"Tokyo",c:"#f0a800",asof:"7/22/1991",url:"https://shovan123-lang.github.io/NJPW/HTML/WELCOME.HTM",titles:[
@@ -167,7 +179,7 @@ const TITLE_LEDGER = [
  {t:"IWGP Junior Heavyweight",L:[{c:"Jushin Liger",cur:1,def:[
    ["7/5/1991","Liger pinned El Samurai with a moonsault in 10:55.","***3/4"]]}]}
 ]},
-{id:"cmll",name:"CMLL",full:"Consejo Mundial de Lucha Libre",home:"Arena México",c:"#3f6fd8",asof:"7/26/1991",url:"https://shovan123-lang.github.io/CMLL/HTML/WELCOME.HTM",titles:[
+{id:"cmll",name:"CMLL",full:"Consejo Mundial de Lucha Libre",home:"Arena México",c:"#3f6fd8",asof:"7/28/1991",url:"https://shovan123-lang.github.io/CMLL/HTML/WELCOME.HTM",titles:[
  {t:"Mexican National Heavyweight",L:[{c:"Konnan",cur:1,def:[
    ["7/8/1991","Konnan beat Vampiro Canadiense by disqualification in 14:30.","*1/4"],
    ["7/17/1991","Cien Caras beat Konnan by countout in 15:54 in Acapulco; the title can't change on a countout.","*3/4"],
@@ -190,7 +202,7 @@ const TITLE_LEDGER = [
  {t:"British Heavy-Middleweight",note:"To establish. No title matches in the archive yet."},
  {t:"British Tag Team",note:"To establish. No title matches in the archive yet."}
 ]},
-{id:"fmw",name:"FMW",full:"Frontier Martial-Arts Wrestling",home:"Tokyo",c:"#1f55a6",asof:"7/26/1991",url:"https://shovan123-lang.github.io/FMW/",titles:[
+{id:"fmw",name:"FMW",full:"Frontier Martial-Arts Wrestling",home:"Tokyo",c:"#1f55a6",asof:"7/27/1991",url:"https://shovan123-lang.github.io/FMW/",titles:[
  {t:"WWA World Martial Arts Heavyweight",note:"Vacant. No champion yet."},
  {t:"WWA World Women's",L:[{c:"Combat Toyoda",cur:1,def:[
    ["7/26/1991","Summer tour, Tokuyama: Toyoda made Megumi Kudo submit to an abdominal stretch in 17:20.","****1/4"]]}]},

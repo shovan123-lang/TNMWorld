@@ -21,11 +21,11 @@ def main():
         path = os.path.join(ROOT, m.group(1))
         code = open(path, encoding='utf-8').read().replace('</script', '<\\/script')
         return '<script>\n' + code + '\n</script>'
-    html = re.sub(r'<script src="(data/[^"]+\.js)"></script>', inline_script, html)
+    html = re.sub(r'<script src="((?:data|tools)/[^"?]+\.js)(?:\?v=[^"]*)?"></script>', inline_script, html)
 
     def inline_img(m):
         path = os.path.join(ROOT, m.group(1))
-        if not os.path.exists(path):
+        if not os.path.isfile(path):
             return m.group(0)
         mime = mimetypes.guess_type(path)[0] or 'image/webp'
         return 'data:%s;base64,%s' % (mime, base64.b64encode(open(path, 'rb').read()).decode())

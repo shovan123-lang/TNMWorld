@@ -134,3 +134,6 @@ P.cmll.stories.unshift(["Chavo Doesn't Need Fuerza", "Eddie, Chavo and The Love 
 P.cmll.desk.unshift("Arena Neza 7/28: 2,320 (58%) at $10.80 = $25,056, merch $5,220, programs $1,160. Card ***. MOTN: Casas vs. Satánico and the main, ***1/2. No injuries. Card 15, the x5 contract drop: Blue Blazer re-signed for 45 shows. Next: Casas vs. the Infernales, Mascarita vs. Espectrito, Yamada & Lola vs. Diabólica & Pantera.");
 (function(){const r=P.cmll.roster.find(x=>x[0]==="The Blue Blazer");if(r)r[1]="INJ:Owen Hart tore his right biceps (WWF Rosemont 7/27); return To establish · Re-signed for 45 shows (Neza 7/28)";})();
 (function(){const t=P.cmll.titles.find(x=>x[0]==="CMLL World Trios");if(t)t[2]+=" Eddie, Chavo & The Love Machine beat Los Brazos 2-1 in a non-title match at Arena Neza 7/28 with Fuerza left off the team.";})();
+
+/* Site to-do, clock advance to 7/29/1991: Cerveza Montealto's Televisa presenting fee for the Verano episode (rated 10.7, so the $1,000 bonus is due). */
+FINANCE.cmll.other.push({"d":"1991-07-28","stream":"Sponsorships","amt":3000,"note":"Cerveza Montealto, Televisa presenting fee, Verano episode"},{"d":"1991-07-28","stream":"Sponsorships","amt":1000,"note":"Cerveza Montealto, ratings bonus: Verano episode rated 10.7 (10.0 or more)"});

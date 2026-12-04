@@ -1,13 +1,13 @@
 /* TNM World Wrestling Report: world-wide data (world date, ticker, talent exchange, arrivals, departures). */
 
-const WORLD_DATE = "1991-07-28";   // move this forward as the world advances
+const WORLD_DATE = "1991-07-29";   // move this forward as the world advances
 
 const SHARED = [["Bruise Brothers (Ron & Don Harris)", "WCW", "TWA", "Working both for now. WCW Dark Circle. Lost to Landell & Armstrong at Super Summer Sizzler '91."], ["Billy Joe Travis", "TWA", "AJPW", "On the AJPW Summer Action Series (7/5–7/27). Out of the TWA for July."], ["Bam Bam Bigelow", "TWA", "NJPW", "TWA main eventer. Signed with NJPW 7/4 and on the Summer Crush tour through 7/30. Back for TWA 8/2."], ["Rick Rude", "WCW", "AJPW", "Works both. AJPW 7/1, 7/5, 7/9, 7/11 so far. Flew back for Richmond 7/7. Greenville 7/13 and the Bash 7/14 next."], ["Abdullah the Butcher", "WCW", "AJPW", "AJPW 7/1, 7/3, 7/5, 7/9, 7/11. ⚠ Conflict: worked WCW Columbus 7/8 and AJPW Kanazawa 7/9. Pulled from the Bash."], ["Stan Hansen", "USWA", "AJPW", "Shuttles between them. Missed AJPW Niigata 7/7 while in USWA."], ["Dan Spivey", "USWA", "AJPW", "Same shuttle as Hansen. Both join Ellering's USWA stable 7/27."], ["Toshiaki Kawada", "AJPW", "USWA", "USWA deal over: wanted to re-sign, but All Japan asked for him back full-time. Turned down Ellering."], ["Eddie Guerrero", "CMLL", "USWA", "4–0 in CMLL. Not on the USWA July plan after 7/3."], ["El Hijo Del Santo", "CMLL", "USWA", "On both rosters."], ["Jushin Liger", "WCW", "NJPW", "Guest in CMLL Acapulco 7/17, so he misses NJPW Fukuoka 7/18. IWGP Junior Champion. ⚠ Worked NJPW 7/5 and 7/6 while booked in WCW Philly and Atlanta. Sumo Hall title defense vs. El Samurai (replacing the injured Pegasus Kid) depends on WCW dates."], ["Brian Pillman", "WCW", "NJPW", "⚠ Worked NJPW 7/4 and 7/6 around WCW Philly 7/5. Kept off NJPW while he has U.S. dates."], ["Mike Rotunda (IRS)", "WWF", "NJPW", "CMLL Acapulco 7/17 vs. Atlantis. ⚠ IRS in the WWF. Worked NJPW Osaka 7/6, the same night as WWF Anaheim."], ["Owen Hart (Blue Blazer)", "WWF", "NJPW", "CMLL Acapulco 7/17 as the Blazer, then WWF Richfield 7/18. ⚠ Blue Blazer in NJPW 7/4, 7/5, 7/10 around WWF Calgary 7/8 and Edmonton 7/9."], ["Sting", "WCW", "Gave notice to WCW 7/18. Going to NJPW full-time at New Japan's request: G1 Climax in August as the top babyface foreigner, building to Wrestle Kingdom (January 4, 1992, Tokyo Dome). WCW agreed. Last WCW date To establish.", "Listed in NJPW as \"Sting 1992.\" No NJPW dates."], ["El Gigante", "WCW", "NJPW", "NJPW 7/4 and 7/5, WCW Atlanta 7/6. Tight but doable."], ["Great Muta", "WCW", "NJPW", "Same man as Keiji Mutoh (one Talent File). Never booked in both at once: in Japan for New Japan 7/29–8/11 (Morioka, Sumo Hall, G1), off WCW from 7/26. Last WCW date before the trip: San Bernardino 7/25."], ["Big Van Vader", "WCW", "NJPW", "On the NJPW roster. No NJPW dates booked."], ["Masanobu Fuchi", "AJPW", "(NJPW, released)", "Worked NJPW 7/4 and 7/5, then released. AJPW only."], ["Toshiyo Yamada", "CMLL", "Joshi", "Touring CMLL. 2–0, beat Ultimo Dragón and La Diabólica."], ["Black Magic", "CMLL", "ASW", "Foreign rudo in CMLL. Unused by ASW so far; keep him off July ASW Wednesdays."], ["The Lightning Kid", "CMLL", "Power Pro", "CMLL debut 7/12. Power Pro's Power Hour is 7/28."], ["Kevin Sullivan", "FMW", "CMLL?", "Walked out of WCW 7/8 and signed with FMW (50 cards). Debuted on the Summer tour in Sagamihara 7/19: tombstoned Yukihide Ueno and Ricky Fuji, then shook Mr. Pogo's hand. Still talking to CMLL about Gran Prix dates; check before booking him past July."]];
 
 // Arrivals Board (World → Arrivals), April 1991 to January 1992. Women and minis are searched as well as the men (Sean, 2026-11-29). [date, where, wrestler, kind, notes, 1 if on a roster in this world, export file if one is built].
 // kind: "export" (seen in the Wrestling Observer, Aug-Dec 1991, with no TNM export yet: build one; date = the Observer issue), "debut" (career debut: build an export), "arrival" (new promotion: hire or move the export), "gimmick" (new gimmick or return: update the export).
 // In-world arrivals come from each promotion's own `arrivals` list, if it has one.
-const ARRIVALS = [["4/16/91", "WWF", "Beverly Brothers (Beau & Blake)", "gimmick", "Tryout as the Destruction Crew at a Challenge taping in Cedar Rapids. Repackaged as the Beverlys in May. In this world they're on the WWF roster.", 1, ""], ["April '91", "NJPW", "Osamu Nishimura", "debut", "Career debut out of the NJPW dojo.", 1, "NJPW Young Lions 1991.tnm"], ["5/5/91", "FMW", "Eiji Ezaki", "debut", "FMW debut out of the FMW dojo. Future Hayabusa.", 1, "FMW 1991.tnm"], ["5/13/91", "WCW", "Steve Austin", "arrival", "WCW debut vs. Chuck Coates, Fayetteville. In this world he stayed with the USWA.", 1, ""], ["5/19/91", "WCW", "Oz (Kevin Nash)", "gimmick", "Gimmick debut at SuperBrawl, with the Great Wizard. In this world he's on the WCW roster as Ozz.", 1, ""], ["5/19/91", "WCW", "Johnny B. Badd", "arrival", "TV debut at SuperBrawl. In this world he's on USWA's Power Pro roster.", 1, ""], ["5/28/91", "WWF", "Sid Justice", "arrival", "Untelevised debut at a Superstars taping in Tucson. Vignettes from June. In this world he's in the WWF with Harvey Wippleman.", 1, ""], ["6/18/91", "WWF", "Mike Stone (Michael Modest)", "arrival", "WWF TV taping as Mike Stone, in his first year. In this world he's on USWA's Power Pro roster.", 1, ""], ["6/22/91", "FMW", "Masashi Honda", "debut", "FMW debut vs. Akihito Ichihara. Future Mr. Gannosuke.", 1, "FMW 1991.tnm"], ["8/1/91", "Shoot", "Mitsuya Nagai", "debut", "RINGS debut vs. Herman Renting.", 0, ""], ["8/4/91", "Joshi", "Mizuki Endo", "debut", "LLPW debut.", 0, ""], ["9/5/91", "WCW", "Bill Kazmaier", "arrival", "Arrival. \"World's Strongest Man.\"", 0, "Bill Kazmaier.tnm"], ["9/9/91", "WWF", "Scott Taylor", "debut", "Career debut. In this world he's already in the USWA.", 1, ""], ["Sept '91", "WCW", "Van Hammer", "debut", "Career debut. Heavy-metal rocker.", 0, ""], ["9/20/91", "W*ING", "Masayoshi Motegi", "debut", "Career debut. W*ING junior.", 0, ""], ["10/4/91", "Joshi", "Kumiko Maekawa", "debut", "AJW debut. Karate background.", 0, ""], ["10/4/91", "Joshi", "Chikako Shiratori", "debut", "AJW debut.", 0, ""], ["10/21/91", "WWF", "Chris Chavis (Tatanka)", "arrival", "Vignettes first. TV in Feb '92. Also on USWA's Power Pro roster.", 1, ""], ["11/5/91", "WCW", "Marcus Alexander Bagwell", "arrival", "Young babyface. Also on USWA's Power Pro roster.", 1, ""], ["11/10/91", "Indies", "Rick Michaels", "debut", "Georgia.", 0, ""], ["11/10/91", "Indies", "Stevie Richards", "debut", "Philadelphia (date disputed).", 0, ""], ["11/11/91", "WWF", "Chris Walker", "arrival", "Jumps from GWF.", 1, "GWF 1991.tnm"], ["11/18/91", "CMLL", "Rey Bucanero Jr.", "debut", "Age 17, nephew of Pirata Morgan.", 0, "Rey Bucanero Jr 1991.tnm"], ["11/20/91", "Indies", "Glenn Gilbertti", "debut", "Career debut. In this world he's back at the Power Pro academy as a student, re-enrolled with Tony DeVito and Mike Quackenbush.", 1, "Power Pro Rookies 1991.tnm"], ["Late '91", "WWF", "Repo Man", "gimmick", "Gimmick debut for Barry Darsow, after his last match as Demolition Smash (8/24). In this world he's still Smash in Demolition.", 1, ""], ["12/1/91", "WWF", "Owen Hart", "gimmick", "Return to the WWF. In this world he's already in the WWF, and works NJPW and CMLL too.", 1, ""], ["12/2/91", "WWF", "Brian Lee", "arrival", "Arrival.", 0, ""], ["12/7/91", "Shoot", "Volk Han", "debut", "RINGS debut vs. Akira Maeda.", 0, ""], ["12/7/91", "Shoot", "Hans Nijman", "debut", "RINGS, karate bout.", 0, ""], ["12/22/91", "Shoot", "Hiromitsu Kanehara", "debut", "UWF-i, vs. Masakazu Maeda.", 0, ""], ["12/22/91", "Shoot", "Masakazu Maeda", "debut", "UWF-i.", 0, ""], ["1991", "Indies", "Little Guido", "debut", "NJ. Shoot-style base.", 0, ""], ["1991", "Europe", "Alex Wright", "debut", "CWA, age 16. Son of Steve Wright.", 0, ""], ["1991", "Joshi", "Rie Tamada", "debut", "AJW class of '91.", 0, ""], ["1/11/92", "Joshi", "Michiko Omukai", "debut", "AJW. Delayed by injury.", 0, ""], ["7/31/91", "CMLL", "Pierrothito", "debut", "Career debut as a Mini-Estrella. In this world he's already on CMLL's minis roster.", 1, "CMLL 1991.tnm"], ["8/7/91", "W*ING", "Hideki Hosaka", "debut", "Career debut (date not certain).", 0, ""], ["Oct '91", "WCW", "Madusa", "arrival", "Back from All Japan Women. Joins Paul E. Dangerously's Dangerous Alliance at Halloween Havoc (10/27) as Rick Rude's valet. In this world she isn't on a roster yet.", 0, "Women 1991.tnm"], ["11/25/91", "Joshi", "Command Bolshoi", "debut", "Career debut (date not certain).", 0, ""], ["1991", "Mexico", "La Parkita", "debut", "Mini-Estrella debut under a ring name never revealed. Later AAA's La Parkita.", 0, ""], ["8/9/91", "CMLL", "El Hijo del Solitario", "debut", "Arena México debut, teaming with Atlantis and Rayo de Jalisco Jr. to beat Los Brazos two falls to one. Not on CMLL's roster in this world.", 0, ""], ["8/9/91", "CMLL", "El Hijo del Lizmark", "gimmick", "Unmasked as Lizmark's son at Arena México after working as the masked \"El Hijo de ?\" from the Arena Coliseo card of 8/1. Not on CMLL's roster in this world.", 0, ""], ["7/29/91", "USWA", "Randy Harris", "export", "USWA undercard.", 0, ""], ["8/5/91", "WCW", "Lady Blossom", "export", "Valet and manager in WCW.", 0, ""], ["8/5/91", "USWA", "Cousin Harold", "export", "USWA comedy act.", 0, ""], ["8/5/91", "GWF", "Steve Cox", "export", "Global tag team tournament.", 0, ""], ["8/5/91", "GWF", "Mike Davis", "export", "The Dirty Davis Brothers, with Tom Burton.", 0, ""], ["8/5/91", "GWF", "Eric Fontaine", "export", "Global tag team tournament.", 0, ""], ["8/5/91", "GWF", "Rick Garone", "export", "\"Slick\" Rick Garone. Global tag team tournament.", 0, ""], ["8/5/91", "GWF", "Chris Love", "export", "Manager. Later took over the PYTs.", 0, ""], ["8/5/91", "GWF", "Skandor Akbar", "export", "Veteran Texas manager.", 0, ""], ["8/5/91", "NJPW", "Mad Bull Busters", "export", "The American Pit Bulldogs (Mad Bull Rex and partner), working New Japan.", 0, ""], ["8/5/91", "AJPW", "The Destroyer", "export", "Dick Beyer, the veteran masked man, in All Japan. Not the Super Destroyer.", 0, ""], ["8/5/91", "CMLL", "Atila Jr.", "export", "On CMLL cards.", 0, ""], ["8/5/91", "CMLL", "Justiciero", "export", "On CMLL cards.", 0, ""], ["8/5/91", "CMLL", "Gran Sheik", "export", "On CMLL cards.", 0, ""], ["8/5/91", "CMLL", "Hombre Bala", "export", "On CMLL cards.", 0, ""], ["8/5/91", "CMLL", "Septiembre Negro Jr.", "export", "On CMLL cards.", 0, ""], ["8/5/91", "CMLL", "Ángel Blanco Jr.", "export", "On CMLL cards.", 0, ""], ["8/5/91", "CMLL", "Mini-Davis", "export", "Mini referee who works heel in the Mascarita Sagrada vs. Pirata Morgan minis feud.", 0, ""], ["8/5/91", "FMW", "Hurricane Walker", "export", "Working FMW.", 0, ""], ["8/5/91", "FMW", "Pandita", "export", "Mexican mini working FMW.", 0, ""], ["8/5/91", "FMW", "Amigo Ultra", "export", "Mexican luchador working FMW.", 0, ""], ["8/5/91", "FMW", "El Indómito", "export", "UWA luchador; works the lucha matches on FMW cards.", 0, ""], ["8/5/91", "SWS", "Ashura Hara", "export", "SWS (Super World of Sports).", 0, ""], ["8/5/91", "SWS", "Shunji Takano", "export", "SWS (Super World of Sports).", 0, ""], ["8/5/91", "SWS", "Samson Fuyuki", "export", "SWS (Super World of Sports).", 0, ""], ["8/5/91", "SWS", "Takashi Ishikawa", "export", "SWS (Super World of Sports).", 0, ""], ["8/5/91", "SWS", "Ishinriki", "export", "SWS (Super World of Sports).", 0, ""], ["8/5/91", "SWS", "Tatsumi Kitahara", "export", "SWS (Super World of Sports).", 0, ""], ["8/5/91", "SWS", "Akira Katayama", "export", "SWS (Super World of Sports).", 0, ""], ["8/5/91", "SWS", "Apollo Sugawara", "export", "SWS (Super World of Sports).", 0, ""], ["8/5/91", "SWS", "Hiroshi Hatanaka", "export", "SWS (Super World of Sports).", 0, ""], ["8/5/91", "SWS", "Goro Tsurumi", "export", "SWS (Super World of Sports).", 0, ""], ["8/5/91", "SWS", "Kenichi Oya", "export", "SWS (Super World of Sports).", 0, ""], ["8/5/91", "SWS", "Don Arakawa", "export", "SWS (Super World of Sports).", 0, ""], ["8/5/91", "SWS", "Shinichi Nakano", "export", "SWS (Super World of Sports).", 0, ""], ["8/5/91", "SWS", "Road Block", "export", "SWS (Super World of Sports). EVERYONE.TNM has a Roadblock: check it's him before building.", 0, ""], ["8/5/91", "Shoot", "Yoji Anjo", "export", "UWF International.", 0, ""], ["8/5/91", "Joshi", "Bison Kimura", "export", "All Japan Women.", 0, ""], ["8/5/91", "Joshi", "Kyoko Inoue", "export", "All Japan Women.", 0, ""], ["8/5/91", "Joshi", "Takako Inoue", "export", "All Japan Women.", 0, ""], ["8/5/91", "Joshi", "Suzuka Minami", "export", "All Japan Women.", 0, ""], ["8/5/91", "Joshi", "Mariko Yoshida", "export", "All Japan Women.", 0, ""], ["8/5/91", "Joshi", "Bat Yoshinaga", "export", "Joshi veteran.", 0, ""], ["8/5/91", "Joshi", "Eagle Sawai", "export", "JWP.", 0, ""], ["8/5/91", "Joshi", "Mami Kitamura", "export", "JWP.", 0, ""], ["8/5/91", "UWA", "Blue Demon Jr.", "export", "UWA, El Toreo.", 0, ""], ["8/5/91", "UWA", "El Signo", "export", "UWA, El Toreo.", 0, ""], ["8/5/91", "UWA", "Black Power", "export", "UWA, El Toreo.", 0, ""], ["8/5/91", "UWA", "Fishman", "export", "UWA, El Toreo.", 0, ""], ["8/5/91", "UWA", "El Engendro", "export", "UWA, El Toreo.", 0, ""], ["8/5/91", "UWA", "Enrique Vera", "export", "UWA, El Toreo.", 0, ""], ["8/5/91", "UWA", "Tinieblas Jr.", "export", "UWA, El Toreo.", 0, ""], ["8/5/91", "UWA", "Fantasma", "export", "UWA, El Toreo.", 0, ""], ["8/5/91", "UWA", "Super Ratón", "export", "UWA, El Toreo.", 0, ""], ["8/5/91", "UWA", "El Gigante Guerrero", "export", "UWA, El Toreo.", 0, ""], ["8/5/91", "UWA", "Pimpinela Escarlata", "export", "UWA, El Toreo.", 0, ""], ["8/5/91", "UWA", "Canelo Casas", "export", "UWA, El Toreo.", 0, ""], ["8/5/91", "UWA", "Rudy Reyna", "export", "UWA, El Toreo.", 0, ""], ["8/5/91", "UWA", "Villano II", "export", "UWA, El Toreo.", 0, ""], ["8/5/91", "Puerto Rico", "Miguelito Pérez", "export", "WWC.", 0, ""], ["8/5/91", "Puerto Rico", "David Sierra", "export", "WWC.", 0, ""], ["8/12/91", "GWF", "Soul Taker", "export", "On the Global roster.", 0, ""], ["8/12/91", "CMLL", "Cachorro Mendoza", "export", "On CMLL cards.", 0, ""], ["8/12/91", "FMW", "Kim Chu Hwan", "export", "Working FMW.", 0, ""], ["8/12/91", "FMW", "Billy Anderson", "export", "The Mercenaries, out of Tijuana. Worked FMW in December against the Soviets.", 0, ""], ["8/12/91", "Shoot", "Shigeo Miyato", "export", "UWF International.", 0, ""], ["8/12/91", "Shoot", "Duane Koslowski", "export", "Olympic Greco-Roman wrestler; turned pro with Fujiwara Gumi.", 0, ""], ["8/12/91", "UWA", "Caballo Loco", "export", "UWA, El Toreo.", 0, ""], ["8/12/91", "Indies", "Tommy Seabolt", "export", "South Atlantic Pro Wrestling, Carolinas.", 0, ""], ["8/12/91", "Indies", "Rikki Nelson", "export", "South Atlantic Pro Wrestling junior heavyweight champion.", 0, ""], ["8/12/91", "Indies", "Trent Knight", "export", "South Atlantic Pro Wrestling, Carolinas.", 0, ""], ["8/19/91", "WCW", "Big Daddy Dink", "export", "Let go by WCW at the end of August.", 0, ""], ["8/19/91", "USWA", "Godfather Winter", "export", "USWA manager Boss Winter, back under a new name with the Goon Squad.", 0, ""], ["8/19/91", "USWA", "The Goon Squad", "export", "Two green masked men managed by Godfather Winter, brought in for a program with Fuller & Jarrett.", 0, ""], ["8/19/91", "CMLL", "Espectro de Ultratumba", "export", "On CMLL cards.", 0, ""], ["8/19/91", "FMW", "Mitsuteru Tokuda", "export", "FMW undercard.", 0, ""], ["8/19/91", "Joshi", "Yumiko Hotta", "export", "All Japan Women.", 0, ""], ["8/19/91", "Joshi", "Etsuko Mita", "export", "All Japan Women.", 0, ""], ["8/19/91", "Joshi", "Mima Shimoda", "export", "All Japan Women.", 0, ""], ["8/19/91", "Joshi", "Sakie Hasegawa", "export", "All Japan Women.", 0, ""], ["8/19/91", "Joshi", "Shinobu Kandori", "export", "JWP.", 0, ""], ["8/19/91", "Joshi", "Harley Saito", "export", "JWP.", 0, ""], ["8/19/91", "UWA", "Super Pinocchio", "export", "UWA, El Toreo.", 0, ""], ["8/19/91", "Indies", "Jumbo Barretta", "export", "Florida independents.", 0, ""], ["8/21/91", "WWF", "Bob Bradley", "export", "Enhancement talent on WWF house shows and TV. EVERYONE.TNM has a Bobby Bradley: check it's him before building.", 0, ""], ["8/21/91", "WWF", "Ray Odyssey", "export", "WWF tryout at a TV taping. Looked good but got no crowd reaction.", 0, ""], ["8/21/91", "WCW", "Kat LaRoux", "export", "Women's tag on a WCW house show, with Linda Dallas.", 0, ""], ["8/21/91", "FMW", "Koichi Kimura", "export", "FMW undercard.", 0, ""], ["8/21/91", "FMW", "Kahos I", "export", "UWA luchador (the Death Warriors); works the lucha matches on FMW cards.", 0, ""], ["8/21/91", "Shoot", "Bart Vail", "export", "Fujiwara Gumi.", 0, ""], ["8/21/91", "Joshi", "Itsuki Yamazaki", "export", "Joshi veteran.", 0, ""], ["8/21/91", "Indies", "Penelope Paradise", "export", "Florida independents.", 0, ""], ["8/21/91", "Indies", "Steve Doll", "export", "Portland.", 0, ""], ["8/21/91", "Indies", "Mike Miller", "export", "Portland.", 0, ""], ["8/21/91", "Indies", "John Rambo", "export", "Portland.", 0, ""], ["8/21/91", "Indies", "Mike Winner", "export", "Portland.", 0, ""], ["9/6/91", "GWF", "The Maulers", "export", "Tag team on Global cards.", 0, ""], ["9/6/91", "FMW", "Billy Mack", "export", "Teamed with Grigory Verichev in FMW. Also one of Florida's Long Riders.", 0, ""], ["9/6/91", "Joshi", "Cutie Suzuki", "export", "JWP.", 0, ""], ["9/6/91", "Joshi", "Dynamite Kaisei", "export", "JWP. Formerly Miss A.", 0, ""], ["9/6/91", "UWA", "Celestial", "export", "UWA, El Toreo.", 0, ""], ["9/6/91", "UWA", "Lobo Rubio", "export", "UWA, El Toreo.", 0, ""], ["9/6/91", "UWA", "Ángel Mortal", "export", "UWA, El Toreo.", 0, ""], ["9/6/91", "UWA", "El Matemático", "export", "UWA, El Toreo.", 0, ""], ["9/6/91", "UWA", "Villano I", "export", "UWA, El Toreo.", 0, ""], ["9/6/91", "Indies", "Tiger Conway Jr.", "export", "Texas All Pro Wrestling champion.", 0, ""], ["9/9/91", "GWF", "California Connection", "export", "Tag team on Global cards.", 0, ""], ["9/9/91", "GWF", "Dapper Dan", "export", "The American Breed, on Global cards.", 0, ""], ["9/9/91", "GWF", "Chico Cabello", "export", "Teamed with Scorpio (Tony Falk) against the Maulers.", 0, ""], ["9/9/91", "FMW", "Lou Fabbiano", "export", "The Mercenaries; also works as Sheik Abdullah Hussain. Worked FMW in December.", 0, ""], ["9/9/91", "Joshi", "Rumi Kazama", "export", "JWP.", 0, ""], ["9/9/91", "Puerto Rico", "Galán Mendoza", "export", "WWC.", 0, ""], ["9/9/91", "Puerto Rico", "Super Médico #3", "export", "WWC.", 0, ""], ["9/9/91", "Indies", "Gary Royal", "export", "South Atlantic Pro Wrestling, Carolinas.", 0, ""], ["9/16/91", "USWA", "P.Y. Chu Hi", "export", "Phil Hickerson. Jumped Tony Anthony on USWA TV to side with Eric Embry.", 0, ""], ["9/16/91", "Joshi", "Miki Handa", "export", "All Japan Women.", 0, ""], ["9/16/91", "Joshi", "Kaoru Maeda", "export", "All Japan Women.", 0, ""], ["9/16/91", "Indies", "Vicious Vicki", "export", "LPWA.", 0, ""], ["9/16/91", "Indies", "Tyrone Knox", "export", "South Atlantic Pro Wrestling, Carolinas.", 0, ""], ["9/23/91", "GWF", "Buster Blackheart", "export", "Lost to Terry Garvin on a Global card.", 0, ""], ["9/23/91", "FMW", "Lu Chi", "export", "Beat Jimmy Backlund on the FMW tour.", 0, ""], ["9/23/91", "Shoot", "Willie Peters", "export", "RINGS.", 0, ""], ["9/30/91", "GWF", "The Rattlesnake", "export", "Jeff Raitz.", 0, ""], ["9/30/91", "CMLL", "Médico Asesino Jr.", "export", "On CMLL cards.", 0, ""], ["9/30/91", "FMW", "Cassandro", "export", "Exótico luchador; works the lucha matches on FMW cards.", 0, ""], ["10/14/91", "UWA", "Rey Halcón", "export", "UWA, El Toreo.", 0, ""], ["10/14/91", "UWA", "Shu el Guerrero", "export", "UWA, El Toreo.", 0, ""], ["10/21/91", "USWA", "Dog of War", "export", "Buster Fowler. Debuted on USWA TV looking for Jimmy Valiant.", 0, ""], ["10/21/91", "FMW", "Masaru Toi", "export", "FMW rookie.", 0, ""], ["10/21/91", "Shoot", "Yusuke Fuke", "export", "Fujiwara Gumi.", 0, ""], ["10/21/91", "Joshi", "Kaoru Ito", "export", "All Japan Women.", 0, ""], ["10/28/91", "WCW", "Black Venus", "export", "Women's tag on a WCW house show: Misty Blue & Black Venus beat Linda Dallas & Kat LaRoux.", 0, ""], ["10/28/91", "WCW", "Linda Dallas", "export", "Women's tag on a WCW house show, with Kat LaRoux.", 0, ""], ["10/28/91", "FMW", "Ultramancito", "export", "Mexican mini who works FMW in Japan.", 0, ""], ["11/4/91", "WCW", "Tyree Pride", "export", "Enhancement talent on WCW television.", 0, ""], ["11/4/91", "USWA", "The Snowman", "export", "Former USWA champion who quit and kept the belt; teased for a return.", 0, ""], ["11/11/91", "NJPW", "Mike Lozanski", "export", "American heavyweight. Debuted on the fall tour and didn't do well.", 0, ""], ["11/11/91", "NJPW", "The Hot Shot", "export", "Sent to New Japan by Hiro Matsuda. Did poorly.", 0, ""], ["11/18/91", "USWA", "Nate the Rat", "export", "Manager, back in the USWA with the Grave Digger.", 0, ""], ["11/18/91", "USWA", "The Grave Digger", "export", "New big man brought in by Nate the Rat.", 0, ""], ["11/18/91", "CMLL", "El Hijo del Gladiador", "export", "On CMLL cards.", 0, ""], ["11/18/91", "FMW", "Calypso Jim", "export", "Sent by Dick the Bruiser for Leon Spinks' FMW tour.", 0, ""], ["11/18/91", "FMW", "Rufus Blackburn", "export", "\"Black Bone\", Leon Spinks' partner on the FMW tour.", 0, ""], ["11/18/91", "FMW", "Reiko Hoshino", "export", "JWP's former Scorpion. Challenged Miwa Sato for the WWA Women's title.", 0, ""], ["12/16/91", "FMW", "Con Sun Min", "export", "Tae kwon do fighter from South Korea, teamed with Kim Shun Kie in FMW.", 0, ""], ["12/16/91", "FMW", "Kim Shun Kie", "export", "Tae kwon do fighter from South Korea, teamed with Con Sun Min in FMW.", 0, ""]];
+const ARRIVALS = [["4/16/91", "WWF", "Beverly Brothers (Beau & Blake)", "gimmick", "Tryout as the Destruction Crew at a Challenge taping in Cedar Rapids. Repackaged as the Beverlys in May. In this world they're on the WWF roster.", 1, ""], ["April '91", "NJPW", "Osamu Nishimura", "debut", "Career debut out of the NJPW dojo.", 1, "NJPW Young Lions 1991.tnm"], ["5/5/91", "FMW", "Eiji Ezaki", "debut", "FMW debut out of the FMW dojo. Future Hayabusa.", 1, "FMW 1991.tnm"], ["5/13/91", "WCW", "Steve Austin", "arrival", "WCW debut vs. Chuck Coates, Fayetteville. In this world he stayed with the USWA.", 1, ""], ["5/19/91", "WCW", "Oz (Kevin Nash)", "gimmick", "Gimmick debut at SuperBrawl, with the Great Wizard. In this world he's on the WCW roster as Ozz.", 1, ""], ["5/19/91", "WCW", "Johnny B. Badd", "arrival", "TV debut at SuperBrawl. In this world he's on USWA's Power Pro roster.", 1, ""], ["5/28/91", "WWF", "Sid Justice", "arrival", "Untelevised debut at a Superstars taping in Tucson. Vignettes from June. In this world he's in the WWF with Harvey Wippleman.", 1, ""], ["6/18/91", "WWF", "Mike Stone (Michael Modest)", "arrival", "WWF TV taping as Mike Stone, in his first year. In this world he's on USWA's Power Pro roster.", 1, ""], ["6/22/91", "FMW", "Masashi Honda", "debut", "FMW debut vs. Akihito Ichihara. Future Mr. Gannosuke.", 1, "FMW 1991.tnm"], ["8/1/91", "Shoot", "Mitsuya Nagai", "debut", "RINGS debut vs. Herman Renting.", 0, ""], ["8/4/91", "Joshi", "Mizuki Endo", "debut", "LLPW debut.", 0, ""], ["9/5/91", "WCW", "Bill Kazmaier", "arrival", "Arrival. \"World's Strongest Man.\"", 0, "Bill Kazmaier.tnm"], ["9/9/91", "WWF", "Scott Taylor", "debut", "Career debut. In this world he's already in the USWA.", 1, ""], ["Sept '91", "WCW", "Van Hammer", "debut", "Career debut. Heavy-metal rocker.", 0, ""], ["9/20/91", "W*ING", "Masayoshi Motegi", "debut", "Career debut. W*ING junior.", 0, ""], ["10/4/91", "Joshi", "Kumiko Maekawa", "debut", "AJW debut. Karate background.", 0, ""], ["10/4/91", "Joshi", "Chikako Shiratori", "debut", "AJW debut.", 0, ""], ["10/21/91", "WWF", "Chris Chavis (Tatanka)", "arrival", "Vignettes first. TV in Feb '92. Also on USWA's Power Pro roster.", 1, ""], ["11/5/91", "WCW", "Marcus Alexander Bagwell", "arrival", "Young babyface. Also on USWA's Power Pro roster.", 1, ""], ["11/10/91", "Indies", "Rick Michaels", "debut", "Georgia.", 0, ""], ["11/10/91", "Indies", "Stevie Richards", "debut", "Philadelphia (date disputed).", 0, ""], ["11/11/91", "WWF", "Chris Walker", "arrival", "Jumps from GWF.", 1, "GWF 1991.tnm"], ["11/18/91", "CMLL", "Rey Bucanero Jr.", "debut", "Age 17, nephew of Pirata Morgan.", 0, "Rey Bucanero Jr 1991.tnm"], ["11/20/91", "Indies", "Glenn Gilbertti", "debut", "Career debut. In this world he's back at the Power Pro academy as a student, re-enrolled with Tony DeVito and Mike Quackenbush.", 1, "Power Pro Rookies 1991.tnm"], ["Late '91", "WWF", "Repo Man", "gimmick", "Gimmick debut for Barry Darsow, after his last match as Demolition Smash (8/24). In this world he's still Smash in Demolition.", 1, ""], ["12/1/91", "WWF", "Owen Hart", "gimmick", "Return to the WWF. In this world he's already in the WWF, and works NJPW and CMLL too.", 1, ""], ["12/2/91", "WWF", "Brian Lee", "arrival", "Arrival.", 0, ""], ["12/7/91", "Shoot", "Volk Han", "debut", "RINGS debut vs. Akira Maeda.", 0, ""], ["12/7/91", "Shoot", "Hans Nijman", "debut", "RINGS, karate bout.", 0, ""], ["12/22/91", "Shoot", "Hiromitsu Kanehara", "debut", "UWF-i, vs. Masakazu Maeda.", 0, ""], ["12/22/91", "Shoot", "Masakazu Maeda", "debut", "UWF-i.", 0, ""], ["1991", "Indies", "Little Guido", "debut", "NJ. Shoot-style base.", 0, ""], ["1991", "Europe", "Alex Wright", "debut", "CWA, age 16. Son of Steve Wright.", 0, ""], ["1991", "Joshi", "Rie Tamada", "debut", "AJW class of '91.", 0, ""], ["1/11/92", "Joshi", "Michiko Omukai", "debut", "AJW. Delayed by injury.", 0, ""], ["7/31/91", "CMLL", "Pierrothito", "debut", "Career debut as a Mini-Estrella. In this world he's already on CMLL's minis roster.", 1, "CMLL 1991.tnm"], ["8/7/91", "W*ING", "Hideki Hosaka", "debut", "Career debut (date not certain).", 0, ""], ["8/7/91", "Japan", "Katsunari Toi", "debut", "Career debut, the same day as Hideki Hosaka (date not certain). Promotion To establish.", 0, ""], ["8/13/91", "Joshi", "Momo Tani", "debut", "Career debut. Promotion To establish.", 0, ""], ["Oct '91", "WCW", "Madusa", "arrival", "Back from All Japan Women. Joins Paul E. Dangerously's Dangerous Alliance at Halloween Havoc (10/27) as Rick Rude's valet. In this world she isn't on a roster yet.", 0, "Women 1991.tnm"], ["11/25/91", "Joshi", "Command Bolshoi", "debut", "Career debut (date not certain).", 0, ""], ["1991", "Mexico", "La Parkita", "debut", "Mini-Estrella debut under a ring name never revealed. Later AAA's La Parkita.", 0, ""], ["8/9/91", "CMLL", "El Hijo del Solitario", "debut", "Arena México debut, teaming with Atlantis and Rayo de Jalisco Jr. to beat Los Brazos two falls to one. Not on CMLL's roster in this world.", 0, ""], ["8/9/91", "CMLL", "El Hijo del Lizmark", "gimmick", "Unmasked as Lizmark's son at Arena México after working as the masked \"El Hijo de ?\" from the Arena Coliseo card of 8/1. Not on CMLL's roster in this world.", 0, ""], ["7/29/91", "USWA", "Randy Harris", "export", "USWA undercard.", 0, ""], ["8/5/91", "WCW", "Lady Blossom", "export", "Valet and manager in WCW.", 0, ""], ["8/5/91", "USWA", "Cousin Harold", "export", "USWA comedy act.", 0, ""], ["8/5/91", "GWF", "Steve Cox", "export", "Global tag team tournament.", 0, ""], ["8/5/91", "GWF", "Mike Davis", "export", "The Dirty Davis Brothers, with Tom Burton.", 0, ""], ["8/5/91", "GWF", "Eric Fontaine", "export", "Global tag team tournament.", 0, ""], ["8/5/91", "GWF", "Rick Garone", "export", "\"Slick\" Rick Garone. Global tag team tournament.", 0, ""], ["8/5/91", "GWF", "Chris Love", "export", "Manager. Later took over the PYTs.", 0, ""], ["8/5/91", "GWF", "Skandor Akbar", "export", "Veteran Texas manager.", 0, ""], ["8/5/91", "NJPW", "Mad Bull Busters", "export", "The American Pit Bulldogs (Mad Bull Rex and partner), working New Japan.", 0, ""], ["8/5/91", "AJPW", "The Destroyer", "export", "Dick Beyer, the veteran masked man, in All Japan. Not the Super Destroyer.", 0, ""], ["8/5/91", "CMLL", "Atila Jr.", "export", "On CMLL cards.", 0, ""], ["8/5/91", "CMLL", "Justiciero", "export", "On CMLL cards.", 0, ""], ["8/5/91", "CMLL", "Gran Sheik", "export", "On CMLL cards.", 0, ""], ["8/5/91", "CMLL", "Hombre Bala", "export", "On CMLL cards.", 0, ""], ["8/5/91", "CMLL", "Septiembre Negro Jr.", "export", "On CMLL cards.", 0, ""], ["8/5/91", "CMLL", "Ángel Blanco Jr.", "export", "On CMLL cards.", 0, ""], ["8/5/91", "CMLL", "Mini-Davis", "export", "Mini referee who works heel in the Mascarita Sagrada vs. Pirata Morgan minis feud.", 0, ""], ["8/5/91", "FMW", "Hurricane Walker", "export", "Working FMW.", 0, ""], ["8/5/91", "FMW", "Pandita", "export", "Mexican mini working FMW.", 0, ""], ["8/5/91", "FMW", "Amigo Ultra", "export", "Mexican luchador working FMW.", 0, ""], ["8/5/91", "FMW", "El Indómito", "export", "UWA luchador; works the lucha matches on FMW cards.", 0, ""], ["8/5/91", "SWS", "Ashura Hara", "export", "SWS (Super World of Sports).", 0, ""], ["8/5/91", "SWS", "Shunji Takano", "export", "SWS (Super World of Sports).", 0, ""], ["8/5/91", "SWS", "Samson Fuyuki", "export", "SWS (Super World of Sports).", 0, ""], ["8/5/91", "SWS", "Takashi Ishikawa", "export", "SWS (Super World of Sports).", 0, ""], ["8/5/91", "SWS", "Ishinriki", "export", "SWS (Super World of Sports).", 0, ""], ["8/5/91", "SWS", "Tatsumi Kitahara", "export", "SWS (Super World of Sports).", 0, ""], ["8/5/91", "SWS", "Akira Katayama", "export", "SWS (Super World of Sports).", 0, ""], ["8/5/91", "SWS", "Apollo Sugawara", "export", "SWS (Super World of Sports).", 0, ""], ["8/5/91", "SWS", "Hiroshi Hatanaka", "export", "SWS (Super World of Sports).", 0, ""], ["8/5/91", "SWS", "Goro Tsurumi", "export", "SWS (Super World of Sports).", 0, ""], ["8/5/91", "SWS", "Kenichi Oya", "export", "SWS (Super World of Sports).", 0, ""], ["8/5/91", "SWS", "Don Arakawa", "export", "SWS (Super World of Sports).", 0, ""], ["8/5/91", "SWS", "Shinichi Nakano", "export", "SWS (Super World of Sports).", 0, ""], ["8/5/91", "SWS", "Road Block", "export", "SWS (Super World of Sports). EVERYONE.TNM has a Roadblock: check it's him before building.", 0, ""], ["8/5/91", "Shoot", "Yoji Anjo", "export", "UWF International.", 0, ""], ["8/5/91", "Joshi", "Bison Kimura", "export", "All Japan Women.", 0, ""], ["8/5/91", "Joshi", "Kyoko Inoue", "export", "All Japan Women.", 0, ""], ["8/5/91", "Joshi", "Takako Inoue", "export", "All Japan Women.", 0, ""], ["8/5/91", "Joshi", "Suzuka Minami", "export", "All Japan Women.", 0, ""], ["8/5/91", "Joshi", "Mariko Yoshida", "export", "All Japan Women.", 0, ""], ["8/5/91", "Joshi", "Bat Yoshinaga", "export", "Joshi veteran.", 0, ""], ["8/5/91", "Joshi", "Eagle Sawai", "export", "JWP.", 0, ""], ["8/5/91", "Joshi", "Mami Kitamura", "export", "JWP.", 0, ""], ["8/5/91", "UWA", "Blue Demon Jr.", "export", "UWA, El Toreo.", 0, ""], ["8/5/91", "UWA", "El Signo", "export", "UWA, El Toreo.", 0, ""], ["8/5/91", "UWA", "Black Power", "export", "UWA, El Toreo.", 0, ""], ["8/5/91", "UWA", "Fishman", "export", "UWA, El Toreo.", 0, ""], ["8/5/91", "UWA", "El Engendro", "export", "UWA, El Toreo.", 0, ""], ["8/5/91", "UWA", "Enrique Vera", "export", "UWA, El Toreo.", 0, ""], ["8/5/91", "UWA", "Tinieblas Jr.", "export", "UWA, El Toreo.", 0, ""], ["8/5/91", "UWA", "Fantasma", "export", "UWA, El Toreo.", 0, ""], ["8/5/91", "UWA", "Super Ratón", "export", "UWA, El Toreo.", 0, ""], ["8/5/91", "UWA", "El Gigante Guerrero", "export", "UWA, El Toreo.", 0, ""], ["8/5/91", "UWA", "Pimpinela Escarlata", "export", "UWA, El Toreo.", 0, ""], ["8/5/91", "UWA", "Canelo Casas", "export", "UWA, El Toreo.", 0, ""], ["8/5/91", "UWA", "Rudy Reyna", "export", "UWA, El Toreo.", 0, ""], ["8/5/91", "UWA", "Villano II", "export", "UWA, El Toreo.", 0, ""], ["8/5/91", "Puerto Rico", "Miguelito Pérez", "export", "WWC.", 0, ""], ["8/5/91", "Puerto Rico", "David Sierra", "export", "WWC.", 0, ""], ["8/12/91", "GWF", "Soul Taker", "export", "On the Global roster.", 0, ""], ["8/12/91", "CMLL", "Cachorro Mendoza", "export", "On CMLL cards.", 0, ""], ["8/12/91", "FMW", "Kim Chu Hwan", "export", "Working FMW.", 0, ""], ["8/12/91", "FMW", "Billy Anderson", "export", "The Mercenaries, out of Tijuana. Worked FMW in December against the Soviets.", 0, ""], ["8/12/91", "Shoot", "Shigeo Miyato", "export", "UWF International.", 0, ""], ["8/12/91", "Shoot", "Duane Koslowski", "export", "Olympic Greco-Roman wrestler; turned pro with Fujiwara Gumi.", 0, ""], ["8/12/91", "UWA", "Caballo Loco", "export", "UWA, El Toreo.", 0, ""], ["8/12/91", "Indies", "Tommy Seabolt", "export", "South Atlantic Pro Wrestling, Carolinas.", 0, ""], ["8/12/91", "Indies", "Rikki Nelson", "export", "South Atlantic Pro Wrestling junior heavyweight champion.", 0, ""], ["8/12/91", "Indies", "Trent Knight", "export", "South Atlantic Pro Wrestling, Carolinas.", 0, ""], ["8/19/91", "WCW", "Big Daddy Dink", "export", "Let go by WCW at the end of August.", 0, ""], ["8/19/91", "USWA", "Godfather Winter", "export", "USWA manager Boss Winter, back under a new name with the Goon Squad.", 0, ""], ["8/19/91", "USWA", "The Goon Squad", "export", "Two green masked men managed by Godfather Winter, brought in for a program with Fuller & Jarrett.", 0, ""], ["8/19/91", "CMLL", "Espectro de Ultratumba", "export", "On CMLL cards.", 0, ""], ["8/19/91", "FMW", "Mitsuteru Tokuda", "export", "FMW undercard.", 0, ""], ["8/19/91", "Joshi", "Yumiko Hotta", "export", "All Japan Women.", 0, ""], ["8/19/91", "Joshi", "Etsuko Mita", "export", "All Japan Women.", 0, ""], ["8/19/91", "Joshi", "Mima Shimoda", "export", "All Japan Women.", 0, ""], ["8/19/91", "Joshi", "Sakie Hasegawa", "export", "All Japan Women.", 0, ""], ["8/19/91", "Joshi", "Shinobu Kandori", "export", "JWP.", 0, ""], ["8/19/91", "Joshi", "Harley Saito", "export", "JWP.", 0, ""], ["8/19/91", "UWA", "Super Pinocchio", "export", "UWA, El Toreo.", 0, ""], ["8/19/91", "Indies", "Jumbo Barretta", "export", "Florida independents.", 0, ""], ["8/21/91", "WWF", "Bob Bradley", "export", "Enhancement talent on WWF house shows and TV. EVERYONE.TNM has a Bobby Bradley: check it's him before building.", 0, ""], ["8/21/91", "WWF", "Ray Odyssey", "export", "WWF tryout at a TV taping. Looked good but got no crowd reaction.", 0, ""], ["8/21/91", "WCW", "Kat LaRoux", "export", "Women's tag on a WCW house show, with Linda Dallas.", 0, ""], ["8/21/91", "FMW", "Koichi Kimura", "export", "FMW undercard.", 0, ""], ["8/21/91", "FMW", "Kahos I", "export", "UWA luchador (the Death Warriors); works the lucha matches on FMW cards.", 0, ""], ["8/21/91", "Shoot", "Bart Vail", "export", "Fujiwara Gumi.", 0, ""], ["8/21/91", "Joshi", "Itsuki Yamazaki", "export", "Joshi veteran.", 0, ""], ["8/21/91", "Indies", "Penelope Paradise", "export", "Florida independents.", 0, ""], ["8/21/91", "Indies", "Steve Doll", "export", "Portland.", 0, ""], ["8/21/91", "Indies", "Mike Miller", "export", "Portland.", 0, ""], ["8/21/91", "Indies", "John Rambo", "export", "Portland.", 0, ""], ["8/21/91", "Indies", "Mike Winner", "export", "Portland.", 0, ""], ["9/6/91", "GWF", "The Maulers", "export", "Tag team on Global cards.", 0, ""], ["9/6/91", "FMW", "Billy Mack", "export", "Teamed with Grigory Verichev in FMW. Also one of Florida's Long Riders.", 0, ""], ["9/6/91", "Joshi", "Cutie Suzuki", "export", "JWP.", 0, ""], ["9/6/91", "Joshi", "Dynamite Kaisei", "export", "JWP. Formerly Miss A.", 0, ""], ["9/6/91", "UWA", "Celestial", "export", "UWA, El Toreo.", 0, ""], ["9/6/91", "UWA", "Lobo Rubio", "export", "UWA, El Toreo.", 0, ""], ["9/6/91", "UWA", "Ángel Mortal", "export", "UWA, El Toreo.", 0, ""], ["9/6/91", "UWA", "El Matemático", "export", "UWA, El Toreo.", 0, ""], ["9/6/91", "UWA", "Villano I", "export", "UWA, El Toreo.", 0, ""], ["9/6/91", "Indies", "Tiger Conway Jr.", "export", "Texas All Pro Wrestling champion.", 0, ""], ["9/9/91", "GWF", "California Connection", "export", "Tag team on Global cards.", 0, ""], ["9/9/91", "GWF", "Dapper Dan", "export", "The American Breed, on Global cards.", 0, ""], ["9/9/91", "GWF", "Chico Cabello", "export", "Teamed with Scorpio (Tony Falk) against the Maulers.", 0, ""], ["9/9/91", "FMW", "Lou Fabbiano", "export", "The Mercenaries; also works as Sheik Abdullah Hussain. Worked FMW in December.", 0, ""], ["9/9/91", "Joshi", "Rumi Kazama", "export", "JWP.", 0, ""], ["9/9/91", "Puerto Rico", "Galán Mendoza", "export", "WWC.", 0, ""], ["9/9/91", "Puerto Rico", "Super Médico #3", "export", "WWC.", 0, ""], ["9/9/91", "Indies", "Gary Royal", "export", "South Atlantic Pro Wrestling, Carolinas.", 0, ""], ["9/16/91", "USWA", "P.Y. Chu Hi", "export", "Phil Hickerson. Jumped Tony Anthony on USWA TV to side with Eric Embry.", 0, ""], ["9/16/91", "Joshi", "Miki Handa", "export", "All Japan Women.", 0, ""], ["9/16/91", "Joshi", "Kaoru Maeda", "export", "All Japan Women.", 0, ""], ["9/16/91", "Indies", "Vicious Vicki", "export", "LPWA.", 0, ""], ["9/16/91", "Indies", "Tyrone Knox", "export", "South Atlantic Pro Wrestling, Carolinas.", 0, ""], ["9/23/91", "GWF", "Buster Blackheart", "export", "Lost to Terry Garvin on a Global card.", 0, ""], ["9/23/91", "FMW", "Lu Chi", "export", "Beat Jimmy Backlund on the FMW tour.", 0, ""], ["9/23/91", "Shoot", "Willie Peters", "export", "RINGS.", 0, ""], ["9/30/91", "GWF", "The Rattlesnake", "export", "Jeff Raitz.", 0, ""], ["9/30/91", "CMLL", "Médico Asesino Jr.", "export", "On CMLL cards.", 0, ""], ["9/30/91", "FMW", "Cassandro", "export", "Exótico luchador; works the lucha matches on FMW cards.", 0, ""], ["10/14/91", "UWA", "Rey Halcón", "export", "UWA, El Toreo.", 0, ""], ["10/14/91", "UWA", "Shu el Guerrero", "export", "UWA, El Toreo.", 0, ""], ["10/21/91", "USWA", "Dog of War", "export", "Buster Fowler. Debuted on USWA TV looking for Jimmy Valiant.", 0, ""], ["10/21/91", "FMW", "Masaru Toi", "export", "FMW rookie.", 0, ""], ["10/21/91", "Shoot", "Yusuke Fuke", "export", "Fujiwara Gumi.", 0, ""], ["10/21/91", "Joshi", "Kaoru Ito", "export", "All Japan Women.", 0, ""], ["10/28/91", "WCW", "Black Venus", "export", "Women's tag on a WCW house show: Misty Blue & Black Venus beat Linda Dallas & Kat LaRoux.", 0, ""], ["10/28/91", "WCW", "Linda Dallas", "export", "Women's tag on a WCW house show, with Kat LaRoux.", 0, ""], ["10/28/91", "FMW", "Ultramancito", "export", "Mexican mini who works FMW in Japan.", 0, ""], ["11/4/91", "WCW", "Tyree Pride", "export", "Enhancement talent on WCW television.", 0, ""], ["11/4/91", "USWA", "The Snowman", "export", "Former USWA champion who quit and kept the belt; teased for a return.", 0, ""], ["11/11/91", "NJPW", "Mike Lozanski", "export", "American heavyweight. Debuted on the fall tour and didn't do well.", 0, ""], ["11/11/91", "NJPW", "The Hot Shot", "export", "Sent to New Japan by Hiro Matsuda. Did poorly.", 0, ""], ["11/18/91", "USWA", "Nate the Rat", "export", "Manager, back in the USWA with the Grave Digger.", 0, ""], ["11/18/91", "USWA", "The Grave Digger", "export", "New big man brought in by Nate the Rat.", 0, ""], ["11/18/91", "CMLL", "El Hijo del Gladiador", "export", "On CMLL cards.", 0, ""], ["11/18/91", "FMW", "Calypso Jim", "export", "Sent by Dick the Bruiser for Leon Spinks' FMW tour.", 0, ""], ["11/18/91", "FMW", "Rufus Blackburn", "export", "\"Black Bone\", Leon Spinks' partner on the FMW tour.", 0, ""], ["11/18/91", "FMW", "Reiko Hoshino", "export", "JWP's former Scorpion. Challenged Miwa Sato for the WWA Women's title.", 0, ""], ["12/16/91", "FMW", "Con Sun Min", "export", "Tae kwon do fighter from South Korea, teamed with Kim Shun Kie in FMW.", 0, ""], ["12/16/91", "FMW", "Kim Shun Kie", "export", "Tae kwon do fighter from South Korea, teamed with Con Sun Min in FMW.", 0, ""]];
 
 // Departures Board (World → Departures). Retirements first (so exports can be retired), then deaths (for tribute shows), then other exits.
 // RETIREMENTS: [date, where, wrestler, "Retired" or "Stepped away", notes, 1 if on a roster in this world]. July 1991 to January 1992.
@@ -65,9 +65,26 @@ const SPOTLIGHT = TALENT_FILES[0];
 
 // Headline ticker: newest first. The site shows at most 15, keeping every promotion's newest.
 const TICKER = [
-["<b>CMLL</b> Neza: Guerreros win without Fuerza; Konnan tells Cien Caras he's next", "cmll-guerreros-without-fuerza-0728"],
-["<b>WCW</b> Pro: Orndorff and Steiner win the semis; TV Title final set for 8/4", "wcw-pro-ep3-0728"],
-["<b>WWF</b> Challenge: the Mountie stalls on the Jailhouse challenge; LOD beat the Orient Express", "wwf-challenge-ep2-0728"],
+ [
+  "<b>WCW</b> El Paso: Zenk & Pillman beat the Freebirds by DQ, but DDP saves the belts; Koloff keeps his again",
+  "wcw-el-paso-koloff-freebirds-0728"
+ ],
+ [
+  "<b>WWF</b> New Haven: Shane Douglas beats the Undertaker on a Bearer mistake; Michaels steals the show again",
+  "wwf-new-haven-hogan-tito-0728"
+ ],
+ [
+  "<b>CMLL</b> Neza: Guerreros win without Fuerza; Konnan tells Cien Caras he's next",
+  "cmll-guerreros-without-fuerza-0728"
+ ],
+ [
+  "<b>WCW</b> Pro: Orndorff and Steiner win the semis; TV Title final set for 8/4",
+  "wcw-pro-ep3-0728"
+ ],
+ [
+  "<b>WWF</b> Challenge: the Mountie stalls on the Jailhouse challenge; LOD beat the Orient Express",
+  "wwf-challenge-ep2-0728"
+ ],
  [
   "<b>AJPW</b> Budokan sellout: Jumbo pins Williams to keep the Triple Crown; Rude and Ace go *****1/4",
   "ajpw-budokan-jumbo-knees-williams-0727"
@@ -91,26 +108,6 @@ const TICKER = [
  [
   "<b>FMW</b> Himeji: Pogo burns Onita; Goto challenges him to a barbed-wire test",
   "fmw-pogo-burns-onita-0727"
- ],
- [
-  "<b>CMLL</b> Arena Coliseo: Cien Caras lays out Konnan and claims the next title shot",
-  "cmll-caras-cuts-line-0727"
- ],
- [
-  "<b>WCW</b> Power Hour debuts: Solie profiles Vader, Simmons saves Koloff again",
-  "wcw-power-hour-ep1-0727"
- ],
- [
-  "<b>CMLL</b> Verano: Konnan shaves Vampiro, Guerreros crowned first World Trios Champions at Verano",
-  "cmll-verano-konnan-shaves-vampiro-0726"
- ],
- [
-  "<b>WWF</b> Cow Palace: Hogan takes the flag from Slaughter before 6,200; Tito beats the Mountie on a restart, ****1/4",
-  "wwf-hogan-flag-sf-0726"
- ],
- [
-  "<b>WCW</b> Oakland: Koloff keeps the gold by DQ, then Luger lays him out with the belt; Zbyszko hands Zenk his first loss",
-  "wcw-koloff-keeps-gold-oakland-0726"
  ],
  [
   "<b>GWF</b> Dallas: the Global Dome opens before 3,060; Red Zone premieres Sunday, ESPN Monday",
@@ -225,134 +222,137 @@ FINANCE._deals = [
 ];
 // Front page: lead, rest of the world, backstage, breaking, booker's desk. Refreshed each time the world clock advances.
 const FRONT = {
- "asOf": "1991-07-28",
+ "asOf": "1991-07-29",
  "lead": {
-  "p": "ajpw",
-  "kicker": "AJPW · Summer Action Series finale · July 27",
-  "id": "ajpw-budokan-jumbo-knees-williams-0727",
-  "title": "Jumbo Knees Williams, Misawa Gets Baba's Revenge",
-  "dek": "A sold-out Budokan closed All Japan's summer: Jumbo pinned Steve Williams to keep the Triple Crown, Misawa beat Abdullah 3-0, and Rick Rude and Johnny Ace had the match of the tour.",
+  "p": "wcw",
+  "kicker": "WCW · El Paso · July 28",
+  "id": "wcw-el-paso-koloff-freebirds-0728",
+  "title": "Koloff Keeps It Again, and the Freebirds Keep Theirs the Cheap Way",
+  "dek": "Harley Race cost Lex Luger another title shot, Diamond Dallas Page saved the Freebirds' belts, and the Television title final is set for next Sunday.",
   "paras": [
-   "Two nights after Steve Williams laid him out on his own belts in Osaka, Jumbo Tsuruta pinned him clean with the Jumbo Knee in 17:36 to keep the Triple Crown, the first time anyone had pinned Williams on the tour, and Williams limped out on a sprained ankle. Mitsuharu Misawa won all three falls of the Texas Death match against Abdullah the Butcher with the running elbow, and Rick Rude, flown in as WCW's U.S. Champion, beat Johnny Ace in 23:56 at *****1/4.",
-   "14,000 filled the Budokan at $40 for $560,000, closing a fourteen-night tour at $1,883,507. Yoshinari Ogawa won the junior elimination and is the number one contender for the World Junior title, Davey Boy Smith worked his last All Japan date, and the fall tour starts with the Triple Crown challenger still to be named."
+   "Nikita Koloff had Lex Luger set for the piledriver in El Paso when Harley Race slid in and broke up the pin, and Koloff kept the World title by DQ for the fifth Koloff-Luger match since 7/19 with no clean finish. Tom Zenk and Brian Pillman had Michael Hayes pinned for the tag titles until Diamond Dallas Page broke up the count, so they won by DQ and the Freebirds kept the belts. What Page gets out of it is To establish.",
+   "9,000 paid $117,000 in El Paso, with $22,500 in merchandise. That morning on WCW Pro, Paul Orndorff cheated past Larry Zbyszko and Rick Steiner outlasted Tommy Rich, setting Orndorff vs. Steiner for the vacant Television title on Sunday 8/4. Arn Anderson beat Steiner clean in El Paso the same night. Next: Rude vs. Windham for the U.S. title in San Antonio 7/29, and Koloff vs. Vader in New Orleans 7/31."
   ]
  },
  "rest": [
   [
-   "wcw",
-   "WCW · Phoenix",
-   "wcw-simmons-pins-luger-phoenix-0727",
-   "Sixty-Three Seconds: Simmons Pins Luger",
-   "Ron Simmons pinned Lex Luger with one spinebuster 1:03 into the tag match on live TBS, and Luger left yelling at Mr. Hughes. Koloff sickled the One Man Gang; Pillman beat Muta at ****."
-  ],
-  [
    "wwf",
-   "WWF · Rosemont",
-   "wwf-rosemont-owen-hurt-0727",
-   "Owen Hart Hurt in Perfect Rematch",
-   "Heenan pulled Owen off the top and Perfect kept the IC title, and Owen tore his right biceps. Michaels took the pin over Demolition right after Jannetty had it."
-  ],
-  [
-   "uswa",
-   "USWA · Nashville",
-   "uswa-bret-shoves-kerry-0727",
-   "Bret Keeps the Gold, Then Shoves Kerry",
-   "Bret made Jarrett submit in a ****1/4 main and shoved Kerry with the belt. Spivey powerbombed Steiner and Ellering set a dog collar title match for Reunion Arena."
+   "WWF · New Haven",
+   "wwf-new-haven-hogan-tito-0728",
+   "Hogan and Tito Take Care of Business; Perfect Takes the Easy Way Out",
+   "Hogan pinned the Warlord in the tag main, Perfect kept the IC title on a count-out over Jake, and Shane Douglas beat the Undertaker by DQ when Paul Bearer pulled the rope."
   ],
   [
    "cmll",
-   "CMLL · Arena Coliseo",
-   "cmll-caras-cuts-line-0727",
-   "Cien Caras Cuts the Line",
-   "Konnan told the next challenger to get in line. Cien Caras came over the rail, laid him out and claimed the title shot."
+   "CMLL · Neza",
+   "cmll-guerreros-without-fuerza-0728",
+   "The Guerreros and Their New Friend",
+   "Chavo left Fuerza Guerrera off the team and won anyway with the Love Machine. Konnan told Cien Caras he's next."
+  ],
+  [
+   "pp",
+   "Power Pro · Nashville",
+   "pp-jericho-keeps-the-belt",
+   "Jericho Keeps the Belt",
+   "Jericho made Bart Gunn pass out in the Lion Tamer and is still the only Power Pro Champion there has been. His promised challenger didn't show up."
+  ],
+  [
+   "ajpw",
+   "AJPW · Budokan",
+   "ajpw-budokan-jumbo-knees-williams-0727",
+   "Jumbo Knees Williams, Misawa Gets Baba's Revenge",
+   "Jumbo pinned Steve Williams to keep the Triple Crown in front of a sold-out Budokan, closing the summer tour at $1.88 million."
   ]
  ],
  "backstage": [
+  [
+   "wcw",
+   "WCW · Backstage",
+   "wcw-observer-el-paso-0728",
+   "El Paso: The DQ Well",
+   "Five Koloff-Luger matches and no clean finish. 9,000 for $117,000, and DDP's turn toward the Freebirds came out of nowhere."
+  ],
+  [
+   "wwf",
+   "WWF · Backstage",
+   "wwf-observer-new-haven-0728",
+   "New Haven: Michaels Again",
+   "Michaels carried a *3/4 card without Jannetty. Brian Knobbs hurt his back and misses about one card."
+  ],
+  [
+   "cmll",
+   "CMLL · Backstage",
+   "cmll-observer-neza-0728",
+   "Neza: Chavo Goes Without Fuerza",
+   "2,320 in a 4,000-seat building. The Blue Blazer re-signed for 45 shows while hurt."
+  ],
+  [
+   "pp",
+   "Power Pro · Backstage",
+   "pp-observer-notes-watts",
+   "Backstage Notes: The Watts Plan",
+   "Bill Watts wants to rent the academy's students to promotions overseas, and the Fairgrounds gate is shrinking."
+  ],
+  [
+   "wcw",
+   "WCW · TV",
+   "wcw-observer-pro-ep3",
+   "A Final People Will Watch",
+   "Steiner and Rich had the best syndicated match in weeks. Orndorff vs. Steiner for the TV title is Sunday 8/4."
+  ],
+  [
+   "wwf",
+   "WWF · TV",
+   "wwf-observer-challenge-ep2",
+   "The News Happened Off Camera",
+   "Challenge aired LOD after they'd already won the belts. The Mountie answers the Jailhouse challenge on Prime Time 7/29."
+  ],
   [
    "wwf",
    "WWF · Backstage",
    "wwf-observer-rosemont-0727",
    "Rosemont: Owen Hurt, Hogan Can't Fill Chicago",
-   "7,400 in a building that holds 17,500. Owen is out with no timetable, and off as the Blue Blazer in Japan and Mexico too."
-  ],
-  [
-   "ajpw",
-   "AJPW · Backstage",
-   "ajpw-observer-budokan-0727",
-   "Budokan: A Sellout, and the Match of the Tour",
-   "Baba drew $560,000 without working. Williams' ankle is a sprain, but MVC hold the tag titles going into the fall."
-  ],
-  [
-   "wcw",
-   "WCW · Backstage",
-   "wcw-observer-phoenix-0727",
-   "Phoenix: Sixty-Three Seconds",
-   "12,502 for $162,526 on live TBS. Is Simmons the next challenger, or is Luger being wound down?"
+   "Owen's torn biceps still has no return date, and he's off the Blue Blazer's Japan and Mexico dates too."
   ],
   [
    "uswa",
    "USWA · Backstage",
    "uswa-observer-nashville-0727",
    "Nashville: Bret Shoves Kerry, Andre Struggles",
-   "The best Nashville crowd since April. Andre needed the rail to get down the steps, and Hansen's 8/17 date depends on All Japan."
-  ],
-  [
-   "fmw",
-   "FMW · News",
-   "fmw-pogo-burns-onita-0727",
-   "Pogo Burns Onita, and Goto Wants the Wire",
-   "Pogo threw fire and lost by DQ; Tarzan Goto challenged Onita to a barbed-wire test, his first public break with Pogo."
-  ],
-  [
-   "cmll",
-   "CMLL · Backstage",
-   "cmll-observer-coliseo-0727",
-   "Coliseo: Caras Makes His Claim",
-   "Black Magic took both falls so the shaved Vampiro didn't. Caras's challenge needs a date, and a building bigger than the Coliseo."
-  ],
-  [
-   "wwf",
-   "WWF · TV",
-   "wwf-observer-superstars-ep3",
-   "Superstars Ep 3: A Holding Pattern",
-   "Boss Man's Jailhouse challenge aired the morning he was ruled out of Chicago. Nintendo's Slam of the Week started at $15,000 an episode."
-  ],
-  [
-   "fmw",
-   "FMW · Backstage",
-   "fmw-observer-himeji-0727",
-   "Observer: Himeji",
-   "Third straight drop in the gate. Titan and the Gladiator had the best FMW tag of the summer."
+   "Andre needed the rail to get down the steps. Hansen's 8/17 date depends on All Japan."
   ]
  ],
  "breaking": [
   [
-   "wwf-rosemont-owen-hurt-0727",
-   "Owen Hart tears his biceps",
-   "Hurt on the Perfect-Plex in his IC title rematch at Rosemont. No return date, and he's off the Blue Blazer's dates in Japan and Mexico."
+   "wcw-el-paso-koloff-freebirds-0728",
+   "DDP saves the Freebirds",
+   "Zenk & Pillman had Hayes pinned for the tag titles in El Paso until Diamond Dallas Page broke up the count. The belts stay with the Freebirds."
   ],
   [
-   "cmll-caras-cuts-line-0727",
-   "Cien Caras goes after Konnan",
-   "The night after Verano, Caras came over the rail at Arena Coliseo, laid out the champion and claimed the next title shot."
+   "wcw-pro-ep3-0728",
+   "TV title final set: Orndorff vs. Steiner",
+   "Orndorff and Steiner won the semifinals on WCW Pro 7/28. The vacant title is decided on Pro next Sunday, 8/4."
   ]
  ],
  "desk": [
-  "<b>Owen Hart's return:</b> torn right biceps at Rosemont 7/27, return date To establish. Who takes his New Haven 7/28 spot, and when do the Blazer's Japan and Mexico dates come back?",
-  "<b>Cien Caras vs. Konnan:</b> Caras claimed the next title shot at Arena Coliseo. Date and building To establish.",
-  "<b>Vampiro after the haircut:</b> wrestled bald 7/27, took no falls and walked out before the promo. Direction To establish.",
-  "<b>Simmons vs. Luger:</b> Simmons pinned Luger in 63 seconds. Luger yelled at Mr. Hughes on the way out. Is Race's group cracking?",
+  "<b>DDP and the Freebirds:</b> Page broke up Zenk's pin in El Paso. What's he getting out of it? To establish.",
+  "<b>Koloff vs. Luger:</b> five matches, no clean finish, Race in every one. Does Luger get a match with Race barred?",
+  "<b>TV title final:</b> Orndorff vs. Steiner on WCW Pro, Sun 8/4. Steiner lost clean to Arn in El Paso six days before.",
+  "<b>Rude vs. Windham</b> for the U.S. title in San Antonio 7/29.",
   "<b>Koloff vs. Vader,</b> non-title, New Orleans 7/31, after Vader stared him down in Phoenix.",
-  "<b>Rude vs. Windham</b> for the U.S. title in San Antonio 7/29, two nights after Rude went *****1/4 in Tokyo.",
-  "<b>Triple Crown, fall tour:</b> Jumbo pinned Williams. Who challenges next, and Super Generation's tag title shot.",
-  "<b>World Junior:</b> Ogawa is #1 contender after the Budokan elimination. The champion is To confirm.",
-  "<b>Goto vs. Onita:</b> Goto challenged Onita to a barbed-wire test after Pogo's fire. Where does that leave Goto and Pogo?",
-  "<b>Dog collar at Reunion Arena 8/17:</b> Ellering says Spivey won't be alone. Is Hansen free from All Japan?",
-  "<b>Andre's health:</b> winded and leaning on the post in Nashville.",
-  "<b>Bret vs. Kerry,</b> Iron Man II in Dallas 8/17, after Bret shoved Kerry with the belt.",
-  "<b>Rockers:</b> Michaels took the pin Jannetty had in Rosemont. Jannetty's clean win is still owed.",
-  "<b>Jailhouse Match:</b> Boss Man challenged the Mountie on Superstars. The Mountie's answer is due.",
+  "<b>Simmons vs. Luger:</b> Simmons pinned Luger in 63 seconds. Is Race's group cracking?",
+  "<b>Owen Hart's return:</b> torn right biceps at Rosemont 7/27, return date To establish. Re-signed with CMLL as the Blue Blazer while hurt.",
+  "<b>Jailhouse Match:</b> the Mountie answers Boss Man's challenge on Prime Time 7/29.",
+  "<b>Brian Knobbs:</b> hurt his back in New Haven, out about one WWF card. Expected back 8/1, Hershey.",
+  "<b>Undertaker after New Haven:</b> lost to Shane Douglas on Bearer's mistake. How the Undertaker's side explains it is To establish.",
+  "<b>Rockers:</b> Michaels had the best match on two straight house shows without Jannetty. Jannetty's clean win is still owed.",
   "<b>Hogan vs. Sid:</b> Wippleman gave Tunney one more week.",
+  "<b>Cien Caras vs. Konnan:</b> Konnan told Caras he's next. Date and building To establish.",
+  "<b>Chavo without Fuerza:</b> Chavo left Fuerza off the team in Neza and won with the Love Machine. Does the trios team hold?",
+  "<b>Michael Modest:</b> promised the first Power Pro title shot, then didn't come to Nashville. Why is To establish.",
+  "<b>Triple Crown, fall tour:</b> who challenges Jumbo next, and Ogawa's World Junior shot (champion To confirm).",
+  "<b>Goto vs. Onita:</b> Goto challenged Onita to a barbed-wire test after Pogo's fire.",
+  "<b>Dog collar at Reunion Arena 8/17,</b> and <b>Bret vs. Kerry</b> Iron Man II the same night in Dallas.",
   "<b>Octagón vs. Masakre:</b> Arena Mexico Street Fight 8/16, then the mask match.",
   "<b>Haystacks vs. Big Daddy:</b> Big Daddy & Parsons vs. Haystacks & Albright at Minehead 7/31.",
   "<b>Mutoh vs. Inoki</b> at Sumo Hall 7/30, after Mutoh made Inoki tap in Sendai.",
