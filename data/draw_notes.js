@@ -4,6 +4,33 @@
    title, text. Sections: rise (on the rise), cool (cooling off / lower than the name), watch (ones to watch).
    The numbers on the page (ranks, parts, risers and fallers) come from data/draws.js on their own. */
 const DRAW_NOTES = {
+  "1991-07-29": {
+    title: "Konnan Takes the Top Spot",
+    dek: "Konnan shaved Vampiro in front of 16,200 at Arena México and is the biggest draw in the world this week. Paul Orndorff's TV title run puts him second, El Gigante and One Man Gang jump off the Phoenix house, and Hulk Hogan slips out of first.",
+    paras: [
+      "Konnan is the new number one, up from seventh. He kept the National title and took Vampiro's hair at Verano de Escándalo, a ***3/4 main event in front of 16,200 paying $194,400, then headlined Arena Coliseo the next night. A bigger house, a big-show credit and a louder building all moved him at once. Vampiro lost and still went from 116th to 56th: half of a sold-out hair match is worth more than a month of undercards. In WCW, Paul Orndorff climbed from 12th to second without headlining a single house. He's been on every Pro episode on the way to the TV title final, he beat Larry Zbyszko in the semifinal on 7/28, and no crowd in the company gets hotter for anyone. In Phoenix, Nikita Koloff and El Gigante beat Vader and One Man Gang in front of 12,502 for $162,526, more than twice WCW's average house. That one card takes El Gigante from 141st to fifth and One Man Gang from 212th to 33rd. With one main event behind them, those two places will move the most when the next houses come in.",
+      "Hulk Hogan is seventh, down from first. He won three main events in three nights, but Rosemont drew 7,400 and New Haven 6,800, below what the WWF usually does, and his WrestleFest credit is starting to fade. All Japan's Budokan, 14,000 for $560,000, lifts both men in the Triple Crown match: Jumbo Tsuruta goes from 52nd to 27th and Steve Williams from 61st to 34th. Koloff's three title defences by DQ in four nights move him from 47th to 16th. Bret Hart had the match of the week, ****1/4 with Jeff Jarrett, and his own number went up, but 1,650 in Nashville is a small house and others rose faster: he drops from 14th to 31st."
+    ],
+    rise: [
+      {n: "Konnan", title: "Hair, a sellout and the National title", text: "Konnan made Vampiro submit to the Tequila Sunrise after 26 minutes at Verano, then pinned Black Magic with the splash mountain at the Coliseo the next night. Two main events, the second-biggest gate in the world this week, and Arena México chanting his name: that's how he gets from seventh to first."},
+      {n: "Paul Orndorff", title: "Every week on TV, a hot crowd every night", text: "Orndorff has won his way through the TV title tournament on WCW Pro and beat Zbyszko with a handful of tights in the semifinal on 7/28. He also beat Terry Taylor (**3/4) in Oakland and Black Bart in Phoenix, and stared down Rick Steiner after. He hasn't headlined a house, but nobody in WCW gets a louder reaction, and he's second in the world."},
+      {n: "El Gigante", title: "The main event that drew $162,526", text: "El Gigante and Koloff beat Vader and One Man Gang in front of 12,502 in Phoenix, the best WCW house of the week. One night is all he has as a headliner, so this is a high number on a short record, but no one in the world moved further."},
+      {n: "Nikita Koloff", title: "Champion every night", text: "Koloff kept the WCW title against Luger in Oakland and El Paso and against Mr. Hughes on Power Hour, all by DQ, and pinned One Man Gang with the Russian Sickle in the Phoenix main event. Four main events in four nights take him from 47th to 16th."},
+      {n: "Steve Williams", title: "Lost, but at the Budokan", text: "Williams didn't take the Triple Crown: Jumbo beat him with the Jumbo Knee after 17 minutes and Williams sprained his ankle. But he was in the main event of a 14,000 sellout, the best house in the world this week, and he climbs 27 places to 34th. Jumbo, who kept the belts, goes from 52nd to 27th."},
+      {n: "The Mountie", title: "On TV with the Boss Man's challenge", text: "Boss Man called out the Mountie for a Jailhouse Match at SummerSlam on Superstars, and he'd already had the ****1/4 match of the WWF's week with Tito Santana in San Francisco. Being on TV every week takes him from 59th to 17th. Tito is up too, from 42nd to 19th."}
+    ],
+    cool: [
+      {n: "Hulk Hogan", title: "Main events, smaller houses", text: "Hogan won the flag match in San Francisco and pinned Slaughter in Rosemont and the Warlord in New Haven. But the last two drew 7,400 and 6,800, and WrestleFest is two weeks behind him now. He's still seventh in the world."},
+      {n: "Bret Hart", title: "A great match in a small building", text: "Bret's Sharpshooter win over Jeff Jarrett was ****1/4, the best match of the week, and his own number went up. But 1,650 in Nashville is a small house, everyone around him rose faster, and he drops from 14th to 31st."},
+      {n: "Jushin Liger", title: "Off the cards", text: "Liger hasn't wrestled since the rubber match with Brian Pillman in Inglewood on 7/23, and his credit from the Bash is fading. He drops from 18th to 53rd, and his CMLL deal has one date left."},
+      {n: "MS-1", title: "The crowd turned on him for the wrong reason", text: "MS-1 lost to Blue Panther at the Coliseo and jumped Negro Casas in Neza after Satánico lost. Being the heel isn't the problem; the problem is that the crowds this week cared about the men he attacked, not about him. He falls from 54th to 107th."}
+    ],
+    watch: [
+      {n: "Rick Steiner", title: "The TV title final on Sunday", text: "Steiner is eighth, and he meets Orndorff for the vacant TV title on Pro Sunday 8/4. The winner gets the belt and every Pro episode after it."},
+      {n: "One Man Gang", title: "From 212th to 33rd in one night", text: "OMG took the pin in Phoenix, but he was in the main event of the best WCW house of the week. A man with one headline house can fall as fast as he rose: watch where he is on next week's cards."},
+      {n: "Eddie Guerrero", title: "The top free agent", text: "Eddie is 28th in the world and his USWA deal is down to its last dates. He worked USWA in Jonesboro and the CMLL main event in Neza this month, and whoever signs him gets one of the best workers on the list."}
+    ]
+  },
   "1991-07-26": {
     title: "Osaka Lifts Jumbo and Misawa",
     dek: "A sold-out Osaka and the angle of the All Japan tour move Jumbo Tsuruta and Mitsuharu Misawa up the list. SATO and Tito Santana climb off the WWF's Texas swing, and Stan Hansen and the Undertaker slip after losses.",

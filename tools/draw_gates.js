@@ -16,17 +16,21 @@ const {WORLD_DATE, TEAMS} = new Function('P', 'E', 'ARTICLES', 'CONTRACTS', 'FIN
 const money = s => {const m = String(s || '').match(/\$([\d,]+)/); return m ? +m[1].replace(/,/g, '') : null;};
 const isMatch = m => m && m[0] && !/^(Segment|Promo|Interview|Card not set|Dark)\b/i.test(m[0]) && /\bvs\.?\s/i.test(m[0]);
 const people = title => {
-  const t = title.replace(/^[^:]*:\s*(?=.*\bvs\.)/, '')            // "IWGP Title: A vs. B"
+  // Drop every leading label up to the last colon ("Main: World Title: A vs. B",
+  // "National Heavyweight Title vs. Hair: A vs. B"), as long as a "vs." match is left.
+  const cut = title.lastIndexOf(':');
+  const t = (cut >= 0 && /\bvs\.?\s/i.test(title.slice(cut + 1)) ? title.slice(cut + 1).trim() : title)
     .replace(/\((w\/|with)[^)]*\)/gi, '').replace(/\([^)]*\)/g, '');
   const out = [];
   for (const side of t.split(/\s+vs\.?\s+/i)) for (let n of side.split(/\s*(?:&|,|\band\b)\s*/)) {
-    n = n.replace(/\b(two|three|four) jobbers?\b|\bjobbers?\b/gi, '').trim();
+    n = n.replace(/\b(two|three|four) jobbers?\b|\bjobbers?\b|\blocal (talent|team|wrestlers?)\b/gi, '').trim();
     if (!n) continue;
     if (TEAMS[n]) out.push(...TEAMS[n]); else out.push(n);
   }
   return out;
 };
 
+const SQUASH = /\blocal (talent|team|wrestlers?)\b|\bjobbers?\b|\benhancement\b/i;
 const cards = g.E.filter(e => e.d <= WORLD_DATE && money(e.gate) && (e.m || []).some(isMatch));
 const avg = {};
 for (const e of cards) {(avg[e.p] = avg[e.p] || []).push(money(e.gate));}
@@ -45,7 +49,10 @@ if (process.argv.includes('--stars')) {
 }
 console.log('wrestler,promotion,gate_vs_avg,date,gate');
 for (const e of cards) {
-  const main = e.m.filter(isMatch).pop();
+  // A squash against local or enhancement talent isn't a main event (TV tapings list them last):
+  // take the last real match, and credit nobody if the card has none.
+  const main = e.m.filter(m => isMatch(m) && !SQUASH.test(m[0])).pop();
+  if (!main) continue;
   const ratio = Math.max(0.2, Math.min(3, money(e.gate) / avg[e.p])).toFixed(3);
   for (const w of new Set(people(main[0]))) console.log([csv(w), e.p, ratio, e.d, money(e.gate)].join(','));
 }
