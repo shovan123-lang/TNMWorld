@@ -154,6 +154,9 @@ h3{font-family:var(--cond);font-weight:700;text-transform:uppercase;letter-spaci
 .flag.inj{color:var(--red)}.flag.plan{color:var(--mute)}.flag.new{color:var(--ajpw)}
 .box{border:2px solid var(--ink);background:var(--paper);padding:14px 16px}
 .box.dark{background:var(--ink);color:var(--paper)}
+.lw .ev.lw-x,#bsalist li.lw-x{display:none}
+#injlist .inj-more{list-style:none;margin:6px 0 0 -18px}
+#injlist .inj-more button{background:none;border:1px solid #b9b1a2;color:inherit;font:700 13px var(--cond);text-transform:uppercase;letter-spacing:.04em;padding:3px 8px;cursor:pointer}
 .box.dark .mute{color:#b9b1a2}
 
 /* Story */
@@ -1771,7 +1774,7 @@ function worldNumbers(){
     ${frontTV()}
   </ul>
   <p style="font-family:var(--cond);font-size:13px;margin:6px 0 0"><a href="#showarchive">Show archive →</a></p>
-  ${(()=>{const ahead=E.filter(e=>e.big&&!isPast(e.d)&&!pastE(e)).sort((a,b)=>a.d.localeCompare(b.d)).slice(0,5);return ahead.length?`<h2 class="sec">Big shows ahead <small>plan</small></h2><ul class="tf-last">${ahead.map(e=>{const ms=(e.m||[]).filter(m=>!/^(Promo|Interview|Segment|Angle|Closing)/i.test(m[0]));const main=ms.find(m=>/^Main/i.test(m[0]))||ms.find(m=>/Title|Triple Crown|IWGP|Championship/i.test(m[0]))||ms.slice(-1)[0];return `<li><span class="d">${fmt(e.d)}</span>${pchip(e.p)} <b>${esc(e.type)}</b> <span class="mute">· ${esc(e.city||'')}</span>${main?`<br><span style="padding-left:78px;display:inline-block" class="mute">${esc(main[0])}</span>`:''}</li>`}).join('')}</ul>`:''})()}`;
+  ${(()=>{const ahead=E.filter(e=>e.big&&!isPast(e.d)&&!pastE(e)).sort((a,b)=>a.d.localeCompare(b.d)).slice(0,14);return ahead.length?`<h2 class="sec">Big shows ahead <small>plan</small></h2><ul class="tf-last" id="bsalist">${ahead.map((e,i)=>{const ms=(e.m||[]).filter(m=>!/^(Promo|Interview|Segment|Angle|Closing)/i.test(m[0]));const main=ms.find(m=>/^Main/i.test(m[0]))||ms.find(m=>/Title|Triple Crown|IWGP|Championship/i.test(m[0]))||ms.slice(-1)[0];return `<li${i>=5?' class="lw-x"':''}><span class="d">${fmt(e.d)}</span>${pchip(e.p)} <b>${esc(e.type)}</b> <span class="mute">· ${esc(e.city||'')}</span>${main?`<br><span style="padding-left:78px;display:inline-block" class="mute">${esc(main[0])}</span>`:''}</li>`}).join('')}</ul>`:''})()}`;
 }
 function frontBottom(lastWeek){
   return `<section class="grid g2 col-rule front-bottom">
@@ -1816,7 +1819,7 @@ function viewHome(){
       <div class="box dark"><div class="kicker" style="--c:#f0b429">Breaking</div>
         ${F.breaking.map(([id,t,x],n)=>`<h3 style="${n?'':'margin-top:4px;'}font-size:18px">${id?`<a href="#${id}" style="color:inherit">${esc(t)}</a>`:esc(t)}</h3><p style="margin:0 0 10px;font-size:15px">${esc(x)}</p>`).join('')}
         <h3 style="font-size:18px">Injury report</h3>
-        <ul style="margin:0;padding-left:18px;font-size:15px">${ORDER.flatMap(k=>(P[k].roster||[]).filter(r=>/^INJ/.test(r[1]||'')).map(r=>`<li><b>${esc(r[0])}</b> (${esc(P[k].short)}): ${esc(r[1].replace(/^INJ:\s*/,'').replace(/^\d+\s*·\s*/,'').split(' · ')[0])}</li>`)).join('')}</ul>
+        <ul id="injlist" style="margin:0;padding-left:18px;font-size:15px">${ORDER.flatMap(k=>(P[k].roster||[]).filter(r=>/^INJ/.test(r[1]||'')).map(r=>`<li><b>${esc(r[0])}</b> (${esc(P[k].short)}): ${esc(r[1].replace(/^INJ:\s*/,'').replace(/^\d+\s*·\s*/,'').split(' · ')[0])}</li>`)).join('')}</ul>
       </div>
       <h2 class="sec" style="font-size:22px">This week <small>${fmt(WORLD_DATE)} →</small></h2>
       <ul class="tl wk">${weekDays.map(d=>`<li><div class="d">${fmt(d)}${isToday(d)?'<small style="color:var(--red)">Tonight</small>':''}</div><div>${week.filter(e=>e.d===d).map(e=>`<div class="wk-show${e.big?' big':''}">${chip(e.p)} <b>${esc(e.type)}</b> <span class="mute">· ${esc(String(e.city||'').split(',')[0])}</span>${pastE(e)?' <span class="flag" style="color:var(--mute)">ran</span>':''}</div>`).join('')}</div></li>`).join('')}</ul>
@@ -1835,8 +1838,8 @@ function viewHome(){
   <section class="grid g2 col-rule">
     <div>
       <h2 class="sec">Last week's results <small>The 7 days before ${fmt(WORLD_DATE)}</small></h2>
-      <div class="lw">${lastWeek.slice(0,8).map(e=>showRow(e,1)).join('')}</div>
-      <p style="font-family:var(--cond);font-size:13px">${lastWeek.length>8?`${lastWeek.length-8} more in the `:'Every result is in the '}<a href="#showarchive">Show Archive →</a></p>
+      <div class="lw" id="lwlist">${lastWeek.map((e,i)=>i<8?showRow(e,1):showRow(e,1).replace('<div class="ev ','<div class="lw-x ev ')).join('')}</div>
+      <p style="font-family:var(--cond);font-size:13px" id="lwmore">${lastWeek.length>8?`${lastWeek.length-8} more in the `:'Every result is in the '}<a href="#showarchive">Show Archive →</a></p>
     </div>
     <div>
       <h2 class="sec">The Ledger <small>July 1991 money</small></h2>
@@ -3071,6 +3074,39 @@ function viewCalendar(){
   ${keys.map(d=>`<div class="cal-day ${isToday(d)?'today':''}"><div class="d">${MON[dt(d).getUTCMonth()]} ${dt(d).getUTCDate()}<small>${DOW[dt(d).getUTCDay()]}${isToday(d)?' · today':''}</small></div><div>${days[d].map(e=>`<div class="ev ${e.big?'big':''}">${chip(e.p)}<b>${esc(e.type)}</b> <span class="mute">· ${esc([e.city,e.venue].filter(Boolean).join(', '))}</span>${isPast(e.d)?' <span class="flag" style="color:var(--red)">overdue</span>':pastE(e)?' <span class="flag" style="color:var(--mute)">ran</span>':''}${e.m&&e.m[0]&&e.m[0][0]!=='Card not set'?`<br><span style="padding-left:58px;display:inline-block;font-size:13px" class="mute">${esc(e.m[0][0])}</span>`:''}</div>`).join('')}</div></div>`).join('')}`;
 }
 
+/* Front page: keep side-by-side columns close to even so there are no big blank gaps.
+   The injury report folds its overflow behind a button; Last week's results fills with more rows. */
+let injOpen=false;
+function balanceHome(){
+  const wide=matchMedia('(min-width:861px)').matches;
+  const H=el=>{const c=el&&el.lastElementChild;return c?c.getBoundingClientRect().bottom-el.getBoundingClientRect().top:0};
+  const ul=$('#injlist');
+  if(ul){
+    ul.querySelectorAll('.inj-more').forEach(x=>x.remove());
+    const lis=[...ul.children];lis.forEach(li=>li.hidden=false);
+    const sec=ul.closest('section'),story=sec&&sec.children[0],side=sec&&sec.children[1];
+    if(wide&&!injOpen&&story&&side&&H(side)>H(story)){
+      const more=document.createElement('li');more.className='inj-more';more.innerHTML='<button type="button"></button>';ul.appendChild(more);
+      let n=lis.length;
+      while(n>5&&H(side)>H(story)+4){lis[--n].hidden=true;}
+      const hid=lis.length-n;
+      if(hid){more.firstChild.textContent=`+ ${hid} more injur${hid===1?'y':'ies'}`;more.firstChild.onclick=()=>{injOpen=true;balanceHome();};}
+      else more.remove();
+    }
+  }
+  const fill=(list,sel,after)=>{
+    if(!list) return;
+    const xs=[...list.querySelectorAll(sel)];
+    xs.forEach(x=>{x.classList.add('lw-x');x.classList.remove('lw-on')});
+    const sec=list.closest('section'),l=sec.children[0],r=sec.children[1];
+    let shown=0;
+    if(wide) for(const x of xs){x.classList.remove('lw-x');x.classList.add('lw-on');if(H(l)>H(r)+4){x.classList.add('lw-x');x.classList.remove('lw-on');break;}shown++;}
+    if(after) after(xs.length-shown);
+  };
+  fill($('#lwlist'),'.ev.lw-x, .ev.lw-on',left=>{const m=$('#lwmore');if(m) m.innerHTML=`${left?`${left} more in the `:'Every result is in the '}<a href="#showarchive">Show Archive →</a>`;});
+  fill($('#bsalist'),'li.lw-x, li.lw-on');
+}
+let _hResize;window.addEventListener('resize',()=>{clearTimeout(_hResize);_hResize=setTimeout(()=>{if($('#injlist')||$('#lwlist'))balanceHome();},150);});
 function showRow(e,withDate,withIcon){
   const best=e=>(e.m||[]).filter(x=>x[2]).map(x=>[x,starVal(x[2])]).filter(x=>x[1]!==null).sort((a,b)=>b[1]-a[1])[0];
   return (()=>{const b=best(e);return `<div class="ev ${e.big?'big':''}">${withDate?`<span class="lwd">${fmt(e.d)}</span>`:''}${chip(e.p)}${withIcon&&evIcon(e)?`<img class="evicon" src="${evIcon(e)}" alt="">`:''}<b>${esc(e.type)}</b> <span class="mute">· ${esc([e.city,e.venue].filter(Boolean).join(', '))}</span>${e.rate?` <span class="num arate">${esc(e.rate)}</span>`:''}
@@ -3285,6 +3321,7 @@ function bind(key){
   document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{const f=b.dataset.f;calFilter.has(f)?calFilter.delete(f):calFilter.add(f);if(!calFilter.size)ORDER.forEach(k=>calFilter.add(k));route();});
   const cs=$('#csearch'); if(cs) cs.oninput=()=>{const q=cs.value.toLowerCase();document.querySelectorAll('#ctbl tbody tr').forEach(r=>r.style.display=r.dataset.n.includes(q)?'':'none')};
   if($('#cboard')) bindChampBoard();
+  if(key==='home') balanceHome();
   if(key==='earnings') bindEarnings();
   if(key==='ratings') bindWorldRatings();
   if(key==='storyarchive') bindStoryArchive();
