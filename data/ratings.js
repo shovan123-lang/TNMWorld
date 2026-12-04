@@ -11,7 +11,8 @@
    (Sean, 2026-11-27): the Friday card at Arena México, taped for Sunday. A CMLL card is an airing when its type is
    Viernes Espectacular, Verano de Escándalo or says "Televisa taping" (Arena México Fridays only; every other CMLL
    date is a non-televised house show). Charted on the Friday it was taped, like the Japanese tour nights.
-   A card is an airing when its promotion matches and its type matches the show's `match`. US tapings are skipped
+   A card is an airing when its promotion matches and its type matches the show's `match`. US tapings are skipped, except
+   for shows marked sameDay (USWA Championship TV and Mid-South Showcase air the day they are taped; Sean, 2026-12-04)
    (the episode is its own card on its air date). An airing is rated once it has run (the Show Archive rule) and
    has results: its own match list, or, for an episode with none, the lines of an earlier taping that start "Ep N".
    History: for the promotions in RATINGS.history, the archive-only cards in data/history.js (HIST) are rated too,
@@ -74,9 +75,9 @@ const RATINGS = {
     {id: "aaw", p: "wwf", name: "All American Wrestling", short: "All American", match: /^All American Wrestling\b/i, outlet: "USA Network, Sunday", base: 2.2, min: 1.5, max: 3.0, unit: "nielsen"},
     {id: "saturday", p: "wcw", name: "WCW Saturday Night", short: "Saturday Night", match: /^WCW Saturday Night\b/i, outlet: "TBS, Saturday evening", base: 2.9, min: 2.0, max: 3.8, unit: "nielsen"},
     {id: "pro", p: "wcw", name: "WCW Pro", short: "WCW Pro", match: /^WCW Pro\b/i, outlet: "Syndication, Saturday morning", base: 1.7, min: 1.1, max: 2.5, unit: "nielsen"},
-    {id: "championship", p: "uswa", name: "USWA Championship TV", short: "Championship TV", match: /^Championship (Wrestling|TV)\b/i, outlet: "WMC-TV Memphis, Saturday morning, live", base: 9.5, min: 6.0, max: 14.0, unit: "local"},
+    {id: "championship", p: "uswa", name: "USWA Championship TV", short: "Championship TV", match: /^Championship (Wrestling|TV)\b/i, outlet: "WMC-TV Memphis, Saturday morning, live", base: 9.5, min: 6.0, max: 14.0, sameDay: 1, unit: "local"},
     {id: "redzone", p: "gwf", name: "GWF Red Zone", short: "Red Zone", match: /^GWF Red Zone\b/i, outlet: "Syndication, Sunday morning (from 7/28/91)", base: 0.8, min: 0.4, max: 1.4, unit: "nielsen"},
-    {id: "worldwide", p: "uswa", name: "USWA Mid-South Showcase", short: "Mid-South Showcase", match: /^(Worldwide|Mid-South Showcase)\b/i, outlet: "Regional syndication · called Worldwide through 7/17/91", base: 3.5, min: 2.0, max: 5.5, unit: "local"},
+    {id: "worldwide", p: "uswa", name: "USWA Mid-South Showcase", short: "Mid-South Showcase", match: /^(Worldwide|Mid-South Showcase)\b/i, outlet: "Regional syndication · called Worldwide through 7/17/91", base: 3.5, min: 2.0, max: 5.5, sameDay: 1, unit: "local"},
     {id: "wpw", p: "njpw", name: "World Pro Wrestling", short: "World Pro Wrestling", match: /TV Asahi|World Pro Wrestling|TV taping/i, tour: 1, outlet: "TV Asahi", base: 6.2, min: 4.0, max: 9.0, unit: "vr"},
     {id: "ntv", p: "ajpw", name: "All Japan on Nippon TV", short: "Nippon TV", match: /Nippon TV|TV taping/i, tour: 1, outlet: "Nippon TV", base: 5.6, min: 3.5, max: 8.5, unit: "vr"},
     {id: "televisa", p: "cmll", name: "CMLL on Televisa", short: "Televisa", match: /^Viernes Espectacular\b|^Verano de Esc[aá]ndalo\b|Televisa taping/i, tour: 1, outlet: "Televisa, Sunday (taped Friday at Arena México)", base: 9.0, min: 6.0, max: 13.0, unit: "mx"}
@@ -141,7 +142,7 @@ function tvRatings(D) {
   // Airings
   const airs = [];
   for (const e of ALL) {
-    const s = R.shows.find(s => s.p === e.p && s.match.test(e.type || "") && (s.tour || !/taping|taped for/i.test(e.type || "")));
+    const s = R.shows.find(s => s.p === e.p && s.match.test(e.type || "") && (s.tour || s.sameDay || !/taping|taped for/i.test(e.type || "")));
     if (s && e.d <= W) airs.push([s, e]);
   }
   airs.sort((a, b) => a[1].d.localeCompare(b[1].d));
