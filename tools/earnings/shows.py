@@ -176,6 +176,14 @@ SHOWS+=[
   people=["Eiji Ezaki","Masashi Honda","Akihito Ichihara","Yukihide Ueno","Kevin Sullivan","Jimmy Backlund","Megumi Kudo",
    "Yukie Nabeno","Combat Toyoda","Eriko Tsuchiya","Sabu","Boris Gogichashvili","Mitsuhiro Matsunaga","Sambo Asako",
    "Mr. Pogo","Horace Boulder","Atsushi Onita","Ricky Fuji"]),
+ dict(p="fmw",d="1991-07-30",show="Haibara · Summer tour",mult=1,gate=21550,logged=7940,  # per-appearance total
+  people=["Katsuji Ueda","The Shooter","Leon Spinks","Koba Kurtanidze","Kevin Sullivan","Masashi Honda",
+   "Yoshika Maedomari","Eriko Tsuchiya","Megumi Kudo","Kumiko Matsuda","Big Titan","The Gladiator",
+   "Grigory Verichev","Eiji Ezaki","Atsushi Onita","Sabu","Mitsuhiro Matsunaga","The Sheik","Mr. Pogo","Ricky Fuji"]),
+ dict(p="fmw",d="1991-07-31",show="Fukui · Summer tour",mult=1,gate=19488,logged=6940,  # per-appearance total
+  people=["Eiji Ezaki","Jimmy Backlund","Kevin Sullivan","Yukihide Ueno","Leon Spinks","Katsuji Ueda",
+   "Combat Toyoda","Eriko Tsuchiya","Big Titan","The Gladiator","Sambo Asako","Sabu",
+   "Atsushi Onita","Ricky Fuji","Tarzan Goto","Mr. Pogo"]),
  dict(p="cmll",d="1991-07-27",show="Mexico City · Sábado de Lucha Libre (Arena Coliseo)",mult=1,gate=45360,logged=10250,  # per-appearance total
   people=["Mascarita Sagrada","Misteriosito","Aguilita Solitaria","Espectrito","Pequeño Cobarde","Piratita Morgan",
    "Irma Aguilar","Irma González","Vicky Carranza","Karla Ivonne","La Arpía","La Briosa","Blue Panther","MS-1",

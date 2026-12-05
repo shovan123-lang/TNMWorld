@@ -1,6 +1,6 @@
 /* TNM World Wrestling Report: world-wide data (world date, ticker, talent exchange, arrivals, departures). */
 
-const WORLD_DATE = "1991-07-30";   // move this forward as the world advances
+const WORLD_DATE = "1991-07-31";   // move this forward as the world advances
 
 const SHARED = [["Bruise Brothers (Ron & Don Harris)", "WCW", "TWA", "Working both for now. WCW Dark Circle. Lost to Landell & Armstrong at Super Summer Sizzler '91."], ["Billy Joe Travis", "TWA", "AJPW", "On the AJPW Summer Action Series (7/5–7/27). Out of the TWA for July."], ["Bam Bam Bigelow", "TWA", "NJPW", "TWA main eventer. Signed with NJPW 7/4 and on the Summer Crush tour through 7/30. Back for TWA 8/2."], ["Rick Rude", "WCW", "AJPW", "Works both. AJPW 7/1, 7/5, 7/9, 7/11 so far. Flew back for Richmond 7/7. Greenville 7/13 and the Bash 7/14 next."], ["Abdullah the Butcher", "WCW", "AJPW", "AJPW 7/1, 7/3, 7/5, 7/9, 7/11. ⚠ Conflict: worked WCW Columbus 7/8 and AJPW Kanazawa 7/9. Pulled from the Bash."], ["Stan Hansen", "USWA", "AJPW", "Shuttles between them. Missed AJPW Niigata 7/7 while in USWA."], ["Dan Spivey", "USWA", "AJPW", "Same shuttle as Hansen. Both join Ellering's USWA stable 7/27."], ["Toshiaki Kawada", "AJPW", "USWA", "USWA deal over: wanted to re-sign, but All Japan asked for him back full-time. Turned down Ellering."], ["Eddie Guerrero", "CMLL", "USWA", "4–0 in CMLL. Not on the USWA July plan after 7/3."], ["El Hijo Del Santo", "CMLL", "USWA", "On both rosters."], ["Jushin Liger", "WCW", "NJPW", "Guest in CMLL Acapulco 7/17, so he misses NJPW Fukuoka 7/18. IWGP Junior Champion. ⚠ Worked NJPW 7/5 and 7/6 while booked in WCW Philly and Atlanta. Sumo Hall title defense vs. El Samurai (replacing the injured Pegasus Kid) depends on WCW dates."], ["Brian Pillman", "WCW", "NJPW", "⚠ Worked NJPW 7/4 and 7/6 around WCW Philly 7/5. Kept off NJPW while he has U.S. dates."], ["Mike Rotunda (IRS)", "WWF", "NJPW", "CMLL Acapulco 7/17 vs. Atlantis. ⚠ IRS in the WWF. Worked NJPW Osaka 7/6, the same night as WWF Anaheim."], ["Owen Hart (Blue Blazer)", "WWF", "NJPW", "CMLL Acapulco 7/17 as the Blazer, then WWF Richfield 7/18. ⚠ Blue Blazer in NJPW 7/4, 7/5, 7/10 around WWF Calgary 7/8 and Edmonton 7/9."], ["Sting", "WCW", "Gave notice to WCW 7/18. Going to NJPW full-time at New Japan's request: G1 Climax in August as the top babyface foreigner, building to Wrestle Kingdom (January 4, 1992, Tokyo Dome). WCW agreed. Last WCW date To establish.", "Listed in NJPW as \"Sting 1992.\" No NJPW dates."], ["El Gigante", "WCW", "NJPW", "NJPW 7/4 and 7/5, WCW Atlanta 7/6. Tight but doable."], ["Great Muta", "WCW", "NJPW", "Same man as Keiji Mutoh (one Talent File). Never booked in both at once: in Japan for New Japan 7/29–8/11 (Morioka, Sumo Hall, G1), off WCW from 7/26. Last WCW date before the trip: San Bernardino 7/25."], ["Big Van Vader", "WCW", "NJPW", "On the NJPW roster. No NJPW dates booked."], ["Masanobu Fuchi", "AJPW", "(NJPW, released)", "Worked NJPW 7/4 and 7/5, then released. AJPW only."], ["Toshiyo Yamada", "CMLL", "Joshi", "Touring CMLL. 2–0, beat Ultimo Dragón and La Diabólica."], ["Black Magic", "CMLL", "ASW", "Foreign rudo in CMLL. Unused by ASW so far; keep him off July ASW Wednesdays."], ["The Lightning Kid", "CMLL", "Power Pro", "CMLL debut 7/12. Power Pro's Power Hour is 7/28."], ["Kevin Sullivan", "FMW", "CMLL?", "Walked out of WCW 7/8 and signed with FMW (50 cards). Debuted on the Summer tour in Sagamihara 7/19: tombstoned Yukihide Ueno and Ricky Fuji, then shook Mr. Pogo's hand. Still talking to CMLL about Gran Prix dates; check before booking him past July."]];
 
@@ -66,6 +66,30 @@ const SPOTLIGHT = TALENT_FILES[0];
 // Headline ticker: newest first. The site shows at most 15, keeping every promotion's newest.
 const TICKER = [
  [
+  "<b>GWF</b> ESPN: Lane and Young complete the GWF TV Title semifinals",
+  "gwf-mlw-ep2-0730"
+ ],
+ [
+  "<b>WCW</b> Corpus Christi: DDP saves the Freebirds again; Luger counted out on Koloff",
+  "wcw-corpus-christi-koloff-0730"
+ ],
+ [
+  "<b>NJPW</b> Sumo Hall: Choshu keeps the IWGP title; Sting arrives to save Inoki",
+  "njpw-choshu-sting-sumo-0730"
+ ],
+ [
+  "<b>FMW</b> Fukui: Pogo's army throws Tarzan Goto out; Sullivan takes his place",
+  "fmw-goto-thrown-out-0731"
+ ],
+ [
+  "<b>FMW</b> Haibara: Pogo power-bombs Ricky Fuji onto a stretcher",
+  "fmw-pogo-breaks-fuji-0730"
+ ],
+ [
+  "<b>WWF</b> Portland: Jannetty pins Smash, and Shane Douglas raises his hand",
+  "wwf-observer-portland-0730"
+ ],
+ [
   "<b>WCW</b> San Antonio: Arn Anderson costs Windham the U.S. title; Rude keeps the belt",
   "wcw-san-antonio-rude-arn-0729"
  ],
@@ -82,40 +106,16 @@ const TICKER = [
   "gwf-mlw-ep1-0729"
  ],
  [
-  "<b>WWF</b> Worcester: Jimmy Hart saves Rick Martel against SATO; Davey Boy Smith is back",
-  "wwf-worcester-martel-hart-0729"
- ],
- [
   "<b>TWA</b> Trenton: Idol beats Buck in the match of the night but hurts his neck; Snow, Jackson, Smith and Candido advance",
   "twa-idol-wins-pays-0727"
- ],
- [
-  "<b>WCW</b> El Paso: Zenk & Pillman beat the Freebirds by DQ, but DDP saves the belts; Koloff keeps his again",
-  "wcw-el-paso-koloff-freebirds-0728"
- ],
- [
-  "<b>WWF</b> New Haven: Shane Douglas beats the Undertaker on a Bearer mistake; Michaels steals the show again",
-  "wwf-new-haven-hogan-tito-0728"
  ],
  [
   "<b>CMLL</b> Neza: Guerreros win without Fuerza; Konnan tells Cien Caras he's next",
   "cmll-guerreros-without-fuerza-0728"
  ],
  [
-  "<b>WCW</b> Pro: Orndorff and Steiner win the semis; TV Title final set for 8/4",
-  "wcw-pro-ep3-0728"
- ],
- [
-  "<b>WWF</b> Challenge: the Mountie stalls on the Jailhouse challenge; LOD beat the Orient Express",
-  "wwf-challenge-ep2-0728"
- ],
- [
   "<b>AJPW</b> Budokan sellout: Jumbo pins Williams to keep the Triple Crown; Rude and Ace go *****1/4",
   "ajpw-budokan-jumbo-knees-williams-0727"
- ],
- [
-  "<b>WWF</b> Rosemont: Owen Hart tears his biceps in the Perfect rematch; Michaels takes Jannetty's pin",
-  "wwf-rosemont-owen-hurt-0727"
  ],
  [
   "<b>USWA</b> Nashville: Bret keeps the gold, then shoves Kerry into a brawl; dog collar set for Reunion Arena",
@@ -222,83 +222,90 @@ FINANCE._deals = [
 ];
 // Front page: lead, rest of the world, backstage, breaking, booker's desk. Refreshed each time the world clock advances.
 const FRONT = {
- "asOf": "1991-07-30",
+ "asOf": "1991-07-31",
  "lead": {
-  "p": "wcw",
-  "kicker": "WCW · San Antonio · July 29",
-  "id": "wcw-san-antonio-rude-arn-0729",
-  "title": "Rude Keeps the Belt, and Arn Anderson Picks a Side",
-  "dek": "Arn Anderson ran in on Barry Windham with the U.S. title won, and Windham went after Lex Luger an hour earlier.",
+  "p": "njpw",
+  "kicker": "NJPW · Sumo Hall · July 30",
+  "id": "njpw-choshu-sting-sumo-0730",
+  "title": "Choshu Keeps the Gold, and Sting Comes to New Japan",
+  "dek": "Choshu survived two STFs to beat Chono, Mutoh pinned Inoki clean, and Sting came through the crowd to save Inoki.",
   "paras": [
-   "Barry Windham had Rick Rude down and beaten 18 minutes into their U.S. title match in San Antonio when Arn Anderson came through the ropes and jumped him. Windham won by DQ and Rude kept the belt. Earlier, Nikita Koloff beat Arn clean with the Russian Sickle in a World title match, and Windham came down during Lex Luger vs. Ron Simmons, went after Luger and got Simmons disqualified.",
-   "It was a thin Monday house: 7,500 in the building but only 7,200 paid, for $93,600 and $18,750 in merchandise, down from 9,000 in El Paso the night before. Brian Pillman took his series with Bobby Eaton 2-1 in the best match on the card, and Bill Irwin hurt his back in a 43-second opener. Next: Corpus Christi on Tuesday, then the New Orleans TV taping and Koloff vs. Vader on Wednesday."
+   "Riki Choshu escaped Masahiro Chono's STF twice and beat him with the Riki lariato at 26:26 to keep the IWGP Heavyweight title in front of a sellout at the Ryogoku Kokugikan. Keiji Mutoh pinned Antonio Inoki with the moonsault and slapped his hand away, and when Chono came back out to help finish Inoki, Sting made his New Japan debut and cleared the ring. Jushin Liger kept the junior title over El Samurai, and Hirata & Hashimoto kept the tag belts over the Samoans.",
+   "Choshu then announced the first G1 Climax: Chono, Sting, Bam Bam Bigelow and Choshu in the A Block, Mutoh, Vader, Scott Norton and Fujinami in the B Block, from Nagoya 8/7 to the Kokugikan 8/9-8/11. The 11,000 sellout paid $440,000 plus $16,500 in merchandise, and Summer Crush '91 finishes at about $1.2 million over eleven nights."
   ]
  },
  "rest": [
   [
-   "wwf",
-   "WWF · Worcester",
-   "wwf-worcester-martel-hart-0729",
-   "Martel Does It Again, and This Time Jimmy Hart Helped",
-   "Jimmy Hart broke up SATO's pin to save Rick Martel at the All American Wrestling taping, the Rockers beat the Beverlys, and Davey Boy Smith is back. 12,740 paid $203,840."
-  ],
-  [
-   "njpw",
-   "NJPW · Morioka",
-   "njpw-stf-takes-fujinami-0729",
-   "The STF Takes Another One",
-   "Chono made Fujinami submit the night before he challenges Choshu at Sumo Hall. Liger is home and stood nose to nose with El Samurai."
+   "wcw",
+   "WCW · Corpus Christi",
+   "wcw-corpus-christi-koloff-0730",
+   "Koloff Keeps the Gold, but Luger Never Stays to Finish It",
+   "Luger was counted out again, DDP saved the Freebirds' belts for the second time in three nights, and Murdoch & Reed stole the show. 6,800 paid $88,400."
   ],
   [
    "fmw",
-   "FMW · Settsu",
-   "fmw-pogo-kendo-onita-0729",
-   "Pogo's Kendo Stick Drops Onita in the Parking Lot",
-   "Pogo pinned Onita with a barbed-wire kendo stick, and Ricky Fuji wants him alone in a deathmatch in Haibara on Tuesday."
+   "FMW · Fukui",
+   "fmw-goto-thrown-out-0731",
+   "Pogo Throws Goto Out, Sullivan Takes His Place",
+   "Onita pinned Pogo in the tornado tag, then Pogo's crew threw Tarzan Goto out and Kevin Sullivan joined the newly named Kyoki Gundan."
   ],
   [
    "gwf",
    "GWF · ESPN",
-   "gwf-mlw-ep1-0729",
-   "Patriot and Singh Advance as the GWF Debuts on ESPN",
-   "The GWF's first hour on ESPN started the TV Title tournament. Makhan Singh beat Brian Adias, and nobody will say who brought him in."
+   "gwf-mlw-ep2-0730",
+   "Lane and Young Complete the TV Title Semifinals",
+   "Stan Lane got past Doug Somers' bell and brass knuckles, and Gary Young evened his series with Adrian Street."
+  ],
+  [
+   "wwf",
+   "WWF · Portland",
+   "wwf-observer-portland-0730",
+   "Observer: Portland Prime Time Taping",
+   "Six Prime Time exclusives in the can for August. Tito and the Rockers carried it, and Shane Douglas has noticed Marty Jannetty."
   ]
  ],
  "backstage": [
   [
-   "wcw",
-   "WCW · Backstage",
-   "wcw-observer-san-antonio-0729",
-   "San Antonio: Arn Picks a Side",
-   "300 comps on a Monday, three DQs in the top four, and Windham running in on two matches in one night."
-  ],
-  [
-   "wwf",
-   "WWF · Backstage",
-   "wwf-observer-worcester-0729",
-   "Worcester: Hart Comes Shopping",
-   "Jimmy Hart lost Bravo and the tag titles this month, and saving Martel looks like the start of his shopping. Best WWF gate since Toronto."
-  ],
-  [
    "njpw",
    "NJPW · Backstage",
-   "njpw-observer-morioka-0729",
-   "Morioka: The Go-Home Show",
-   "3,100 for $77,500 puts Summer Crush at $763,600 through ten nights. The Blue Blazer six-man at Sumo Hall is in doubt."
+   "njpw-observer-sumo-hall-0730",
+   "Sumo Hall: Choshu Retains, Sting Debuts, G1 Field Set",
+   "An 11,000 sellout, three **** matches at the top, Goto's last New Japan date and Kim Duk's streak over at 8-1."
+  ],
+  [
+   "wcw",
+   "WCW · Backstage",
+   "wcw-observer-corpus-christi-0730",
+   "Corpus Christi: 20% Papered",
+   "Papering went from 4% in San Antonio to 20% a night later. The Texas loop isn't drawing without Flair and Sting."
   ],
   [
    "fmw",
    "FMW · Backstage",
-   "fmw-observer-settsu-0729",
-   "Settsu: Fourth Straight Drop",
-   "1,752 in a parking lot. The office is betting the tour on Onita and Pogo before Nagoya on 8/4."
+   "fmw-observer-fukui-0731",
+   "Fukui: The Board Never Left Ringside",
+   "A $12 ticket held the gate, but the barbed-wire board stayed on the floor. Ezaki is out until 8/30 and Mark Starr missed the trip."
+  ],
+  [
+   "fmw",
+   "FMW · Backstage",
+   "fmw-observer-haibara-0730",
+   "Haibara: The Slide Stops",
+   "2,155 broke four straight drops, but the barbed-wire deathmatch had no barbed wire in it. Verichev hurt his elbow."
+  ],
+  [
+   "wwf",
+   "WWF · Backstage",
+   "wwf-observer-portland-0730",
+   "Portland: Why Butch Stayed Home",
+   "Bushwhacker Butch wanted no part of the Mountie's shock stick, so Luke went out instead."
   ],
   [
    "gwf",
    "GWF · TV",
-   "gwf-observer-mlw-ep1-0729",
-   "GWF: ESPN Debut a One-Star Affair",
-   "Fine as television, one star as wrestling. Adias carried Singh, and Perez's match undid his promo."
+   "gwf-observer-mlw-ep2-0730",
+   "GWF: Lane and Lynn Carry Episode Two",
+   "A step up from the debut at *1/2. Lynn gave away a table spot in a four-minute opener."
   ],
   [
    "wwf",
@@ -306,13 +313,6 @@ const FRONT = {
    "wwf-observer-rosemont-0727",
    "Rosemont: Owen Hurt, Hogan Can't Fill Chicago",
    "Owen's torn biceps still has no return date, and he's off the Blue Blazer's Japan and Mexico dates too."
-  ],
-  [
-   "pp",
-   "Power Pro · Backstage",
-   "pp-observer-notes-watts",
-   "Backstage Notes: The Watts Plan",
-   "Bill Watts wants to rent the academy's students to promotions overseas, and the Fairgrounds gate is shrinking."
   ],
   [
    "uswa",
@@ -324,31 +324,35 @@ const FRONT = {
  ],
  "breaking": [
   [
-   "wcw-san-antonio-rude-arn-0729",
-   "Arn Anderson costs Windham the U.S. title",
-   "Arn ran in on Barry Windham in San Antonio with Rude beaten. Windham won by DQ, and Rude kept the belt."
+   "njpw-choshu-sting-sumo-0730",
+   "Sting debuts in New Japan",
+   "Sting saved Inoki from Chono and Mutoh at Sumo Hall and declared for the G1 Climax, which starts in Nagoya 8/7."
   ],
   [
-   "njpw-stf-takes-fujinami-0729",
-   "Sumo Hall tonight: Choshu vs. Chono",
-   "Chono tapped Fujinami in Morioka and told Choshu the STF takes his belt. Inoki vs. Mutoh and Liger vs. El Samurai are on the same card."
+   "fmw-goto-thrown-out-0731",
+   "Tarzan Goto thrown out of Pogo's army",
+   "Pogo blamed Goto for losing to Onita in Fukui. Sullivan tombstoned Goto on the floor and took his place in the Kyoki Gundan."
   ]
  ],
  "desk": [
+  "<b>Sting in New Japan:</b> saved Inoki at Sumo Hall and named Chono and Mutoh. G1 A Block with Chono, Bigelow and Choshu (non-title), Nagoya 8/7.",
+  "<b>Inoki after Mutoh:</b> pinned clean and his handshake slapped away. Does Inoki answer Mutoh himself? To establish.",
+  "<b>The Kyoki Gundan:</b> Pogo, Titan, Boulder, the Gladiator and now Sullivan. Where does Tarzan Goto go after being thrown out in Fukui?",
+  "<b>Tsuchiya's rematch:</b> she and Toyoda pinned each other in Fukui and Toyoda kept the belt. When they run it back is To establish.",
+  "<b>DDP and the Freebirds:</b> he saved their belts in El Paso and again in Corpus Christi. The explanation comes on TV this weekend (WorldWide 8/2 or Saturday Night 8/3).",
+  "<b>Koloff vs. Luger:</b> six matches, no clean finish. Luger walked out in Corpus Christi. Does he get a match with Race barred?",
+  "<b>Murdoch & Reed vs. Young Pistols:</b> ***3/4 in Corpus Christi. A TV rematch is coming.",
+  "<b>Douglas and Jannetty:</b> Shane Douglas shook Jannetty's hand in Portland while Michaels posed alone (airs Prime Time 8/12).",
+  "<b>GWF TV Title semifinals:</b> Patriot vs. Lane and Singh vs. Young, MLW Ep. 4, Thu 8/1.",
+  "<b>FMW injuries:</b> Eiji Ezaki (neck, back 8/30) and Grigory Verichev (elbow) are off the tour.",
   "<b>Arn Anderson's side:</b> he ran in on Windham for Rude in San Antonio. Is Paul E. paying him? To establish.",
   "<b>Windham vs. Luger:</b> Windham cost Simmons the match in San Antonio by going after Luger. Why is To establish.",
-  "<b>Pogo vs. Ricky Fuji:</b> no-ropes barbed-wire deathmatch, Haibara 7/30. Goto's barbed-wire test with Onita is still to come.",
-  "<b>Toyoda vs. Tsuchiya</b> for the WWA Women's title in Fukui 7/31, after Toyoda hit her own partner in Settsu.",
   "<b>Makhan Singh's backers:</b> \"somebody brought him here.\" Who is To establish.",
-  "<b>G1 Climax field</b> is due to be announced at Sumo Hall 7/30.",
-  "<b>DDP and the Freebirds:</b> Page broke up Zenk's pin in El Paso. What's he getting out of it? To establish.",
-  "<b>Koloff vs. Luger:</b> five matches, no clean finish, Race in every one. Does Luger get a match with Race barred?",
   "<b>TV title final:</b> Orndorff vs. Steiner on WCW Pro, Sun 8/4. Steiner lost clean to Arn in El Paso six days before.",
   "<b>Koloff vs. Vader,</b> non-title, New Orleans 7/31, after Vader stared him down in Phoenix.",
   "<b>Owen Hart's return:</b> torn right biceps at Rosemont 7/27, return date To establish. Re-signed with CMLL as the Blue Blazer while hurt.",
   "<b>Brian Knobbs:</b> hurt his back in New Haven, out about one WWF card. Expected back 8/1, Hershey.",
   "<b>Undertaker after New Haven:</b> lost to Shane Douglas on Bearer's mistake. How the Undertaker's side explains it is To establish.",
-  "<b>Rockers:</b> Michaels had the best match on two straight house shows without Jannetty. Jannetty's clean win is still owed.",
   "<b>Hogan vs. Sid:</b> Wippleman gave Tunney one more week.",
   "<b>Cien Caras vs. Konnan:</b> Konnan told Caras he's next. Date and building To establish.",
   "<b>Chavo without Fuerza:</b> Chavo left Fuerza off the team in Neza and won with the Love Machine. Does the trios team hold?",
@@ -357,7 +361,6 @@ const FRONT = {
   "<b>Dog collar at Reunion Arena 8/17,</b> and <b>Bret vs. Kerry</b> Iron Man II the same night in Dallas.",
   "<b>Octagón vs. Masakre:</b> Arena Mexico Street Fight 8/16, then the mask match.",
   "<b>Haystacks vs. Big Daddy:</b> Big Daddy & Parsons vs. Haystacks & Albright at Minehead 7/31.",
-  "<b>Mutoh vs. Inoki</b> at Sumo Hall 7/30, after Mutoh made Inoki tap in Sendai.",
   "<b>SummerSlam vs. the Omni:</b> WWF and WCW go head to head again on 8/25."
  ]
 };
