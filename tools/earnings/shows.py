@@ -158,11 +158,11 @@ SHOWS+=[
   people=["Yukihide Ueno","Masashi Honda","Kevin Sullivan","Sambo Asako","Yuki Morimatsu","Yukie Nabeno","Rie Nakamura",
    "Eriko Tsuchiya","The Sheik","Boris Gogichashvili","Combat Toyoda","Megumi Kudo","Tarzan Goto","Mr. Pogo",
    "Atsushi Onita","Sabu"]),
- dict(p="gwf",d="1991-07-26",show="Dallas · Global Dome debut (TV taping: MLW Eps 1-5, Red Zone Ep 1)",mult=1,gate=21420,logged=5035,  # per-appearance total
+ dict(p="gwf",d="1991-07-26",show="Dallas · Global Dome debut (TV taping: MLW Eps 1-5, Red Zone Ep 1)",mult=1,gate=21420,logged=5385,  # per-appearance total
   people=["The Patriot","Al Perez","Stan Lane","Chris Walker","Steve Simpson","Makhan Singh","Terry Garvin","Gary Young",
    "Brian Adias","Adrian Street","Jerry Lynn","Doug Somers","John Hawk","Booker T","Stevie Ray","Axl Rotten",
    "Barry Horowitz","Rasta the Voodoo Mon","Randy Rhodes","Billy Black","Pvt. Terry Daniels","The Zebra Kid",
-   "Jimmy James","Big Bully Busick","Craig Johnson","Scott Hudson","Boni Blackstone"]),
+   "Jimmy James","Big Bully Busick","Craig Johnson","Scott Hudson","Boni Blackstone","Sensational Sherri","J.R. Foley"]),
  dict(p="uswa",d="1991-07-27",show="Nashville · Championship TV taping (Fairgrounds)",mult=1,gate=19800,logged=4235,  # per-appearance total
   people=["Jim Powers","Rob Zakowski","Diamond Studd","Doug Gilbert","Scotty Flamingo","Tony Williams","Rex King","Dirty White Boy",
    *NH,"Steve Austin","Brickhouse Brown","Missy Hyatt","Ric Flair","Tom Prichard","Eric Embry","Kevin Von Erich",

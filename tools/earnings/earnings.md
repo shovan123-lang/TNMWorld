@@ -348,82 +348,84 @@
 | 346 | Kendo Nagasaki | ASW | — | $200 (1 app.) | — | **$200** | — | $200 |
 | 347 | Lady Apache | CMLL | — | $200 (1 app.) | — | **$200** | — | $200 |
 | 348 | Neftaly | CMLL | — | $200 (1 app.) | — | **$200** | — | $200 |
-| 349 | The Gladiator | FMW | — | $200 (1 app.) | — | **$200** | — | $200 |
-| 350 | Xóchitl Hamada | CMLL | — | $200 (1 app.) | — | **$200** | — | $200 |
-| 351 | Yoshika Maedomari | FMW | — | $200 (1 app.) | — | **$200** | — | $200 |
-| 352 | Doug Somers | GWF | — | $175 (1 app.) | — | **$175** | — | $175 |
-| 353 | Jerry Lynn | GWF | — | $175 (1 app.) | — | **$175** | — | $175 |
-| 354 | The Nightstalker | TWA | — | $175 (1 app.) | — | **$175** | — | $175 |
-| 355 | Hector Guerrero | ASW | — | $170 (2 app.) | — | **$170** | — | $170 |
-| 356 | The Spellbinder | USWA | — | $160 (3 app.) | — | **$160** | — | $160 |
-| 357 | Axl Rotten | GWF | — | $150 (1 app.) | — | **$150** | — | $150 |
-| 358 | Barry Horowitz | GWF | — | $150 (1 app.) | — | **$150** | — | $150 |
-| 359 | Booker T | GWF | — | $150 (1 app.) | — | **$150** | — | $150 |
-| 360 | Fuercita Guerrera | CMLL | — | $150 (1 app.) | — | **$150** | — | $150 |
-| 361 | Irma Aguilar | CMLL | — | $150 (1 app.) | — | **$150** | — | $150 |
-| 362 | Irma González | CMLL | — | $150 (1 app.) | — | **$150** | — | $150 |
-| 363 | Jerrito Estrada | CMLL | — | $150 (1 app.) | — | **$150** | — | $150 |
-| 364 | John Hawk | GWF | — | $150 (1 app.) | — | **$150** | — | $150 |
-| 365 | La Arpía | CMLL | — | $150 (1 app.) | — | **$150** | — | $150 |
-| 366 | La Briosa | CMLL | — | $150 (1 app.) | — | **$150** | — | $150 |
-| 367 | MS 1/2 | CMLL | — | $150 (1 app.) | — | **$150** | — | $150 |
-| 368 | Martha Villalobos | CMLL | — | $150 (1 app.) | — | **$150** | — | $150 |
-| 369 | Misteriosito | CMLL | — | $150 (1 app.) | — | **$150** | — | $150 |
-| 370 | Pequeño Goliath | CMLL | — | $150 (1 app.) | — | **$150** | — | $150 |
-| 371 | Rasta the Voodoo Mon | GWF | — | $150 (1 app.) | — | **$150** | — | $150 |
-| 372 | Rossy Moreno | CMLL | — | $150 (1 app.) | — | **$150** | — | $150 |
-| 373 | Stevie Ray | GWF | — | $150 (1 app.) | — | **$150** | — | $150 |
-| 374 | The Shooter | FMW | — | $150 (1 app.) | — | **$150** | — | $150 |
-| 375 | Vicky Carranza | CMLL | — | $150 (1 app.) | — | **$150** | — | $150 |
-| 376 | Zuleyma | CMLL | — | $150 (1 app.) | — | **$150** | — | $150 |
-| 377 | Chris Jericho | Power Pro | — | $60 (1 app.) | $60 | **$120** | — | $120 |
-| 378 | Yuki Morimatsu | FMW | — | $120 (1 app.) | — | **$120** | — | $120 |
-| 379 | Big Bully Busick | GWF | — | $100 (1 app.) | — | **$100** | — | $100 |
-| 380 | Bill Watts (staff) | Power Pro | — | $100 (1 app.) | — | **$100** | — | $100 |
-| 381 | Billy Black | GWF | — | $100 (1 app.) | — | **$100** | — | $100 |
-| 382 | Jimmy James | GWF | — | $100 (1 app.) | — | **$100** | — | $100 |
-| 383 | Pvt. Terry Daniels | GWF | — | $100 (1 app.) | — | **$100** | — | $100 |
-| 384 | Randy Rhodes | GWF | — | $100 (1 app.) | — | **$100** | — | $100 |
-| 385 | Sonny Beach | ASW | — | $100 (1 app.) | — | **$100** | — | $100 |
-| 386 | The Zebra Kid | GWF | — | $100 (1 app.) | — | **$100** | — | $100 |
-| 387 | Craig Johnson | GWF | — | $75 (1 app.) | — | **$75** | — | $75 |
-| 388 | Rocky Johnson (staff) | Power Pro | — | $75 (1 app.) | — | **$75** | — | $75 |
-| 389 | Scott Hudson | GWF | — | $60 (1 app.) | — | **$60** | — | $60 |
-| 390 | Boni Blackstone | GWF | — | $50 (1 app.) | — | **$50** | — | $50 |
-| 391 | Chris Benoit | Power Pro | — | $45 (1 app.) | — | **$45** | — | $45 |
-| 392 | Johnny Rich | USWA | — | $45 (2 app.) | — | **$45** | — | $45 |
-| 393 | Mike Awesome | Power Pro | — | $45 (1 app.) | — | **$45** | — | $45 |
-| 394 | Buzz Sawyer (staff) | Power Pro | — | $40 (1 app.) | — | **$40** | — | $40 |
-| 395 | Lance Storm | Power Pro | — | $40 (1 app.) | — | **$40** | — | $40 |
-| 396 | The Masked Avenger | USWA | — | $40 (1 app.) | — | **$40** | — | $40 |
-| 397 | Brad Armstrong | Power Pro | — | $35 (1 app.) | — | **$35** | — | $35 |
-| 398 | Johnny B. Badd | Power Pro | — | $35 (1 app.) | — | **$35** | — | $35 |
-| 399 | Tatanka | Power Pro | — | $35 (1 app.) | — | **$35** | — | $35 |
-| 400 | Bart Gunn | Power Pro | — | $30 (1 app.) | — | **$30** | — | $30 |
-| 401 | Bobby Duncum Jr. | Power Pro | — | $30 (1 app.) | — | **$30** | — | $30 |
-| 402 | Leatherface | Power Pro | — | $30 (1 app.) | — | **$30** | — | $30 |
-| 403 | Marcus Alexander Bagwell | Power Pro | — | $30 (1 app.) | — | **$30** | — | $30 |
-| 404 | Devon Hughes | Power Pro | — | $25 (1 app.) | — | **$25** | — | $25 |
-| 405 | Judge Dread | Power Pro | — | $25 (1 app.) | — | **$25** | — | $25 |
-| 406 | Steven Dunn | Power Pro | — | $20 (1 app.) | — | **$20** | — | $20 |
-| 407 | Jan Vang | USWA | — | $15 (1 app.) | — | **$15** | — | $15 |
-| 408 | Jody Burt | USWA | — | $15 (1 app.) | — | **$15** | — | $15 |
-| 409 | Jos LeDuc | USWA | — | $15 (1 app.) | — | **$15** | — | $15 |
-| 410 | Kerry Brown | USWA | — | $15 (1 app.) | — | **$15** | — | $15 |
-| 411 | Les Thornton | USWA | — | $15 (1 app.) | — | **$15** | — | $15 |
-| 412 | Lino Ingram | USWA | — | $15 (1 app.) | — | **$15** | — | $15 |
-| 413 | Oliver Peters | USWA | — | $15 (1 app.) | — | **$15** | — | $15 |
-| 414 | Ace Steel | Power Pro | — | — | — | **$0** | — | $0 |
-| 415 | Alan Martin | USWA | — | — | — | **$0** | — | $0 |
-| 416 | Dick Slater | USWA | — | — | — | **$0** | — | $0 |
-| 417 | Duane Gill | USWA | — | — | — | **$0** | — | $0 |
-| 418 | Glenn Gilbertti | Power Pro | — | — | — | **$0** | — | $0 |
-| 419 | Michael Modest | Power Pro | — | — | — | **$0** | — | $0 |
-| 420 | Mike Quackenbush | Power Pro | — | — | — | **$0** | — | $0 |
-| 421 | Red Tyler | USWA | — | — | — | **$0** | — | $0 |
-| 422 | Ron Bass (staff) | Power Pro | — | — | — | **$0** | — | $0 |
-| 423 | Simon Diamond | Power Pro | — | — | — | **$0** | — | $0 |
-| 424 | Tony DeVito | Power Pro | — | — | — | **$0** | — | $0 |
+| 349 | Sensational Sherri (manager) | GWF | — | $200 (1 app.) | — | **$200** | — | $200 |
+| 350 | The Gladiator | FMW | — | $200 (1 app.) | — | **$200** | — | $200 |
+| 351 | Xóchitl Hamada | CMLL | — | $200 (1 app.) | — | **$200** | — | $200 |
+| 352 | Yoshika Maedomari | FMW | — | $200 (1 app.) | — | **$200** | — | $200 |
+| 353 | Doug Somers | GWF | — | $175 (1 app.) | — | **$175** | — | $175 |
+| 354 | Jerry Lynn | GWF | — | $175 (1 app.) | — | **$175** | — | $175 |
+| 355 | The Nightstalker | TWA | — | $175 (1 app.) | — | **$175** | — | $175 |
+| 356 | Hector Guerrero | ASW | — | $170 (2 app.) | — | **$170** | — | $170 |
+| 357 | The Spellbinder | USWA | — | $160 (3 app.) | — | **$160** | — | $160 |
+| 358 | Axl Rotten | GWF | — | $150 (1 app.) | — | **$150** | — | $150 |
+| 359 | Barry Horowitz | GWF | — | $150 (1 app.) | — | **$150** | — | $150 |
+| 360 | Booker T | GWF | — | $150 (1 app.) | — | **$150** | — | $150 |
+| 361 | Fuercita Guerrera | CMLL | — | $150 (1 app.) | — | **$150** | — | $150 |
+| 362 | Irma Aguilar | CMLL | — | $150 (1 app.) | — | **$150** | — | $150 |
+| 363 | Irma González | CMLL | — | $150 (1 app.) | — | **$150** | — | $150 |
+| 364 | J.R. Foley (manager) | GWF | — | $150 (1 app.) | — | **$150** | — | $150 |
+| 365 | Jerrito Estrada | CMLL | — | $150 (1 app.) | — | **$150** | — | $150 |
+| 366 | John Hawk | GWF | — | $150 (1 app.) | — | **$150** | — | $150 |
+| 367 | La Arpía | CMLL | — | $150 (1 app.) | — | **$150** | — | $150 |
+| 368 | La Briosa | CMLL | — | $150 (1 app.) | — | **$150** | — | $150 |
+| 369 | MS 1/2 | CMLL | — | $150 (1 app.) | — | **$150** | — | $150 |
+| 370 | Martha Villalobos | CMLL | — | $150 (1 app.) | — | **$150** | — | $150 |
+| 371 | Misteriosito | CMLL | — | $150 (1 app.) | — | **$150** | — | $150 |
+| 372 | Pequeño Goliath | CMLL | — | $150 (1 app.) | — | **$150** | — | $150 |
+| 373 | Rasta the Voodoo Mon | GWF | — | $150 (1 app.) | — | **$150** | — | $150 |
+| 374 | Rossy Moreno | CMLL | — | $150 (1 app.) | — | **$150** | — | $150 |
+| 375 | Stevie Ray | GWF | — | $150 (1 app.) | — | **$150** | — | $150 |
+| 376 | The Shooter | FMW | — | $150 (1 app.) | — | **$150** | — | $150 |
+| 377 | Vicky Carranza | CMLL | — | $150 (1 app.) | — | **$150** | — | $150 |
+| 378 | Zuleyma | CMLL | — | $150 (1 app.) | — | **$150** | — | $150 |
+| 379 | Chris Jericho | Power Pro | — | $60 (1 app.) | $60 | **$120** | — | $120 |
+| 380 | Yuki Morimatsu | FMW | — | $120 (1 app.) | — | **$120** | — | $120 |
+| 381 | Big Bully Busick | GWF | — | $100 (1 app.) | — | **$100** | — | $100 |
+| 382 | Bill Watts (staff) | Power Pro | — | $100 (1 app.) | — | **$100** | — | $100 |
+| 383 | Billy Black | GWF | — | $100 (1 app.) | — | **$100** | — | $100 |
+| 384 | Jimmy James | GWF | — | $100 (1 app.) | — | **$100** | — | $100 |
+| 385 | Pvt. Terry Daniels | GWF | — | $100 (1 app.) | — | **$100** | — | $100 |
+| 386 | Randy Rhodes | GWF | — | $100 (1 app.) | — | **$100** | — | $100 |
+| 387 | Sonny Beach | ASW | — | $100 (1 app.) | — | **$100** | — | $100 |
+| 388 | The Zebra Kid | GWF | — | $100 (1 app.) | — | **$100** | — | $100 |
+| 389 | Craig Johnson | GWF | — | $75 (1 app.) | — | **$75** | — | $75 |
+| 390 | Rocky Johnson (staff) | Power Pro | — | $75 (1 app.) | — | **$75** | — | $75 |
+| 391 | Scott Hudson | GWF | — | $60 (1 app.) | — | **$60** | — | $60 |
+| 392 | Boni Blackstone | GWF | — | $50 (1 app.) | — | **$50** | — | $50 |
+| 393 | Chris Benoit | Power Pro | — | $45 (1 app.) | — | **$45** | — | $45 |
+| 394 | Johnny Rich | USWA | — | $45 (2 app.) | — | **$45** | — | $45 |
+| 395 | Mike Awesome | Power Pro | — | $45 (1 app.) | — | **$45** | — | $45 |
+| 396 | Buzz Sawyer (staff) | Power Pro | — | $40 (1 app.) | — | **$40** | — | $40 |
+| 397 | Lance Storm | Power Pro | — | $40 (1 app.) | — | **$40** | — | $40 |
+| 398 | The Masked Avenger | USWA | — | $40 (1 app.) | — | **$40** | — | $40 |
+| 399 | Brad Armstrong | Power Pro | — | $35 (1 app.) | — | **$35** | — | $35 |
+| 400 | Johnny B. Badd | Power Pro | — | $35 (1 app.) | — | **$35** | — | $35 |
+| 401 | Tatanka | Power Pro | — | $35 (1 app.) | — | **$35** | — | $35 |
+| 402 | Bart Gunn | Power Pro | — | $30 (1 app.) | — | **$30** | — | $30 |
+| 403 | Bobby Duncum Jr. | Power Pro | — | $30 (1 app.) | — | **$30** | — | $30 |
+| 404 | Leatherface | Power Pro | — | $30 (1 app.) | — | **$30** | — | $30 |
+| 405 | Marcus Alexander Bagwell | Power Pro | — | $30 (1 app.) | — | **$30** | — | $30 |
+| 406 | Devon Hughes | Power Pro | — | $25 (1 app.) | — | **$25** | — | $25 |
+| 407 | Judge Dread | Power Pro | — | $25 (1 app.) | — | **$25** | — | $25 |
+| 408 | Steven Dunn | Power Pro | — | $20 (1 app.) | — | **$20** | — | $20 |
+| 409 | Jan Vang | USWA | — | $15 (1 app.) | — | **$15** | — | $15 |
+| 410 | Jody Burt | USWA | — | $15 (1 app.) | — | **$15** | — | $15 |
+| 411 | Jos LeDuc | USWA | — | $15 (1 app.) | — | **$15** | — | $15 |
+| 412 | Kerry Brown | USWA | — | $15 (1 app.) | — | **$15** | — | $15 |
+| 413 | Les Thornton | USWA | — | $15 (1 app.) | — | **$15** | — | $15 |
+| 414 | Lino Ingram | USWA | — | $15 (1 app.) | — | **$15** | — | $15 |
+| 415 | Oliver Peters | USWA | — | $15 (1 app.) | — | **$15** | — | $15 |
+| 416 | Ace Steel | Power Pro | — | — | — | **$0** | — | $0 |
+| 417 | Alan Martin | USWA | — | — | — | **$0** | — | $0 |
+| 418 | Dick Slater | USWA | — | — | — | **$0** | — | $0 |
+| 419 | Duane Gill | USWA | — | — | — | **$0** | — | $0 |
+| 420 | Glenn Gilbertti | Power Pro | — | — | — | **$0** | — | $0 |
+| 421 | Michael Modest | Power Pro | — | — | — | **$0** | — | $0 |
+| 422 | Mike Quackenbush | Power Pro | — | — | — | **$0** | — | $0 |
+| 423 | Red Tyler | USWA | — | — | — | **$0** | — | $0 |
+| 424 | Ron Bass (staff) | Power Pro | — | — | — | **$0** | — | $0 |
+| 425 | Simon Diamond | Power Pro | — | — | — | **$0** | — | $0 |
+| 426 | Tony DeVito | Power Pro | — | — | — | **$0** | — | $0 |
 
 SHOWS
 | Date | Promotion | Show | Paid | Itemized total | Ledger payroll |
@@ -461,7 +463,7 @@ SHOWS
 | 1991-07-24 | ASW | Prestatyn · Holiday camp tour, Show 5 | 16 | $2,605 | $0 |
 | 1991-07-26 | CMLL | Mexico City · Verano de Escándalo (supershow, Televisa taping) | 36 | $68,310 | $68,310 |
 | 1991-07-26 | FMW | Tokuyama · Summer tour, Night 4 | 16 | $6,580 | $6,580 |
-| 1991-07-26 | GWF | Dallas · Global Dome debut (TV taping: MLW Eps 1-5, Red Zone Ep 1) | 27 | $5,035 | $5,035 |
+| 1991-07-26 | GWF | Dallas · Global Dome debut (TV taping: MLW Eps 1-5, Red Zone Ep 1) | 29 | $5,385 | $5,385 |
 | 1991-07-27 | USWA | Nashville · Championship TV taping (Fairgrounds) | 30 | $4,235 | $4,235 |
 | 1991-07-27 | FMW | Himeji · Summer tour | 17 | $6,460 | $6,460 |
 | 1991-07-29 | FMW | Settsu · Summer tour (parking lot) | 18 | $6,530 | $6,530 |
