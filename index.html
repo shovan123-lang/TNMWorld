@@ -2714,8 +2714,8 @@ function obsCard(m,preview){const q=m.v?`?v=${m.v}`:'',pdf=`observer/${m.id}.pdf
   return nsCard(m,{img:n=>`observer/pg/${m.id}_${n}.webp${q}`,read:pdf,pdf,dl:`TNM Wrestling Observer ${m.d}.pdf`,alt:`Observer, ${m.issue}, page 1`,kicker:`TNM Wrestling Observer · ${esc(m.issue)} · ${esc(m.week)}`},preview);}
 function illCard(m,preview){const q=m.v?`?v=${m.v}`:'',pdf=`illustrated/${m.id}.pdf${q}`;
   return nsCard(m,{img:n=>`illustrated/pg/${m.id}_${n}.webp${q}`,read:pdf,pdf,print:`illustrated/print/${m.id}-print.pdf${q}`,dl:`TNM Wrestling Illustrated ${m.issue}.pdf`,alt:`TNM Wrestling Illustrated, ${m.issue}, cover`,kicker:`TNM Wrestling Illustrated · ${esc(m.issue)}${m.cover?` · cover date ${esc(m.cover)}`:''}`},preview);}
-function magCard(k,m,preview=true){const b=SITES[k].base;
-  return nsCard(m,{img:n=>`${b}mag/${m.id}_${n}.webp`,read:`#${k}/page/${m.id}`,pdf:`${b}${m.id}.pdf`,dl:`${(m.mag+' '+m.issue).replace(/[^\w\s'.,-]+/g,'').trim()}.pdf`,alt:`${m.mag} cover`,kicker:`${esc(P[k].short)} · ${esc(m.mag)} · ${esc(m.issue)}${m.cover?` · ${esc(m.cover)}`:''}`},preview);}
+function magCard(k,m,preview=true){const b=SITES[k].base,q=m.v?`?v=${m.v}`:'';
+  return nsCard(m,{img:n=>`${b}mag/${m.id}_${n}.webp${q}`,read:`#${k}/page/${m.id}`,pdf:`${b}${m.id}.pdf${q}`,dl:`${(m.mag+' '+m.issue).replace(/[^\w\s'.,-]+/g,'').trim()}.pdf`,alt:`${m.mag} cover`,kicker:`${esc(P[k].short)} · ${esc(m.mag)} · ${esc(m.issue)}${m.cover?` · ${esc(m.cover)}`:''}`},preview);}
 const nsByMonth=(list,card)=>{const g={};for(const m of list)(g[m.d.slice(0,7)]=g[m.d.slice(0,7)]||[]).push(m);
   return Object.entries(g).map(([k,ms])=>{const [y,mo]=k.split('-').map(Number);return `<div class="ns-month">${NS_MON[mo-1]} ${y}</div>${ms.map(card).join('')}`;}).join('');};
 function viewNewsstand(){
@@ -2746,7 +2746,7 @@ function newsstandFront(){
 function magSection(k){
   if(typeof MAGS==='undefined'||!MAGS[k]||!SITES[k])return '';
   const list=MAGS[k].filter(m=>m.d<=WORLD_DATE).sort((a,b)=>b.d.localeCompare(a.d));if(!list.length)return '';
-  const b=SITES[k].base,img=(m,n)=>`${b}mag/${m.id}_${n}.webp`;
+  const b=SITES[k].base,img=(m,n)=>`${b}mag/${m.id}_${n}.webp${m.v?`?v=${m.v}`:''}`;
   return `<details class="arch-dd mags"><summary><h2 class="sec"><span>Magazines</span><small>${list.length} issue${list.length===1?'':'s'}</small><span class="arch-tog"></span></h2></summary>
   ${list.map(m=>`<div class="mag"><a class="mcov" href="#${k}/page/${m.id}"><img src="${img(m,1)}" alt="${esc(m.mag)} cover" loading="lazy"></a>
     <div><div class="mk">${esc(m.mag)} · ${esc(m.issue)}${m.cover?` · ${esc(m.cover)}`:''}</div><h3>${esc(m.title)}</h3><p>${esc(m.dek)}</p>
