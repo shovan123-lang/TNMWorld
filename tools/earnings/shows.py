@@ -184,6 +184,14 @@ SHOWS+=[
   people=["Eiji Ezaki","Jimmy Backlund","Kevin Sullivan","Yukihide Ueno","Leon Spinks","Katsuji Ueda",
    "Combat Toyoda","Eriko Tsuchiya","Big Titan","The Gladiator","Sambo Asako","Sabu",
    "Atsushi Onita","Ricky Fuji","Tarzan Goto","Mr. Pogo"]),
+ dict(p="uswa",d="1991-07-31",show="Jonesboro · Mid-South Showcase Ep 2 (TV taping)",mult=1,gate=3500,logged=0,  # no ledger payroll yet; gate is the projection from 7/17
+  people=["Sam Houston","Tom Prichard","Eric Embry",*NH,"Jamie Dundee","Paul Ellering","Tony Williams","Diamond Studd",
+   "Brian Christopher","Mark Canterbury","Honky Tonk Man","Moondog Rex","Eddie Gilbert","Doug Gilbert","Steve Austin","Missy Hyatt"],
+  extra={"Johnny Rich":15}),
+ dict(p="asw",d="1991-07-31",show="Minehead · Holiday camp tour, Show 6",mult=1,gate=5000,logged=0,
+  people=["Bruce Hart","Iron Mike Sharpe","Steve Regal","Sonny Beach","Doc Dean","Hector Guerrero","Ivan Putski",
+   "Danny Boy Collins","Fit Finlay","Skull Murphy","Robbie Brookside","Dave Taylor","Johnny Saint","Tony St. Clair",
+   "Big Daddy","Iceman King Parsons","Giant Haystacks","Gary Albright","Bob Backlund","Kendo Nagasaki"]),
  dict(p="cmll",d="1991-07-27",show="Mexico City · Sábado de Lucha Libre (Arena Coliseo)",mult=1,gate=45360,logged=10250,  # per-appearance total
   people=["Mascarita Sagrada","Misteriosito","Aguilita Solitaria","Espectrito","Pequeño Cobarde","Piratita Morgan",
    "Irma Aguilar","Irma González","Vicky Carranza","Karla Ivonne","La Arpía","La Briosa","Blue Panther","MS-1",
@@ -323,11 +331,11 @@ PER_NIGHT = {
   # Sean, 2026-11-29: Inoki (founder, select dates) is an A-tier competitor paid per night, $2,500 a date.
   # Add each night once it has run. Sumo Hall 7/30 (vs. Mutoh) is booked.
   "Antonio Inoki": (2500, [("1991-07-04","Korakuen Hall · Night 1"),("1991-07-05","Niigata · Night 2"),
-     ("1991-07-22","Sendai · Night 9")]),
+     ("1991-07-22","Sendai · Night 9"),("1991-07-30","Sumo Hall · Summer Crush final")]),
   # Sean, 2026-11-29: Young Lions signed 7/25 are paid per night, $275 a date ($3,000 tour fee ÷ 11).
   # Both debut at Sumo Hall 7/30; add the night once it has run.
-  "Osamu Nishimura": (275, []),
-  "Michiyoshi Ohara": (275, []),
+  "Osamu Nishimura": (275, [("1991-07-30","Sumo Hall · Summer Crush final")]),
+  "Michiyoshi Ohara": (275, [("1991-07-30","Sumo Hall · Summer Crush final")]),
  },
  "ajpw": {
   # Kawada gave notice 7/13; last date Okayama 7/15. Sean, 2026-11-11: paid per appearance, not the tour fee.
@@ -370,3 +378,14 @@ POOL_SEEN = {
 POOL_FIX = {
  ("wcw", "1991-07-20"): {"out": {"Rick Rude": "on tape only; he was on his way to All Japan's Sapporo card"}},
 }
+
+# ---- Month switch (8/1/1991 clock advance). July 1991 is filed in lifetime.json; the July lists above stay as the
+# record. From here the tracker counts only the current MONTH: add new shows, bonuses, tours and per-night dates as
+# before (in the lists above), and the filters below keep the ones dated in MONTH. At the next turnover, run the
+# real advance first (it files the month), then move MONTH/DAYS_IN_MONTH on.
+MONTH = "1991-08"; DAYS_IN_MONTH = 31
+SALARY_START = {}   # July's mid-month starts (Zenk, Mustafa, Maggs) are done; August salaries run from the 1st
+SHOWS = [s for s in SHOWS if s['d'][:7] == MONTH]
+BONUSES = [b for b in BONUSES if b[1][:7] == MONTH]
+TOURS = {k: v for k, v in TOURS.items() if v[1][:7] >= MONTH}
+PER_NIGHT = {k: {n: (r, [x for x in nights if x[0][:7] == MONTH]) for n, (r, nights) in who.items()} for k, who in PER_NIGHT.items()}

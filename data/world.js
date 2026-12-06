@@ -1,6 +1,6 @@
 /* TNM World Wrestling Report: world-wide data (world date, ticker, talent exchange, arrivals, departures). */
 
-const WORLD_DATE = "1991-07-31";   // move this forward as the world advances
+const WORLD_DATE = "1991-08-01";   // move this forward as the world advances
 
 const SHARED = [["Bruise Brothers (Ron & Don Harris)", "WCW", "TWA", "Working both for now. WCW Dark Circle. Lost to Landell & Armstrong at Super Summer Sizzler '91."], ["Billy Joe Travis", "TWA", "AJPW", "On the AJPW Summer Action Series (7/5–7/27). Out of the TWA for July."], ["Bam Bam Bigelow", "TWA", "NJPW", "TWA main eventer. Signed with NJPW 7/4 and on the Summer Crush tour through 7/30. Back for TWA 8/2."], ["Rick Rude", "WCW", "AJPW", "Works both. AJPW 7/1, 7/5, 7/9, 7/11 so far. Flew back for Richmond 7/7. Greenville 7/13 and the Bash 7/14 next."], ["Abdullah the Butcher", "WCW", "AJPW", "AJPW 7/1, 7/3, 7/5, 7/9, 7/11. ⚠ Conflict: worked WCW Columbus 7/8 and AJPW Kanazawa 7/9. Pulled from the Bash."], ["Stan Hansen", "USWA", "AJPW", "Shuttles between them. Missed AJPW Niigata 7/7 while in USWA."], ["Dan Spivey", "USWA", "AJPW", "Same shuttle as Hansen. Both join Ellering's USWA stable 7/27."], ["Toshiaki Kawada", "AJPW", "USWA", "USWA deal over: wanted to re-sign, but All Japan asked for him back full-time. Turned down Ellering."], ["Eddie Guerrero", "CMLL", "USWA", "4–0 in CMLL. Not on the USWA July plan after 7/3."], ["El Hijo Del Santo", "CMLL", "USWA", "On both rosters."], ["Jushin Liger", "WCW", "NJPW", "Guest in CMLL Acapulco 7/17, so he misses NJPW Fukuoka 7/18. IWGP Junior Champion. ⚠ Worked NJPW 7/5 and 7/6 while booked in WCW Philly and Atlanta. Sumo Hall title defense vs. El Samurai (replacing the injured Pegasus Kid) depends on WCW dates."], ["Brian Pillman", "WCW", "NJPW", "⚠ Worked NJPW 7/4 and 7/6 around WCW Philly 7/5. Kept off NJPW while he has U.S. dates."], ["Mike Rotunda (IRS)", "WWF", "NJPW", "CMLL Acapulco 7/17 vs. Atlantis. ⚠ IRS in the WWF. Worked NJPW Osaka 7/6, the same night as WWF Anaheim."], ["Owen Hart (Blue Blazer)", "WWF", "NJPW", "CMLL Acapulco 7/17 as the Blazer, then WWF Richfield 7/18. ⚠ Blue Blazer in NJPW 7/4, 7/5, 7/10 around WWF Calgary 7/8 and Edmonton 7/9."], ["Sting", "WCW", "Gave notice to WCW 7/18. Going to NJPW full-time at New Japan's request: G1 Climax in August as the top babyface foreigner, building to Wrestle Kingdom (January 4, 1992, Tokyo Dome). WCW agreed. Last WCW date To establish.", "Listed in NJPW as \"Sting 1992.\" No NJPW dates."], ["El Gigante", "WCW", "NJPW", "NJPW 7/4 and 7/5, WCW Atlanta 7/6. Tight but doable."], ["Great Muta", "WCW", "NJPW", "Same man as Keiji Mutoh (one Talent File). Never booked in both at once: in Japan for New Japan 7/29–8/11 (Morioka, Sumo Hall, G1), off WCW from 7/26. Last WCW date before the trip: San Bernardino 7/25."], ["Big Van Vader", "WCW", "NJPW", "On the NJPW roster. No NJPW dates booked."], ["Masanobu Fuchi", "AJPW", "(NJPW, released)", "Worked NJPW 7/4 and 7/5, then released. AJPW only."], ["Toshiyo Yamada", "CMLL", "Joshi", "Touring CMLL. 2–0, beat Ultimo Dragón and La Diabólica."], ["Black Magic", "CMLL", "ASW", "Foreign rudo in CMLL. Unused by ASW so far; keep him off July ASW Wednesdays."], ["The Lightning Kid", "CMLL", "Power Pro", "CMLL debut 7/12. Power Pro's Power Hour is 7/28."], ["Kevin Sullivan", "FMW", "CMLL?", "Walked out of WCW 7/8 and signed with FMW (50 cards). Debuted on the Summer tour in Sagamihara 7/19: tombstoned Yukihide Ueno and Ricky Fuji, then shook Mr. Pogo's hand. Still talking to CMLL about Gran Prix dates; check before booking him past July."]];
 
@@ -35,7 +35,7 @@ const YOUNG_LIONS = new Set(["Hiroyoshi Tenzan", "Satoshi Kojima", "Osamu Nishim
 const MASKED = new Set(["The Zebra Kid", "The Patriot", "Big Van Vader", "SATO", "Judge Dread", "Bill Watts", "El Samurai", "Mil Mascaras", "Dos Caras", "The Masked Avenger", "Nightmare Danny Davis", "Nightmare Ken Wayne", "Kato", "Kendo Nagasaki", "Leatherface", "The Gladiator"]);
 const WOMEN = new Set(["Miss Elizabeth", "Missy Hyatt", "Alexandra York", "Kimberly", "La Diabólica", "Lola González", "Pantera Sureña", "Toshiyo Yamada", "Megumi Kudo", "Combat Toyoda", "Svetlana Goundarenko", "Debbie Combs", "Reggie Bennett", "Debbie Malenko", "Eriko Tsuchiya", "Yoshika Maedomari", "Keiko Iwami", "Kumiko Matsuda", "Yuki Morimatsu", "Rie Nakamura", "Yukie Nabeno", "Cynthia Moreno", "Diosa de Plata", "Esther Moreno", "India Sioux", "Irma Aguilar", "Irma González", "Karla Ivonne", "La Arpía", "La Briosa", "La Marquesa", "La Sirenita", "Lady Apache", "María del Ángel", "Martha Villalobos", "Neftaly", "Rossy Moreno", "Vicky Carranza", "Xóchitl Hamada", "Zuleyma"]);
 /* Referees by promotion, from each circuit's REFEREES.DAT in TNM (2026-11-30). Shown in their own section on the roster pages. ASW and TWA crews made up 2026-11-30; Power Pro still carries TNM's default list: To establish. */
-const REFEREES = {"wwf": [["Earl Hebner", "Dave Hebner's twin brother, who came up refereeing in the Carolinas before the WWF brought him in. He's best remembered for The Main Event in 1988, when he counted Hulk Hogan's shoulders down for Andre the Giant while the real Dave was locked in a closet. These days he works the top of the card."], ["Dave Hebner", "The WWF's senior referee and the twin who was locked away in 1988 while Earl took his place. He's worked the company's biggest matches since the mid-'80s. The locker room trusts him to keep a main event under control."], ["Joey Marella", "The son of Gorilla Monsoon, he grew up around the business and went straight into the stripes. He refereed Hogan and Andre in front of 93,000 at WrestleMania III. He's young, steady and works every level of the card."], ["Danny Davis", "A former referee who was suspended for helping the Hart Foundation cheat and then wrestled as \"Dangerous\" Danny Davis. He's back in the stripes now, and plenty of wrestlers still don't trust him. The office says he has paid his debt."], ["Mike Chioda", "Worked his way up from the ring crew to the referee's shirt. He's one of the youngest officials in the WWF and mostly works the undercard and house shows. The office sees him as a referee for the long haul."], ["Bill Alfonso", "A veteran official from the Florida territory who made the move to the WWF in the late '80s. He's known as a strict, by-the-book referee who doesn't let a count slide. He mostly works house shows and TV tapings."]], "wcw": [["Nick Patrick", "Comes from a wrestling family in Georgia and started refereeing for the Atlanta office in the late '80s. He's WCW's go-to official for big matches on TBS. He's had his share of controversial counts."], ["Randy Anderson", "A Georgia native who worked his way up through the WCW ring crew. He's a fan favorite with the Southern crowds and fast with a count. He works the tapings and the house show loops."], ["Mike Atkins", "A Mid-Atlantic area official who came to WCW from the Carolinas circuit. He's careful with the rules and calm under pressure. He mostly works the undercard."], ["Tommy Young", "The longtime senior referee of the Mid-Atlantic and NWA rings, who worked many of the great Flair title matches of the '80s. He's a veteran's veteran, and the boys trust him with a long match. He's slowed down after years of bumps, so he works a lighter schedule now."], ["Jimmy Jett", "One of the newest officials on the WCW roster, hired out of the Georgia independents. He's learning the job on the house show loop. To establish: his background before WCW."]], "uswa": [["Jerry Calhoun", "A fixture at the Mid-South Coliseum on Monday nights. He's seen every Lawler feud from inside the ring. He's the USWA's senior official in Memphis."], ["Tony Faulk", "A Memphis referee who works the Tennessee loop all week. He's known for getting in the middle of brawls and getting knocked down for his trouble. The Memphis fans know him by sight."], ["Mike Sparks", "A young referee from the Tennessee independents who joined the USWA crew. He's quick, fit and willing to take a bump when the finish calls for it. He mostly works the Dallas and Texas shows."], ["Bill Rush", "A veteran Tennessee official who has refereed in the territory for years. He works the smaller towns on the loop. He's dependable and never late to the building."], ["Downtown Bruno", "A Memphis character who has been a manager, a referee and everything in between. He's hard to take seriously in the stripes, and the fans never let him forget his past. To establish: how this squares with Harvey Wippleman in the WWF, since they're the same man in real life."], ["Ron Sexton", "A Tennessee-based official who works the USWA's Kentucky and Tennessee towns. He's a solid, quiet referee. He's rarely part of the story."], ["Paul Neighbors", "A Memphis area veteran who has refereed in the territory since the Jerry Jarrett days. He works the studio show and the Coliseum. He's one of the most respected officials in the building."]], "njpw": [["Tiger Hattori", "A former amateur wrestler who spent years in the United States before becoming New Japan's senior referee. He works the IWGP title matches and the biggest nights at Sumo Hall. He speaks English, so he's the go-to official for matches with foreign wrestlers."], ["Mr. Takahashi", "A New Japan office man who has refereed for years. He's known as the referee of choice for the company's big domestic matches. He also helps run the foreign talent."], ["Kuniaki Kobashi", "A New Japan referee who works the undercard and the Young Lions' matches. He came up through the company's office staff. To establish: his background before he joined the crew."], ["Red Shoes Unno", "A young referee recognized by his red shoes, who came up through the New Japan office. He's still learning and mostly works the opening matches. The office sees him as a referee for the long haul."], ["Daikokubo Benkei", "A big man who handles New Japan's brawls and the matches most likely to spill to the floor. He came out of the company's dojo. To establish: his background before he joined the crew."]], "ajpw": [["Joe Higuchi", "A former wrestler who has been All Japan's senior referee since the company opened in 1972. He refs the Triple Crown matches and the main events at Budokan. He's taken his share of bumps from the gaijin over the years."], ["Kyohei Wada", "Giant Baba's longtime referee and one of the hardest workers on the crew. He works every night of every tour. Many see him as Higuchi's successor as senior referee."], ["Mitsu Matsune", "The newest member of the All Japan crew. He works the undercard and the young boys' matches. To establish: his background before he joined the crew."]], "cmll": [["Pepe \"Tropicasas\" Casas", "A former luchador and the patriarch of the Casas family, the father of Negro Casas. He knows every trick in the book because he used most of them himself. He works the técnico side of the big Arena México cards."], ["El Tirantes sr.", "Arena México's most famous rudo referee, named for the suspenders he wears. He counts fast for the rudos and slow for the técnicos, and the fans love to hate him. He's worked many of CMLL's biggest mask and hair matches."], ["Baby Richard", "A young CMLL referee who works the undercard, the minis and the women's matches. He's known for his energy in the ring. To establish: his background before he joined the crew."]], "fmw": [["Ted Tanabe", "A young referee from Tokyo's independent scene who works FMW's undercard. He's a fan of lucha libre and takes a bump when the match calls for it. To establish: his future outside FMW."], ["Go Ito", "A former amateur wrestler who joined FMW as ring crew in its first year. He works the tag matches and the martial arts bouts. He's known for trying to get between the brawlers when the fight spills outside."], ["Masao Kurosawa", "A former judo instructor Onita brought in when FMW still ran martial-arts bouts. He's the head referee and works the main events and the death matches. Pogo is said to be the only man in the company who won't lay a hand on him."], ["Kenji Otake", "A veteran of the Tokyo independent scene who joined FMW in its first year. He's the senior referee behind Kurosawa. He's known for being slow to count when the barbed wire comes out."], ["Hiroshi Tamura", "Works FMW's undercard and the women's matches. He calls most of Megumi Kudo's and Combat Toyoda's matches. He's the women's division's favorite official."]], "gwf": [["Sam Esposito", "A Texas official who came to the GWF from the Dallas independents. He's the company's head referee for the ESPN tapings. To establish: his background before the GWF."], ["Bronco Lubich", "A Texas wrestling legend who refereed the Von Erich wars at the Sportatorium. He's the most experienced official in the building, with decades in Dallas rings. Having him back at the Global Dome gives the GWF instant credibility with the Dallas fans."], ["David Manning", "A Dallas-area referee who worked the World Class years at the Sportatorium. He's steady and knows the building inside out. He's one of the GWF's first-string officials."], ["Rick Hazzard", "A Texas independent referee hired for the GWF's Friday tapings. He works the undercard and the dark matches. To establish: his background before the GWF."]], "asw": [["Dennis Ashworth", "The head referee at All Star Wrestling, a former amateur from Lancashire who has refereed in British rings since the 1960s. He worked the old ITV shows on Saturday afternoons. He's strict on the rounds and the public warnings."], ["Colin Pryce", "A Welsh referee who works the holiday camps and seaside halls on the summer tour. He's quick to give a public warning. Big Daddy and Giant Haystacks both know him well."], ["Ray Pendleton", "A Midlands official who came to All Star from the independent halls. He works the undercard and the heavy-middleweights. He's patient with the young lads coming up."], ["Les Hartley", "A former wrestler from Yorkshire who took up the referee's shirt after his knees gave out. He works the tag matches and the tour's smaller towns. He's known to give a villain a stern finger-wag he'll remember."]], "twa": [["Frank Carbone", "Tri-State's head referee, a South Philadelphia native who has worked the city's halls for years. He works the main events at the Philadelphia shows. He's known for standing his ground when the fans start throwing things."], ["Joe DiNardo", "A Philadelphia-area referee who works Tri-State's tag matches. He's quick to call for the bell when a brawl gets out of hand. The Philadelphia fans think he's too strict."], ["Rich Kowalczyk", "A Delaware Valley official who came to Tri-State from the New Jersey independents. He works the undercard and the women's matches. He's steady and never the story."], ["Tony Mancuso", "The youngest referee on the Tri-State crew, a former ring crew member who earned his stripes. He works the opening matches and the spot shows. He's not afraid to take a bump."]]};
+const REFEREES = {"wwf": [["Earl Hebner", "Dave Hebner's twin brother, who came up refereeing in the Carolinas before the WWF brought him in. He's best remembered for The Main Event in 1988, when he counted Hulk Hogan's shoulders down for Andre the Giant while the real Dave was locked in a closet. These days he works the top of the card."], ["Dave Hebner", "The WWF's senior referee and the twin who was locked away in 1988 while Earl took his place. He's worked the company's biggest matches since the mid-'80s. The locker room trusts him to keep a main event under control."], ["Joey Marella", "The son of Gorilla Monsoon, he grew up around the business and went straight into the stripes. He refereed Hogan and Andre in front of 93,000 at WrestleMania III. He's young, steady and works every level of the card."], ["Danny Davis", "A former referee who was suspended for helping the Hart Foundation cheat and then wrestled as \"Dangerous\" Danny Davis. He's back in the stripes now, and plenty of wrestlers still don't trust him. The office says he has paid his debt."], ["Mike Chioda", "Worked his way up from the ring crew to the referee's shirt. He's one of the youngest officials in the WWF and mostly works the undercard and house shows. The office sees him as a referee for the long haul."], ["Bill Alfonso", "A veteran official from the Florida territory who made the move to the WWF in the late '80s. He's known as a strict, by-the-book referee who doesn't let a count slide. He mostly works house shows and TV tapings."]], "wcw": [["Nick Patrick", "Comes from a wrestling family in Georgia and started refereeing for the Atlanta office in the late '80s. He's WCW's go-to official for big matches on TBS. He's had his share of controversial counts."], ["Randy Anderson", "A Georgia native who worked his way up through the WCW ring crew. He's a fan favorite with the Southern crowds and fast with a count. He works the tapings and the house show loops."], ["Mike Atkins", "A Mid-Atlantic area official who came to WCW from the Carolinas circuit. He's careful with the rules and calm under pressure. He mostly works the undercard."], ["Tommy Young", "The longtime senior referee of the Mid-Atlantic and NWA rings, who worked many of the great Flair title matches of the '80s. He's a veteran's veteran, and the boys trust him with a long match. He's slowed down after years of bumps, so he works a lighter schedule now."], ["Jimmy Jett", "One of the newest officials on the WCW roster, hired out of the Georgia independents. He's learning the job on the house show loop. To establish: his background before WCW."]], "uswa": [["Jerry Calhoun", "A fixture at the Mid-South Coliseum on Monday nights. He's seen every Lawler feud from inside the ring. He's the USWA's senior official in Memphis."], ["Tony Faulk", "A Memphis referee who works the Tennessee loop all week. He's known for getting in the middle of brawls and getting knocked down for his trouble. The Memphis fans know him by sight."], ["Mike Sparks", "A young referee from the Tennessee independents who joined the USWA crew. He's quick, fit and willing to take a bump when the finish calls for it. He mostly works the Dallas and Texas shows."], ["Bill Rush", "A veteran Tennessee official who has refereed in the territory for years. He works the smaller towns on the loop. He's dependable and never late to the building."], ["Downtown Bruno", "A Memphis character who has been a manager, a referee and everything in between. He's hard to take seriously in the stripes, and the fans never let him forget his past. To establish: how this squares with Harvey Wippleman in the WWF, since they're the same man in real life."], ["Ron Sexton", "A Tennessee-based official who works the USWA's Kentucky and Tennessee towns. He's a solid, quiet referee. He's rarely part of the story."], ["Paul Neighbors", "A Memphis area veteran who has refereed in the territory since the Jerry Jarrett days. He works the studio show and the Coliseum. He's one of the most respected officials in the building."]], "njpw": [["Tiger Hattori", "A former amateur wrestler who spent years in the United States before becoming New Japan's senior referee. He works the IWGP title matches and the biggest nights at Sumo Hall. He speaks English, so he's the go-to official for matches with foreign wrestlers."], ["Mr. Takahashi", "A New Japan office man who has refereed for years. He's known as the referee of choice for the company's big domestic matches. He also helps run the foreign talent."], ["Kuniaki Kobashi", "A New Japan referee who works the undercard and the Young Lions' matches. He came up through the company's office staff. To establish: his background before he joined the crew."], ["Red Shoes Unno", "A young referee recognized by his red shoes, who came up through the New Japan office. He's still learning and mostly works the opening matches. The office sees him as a referee for the long haul."], ["Daikokubo Benkei", "A big man who handles New Japan's brawls and the matches most likely to spill to the floor. He came out of the company's dojo. To establish: his background before he joined the crew."]], "ajpw": [["Joe Higuchi", "A former wrestler who has been All Japan's senior referee since the company opened in 1972. He refs the Triple Crown matches and the main events at Budokan. He's taken his share of bumps from the gaijin over the years."], ["Kyohei Wada", "Giant Baba's longtime referee and one of the hardest workers on the crew. He works every night of every tour. Many see him as Higuchi's successor as senior referee."], ["Mitsu Matsune", "The newest member of the All Japan crew. He works the undercard and the young boys' matches. To establish: his background before he joined the crew."]], "cmll": [["Pepe \"Tropicasas\" Casas", "A former luchador and the patriarch of the Casas family, the father of Negro Casas. He knows every trick in the book because he used most of them himself. He works the técnico side of the big Arena México cards."], ["El Tirantes sr.", "Arena México's most famous rudo referee, named for the suspenders he wears. He counts fast for the rudos and slow for the técnicos, and the fans love to hate him. He's worked many of CMLL's biggest mask and hair matches."], ["Baby Richard", "A young CMLL referee who works the undercard, the minis and the women's matches. He's known for his energy in the ring. To establish: his background before he joined the crew."]], "fmw": [["Ted Tanabe", "A young referee from Tokyo's independent scene who works FMW's undercard. He's a fan of lucha libre and takes a bump when the match calls for it. To establish: his future outside FMW."], ["Go Ito", "A former amateur wrestler who joined FMW as ring crew in its first year. He works the tag matches and the martial arts bouts. He's known for trying to get between the brawlers when the fight spills outside."], ["Masao Kurosawa", "A former judo instructor Onita brought in when FMW still ran martial-arts bouts. He's the head referee and works the main events and the death matches. Pogo is said to be the only man in the company who won't lay a hand on him."], ["Kenji Otake", "A veteran of the Tokyo independent scene who joined FMW in its first year. He's the senior referee behind Kurosawa. He's known for being slow to count when the barbed wire comes out."], ["Hiroshi Tamura", "Works FMW's undercard and the women's matches. He calls most of Megumi Kudo's and Combat Toyoda's matches. He's the women's division's favorite official."]], "gwf": [["Sam Esposito", "A Texas official who came to the GWF from the Dallas independents. He's the company's head referee for the ESPN tapings. To establish: his background before the GWF."], ["Bronco Lubich", "A Texas wrestling legend who refereed the Von Erich wars at the Sportatorium. He's the most experienced official in the building, with decades in Dallas rings. Having him back at the Global Dome gives the GWF instant credibility with the Dallas fans."], ["David Manning", "A Dallas-area referee who worked the World Class years at the Sportatorium. He's steady and knows the building inside out. He's one of the GWF's first-string officials."], ["Rick Hazzard", "A Texas independent referee hired for the GWF's Friday tapings. He works the undercard and the dark matches. To establish: his background before the GWF."]], "asw": [["Dennis Ashworth", "The head referee at All Star Wrestling, a former amateur from Lancashire who has refereed in British rings since the 1960s. He worked the old ITV shows on Saturday afternoons. He's strict on the rounds and the public warnings."], ["Colin Pryce", "A Welsh referee who works the holiday camps and seaside halls on the summer tour. He's quick to give a public warning. Big Daddy and Giant Haystacks both know him well."], ["Ray Pendleton", "A Midlands official who came to All Star from the independent halls. He works the undercard and the mid-heavyweights. He's patient with the young lads coming up."], ["Les Hartley", "A former wrestler from Yorkshire who took up the referee's shirt after his knees gave out. He works the tag matches and the tour's smaller towns. He's known to give a villain a stern finger-wag he'll remember."]], "twa": [["Frank Carbone", "Tri-State's head referee, a South Philadelphia native who has worked the city's halls for years. He works the main events at the Philadelphia shows. He's known for standing his ground when the fans start throwing things."], ["Joe DiNardo", "A Philadelphia-area referee who works Tri-State's tag matches. He's quick to call for the bell when a brawl gets out of hand. The Philadelphia fans think he's too strict."], ["Rich Kowalczyk", "A Delaware Valley official who came to Tri-State from the New Jersey independents. He works the undercard and the women's matches. He's steady and never the story."], ["Tony Mancuso", "The youngest referee on the Tri-State crew, a former ring crew member who earned his stripes. He works the opening matches and the spot shows. He's not afraid to take a bump."]]};
 
 // Tag teams and stables as they're written on cards -> roster names. The Talent File credits each member.
 const TEAMS = {"The Ebony Experience": ["Booker T", "Stevie Ray"], "Ebony Experience": ["Booker T", "Stevie Ray"], "The Cartel": ["Scott Anthony", "Makhan Singh"], "Walker & Simpson": ["Chris Walker", "Steve Simpson"], "Young Pistols": ["Steve Armstrong", "Tracy Smothers"], "Bruise Brothers": ["Don Harris", "Ron Harris"], "Killer Bees": ["B. Brian Blair", "Jim Brunzell"], "Fabulous Freebirds": ["Michael Hayes", "Jimmy Garvin"], "Freebirds": ["Michael Hayes", "Jimmy Garvin"], "York Foundation": ["Terry Taylor", "Richard Morton"], "Rock 'n' Roll Express": ["Robert Gibson", "Richard Morton"], "Can-Am Express": ["Doug Furnas", "Dan Kroffat"], "British Bulldogs": ["Davey Boy Smith", "Dynamite Kid"], "Fantastics": ["Bobby Fulton", "Tommy Rogers"], "Miracle Violence Connection": ["Steve Williams", "Terry Gordy"], "Miracle Violence": ["Steve Williams", "Terry Gordy"], "MVC": ["Steve Williams", "Terry Gordy"], "Malenkos": ["Dean Malenko", "Joe Malenko"], "Los Brazos": ["Brazo De Oro", "Brazo De Plata", "El Brazo"], "Los Infernales": ["Satánico", "MS-1"], "Orient Express": ["Kato", "Tanaka"], "Power & Glory": ["Hercules", "Paul Roma"], "Rockers": ["Shawn Michaels", "Marty Jannetty"], "The Rockers": ["Shawn Michaels", "Marty Jannetty"], "Money Inc.": ["Ted DiBiase", "Irwin R. Schyster"], "Nasty Boys": ["Brian Knobbs", "Jerry Sags"], "Bushwhackers": ["Bushwhacker Butch", "Bushwhacker Luke"], "Beverly Brothers": ["Beau Beverly", "Blake Beverly"], "High Energy": ["Owen Hart", "Koko B. Ware"], "Legion of Doom": ["Road Warrior Hawk", "Road Warrior Animal"], "LOD": ["Road Warrior Hawk", "Road Warrior Animal"], "Demolition": ["Ax", "Smash"], "The Samoans": ["Samu", "Kokina"], "Samoans": ["Samu", "Kokina"], "Nightmares": ["Nightmare Danny Davis", "Nightmare Ken Wayne"], "The Nightmares": ["Nightmare Danny Davis", "Nightmare Ken Wayne"], "Moondogs": ["Moondog Spot", "Moondog Rex"], "Calculated Force": ["Scott Steiner", "Tully Blanchard"], "Memphis Mafia": ["Dirty White Boy", "Rex King"], "IRS": ["Irwin R. Schyster"], "DWB": ["Dirty White Boy"], "Sid": ["Sid Justice"], "Steiner Brothers": ["Rick Steiner", "Scott Steiner"], "Von Erich Brothers": ["Kerry Von Erich", "Kevin Von Erich"], "Dirty White Boys": ["Dirty White Boy"], "New Kids": ["Brian Christopher", "Tony Williams"], "Los Intocables": ["Jaque Mate", "Masakre", "Pierroth Jr"], "Intocables": ["Jaque Mate", "Masakre", "Pierroth Jr"], "Los Guerreros": ["Chavo Guerrero", "Eddie Guerrero", "Fuerza Guerrera"], "Hermanos Dinamita": ["Cien Caras", "Máscara Año 2000", "Universo 2000"], "Los Hermanos Dinamita": ["Cien Caras", "Máscara Año 2000", "Universo 2000"], "Super Generation": ["Mitsuharu Misawa", "Kenta Kobashi"], "Bulldogs": ["Davey Boy Smith", "Dynamite Kid"], "Islanders": ["Haku", "Tama"], "Texas Bunch": ["Eric Embry"], "DDP": ["Diamond Dallas Page"], "OMG": ["One Man Gang"], "Warrior": ["The Ultimate Warrior"]};
@@ -65,6 +65,22 @@ const SPOTLIGHT = TALENT_FILES[0];
 
 // Headline ticker: newest first. The site shows at most 15, keeping every promotion's newest.
 const TICKER = [
+ [
+  "<b>WWF</b> Scranton: Jimmy Hart's megaphone robs Tito; Hart turns up for Money Inc.",
+  "wwf-tito-hart-scranton-0731"
+ ],
+ [
+  "<b>USWA</b> Jonesboro: Gilberts reunite, Eddie demands Austin's Southern title",
+  "uswa-gilberts-reunite-0731"
+ ],
+ [
+  "<b>ASW</b> Minehead: Big Daddy splashes Albright; Dixon announces a Mid-Heavyweight title tournament",
+  "asw-big-daddy-own-back-0731"
+ ],
+ [
+  "<b>GWF</b> ESPN: Ebony Experience fire back at Walker & Simpson",
+  "gwf-mlw-ep3-0731"
+ ],
  [
   "<b>GWF</b> ESPN: Lane and Young complete the GWF TV Title semifinals",
   "gwf-mlw-ep2-0730"
@@ -98,14 +114,6 @@ const TICKER = [
   "njpw-stf-takes-fujinami-0729"
  ],
  [
-  "<b>FMW</b> Settsu: Pogo pins Onita with the barbed-wire kendo stick",
-  "fmw-pogo-kendo-onita-0729"
- ],
- [
-  "<b>GWF</b> ESPN: Patriot and Singh advance as the GWF debuts on ESPN",
-  "gwf-mlw-ep1-0729"
- ],
- [
   "<b>TWA</b> Trenton: Idol beats Buck in the match of the night but hurts his neck; Snow, Jackson, Smith and Candido advance",
   "twa-idol-wins-pays-0727"
  ],
@@ -116,14 +124,6 @@ const TICKER = [
  [
   "<b>AJPW</b> Budokan sellout: Jumbo pins Williams to keep the Triple Crown; Rude and Ace go *****1/4",
   "ajpw-budokan-jumbo-knees-williams-0727"
- ],
- [
-  "<b>USWA</b> Nashville: Bret keeps the gold, then shoves Kerry into a brawl; dog collar set for Reunion Arena",
-  "uswa-bret-shoves-kerry-0727"
- ],
- [
-  "<b>ASW</b> Blackpool: All Star returns to the Tower Circus for the tag title tournament 11/16. Tickets on sale",
-  "asw-tower-returns-0727"
  ]
 ];
 
@@ -222,7 +222,7 @@ FINANCE._deals = [
 ];
 // Front page: lead, rest of the world, backstage, breaking, booker's desk. Refreshed each time the world clock advances.
 const FRONT = {
- "asOf": "1991-07-31",
+ "asOf": "1991-08-01",
  "lead": {
   "p": "njpw",
   "kicker": "NJPW · Sumo Hall · July 30",
@@ -236,35 +236,63 @@ const FRONT = {
  },
  "rest": [
   [
-   "wcw",
-   "WCW · Corpus Christi",
-   "wcw-corpus-christi-koloff-0730",
-   "Koloff Keeps the Gold, but Luger Never Stays to Finish It",
-   "Luger was counted out again, DDP saved the Freebirds' belts for the second time in three nights, and Murdoch & Reed stole the show. 6,800 paid $88,400."
-  ],
-  [
-   "fmw",
-   "FMW · Fukui",
-   "fmw-goto-thrown-out-0731",
-   "Pogo Throws Goto Out, Sullivan Takes His Place",
-   "Onita pinned Pogo in the tornado tag, then Pogo's crew threw Tarzan Goto out and Kevin Sullivan joined the newly named Kyoki Gundan."
-  ],
-  [
-   "gwf",
-   "GWF · ESPN",
-   "gwf-mlw-ep2-0730",
-   "Lane and Young Complete the TV Title Semifinals",
-   "Stan Lane got past Doug Somers' bell and brass knuckles, and Gary Young evened his series with Adrian Street."
-  ],
-  [
    "wwf",
-   "WWF · Portland",
-   "wwf-observer-portland-0730",
-   "Observer: Portland Prime Time Taping",
-   "Six Prime Time exclusives in the can for August. Tito and the Rockers carried it, and Shane Douglas has noticed Marty Jannetty."
+   "WWF · Scranton",
+   "wwf-tito-hart-scranton-0731",
+   "Tito Wouldn't Quit, So Jimmy Hart Made Sure",
+   "Tito survived the first Carotid Control, then Hart's megaphone gave the Mountie the second. Hart went after Piper twice in the Money Inc. main. ****1/4 for Mountie-Tito."
+  ],
+  [
+   "uswa",
+   "USWA · Jonesboro",
+   "uswa-gilberts-reunite-0731",
+   "The Gilberts Are Back, and Steve Austin Has a Problem",
+   "Eddie demanded the Southern title on Mid-South Showcase and Doug stood with him. Canterbury beat Honky by DQ and pulled out a dog collar."
+  ],
+  [
+   "asw",
+   "ASW · Minehead",
+   "asw-big-daddy-own-back-0731",
+   "Big Daddy Gets His Own Back",
+   "Big Daddy splashed Albright a week after Haystacks flattened him, and Dixon announced a British Mid-Heavyweight title. Six camps, six sellouts."
+  ],
+  [
+   "wcw",
+   "WCW · New Orleans",
+   "wcw-observer-new-orleans-0731",
+   "New Orleans: A Flat Building and Two **** Matches",
+   "3,500 for a four-week Main Event taping. Windham-Murdoch and Luger-Brunzell both went ****, and the episodes air from 8/3."
   ]
  ],
  "backstage": [
+  [
+   "gwf",
+   "GWF · TV",
+   "gwf-observer-mlw-ep3-0731",
+   "The Dome Turns on Stan Lane",
+   "The Sportatorium booed Lane and cheered Terry Garvin two days after the brass knuckles. Axl Rotten got his own chant."
+  ],
+  [
+   "uswa",
+   "USWA · Backstage",
+   "uswa-observer-jonesboro-0731",
+   "Jonesboro: Tony Williams Gives Notice",
+   "Williams told the office after the show. The New Kids are done once he goes; his last date is To establish."
+  ],
+  [
+   "wwf",
+   "WWF · Backstage",
+   "wwf-observer-scranton-0731",
+   "Scranton: Hart Freelancing",
+   "4,200 for a B-team Wednesday. Nobody has announced Jimmy Hart with Money Inc., but he was at ringside for them twice."
+  ],
+  [
+   "asw",
+   "ASW · News",
+   "asw-mid-heavyweight-tournament-0731",
+   "Dixon Announces a British Mid-Heavyweight Title",
+   "Eight men, quarterfinals at the camps from Bognor 8/2, the final at Bath on November 2."
+  ],
   [
    "njpw",
    "NJPW · Backstage",
@@ -284,28 +312,7 @@ const FRONT = {
    "FMW · Backstage",
    "fmw-observer-fukui-0731",
    "Fukui: The Board Never Left Ringside",
-   "A $12 ticket held the gate, but the barbed-wire board stayed on the floor. Ezaki is out until 8/30 and Mark Starr missed the trip."
-  ],
-  [
-   "fmw",
-   "FMW · Backstage",
-   "fmw-observer-haibara-0730",
-   "Haibara: The Slide Stops",
-   "2,155 broke four straight drops, but the barbed-wire deathmatch had no barbed wire in it. Verichev hurt his elbow."
-  ],
-  [
-   "wwf",
-   "WWF · Backstage",
-   "wwf-observer-portland-0730",
-   "Portland: Why Butch Stayed Home",
-   "Bushwhacker Butch wanted no part of the Mountie's shock stick, so Luke went out instead."
-  ],
-  [
-   "gwf",
-   "GWF · TV",
-   "gwf-observer-mlw-ep2-0730",
-   "GWF: Lane and Lynn Carry Episode Two",
-   "A step up from the debut at *1/2. Lynn gave away a table spot in a four-minute opener."
+   "A $12 ticket held the gate on a *1/2 card. Ezaki is out until 8/30 and Mark Starr missed the trip."
   ],
   [
    "wwf",
@@ -313,13 +320,6 @@ const FRONT = {
    "wwf-observer-rosemont-0727",
    "Rosemont: Owen Hurt, Hogan Can't Fill Chicago",
    "Owen's torn biceps still has no return date, and he's off the Blue Blazer's Japan and Mexico dates too."
-  ],
-  [
-   "uswa",
-   "USWA · Backstage",
-   "uswa-observer-nashville-0727",
-   "Nashville: Bret Shoves Kerry, Andre Struggles",
-   "Andre needed the rail to get down the steps. Hansen's 8/17 date depends on All Japan."
   ]
  ],
  "breaking": [
@@ -329,12 +329,20 @@ const FRONT = {
    "Sting saved Inoki from Chono and Mutoh at Sumo Hall and declared for the G1 Climax, which starts in Nagoya 8/7."
   ],
   [
-   "fmw-goto-thrown-out-0731",
-   "Tarzan Goto thrown out of Pogo's army",
-   "Pogo blamed Goto for losing to Onita in Fukui. Sullivan tombstoned Goto on the floor and took his place in the Kyoki Gundan."
+   "uswa-observer-jonesboro-0731",
+   "Tony Williams gives the USWA his notice",
+   "Williams told the office after Mid-South Showcase in Jonesboro 7/31. Where he's going and his last date are To establish."
   ]
  ],
  "desk": [
+  "<b>GWF TV Title semifinals today:</b> Patriot vs. Lane and Singh vs. Young on MLW Ep. 4, Thu 8/1. The Dome booed Lane on Wednesday.",
+  "<b>Gilberts vs. Austin:</b> Eddie wants the Southern title signed, and Doug is with him. Eddie's contract runs out around 8/10.",
+  "<b>Canterbury's dog collar:</b> he challenged the Moondogs after beating Honky by DQ in Jonesboro.",
+  "<b>Jimmy Hart and Money Inc.:</b> two run-ins against Piper in Scranton. Is Hart working for DiBiase now? To establish.",
+  "<b>Tito after Scranton:</b> robbed by Hart's megaphone, still in line for Mr. Perfect at SummerSlam.",
+  "<b>Nagasaki vs. Backlund:</b> Nagasaki pointed at Backlund at Minehead. Big Daddy still wants Haystacks' title.",
+  "<b>Mid-Heavyweight tournament:</b> Saint vs. Kroffat opens it at Bognor Regis 8/2.",
+  "<b>Cactus Jack's return:</b> due back in Springfield 8/1 as the Dark Circle's new leader.",
   "<b>Sting in New Japan:</b> saved Inoki at Sumo Hall and named Chono and Mutoh. G1 A Block with Chono, Bigelow and Choshu (non-title), Nagoya 8/7.",
   "<b>Inoki after Mutoh:</b> pinned clean and his handshake slapped away. Does Inoki answer Mutoh himself? To establish.",
   "<b>The Kyoki Gundan:</b> Pogo, Titan, Boulder, the Gladiator and now Sullivan. Where does Tarzan Goto go after being thrown out in Fukui?",
@@ -343,15 +351,12 @@ const FRONT = {
   "<b>Koloff vs. Luger:</b> six matches, no clean finish. Luger walked out in Corpus Christi. Does he get a match with Race barred?",
   "<b>Murdoch & Reed vs. Young Pistols:</b> ***3/4 in Corpus Christi. A TV rematch is coming.",
   "<b>Douglas and Jannetty:</b> Shane Douglas shook Jannetty's hand in Portland while Michaels posed alone (airs Prime Time 8/12).",
-  "<b>GWF TV Title semifinals:</b> Patriot vs. Lane and Singh vs. Young, MLW Ep. 4, Thu 8/1.",
   "<b>FMW injuries:</b> Eiji Ezaki (neck, back 8/30) and Grigory Verichev (elbow) are off the tour.",
   "<b>Arn Anderson's side:</b> he ran in on Windham for Rude in San Antonio. Is Paul E. paying him? To establish.",
   "<b>Windham vs. Luger:</b> Windham cost Simmons the match in San Antonio by going after Luger. Why is To establish.",
   "<b>Makhan Singh's backers:</b> \"somebody brought him here.\" Who is To establish.",
   "<b>TV title final:</b> Orndorff vs. Steiner on WCW Pro, Sun 8/4. Steiner lost clean to Arn in El Paso six days before.",
-  "<b>Koloff vs. Vader,</b> non-title, New Orleans 7/31, after Vader stared him down in Phoenix.",
   "<b>Owen Hart's return:</b> torn right biceps at Rosemont 7/27, return date To establish. Re-signed with CMLL as the Blue Blazer while hurt.",
-  "<b>Brian Knobbs:</b> hurt his back in New Haven, out about one WWF card. Expected back 8/1, Hershey.",
   "<b>Undertaker after New Haven:</b> lost to Shane Douglas on Bearer's mistake. How the Undertaker's side explains it is To establish.",
   "<b>Hogan vs. Sid:</b> Wippleman gave Tunney one more week.",
   "<b>Cien Caras vs. Konnan:</b> Konnan told Caras he's next. Date and building To establish.",
@@ -360,10 +365,10 @@ const FRONT = {
   "<b>Triple Crown, fall tour:</b> who challenges Jumbo next, and Ogawa's World Junior shot (champion To confirm).",
   "<b>Dog collar at Reunion Arena 8/17,</b> and <b>Bret vs. Kerry</b> Iron Man II the same night in Dallas.",
   "<b>Octagón vs. Masakre:</b> Arena Mexico Street Fight 8/16, then the mask match.",
-  "<b>Haystacks vs. Big Daddy:</b> Big Daddy & Parsons vs. Haystacks & Albright at Minehead 7/31.",
   "<b>SummerSlam vs. the Omni:</b> WWF and WCW go head to head again on 8/25."
  ]
 };
+
 
 /* Magazines (Sean, 2026-12-04): each promotion's magazine issues, archived at the bottom of its Overview in a drop-down,
    each previewable (its pages inline) and downloadable (PDF). The files live on the promotion's official site

@@ -1,4 +1,4 @@
-**July 1991, world date 7/31 (rebuilt 2026-12-05):** paid out so far $2,954,604 · Japan tour fees still due $0 · July projected $2,954,604 · 427 people.
+**July 1991, world date 8/1 (rebuilt 2026-12-06):** paid out so far $2,963,559 · Japan tour fees still due $0 · July projected $2,963,559 · 429 people.
 
 | # | Name | Promotions | Paid so far | Tour fees due | July projected |
 |---|---|---|---|---|---|

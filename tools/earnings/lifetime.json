@@ -1,4 +1,1335 @@
 {
+ "bonus": {
+  "1991-07": {
+   "Barry Windham": 3150.0,
+   "Bill Dundee": 1381.45,
+   "Bret Hart": 2187.7,
+   "Brian Knobbs": 19089.55,
+   "Chris Jericho": 60.0,
+   "Combat Toyoda": 2181.24,
+   "Dan Kroffat": 10461.19,
+   "Doug Furnas": 10461.19,
+   "El Dandy": 4391.73,
+   "El Hijo del Santo": 6273.0,
+   "Giant Haystacks": 900.0,
+   "Hiroshi Hase": 882.0,
+   "Hulk Hogan": 52229.05,
+   "Jerry Sags": 19089.55,
+   "Jimmy Garvin": 5610.0,
+   "Jumbo Tsuruta": 12373.69,
+   "Junji Hirata": 5560.0,
+   "Jushin Liger": 7594.5,
+   "Kensuke Sasaki": 882.0,
+   "Konnan": 17224.83,
+   "Lex Luger": 5820.0,
+   "Michael Hayes": 5610.0,
+   "Mitsuharu Misawa": 4703.45,
+   "Mr. Perfect": 34175.55,
+   "Nikita Koloff": 14650.53,
+   "Rick Rude": 3321.0,
+   "Riki Chōshu": 14129.5,
+   "Road Warrior Animal": 1917.0,
+   "Road Warrior Hawk": 1917.0,
+   "Scott Steiner": 2837.7,
+   "Sgt. Slaughter": 25678.5,
+   "Shinya Hashimoto": 7060.0,
+   "Steve Austin": 3087.7,
+   "Steve Williams": 9169.5,
+   "Sting": 20397.75,
+   "Terry Gordy": 4969.5,
+   "Toshiaki Kawada": 4366.69,
+   "Tully Blanchard": 1120.05,
+   "Volador": 6348.15
+  }
+ },
  "first": "1991-07",
- "months": {}
+ "months": {
+  "1991-07": {
+   "Abdullah the Butcher": {
+    "ajpw": 12000.0,
+    "wcw": 6000.0
+   },
+   "Action Jackson": {
+    "twa": 300
+   },
+   "Adrian Street": {
+    "gwf": 225
+   },
+   "Afa": {
+    "njpw": 4000.0
+   },
+   "Aguilita Solitaria": {
+    "cmll": 600
+   },
+   "Akihito Ichihara": {
+    "fmw": 480
+   },
+   "Akira Nogami": {
+    "njpw": 5000.0
+   },
+   "Akira Taue": {
+    "ajpw": 12000.0
+   },
+   "Al Perez": {
+    "gwf": 450
+   },
+   "Al Snow": {
+    "twa": 500
+   },
+   "Alexandra York": {
+    "wcw": 3500.0
+   },
+   "Andre the Giant": {
+    "uswa": 7987.5
+   },
+   "Antonio Inoki": {
+    "njpw": 10000
+   },
+   "Apolo Dantes": {
+    "cmll": 3592.5
+   },
+   "Arn Anderson": {
+    "wcw": 12000.0
+   },
+   "Art Barr": {
+    "cmll": 4000
+   },
+   "Atlantis": {
+    "cmll": 13020.0
+   },
+   "Atsushi Onita": {
+    "fmw": 9600
+   },
+   "Austin Idol": {
+    "twa": 800
+   },
+   "Ax": {
+    "wwf": 7000.0
+   },
+   "Axl Rotten": {
+    "gwf": 150
+   },
+   "B. Brian Blair": {
+    "wcw": 4000.0
+   },
+   "Bad News Brown": {
+    "twa": 800
+   },
+   "Bam Bam Bigelow": {
+    "njpw": 18000.0
+   },
+   "Barry Horowitz": {
+    "gwf": 150
+   },
+   "Barry Windham": {
+    "wcw": 19150.0
+   },
+   "Bart Gunn": {
+    "pp": 30
+   },
+   "Beau Beverly": {
+    "wwf": 5000.0
+   },
+   "Big Boss Man": {
+    "wwf": 20000.0
+   },
+   "Big Bully Busick": {
+    "gwf": 100
+   },
+   "Big Daddy": {
+    "asw": 1400
+   },
+   "Big Josh": {
+    "wcw": 3000.0
+   },
+   "Big Titan": {
+    "fmw": 2100
+   },
+   "Big Van Vader": {
+    "njpw": 20000.0,
+    "wcw": 12000.0
+   },
+   "Bill Dundee": {
+    "uswa": 2256.45
+   },
+   "Bill Irwin": {
+    "wcw": 3000.0
+   },
+   "Bill Watts": {
+    "pp": 100
+   },
+   "Billy Black": {
+    "gwf": 100
+   },
+   "Billy Joe Travis": {
+    "ajpw": 4000.0
+   },
+   "Black Bart": {
+    "wcw": 3000.0
+   },
+   "Black Magic": {
+    "cmll": 4790.0,
+    "uswa": 400
+   },
+   "Blake Beverly": {
+    "wwf": 5000.0
+   },
+   "Blue Panther": {
+    "cmll": 14820.0
+   },
+   "Bob Armstrong": {
+    "twa": 450
+   },
+   "Bob Backlund": {
+    "asw": 1500
+   },
+   "Bobby Duncum Jr.": {
+    "pp": 30
+   },
+   "Bobby Eaton": {
+    "wcw": 7000.0
+   },
+   "Bobby Fulton": {
+    "ajpw": 8000.0
+   },
+   "Bobby Heenan": {
+    "wwf": 15000.0
+   },
+   "Boni Blackstone": {
+    "gwf": 50
+   },
+   "Booker T": {
+    "gwf": 150
+   },
+   "Boris Gogichashvili": {
+    "fmw": 600
+   },
+   "Brad Armstrong": {
+    "pp": 35
+   },
+   "Brazo de Oro": {
+    "cmll": 3600
+   },
+   "Brazo de Plata": {
+    "cmll": 6600.0
+   },
+   "Bret Hart": {
+    "uswa": 14511.4
+   },
+   "Brian Adias": {
+    "gwf": 225
+   },
+   "Brian Christopher": {
+    "uswa": 300
+   },
+   "Brian Knobbs": {
+    "wwf": 35089.55
+   },
+   "Brian Pillman": {
+    "njpw": 8000.0,
+    "wcw": 8000.0
+   },
+   "Brickhouse Brown": {
+    "uswa": 600
+   },
+   "Brooklyn Brawler": {
+    "wwf": 2500.0
+   },
+   "Bruce Hart": {
+    "asw": 500
+   },
+   "Brutus Beefcake": {
+    "wwf": 10000.0
+   },
+   "Buddy Landell": {
+    "twa": 450
+   },
+   "Bunkhouse Buck": {
+    "twa": 350
+   },
+   "Bushwhacker Butch": {
+    "wwf": 6000.0
+   },
+   "Bushwhacker Luke": {
+    "wwf": 6000.0
+   },
+   "Butch Reed": {
+    "wcw": 5000.0
+   },
+   "Buzz Sawyer": {
+    "pp": 40
+   },
+   "Cactus Jack": {
+    "wcw": 8000.0
+   },
+   "Chavo Guerrero": {
+    "cmll": 6120.0
+   },
+   "Chris Adams": {
+    "uswa": 765
+   },
+   "Chris Benoit": {
+    "pp": 45
+   },
+   "Chris Candido": {
+    "twa": 450
+   },
+   "Chris Jericho": {
+    "pp": 120.0
+   },
+   "Chris Walker": {
+    "gwf": 250
+   },
+   "Cien Caras": {
+    "cmll": 8820.0
+   },
+   "Coach": {
+    "wwf": 4000.0
+   },
+   "Colonel Mustafa": {
+    "wwf": 1806.45
+   },
+   "Combat Toyoda": {
+    "fmw": 4581.24
+   },
+   "Corporal Kirchner": {
+    "njpw": 4000.0
+   },
+   "Craig Johnson": {
+    "gwf": 75
+   },
+   "Crush": {
+    "wwf": 7000.0
+   },
+   "Cynthia Moreno": {
+    "cmll": 450
+   },
+   "Dan Kroffat": {
+    "ajpw": 20461.19
+   },
+   "Dan Spivey": {
+    "ajpw": 12000.0,
+    "uswa": 1500
+   },
+   "Danny Boy Collins": {
+    "asw": 340
+   },
+   "Dave Taylor": {
+    "asw": 300
+   },
+   "Davey Boy Smith": {
+    "ajpw": 15000.0,
+    "wwf": 18000.0
+   },
+   "Dean Malenko": {
+    "ajpw": 7000.0
+   },
+   "Debbie Combs": {
+    "fmw": 300
+   },
+   "Dennis Condrey": {
+    "uswa": 2115.0
+   },
+   "Devon Hughes": {
+    "pp": 25
+   },
+   "Diamond Dallas Page": {
+    "wcw": 3000.0
+   },
+   "Diamond Studd": {
+    "uswa": 4412.5
+   },
+   "Dick Murdoch": {
+    "wcw": 5000.0
+   },
+   "Dino Bravo": {
+    "wwf": 12000.0
+   },
+   "Dirty White Boy": {
+    "uswa": 660
+   },
+   "Doc Dean": {
+    "asw": 500
+   },
+   "Don Harris": {
+    "twa": 175,
+    "wcw": 4000.0
+   },
+   "Dory Funk Jr.": {
+    "ajpw": 12000.0,
+    "asw": 175
+   },
+   "Dos Caras": {
+    "njpw": 6000.0
+   },
+   "Doug Furnas": {
+    "ajpw": 20461.19
+   },
+   "Doug Gilbert": {
+    "uswa": 850
+   },
+   "Doug Somers": {
+    "gwf": 175
+   },
+   "Dustin Rhodes": {
+    "wcw": 7000.0
+   },
+   "Dutch Mantell": {
+    "uswa": 330
+   },
+   "Dynamite Kid": {
+    "ajpw": 12000.0
+   },
+   "Earthquake": {
+    "wwf": 20000.0
+   },
+   "Eddie Gilbert": {
+    "uswa": 3390.3
+   },
+   "Eddie Guerrero": {
+    "cmll": 10770.0,
+    "uswa": 120
+   },
+   "Eiji Ezaki": {
+    "fmw": 720
+   },
+   "El Brazo": {
+    "cmll": 3300
+   },
+   "El Dandy": {
+    "cmll": 10241.73
+   },
+   "El Gigante": {
+    "njpw": 8000.0,
+    "wcw": 7000.0
+   },
+   "El Hijo del Santo": {
+    "cmll": 14493.0,
+    "uswa": 420
+   },
+   "El Samurai": {
+    "njpw": 6000.0
+   },
+   "Eric Embry": {
+    "uswa": 660
+   },
+   "Eriko Tsuchiya": {
+    "fmw": 1200
+   },
+   "Espectrito": {
+    "cmll": 750
+   },
+   "Espectro Jr.": {
+    "cmll": 450
+   },
+   "Esther Moreno": {
+    "cmll": 450
+   },
+   "Felino": {
+    "cmll": 4492.5
+   },
+   "Fit Finlay": {
+    "asw": 750
+   },
+   "Fuercita Guerrera": {
+    "cmll": 150
+   },
+   "Fuerza Guerrera": {
+    "cmll": 6120.0
+   },
+   "Gary Albright": {
+    "asw": 625
+   },
+   "Gary Young": {
+    "gwf": 225
+   },
+   "Gen. Adnan": {
+    "wwf": 4000.0
+   },
+   "Genichiro Tenryu": {
+    "wwf": 25000.0
+   },
+   "Giant Baba": {
+    "ajpw": 30000.0
+   },
+   "Giant Haystacks": {
+    "asw": 3000.0
+   },
+   "Giant Kimala II": {
+    "ajpw": 5000.0
+   },
+   "Gran Hamada": {
+    "asw": 125,
+    "njpw": 6000.0
+   },
+   "Great Muta": {
+    "wcw": 7000.0
+   },
+   "Greg Valentine": {
+    "wwf": 15000.0
+   },
+   "Grigory Verichev": {
+    "fmw": 2000
+   },
+   "Haku": {
+    "wwf": 8000.0
+   },
+   "Harley Race": {
+    "njpw": 6000.0,
+    "wcw": 6000.0
+   },
+   "Haruka Eigen": {
+    "ajpw": 5000.0
+   },
+   "Harvey Wippleman": {
+    "wwf": 4000.0
+   },
+   "Hector Guerrero": {
+    "asw": 255
+   },
+   "Hercules": {
+    "wwf": 6000.0
+   },
+   "Hiro Saito": {
+    "njpw": 6000.0
+   },
+   "Hiroshi Hase": {
+    "njpw": 10882.0
+   },
+   "Hiroyoshi Tenzan": {
+    "njpw": 3000.0
+   },
+   "Honky Tonk Man": {
+    "uswa": 680
+   },
+   "Horace Boulder": {
+    "fmw": 1200
+   },
+   "Hulk Hogan": {
+    "wwf": 177229.05
+   },
+   "Iceman King Parsons": {
+    "asw": 300
+   },
+   "India Sioux": {
+    "cmll": 450
+   },
+   "Irma Aguilar": {
+    "cmll": 150
+   },
+   "Irma González": {
+    "cmll": 150
+   },
+   "Iron Mike Sharpe": {
+    "asw": 425
+   },
+   "Irwin R. Schyster": {
+    "cmll": 810,
+    "njpw": 6000.0,
+    "wwf": 12000.0
+   },
+   "Ivan Putski": {
+    "asw": 700
+   },
+   "J.R. Foley": {
+    "gwf": 150
+   },
+   "J.T. Smith": {
+    "twa": 300
+   },
+   "Jake Roberts": {
+    "wwf": 28000.0
+   },
+   "Jamie Dundee": {
+    "uswa": 2287.5
+   },
+   "Jan Vang": {
+    "uswa": 15
+   },
+   "Jaque Mate": {
+    "cmll": 1000
+   },
+   "Javier Cruz": {
+    "cmll": 1250
+   },
+   "Jeff Gaylord": {
+    "njpw": 3000.0
+   },
+   "Jeff Jarrett": {
+    "uswa": 2715.3
+   },
+   "Jerrito Estrada": {
+    "cmll": 150
+   },
+   "Jerry Estrada": {
+    "cmll": 3000
+   },
+   "Jerry Lawler": {
+    "uswa": 1000
+   },
+   "Jerry Lynn": {
+    "gwf": 175
+   },
+   "Jerry Sags": {
+    "wwf": 35089.55
+   },
+   "Jim Brunzell": {
+    "wcw": 4000.0
+   },
+   "Jim Duggan": {
+    "wwf": 20000.0
+   },
+   "Jim Neidhart": {
+    "njpw": 7000.0
+   },
+   "Jim Powers": {
+    "uswa": 280
+   },
+   "Jimmy Backlund": {
+    "fmw": 750
+   },
+   "Jimmy Garvin": {
+    "wcw": 11610.0
+   },
+   "Jimmy Hart": {
+    "wwf": 10000.0
+   },
+   "Jimmy James": {
+    "gwf": 100
+   },
+   "Jimmy Snuka": {
+    "wwf": 8000.0
+   },
+   "Jimmy Valiant": {
+    "uswa": 600
+   },
+   "Jody Burt": {
+    "uswa": 15
+   },
+   "Joe Malenko": {
+    "ajpw": 7000.0
+   },
+   "Joey Maggs": {
+    "wcw": 580.65
+   },
+   "John Hawk": {
+    "gwf": 150
+   },
+   "Johnny Ace": {
+    "ajpw": 6000.0
+   },
+   "Johnny B. Badd": {
+    "pp": 35
+   },
+   "Johnny Rich": {
+    "uswa": 60
+   },
+   "Johnny Saint": {
+    "asw": 700
+   },
+   "Jos LeDuc": {
+    "uswa": 15
+   },
+   "Judge Dread": {
+    "pp": 25
+   },
+   "Jumbo Tsuruta": {
+    "ajpw": 42373.69
+   },
+   "Junji Hirata": {
+    "njpw": 13560.0
+   },
+   "Junk Yard Dog": {
+    "wcw": 5000.0
+   },
+   "Jushin Liger": {
+    "cmll": 810,
+    "njpw": 23594.5,
+    "wcw": 7000.0
+   },
+   "Justicierito": {
+    "cmll": 300
+   },
+   "Kamala": {
+    "cmll": 13470.0
+   },
+   "Karla Ivonne": {
+    "cmll": 600
+   },
+   "Kato": {
+    "wwf": 5000.0
+   },
+   "Katsuji Ueda": {
+    "fmw": 1250
+   },
+   "Keiji Mutoh": {
+    "njpw": 18000.0
+   },
+   "Keiko Iwami": {
+    "fmw": 240
+   },
+   "Keith Hart": {
+    "njpw": 4000.0
+   },
+   "Ken Patera": {
+    "njpw": 5000.0
+   },
+   "Kendo Nagasaki": {
+    "asw": 400
+   },
+   "Kengo Kimura": {
+    "njpw": 6000.0
+   },
+   "Kensuke Sasaki": {
+    "njpw": 8882.0
+   },
+   "Kenta Kobashi": {
+    "ajpw": 12000.0
+   },
+   "Kerry Brown": {
+    "uswa": 15
+   },
+   "Kerry Von Erich": {
+    "uswa": 15548.7
+   },
+   "Kevin Sullivan": {
+    "fmw": 3150,
+    "wcw": 1290.32
+   },
+   "Kevin Von Erich": {
+    "uswa": 4290.3
+   },
+   "Kim Duk": {
+    "njpw": 8000.0
+   },
+   "Kimberly": {
+    "wcw": 2000.0
+   },
+   "Koba Kurtanidze": {
+    "fmw": 800
+   },
+   "Koji Kitao": {
+    "wwf": 12000.0
+   },
+   "Kokina": {
+    "njpw": 5000.0
+   },
+   "Koko B. Ware": {
+    "wwf": 4000.0
+   },
+   "Konnan": {
+    "cmll": 49954.83
+   },
+   "Kumiko Matsuda": {
+    "fmw": 120
+   },
+   "Kuniaki Kobayashi": {
+    "njpw": 5000.0
+   },
+   "La Arpía": {
+    "cmll": 150
+   },
+   "La Briosa": {
+    "cmll": 150
+   },
+   "La Diabólica": {
+    "cmll": 2000
+   },
+   "La Sirenita": {
+    "cmll": 450
+   },
+   "Lady Apache": {
+    "cmll": 200
+   },
+   "Lance Storm": {
+    "pp": 40
+   },
+   "Larry Zbyszko": {
+    "wcw": 8000.0
+   },
+   "Leatherface": {
+    "pp": 30
+   },
+   "Leon Spinks": {
+    "fmw": 2400
+   },
+   "Les Thornton": {
+    "uswa": 15
+   },
+   "Lex Luger": {
+    "wcw": 30820.0
+   },
+   "Lino Ingram": {
+    "uswa": 15
+   },
+   "Lola González": {
+    "cmll": 1800
+   },
+   "MS 1/2": {
+    "cmll": 150
+   },
+   "MS-1": {
+    "cmll": 7000
+   },
+   "Makhan Singh": {
+    "gwf": 250
+   },
+   "Mando Guerrero": {
+    "njpw": 4000.0
+   },
+   "Marcus Alexander Bagwell": {
+    "pp": 30
+   },
+   "Mark Canterbury": {
+    "uswa": 480
+   },
+   "Mark Starr": {
+    "fmw": 400
+   },
+   "Martha Villalobos": {
+    "cmll": 150
+   },
+   "Marty Jannetty": {
+    "wwf": 15000.0
+   },
+   "María del Ángel": {
+    "cmll": 600
+   },
+   "Masahiro Chono": {
+    "njpw": 16000.0
+   },
+   "Masakre": {
+    "cmll": 2400
+   },
+   "Masanobu Fuchi": {
+    "ajpw": 8000.0
+   },
+   "Masao Inoue": {
+    "ajpw": 3000.0
+   },
+   "Masashi Aoyagi": {
+    "njpw": 5000.0
+   },
+   "Masashi Honda": {
+    "fmw": 750
+   },
+   "Mascarita Sagrada": {
+    "cmll": 750
+   },
+   "Megumi Kudo": {
+    "fmw": 2000
+   },
+   "Michael Hayes": {
+    "wcw": 12610.0
+   },
+   "Michiyoshi Ohara": {
+    "njpw": 275
+   },
+   "Mike Awesome": {
+    "pp": 45
+   },
+   "Mil Mascaras": {
+    "njpw": 10000.0
+   },
+   "Miss Elizabeth": {
+    "wwf": 8000.0
+   },
+   "Missy Hyatt": {
+    "uswa": 1750
+   },
+   "Misteriosito": {
+    "cmll": 150
+   },
+   "Mitsuharu Misawa": {
+    "ajpw": 26703.45
+   },
+   "Mitsuhiro Matsunaga": {
+    "fmw": 1600
+   },
+   "Moondog Rex": {
+    "uswa": 350
+   },
+   "Moondog Spot": {
+    "uswa": 270
+   },
+   "Mr. Fuji": {
+    "wwf": 6000.0
+   },
+   "Mr. Hughes": {
+    "wcw": 4000.0
+   },
+   "Mr. Perfect": {
+    "wwf": 64175.55
+   },
+   "Mr. Pogo": {
+    "fmw": 5600
+   },
+   "Mr. Sandman": {
+    "twa": 300
+   },
+   "Máscara Año 2000": {
+    "cmll": 3300
+   },
+   "Neftaly": {
+    "cmll": 200
+   },
+   "Negro Casas": {
+    "cmll": 9790.0
+   },
+   "Nightmare Danny Davis": {
+    "uswa": 500
+   },
+   "Nightmare Ken Wayne": {
+    "uswa": 500
+   },
+   "Nikita Koloff": {
+    "wcw": 24650.53
+   },
+   "Norio Honaga": {
+    "njpw": 5000.0
+   },
+   "Octagoncito": {
+    "cmll": 750
+   },
+   "Octagón": {
+    "cmll": 6500
+   },
+   "Oliver Peters": {
+    "uswa": 15
+   },
+   "One Man Gang": {
+    "wcw": 6000.0
+   },
+   "Osamu Kido": {
+    "njpw": 6000.0
+   },
+   "Osamu Nishimura": {
+    "njpw": 275
+   },
+   "Owen Hart": {
+    "cmll": 810,
+    "njpw": 6000.0,
+    "wwf": 8000.0
+   },
+   "Ozz": {
+    "wcw": 2500.0
+   },
+   "PN News": {
+    "wcw": 4000.0
+   },
+   "Pantera Sureña": {
+    "cmll": 1000
+   },
+   "Paul Bearer": {
+    "pp": 40,
+    "wwf": 6000.0
+   },
+   "Paul E. Dangerously": {
+    "wcw": 6000.0
+   },
+   "Paul Ellering": {
+    "uswa": 1800
+   },
+   "Paul Orndorff": {
+    "wcw": 10000.0
+   },
+   "Paul Roma": {
+    "wwf": 6000.0
+   },
+   "Pegasus Kid": {
+    "njpw": 10000.0
+   },
+   "Pequeño Cobarde": {
+    "cmll": 600
+   },
+   "Pequeño Goliath": {
+    "cmll": 150
+   },
+   "Pierroth Jr.": {
+    "cmll": 4550,
+    "uswa": 400
+   },
+   "Pierrothito": {
+    "cmll": 300
+   },
+   "Piratita Morgan": {
+    "cmll": 600
+   },
+   "Pvt. Terry Daniels": {
+    "gwf": 100
+   },
+   "Randy Rhodes": {
+    "gwf": 100
+   },
+   "Randy Savage": {
+    "wwf": 35000.0
+   },
+   "Rasta the Voodoo Mon": {
+    "gwf": 150
+   },
+   "Rayo de Jalisco Jr.": {
+    "cmll": 15320.0
+   },
+   "Rex King": {
+    "uswa": 495
+   },
+   "Ric Flair": {
+    "uswa": 8725.0
+   },
+   "Richard Morton": {
+    "wcw": 5000.0
+   },
+   "Richard Slinger": {
+    "ajpw": 3000.0
+   },
+   "Rick Martel": {
+    "wwf": 10000.0
+   },
+   "Rick Rude": {
+    "ajpw": 18000.0,
+    "wcw": 17321.0
+   },
+   "Rick Steiner": {
+    "wcw": 12000.0
+   },
+   "Ricky Fuji": {
+    "fmw": 2100
+   },
+   "Ricky Steamboat": {
+    "wwf": 18000.0
+   },
+   "Rie Nakamura": {
+    "fmw": 360
+   },
+   "Riki Chōshu": {
+    "njpw": 42129.5
+   },
+   "Road Warrior Animal": {
+    "wwf": 23917.0
+   },
+   "Road Warrior Hawk": {
+    "wwf": 23917.0
+   },
+   "Rob Zakowski": {
+    "cmll": 50,
+    "uswa": 510
+   },
+   "Robbie Brookside": {
+    "asw": 750
+   },
+   "Robert Fuller": {
+    "uswa": 1125
+   },
+   "Robert Gibson": {
+    "wcw": 4000.0
+   },
+   "Rocky Johnson": {
+    "pp": 75
+   },
+   "Roddy Piper": {
+    "wwf": 40000.0
+   },
+   "Ron Harris": {
+    "twa": 175,
+    "wcw": 4000.0
+   },
+   "Ron Simmons": {
+    "wcw": 8000.0
+   },
+   "Rossy Moreno": {
+    "cmll": 150
+   },
+   "Rusher Kimura": {
+    "ajpw": 6000.0
+   },
+   "SATO": {
+    "wwf": 4000.0
+   },
+   "Sabu": {
+    "fmw": 3150
+   },
+   "Sam Houston": {
+    "uswa": 2407.5
+   },
+   "Sambo Asako": {
+    "fmw": 1750
+   },
+   "Samu": {
+    "njpw": 5000.0
+   },
+   "Sangre Chicana": {
+    "cmll": 3492.5
+   },
+   "Satánico": {
+    "cmll": 7800
+   },
+   "Savio Vega": {
+    "njpw": 3000.0
+   },
+   "Scott Hudson": {
+    "gwf": 60
+   },
+   "Scott Norton": {
+    "njpw": 10000.0
+   },
+   "Scott Steiner": {
+    "uswa": 4337.7
+   },
+   "Scott Taylor": {
+    "uswa": 270
+   },
+   "Scotty Flamingo": {
+    "uswa": 1987.5
+   },
+   "Sensational Sherri": {
+    "gwf": 200
+   },
+   "Sgt. Slaughter": {
+    "wwf": 65678.5
+   },
+   "Shane Douglas": {
+    "wwf": 4000.0
+   },
+   "Shawn Michaels": {
+    "wwf": 15000.0
+   },
+   "Shinya Hashimoto": {
+    "njpw": 23060.0
+   },
+   "Shiro Koshinaka": {
+    "njpw": 8000.0
+   },
+   "Sid Justice": {
+    "wwf": 40000.0
+   },
+   "Silver King": {
+    "cmll": 3892.5
+   },
+   "Skinner": {
+    "wwf": 4000.0
+   },
+   "Skull Murphy": {
+    "asw": 340
+   },
+   "Smash": {
+    "wwf": 7000.0
+   },
+   "Sonny Beach": {
+    "asw": 200
+   },
+   "Stan Hansen": {
+    "ajpw": 30000.0,
+    "uswa": 1350
+   },
+   "Stan Lane": {
+    "gwf": 400
+   },
+   "Steve Armstrong": {
+    "wcw": 3500.0
+   },
+   "Steve Austin": {
+    "uswa": 6425.2
+   },
+   "Steve Regal": {
+    "asw": 750
+   },
+   "Steve Simpson": {
+    "gwf": 250
+   },
+   "Steve Williams": {
+    "ajpw": 31169.5
+   },
+   "Steven Dunn": {
+    "pp": 20
+   },
+   "Stevie Ray": {
+    "gwf": 150
+   },
+   "Sting": {
+    "njpw": 16111.1,
+    "wcw": 35720.33
+   },
+   "Svetlana Goundarenko": {
+    "fmw": 350
+   },
+   "Sweet Daddy Falcone": {
+    "uswa": 240
+   },
+   "Tanaka": {
+    "wwf": 5000.0
+   },
+   "Tarzan Goto": {
+    "fmw": 2800,
+    "njpw": 5000.0
+   },
+   "Tatanka": {
+    "pp": 35
+   },
+   "Tatsumi Fujinami": {
+    "njpw": 22000.0
+   },
+   "Ted DiBiase": {
+    "wwf": 30000.0
+   },
+   "Terry Funk": {
+    "uswa": 6490.3
+   },
+   "Terry Garvin": {
+    "gwf": 225
+   },
+   "Terry Gordy": {
+    "ajpw": 26969.5
+   },
+   "Terry Taylor": {
+    "wcw": 5000.0
+   },
+   "The Barbarian": {
+    "wwf": 8000.0
+   },
+   "The Berzerker": {
+    "wwf": 8000.0
+   },
+   "The Genius": {
+    "wwf": 4000.0
+   },
+   "The Gladiator": {
+    "fmw": 600
+   },
+   "The Lightning Kid": {
+    "cmll": 2500,
+    "pp": 35
+   },
+   "The Masked Avenger": {
+    "uswa": 40
+   },
+   "The Mountie": {
+    "wwf": 10000.0
+   },
+   "The Nightstalker": {
+    "twa": 175
+   },
+   "The Patriot": {
+    "gwf": 500
+   },
+   "The Sheik": {
+    "fmw": 4000
+   },
+   "The Shooter": {
+    "fmw": 300
+   },
+   "The Spellbinder": {
+    "uswa": 160
+   },
+   "The Ultimate Warrior": {
+    "wwf": 90000.0
+   },
+   "The Undertaker": {
+    "wwf": 40000.0
+   },
+   "The Zebra Kid": {
+    "gwf": 100
+   },
+   "Tiger Jeet Singh": {
+    "njpw": 10000.0
+   },
+   "Tito Santana": {
+    "wwf": 10000.0
+   },
+   "Tom Prichard": {
+    "uswa": 660
+   },
+   "Tom Zenk": {
+    "wcw": 4741.94
+   },
+   "Tommy Rich": {
+    "wcw": 4000.0
+   },
+   "Tommy Rogers": {
+    "ajpw": 8000.0
+   },
+   "Tony Arce": {
+    "cmll": 600
+   },
+   "Tony Halme": {
+    "njpw": 5000.0
+   },
+   "Tony St. Clair": {
+    "asw": 500
+   },
+   "Tony Williams": {
+    "uswa": 330
+   },
+   "Too Cold Scorpio": {
+    "ajpw": 5000.0
+   },
+   "Toshiaki Kawada": {
+    "ajpw": 10366.69
+   },
+   "Toshiyo Yamada": {
+    "cmll": 4000
+   },
+   "Tracy Smothers": {
+    "wcw": 3500.0
+   },
+   "Tsuyoshi Kikuchi": {
+    "ajpw": 5000.0
+   },
+   "Tully Blanchard": {
+    "uswa": 2620.05
+   },
+   "Typhoon": {
+    "wwf": 10000.0
+   },
+   "Ultimo Dragón": {
+    "cmll": 8120.0,
+    "uswa": 400
+   },
+   "Universo 2000": {
+    "cmll": 5820.0
+   },
+   "Vampiro Canadiense": {
+    "cmll": 25880.0
+   },
+   "Vicky Carranza": {
+    "cmll": 150
+   },
+   "Virgil": {
+    "wwf": 8000.0
+   },
+   "Volador": {
+    "cmll": 13818.15,
+    "uswa": 400
+   },
+   "Vulcano": {
+    "cmll": 900
+   },
+   "Warlord": {
+    "wwf": 8000.0
+   },
+   "Xóchitl Hamada": {
+    "cmll": 200
+   },
+   "Yoshika Maedomari": {
+    "fmw": 400
+   },
+   "Yoshinari Ogawa": {
+    "ajpw": 4000.0
+   },
+   "Yuki Morimatsu": {
+    "fmw": 120
+   },
+   "Yukie Nabeno": {
+    "fmw": 480
+   },
+   "Yukihide Ueno": {
+    "fmw": 720
+   },
+   "Zuleyma": {
+    "cmll": 150
+   },
+   "Ángel Azteca": {
+    "cmll": 2500
+   }
+  }
+ }
 }

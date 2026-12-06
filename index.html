@@ -805,25 +805,25 @@ table.tf-reigns tr.now td{background:color-mix(in srgb,#b8862b 10%,transparent)}
 /* Data containers. Each promotion's file in data/ fills these in. */
 const P={}, E=[], ARTICLES={}, CONTRACTS={}, FINANCE={}, SITES={}, BANNER_SVG={};
 </script>
-<script src="data/titles.js?v=18d5f7ef"></script>
+<script src="data/titles.js?v=04e9e436"></script>
 <script src="data/world.js?v=obs0729d"></script>
 <script src="data/around.js?v=4c89bd90"></script>
 <script src="data/births.js?v=6c59314bt"></script>
 <script src="tools/talent_engine.js?v=61bf1489"></script>
-<script src="data/wcw.js?v=7cf3d105"></script>
-<script src="data/wwf.js?v=fa8ecafe"></script>
+<script src="data/wcw.js?v=63d7d0f1"></script>
+<script src="data/wwf.js?v=744953e2"></script>
 <script src="data/uswa.js?v=e6be4cb9fg"></script>
 <script src="data/pp.js?v=19c1675f"></script>
 <script src="data/ajpw.js?v=5e53b0e9"></script>
 <script src="data/njpw.js?v=142ac1f1"></script>
 <script src="data/cmll.js?v=56f9d3b9"></script>
-<script src="data/asw.js?v=6bacfff7"></script>
+<script src="data/asw.js?v=d7a10334"></script>
 <script src="data/twa.js?v=28174613"></script>
-<script src="data/fmw.js?v=bd2302f7"></script>
-<script src="data/gwf.js?v=86c017f3"></script>
+<script src="data/fmw.js?v=d3076e70"></script>
+<script src="data/gwf.js?v=3d0e0cdc"></script>
 <script src="data/history.js?v=979dca36"></script>
-<script src="data/fin_archive.js?v=401ccb9a"></script>
-<script src="data/earnings.js?v=6c6ee8d6"></script>
+<script src="data/fin_archive.js?v=5f8c4c06"></script>
+<script src="data/earnings.js?v=f177913d"></script>
 <script src="data/apuestas.js?v=524b7ab1"></script>
 <script src="data/tournaments.js?v=c094dd90"></script>
 <script src="data/ratings.js?v=af99afbb"></script>
@@ -885,6 +885,7 @@ function applyStories(){
   document.querySelectorAll('.srow').forEach(r=>{r.style.display=((!arch||!saFilter.size||saFilter.has(r.dataset.p))&&(!storyKind||r.dataset.k===storyKind)&&r.dataset.t.includes(q))?'':'none'});
   document.querySelectorAll('.slist').forEach(u=>{const h=u.previousElementSibling,vis=[...u.children].some(li=>li.style.display!=='none');u.style.display=vis?'':'none';if(h)h.style.display=vis?'':'none'});
   document.querySelectorAll('.sa-month').forEach(m=>{m.style.display=[...m.querySelectorAll('.srow')].some(li=>li.style.display!=='none')?'':'none'});
+  if(q)document.querySelectorAll('details.mfold.sa-month').forEach(d=>{if(d.style.display!=='none')d.open=true});
   const none=$('#snone'); if(none) none.style.display=[...document.querySelectorAll('.srow')].some(li=>li.style.display!=='none')?'none':'';
 }
 function bindKindBar(base){
@@ -909,7 +910,7 @@ function viewStoryArchive(){
   ${kindBar(ids)}
   <input class="search" id="sasearch" placeholder="Search titles and names…" style="margin:0 0 6px">
   <div class="empty" id="snone" style="display:none">Nothing matches.</div>
-  ${months.map(m=>`<section class="sa-month" data-m="${m}"><h2 class="sec" style="font-size:24px">${monthLabel(m)} <small>${m<CUR_MONTH?'Closed':'In progress · closes '+fmt(monthEnd(m))} · ${g[m].length}</small></h2>${byWeek(g[m],true)}</section>`).join('')||'<div class="empty">Nothing archived yet.</div>'}`;
+  ${months.map(m=>m<CUR_MONTH?`<details class="bk mfold sa-month" data-m="${m}"><summary>${monthLabel(m)} (${g[m].length} stor${g[m].length===1?'y':'ies'})</summary>${byWeek(g[m],true)}</details>`:`<section class="sa-month" data-m="${m}"><h2 class="sec" style="font-size:24px">${monthLabel(m)} <small>In progress · closes ${fmt(monthEnd(m))} · ${g[m].length}</small></h2>${byWeek(g[m],true)}</section>`).join('')||'<div class="empty">Nothing archived yet.</div>'}`;
 }
 function bindStoryArchive(){
   const apply=applyStories;
@@ -1754,7 +1755,7 @@ function viewTalentFile(slug){
   ${tfTrophyCase(f)}
   ${tfEarnBlock(f)}
   <h3 class="amonth" style="font-size:22px">Results <small>${runE.length}</small></h3>
-  ${runE.length?tbl(runE):`<div class="empty">No matches on the cards yet${runH.length?'. The show archives have the ones below':''}.</div>`}
+  ${runE.length?(()=>{/* Month turnover: earlier months' matches fold shut */const g={};runE.forEach(x=>{const m=String(x.e.d||'').slice(0,7);(g[m]=g[m]||[]).push(x)});return Object.keys(g).sort().reverse().map(m=>m&&m<CUR_MONTH?`<details class="bk mfold"><summary>${monthLabel(m)} (${g[m].length} match${g[m].length===1?'':'es'})</summary>${tbl(g[m])}</details>`:tbl(g[m])).join('');})():`<div class="empty">No matches on the cards yet${runH.length?'. The show archives have the ones below':''}.</div>`}
   ${runH.length?`<h3 class="amonth" style="font-size:22px">From the show archives <small>${runH.length} · shows not on the cards</small></h3>${tbl(runH)}`:''}
   ${f.booked.length?`<h3 class="amonth" style="font-size:22px">Booked <small>plan · finishes hidden until they happen</small></h3><div class="tbl-wrap"><table><thead><tr><th>Date</th><th></th><th>Match</th><th></th><th>Finish</th><th></th></tr></thead><tbody>${f.booked.map(x=>row(x,1)).join('')}</tbody></table></div>`:''}
   <div class="tf-pager"><a href="#file/${prev.slug}">← ${esc(prev.name)}</a><a href="#file" class="tf-home">Talent File home</a><a href="#file/${next.slug}">${esc(next.name)} →</a></div>
@@ -2158,7 +2159,9 @@ function viewRatings(k){
   const lastD=s=>{const se=eps.filter(x=>x.show===s);return se.length?se[se.length-1].d:''};
   const showTables=shows.slice().sort((a,b)=>lastD(b).localeCompare(lastD(a))).map(s=>{const se=eps.filter(x=>x.show===s).reverse();
     return `<h3 class="amonth"><span style="display:inline-block;width:14px;border-top:3px solid ${tvColor(s)};border-radius:2px;vertical-align:5px;margin-right:8px"></span>${esc(s.name)} <small>${se.length} rated${s.outlet?' · '+esc(s.outlet):''}</small></h3>
-  ${se.length?`<div class="tbl-wrap"><table><thead><tr><th>Date</th><th class="num">Rating</th><th class="num">Change</th><th>What moved it</th></tr></thead><tbody>${se.map(epRow).join('')}</tbody></table></div>`:'<div class="empty">No episodes rated yet.</div>'}`}).join('');
+  ${se.length?(()=>{const tb=l=>`<div class="tbl-wrap"><table><thead><tr><th>Date</th><th class="num">Rating</th><th class="num">Change</th><th>What moved it</th></tr></thead><tbody>${l.map(epRow).join('')}</tbody></table></div>`,g={};se.forEach(x=>{const m=x.d.slice(0,7);(g[m]=g[m]||[]).push(x)});
+    /* Month turnover: earlier months' episodes fold shut */
+    return Object.keys(g).sort().reverse().map(m=>m<CUR_MONTH?`<details class="bk mfold"><summary>${monthLabel(m)} (${g[m].length} episode${g[m].length===1?'':'s'})</summary>${tb(g[m])}</details>`:tb(g[m])).join('');})():'<div class="empty">No episodes rated yet.</div>'}`}).join('');
   const money=v=>'$'+Math.round(v).toLocaleString('en-US');
   const W=RATINGS.weights, pc=v=>Math.round(v*100)+'%';
   return `${shows.length?`<h2 class="sec">TV Ratings <small>Week by week · ${esc(U.label)}</small></h2>
@@ -2427,9 +2430,7 @@ function viewFinance(k){
   ${pl}
   ${f.fixed&&S.src==='tracker'?`<p class="mute" style="font-family:var(--cond);font-size:13px">Full ${esc(f.fixed[0].charAt(0).toLowerCase()+f.fixed[0].slice(1))}: ${money(f.fixed[1])}. Talent counts only the days through the world date, the same way the Talent Earnings tracker does.</p>`:''}
   <h2 class="sec">Shows <small>${rows.length} logged</small></h2>
-  <div class="tbl-wrap"><table><thead><tr><th>Date</th><th>Show</th>${f.fixed?'':'<th>Class</th>'}<th>Gate</th>${hasM?'<th>Merch</th>':''}${f.fixed?'':'<th>Payroll</th><th>Net</th><th>%</th>'}<th>Show costs</th>${hasPool?'<th>Champions\' pool</th>':''}<th>Notes</th></tr></thead><tbody>
-  ${rows.map((r,i)=>`<tr><td style="white-space:nowrap">${fmt(r.d)}</td><td>${esc(r.show)}</td>${f.fixed?'':`<td>${esc(r.cls||'')}</td>`}<td class="num">${money(r.gate)}</td>${hasM?`<td class="num">${r.merch?money(r.merch):'—'}</td>`:''}${f.fixed?'':`<td class="num">${money(r.payroll)}</td><td class="num">${r.gate!=null&&r.payroll!=null?money(r.gate+(r.merch||0)-r.payroll):'—'}</td><td class="num">${r.gate&&r.payroll!=null?Math.round(r.payroll/r.gate*100)+'%':'—'}</td>`}<td class="num">${S.per[i]?money(Object.values(S.per[i]).reduce((a,v)=>a+v,0)):'—'}${r.costs?' <span class="mute">logged</span>':''}</td>${hasPool?(()=>{const c=poolOf(r);return c?`<td class="num" data-tip="${esc(c.champs.map(x=>x[0]).join(', '))}: ${kMoney(c.each)} each">${money(c.pool)} <span class="mute">÷ ${c.champs.length}</span></td>`:'<td class="mute">—</td>';})():''}<td>${esc(r.note||'')}</td></tr>`).join('')}
-  </tbody></table></div>
+  ${(()=>{const head=`<div class="tbl-wrap"><table><thead><tr><th>Date</th><th>Show</th>${f.fixed?'':'<th>Class</th>'}<th>Gate</th>${hasM?'<th>Merch</th>':''}${f.fixed?'':'<th>Payroll</th><th>Net</th><th>%</th>'}<th>Show costs</th>${hasPool?'<th>Champions\' pool</th>':''}<th>Notes</th></tr></thead><tbody>`,tr=(r,i)=>`<tr><td style="white-space:nowrap">${fmt(r.d)}</td><td>${esc(r.show)}</td>${f.fixed?'':`<td>${esc(r.cls||'')}</td>`}<td class="num">${money(r.gate)}</td>${hasM?`<td class="num">${r.merch?money(r.merch):'—'}</td>`:''}${f.fixed?'':`<td class="num">${money(r.payroll)}</td><td class="num">${r.gate!=null&&r.payroll!=null?money(r.gate+(r.merch||0)-r.payroll):'—'}</td><td class="num">${r.gate&&r.payroll!=null?Math.round(r.payroll/r.gate*100)+'%':'—'}</td>`}<td class="num">${S.per[i]?money(Object.values(S.per[i]).reduce((a,v)=>a+v,0)):'—'}${r.costs?' <span class="mute">logged</span>':''}</td>${hasPool?(()=>{const c=poolOf(r);return c?`<td class="num" data-tip="${esc(c.champs.map(x=>x[0]).join(', '))}: ${kMoney(c.each)} each">${money(c.pool)} <span class="mute">÷ ${c.champs.length}</span></td>`:'<td class="mute">—</td>';})():''}<td>${esc(r.note||'')}</td></tr>`,g={};rows.forEach((r,i)=>{const m=r.d.slice(0,7);(g[m]=g[m]||[]).push(i)});if(!g[CUR_MONTH])g[CUR_MONTH]=[];return Object.keys(g).sort().reverse().map(m=>{const ix=g[m],gt=ix.reduce((a,i)=>a+(rows[i].gate||0),0),t=ix.length?head+ix.map(i=>tr(rows[i],i)).join('')+'</tbody></table></div>':`<div class="empty">No ${monthLabel(m)} shows logged yet.</div>`;return m<CUR_MONTH?`<details class="bk mfold"><summary>${monthLabel(m)} (${ix.length} show${ix.length===1?'':'s'}, gates ${money(gt)})</summary>${t}</details>`:`<h3 class="amonth">${monthLabel(m)} <small>${ix.length} show${ix.length===1?'':'s'}</small></h3>${t}`}).join('')})()}
   ${f.hist&&f.hist.length?`<details class="bk" style="margin-top:10px"><summary>Shows before July 1991 (${f.hist.length}, newest first, ${esc(fmt(f.hist[f.hist.length-1].d))} ${f.hist[f.hist.length-1].d.slice(0,4)} back to ${esc(fmt(f.hist[0].d))} ${f.hist[0].d.slice(0,4)}): counted month by month above</summary><div class="tbl-wrap"><table><thead><tr><th>Date</th><th>Show</th><th>Class</th><th>Gate</th><th>Payroll</th><th>Notes</th></tr></thead><tbody>${[...f.hist].sort((x,y)=>y.d.localeCompare(x.d)).map(r=>`<tr><td style="white-space:nowrap">${esc(fmt(r.d))} ${r.d.slice(0,4)}</td><td>${r.page&&SITES[k]?siteLink(k,r.page,esc(r.show)):esc(r.show)}</td><td>${esc(r.cls||'')}</td><td class="num">${money(r.gate)}</td><td class="num">${money(r.payroll)}</td><td>${esc(r.note||'')}</td></tr>`).join('')}</tbody></table></div></details>`:''}
   ${earningsBox(k,10)}
   <h2 class="sec">Other revenue <small>${S.oth?money(S.oth)+' logged':'Coming later'}</small></h2>
@@ -3174,7 +3175,9 @@ function archiveMonths(shows){
   const MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
   const months={};shows.forEach(e=>{const m=e.d.slice(0,7);(months[m]=months[m]||[]).push(e)});
   return Object.entries(months).map(([m,list])=>{const [y,mo]=m.split('-');const days={};list.forEach(e=>(days[e.d]=days[e.d]||[]).push(e));
-    return `<h3 class="amonth">${MONTHS[+mo-1]} ${y} <small>${list.length} show${list.length>1?'s':''}</small></h3>${Object.entries(days).map(([d,evs])=>`<div class="cal-day"><div class="d">${MON[dt(d).getUTCMonth()]} ${dt(d).getUTCDate()}<small>${DOW[dt(d).getUTCDay()]}</small></div><div>${evs.map(e=>showRow(e,0,1)).join('')}</div></div>`).join('')}`}).join('');
+    const inner=Object.entries(days).map(([d,evs])=>`<div class="cal-day"><div class="d">${MON[dt(d).getUTCMonth()]} ${dt(d).getUTCDate()}<small>${DOW[dt(d).getUTCDay()]}</small></div><div>${evs.map(e=>showRow(e,0,1)).join('')}</div></div>`).join('');
+    /* Month turnover: finished months fold shut, the month still running stays open */
+    return m<CUR_MONTH?`<details class="bk mfold"><summary>${MONTHS[+mo-1]} ${y} (${list.length} show${list.length>1?'s':''})</summary>${inner}</details>`:`<h3 class="amonth">${MONTHS[+mo-1]} ${y} <small>${list.length} show${list.length>1?'s':''}</small></h3>${inner}`}).join('');
 }
 function viewShowArchive(){
   const shows=E.filter(e=>calFilter.has(e.p)&&isPast(e.d)&&pastE(e)).sort((a,b)=>b.d.localeCompare(a.d)||a.p.localeCompare(b.p));

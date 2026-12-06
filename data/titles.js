@@ -199,7 +199,7 @@ const TITLE_LEDGER = [
    ["7/6/1991","Haystacks beat Johnny Saint by countout in 16:00.","1/2*"],
    ["7/10/1991","Haystacks beat Robbie Brookside by disqualification when Big Daddy interfered.","*1/2"],
    ["7/24/1991","Holiday camp tour, Prestatyn: Haystacks pinned Big Daddy with the elbow drop in 10:30.","-****1/4"]]}]},
- {t:"British Heavy-Middleweight",note:"To establish. No title matches in the archive yet."},
+ {t:"British Mid-Heavyweight",note:"To establish. No title matches in the archive yet."},
  {t:"British Tag Team",note:"To establish. No title matches in the archive yet."}
 ]},
 {id:"fmw",name:"FMW",full:"Frontier Martial-Arts Wrestling",home:"Tokyo",c:"#1f55a6",asof:"7/27/1991",url:"https://shovan123-lang.github.io/FMW/",titles:[
