@@ -390,6 +390,10 @@ const MAGS = {
   {id:"MAG_SAS91", mag:"Weekly Report", issue:"Summer Action Series '91 Tour Special", title:"Misawa Gets Baba's Revenge", d:"1991-07-27", cover:"8/6", pages:5,
    dek:"The tour special on the Summer Action Series: Jumbo knees Dr. Death to keep the Triple Crown, Misawa beats Abdullah three falls to none in the Texas Death match, Rude vs. Ace at *****1/4, and fourteen nights for $1,883,507."}
  ],
+ njpw: [
+  {id:"MAG_SC91", mag:"Weekly Report", issue:"Summer Crush '91 Tour Special", title:"Chōshu Breaks the STF", d:"1991-07-30", cover:"8/13", pages:8,
+   dek:"The tour special on Summer Crush '91: Chōshu escapes the STF twice to keep the IWGP title over Chono, Mutoh pins Inoki and slaps away the handshake, Sting arrives to save Inoki, Liger keeps the Junior title, and eleven nights for $1,203,600."}
+ ],
  cmll: [
   {id:"MAG_DDT01", mag:"Dos de Tres", issue:"Año I, No. 1", title:"¡Pelón! Konnan Retiene", d:"1991-07-28", cover:"24 al 28 de julio, 1991", pages:6,
    dek:"The first issue covers the week of July 24 to 28: Konnan keeps the title and shaves Vampiro at Verano de Escándalo, the Guerreros become the first World Trios Champions, Cien Caras says he's next, and the week from El Toreo to Arena Neza."}
