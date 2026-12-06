@@ -442,7 +442,8 @@ footer{margin:40px 0 0;border-top:4px double var(--ink);padding:14px 0 30px;font
 .ns-shelf>p.mute{max-width:780px;margin:6px 0 4px}
 .ns-month{font-family:var(--cond);font-weight:700;font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin:16px 0 2px;padding-top:8px;border-top:1px solid var(--line2,#cfc6b3)}
 .ns-month+.mag{border-top:0}
-.ns-front{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:0 28px}
+.ns-front{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:0 28px}
+.ns-front .mag p{font-size:15px}
 .ns-front .mag{border-top:0}
 .mag .mpages{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;margin-top:12px}
 .mag .mpages a{display:block;border:2px solid var(--ink);line-height:0;background:#fff}
@@ -2700,6 +2701,7 @@ function bindPromoTalent(k){
    Adding an issue is a data change only. The front page shows the newest Observer and Illustrated (newsstandFront). */
 const NS_MON=['January','February','March','April','May','June','July','August','September','October','November','December'];
 const nsList=a=>(a||[]).filter(m=>m.d<=WORLD_DATE).sort((x,y)=>y.d.localeCompare(x.d));
+const nsMags=()=>typeof MAGS==='undefined'?[]:ORDER.filter(k=>MAGS[k]&&SITES[k]).flatMap(k=>nsList(MAGS[k]).map(m=>[k,m])).sort((a,b)=>b[1].d.localeCompare(a[1].d));
 const nsObs=()=>nsList(typeof OBSERVER==='undefined'?[]:OBSERVER), nsIll=()=>nsList(typeof ILLUSTRATED==='undefined'?[]:ILLUSTRATED);
 function nsCard(m,o,preview){
   const ext=/^(https?:|[a-z]+\/)/.test(o.read)&&!o.read.startsWith('#');
@@ -2712,13 +2714,13 @@ function obsCard(m,preview){const q=m.v?`?v=${m.v}`:'',pdf=`observer/${m.id}.pdf
   return nsCard(m,{img:n=>`observer/pg/${m.id}_${n}.webp${q}`,read:pdf,pdf,dl:`TNM Wrestling Observer ${m.d}.pdf`,alt:`Observer, ${m.issue}, page 1`,kicker:`TNM Wrestling Observer · ${esc(m.issue)} · ${esc(m.week)}`},preview);}
 function illCard(m,preview){const q=m.v?`?v=${m.v}`:'',pdf=`illustrated/${m.id}.pdf${q}`;
   return nsCard(m,{img:n=>`illustrated/pg/${m.id}_${n}.webp${q}`,read:pdf,pdf,print:`illustrated/print/${m.id}-print.pdf${q}`,dl:`TNM Wrestling Illustrated ${m.issue}.pdf`,alt:`TNM Wrestling Illustrated, ${m.issue}, cover`,kicker:`TNM Wrestling Illustrated · ${esc(m.issue)}${m.cover?` · cover date ${esc(m.cover)}`:''}`},preview);}
-function magCard(k,m){const b=SITES[k].base;
-  return nsCard(m,{img:n=>`${b}mag/${m.id}_${n}.webp`,read:`#${k}/page/${m.id}`,pdf:`${b}${m.id}.pdf`,dl:`${(m.mag+' '+m.issue).replace(/[^\w\s'.,-]+/g,'').trim()}.pdf`,alt:`${m.mag} cover`,kicker:`${esc(P[k].short)} · ${esc(m.mag)} · ${esc(m.issue)}${m.cover?` · ${esc(m.cover)}`:''}`},true);}
+function magCard(k,m,preview=true){const b=SITES[k].base;
+  return nsCard(m,{img:n=>`${b}mag/${m.id}_${n}.webp`,read:`#${k}/page/${m.id}`,pdf:`${b}${m.id}.pdf`,dl:`${(m.mag+' '+m.issue).replace(/[^\w\s'.,-]+/g,'').trim()}.pdf`,alt:`${m.mag} cover`,kicker:`${esc(P[k].short)} · ${esc(m.mag)} · ${esc(m.issue)}${m.cover?` · ${esc(m.cover)}`:''}`},preview);}
 const nsByMonth=(list,card)=>{const g={};for(const m of list)(g[m.d.slice(0,7)]=g[m.d.slice(0,7)]||[]).push(m);
   return Object.entries(g).map(([k,ms])=>{const [y,mo]=k.split('-').map(Number);return `<div class="ns-month">${NS_MON[mo-1]} ${y}</div>${ms.map(card).join('')}`;}).join('');};
 function viewNewsstand(){
   const obs=nsObs(), ill=nsIll();
-  const mags=typeof MAGS==='undefined'?[]:ORDER.filter(k=>MAGS[k]&&SITES[k]).flatMap(k=>nsList(MAGS[k]).map(m=>[k,m])).sort((a,b)=>b[1].d.localeCompare(a[1].d));
+  const mags=nsMags();
   return `<h2 class="sec">The Newsstand <small>Every issue, newest first</small></h2>
   <p style="max-width:780px">The weekly <i>TNM Wrestling Observer</i>, the monthly <i>TNM Wrestling Illustrated</i>, and the promotions' own magazines. Read any issue here, look through its pages, or download the PDF.</p>
   <section class="ns-shelf"><h3>TNM Wrestling Observer <small>Weekly · ${obs.length} issue${obs.length===1?'':'s'}</small></h3>
@@ -2731,9 +2733,14 @@ function viewNewsstand(){
   <p class="mute">Tour specials and house magazines from the promotions themselves. Each one is also on its promotion's Overview.</p>
   ${mags.map(([k,m])=>magCard(k,m)).join('')}</section>`:''}`;}
 function newsstandFront(){
-  const o=nsObs()[0], i=nsIll()[0]; if(!o&&!i) return '';
-  return `<section class="ns-front-wrap"><h2 class="sec">The Newsstand <small>${o?'This week\'s Observer':''}${o&&i?' · ':''}${i?'This month\'s Illustrated':''}</small></h2>
-  <div class="ns-front">${i?illCard(i,false):''}${o?obsCard(o,false):''}</div>
+  /* newest Illustrated, newest Observer, and each promotion's magazines from the last 30 days */
+  const o=nsObs()[0], i=nsIll()[0];
+  const cut=new Date(new Date(WORLD_DATE+'T00:00:00Z')-30*864e5).toISOString().slice(0,10);
+  const mags=nsMags().filter(([k,m])=>m.d>=cut);
+  if(!o&&!i&&!mags.length) return '';
+  const sub=[i?'This month\'s Illustrated':'',o?'This week\'s Observer':'',mags.length?'The promotions\' magazines':''].filter(Boolean).join(' · ');
+  return `<section class="ns-front-wrap"><h2 class="sec">The Newsstand <small>${sub}</small></h2>
+  <div class="ns-front">${i?illCard(i,false):''}${o?obsCard(o,false):''}${mags.map(([k,m])=>magCard(k,m,false)).join('')}</div>
   <p class="more"><a href="#newsstand">Every issue on the Newsstand →</a></p></section>`;}
 /* Magazines archive at the bottom of a promotion's Overview (MAGS in data/world.js); issues the world hasn't reached stay hidden */
 function magSection(k){
