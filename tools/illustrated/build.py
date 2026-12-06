@@ -54,7 +54,7 @@ def cover():
     b += box(40, 78, 780, 100, 'WRESTLING ILLUSTRATED', 'mast2')
     b += box(500, 56, 296, 20, 'OCTOBER 1991 · $2.50 U.S. / $3.25 CAN.', 'covdate')
     b += box(560, 470, 236, 300, '''<div class="rbt">THE TWI RATINGS</div><ol><li>Hulk Hogan</li><li>Ric Flair</li><li>Bret Hart</li><li>Nikita Koloff</li><li>Jumbo Tsuruta</li></ol><div class="rbs">Page 14</div>''', 'ratebox')
-    b += box(48, 650, 640, 250, 'TEXAS<br>vs. THE<br>NATURE BOY', 'covhead')
+    b += box(48, 634, 640, 276, '<span class="cw">TEXAS</span><span class="cvs">vs. THE</span><span class="cw">NATURE BOY</span>', 'covhead')
     b += box(48, 916, 560, 70, 'Ric Flair brought the big gold belt to the USWA. The Von Erichs and the Texas Outlaws want it back.', 'covdek')
     b += box(48, 330, 300, 160, '<b>FOUR DAYS IN JULY</b><br>Luger won it. Koloff took it. Inside WCW\'s wildest summer', 'covline')
     b += box(48, 480, 300, 140, '<b>KOBASHI RISING</b><br>All Japan\'s summer of change', 'covline')

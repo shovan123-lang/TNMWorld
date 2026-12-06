@@ -97,6 +97,8 @@ body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .ratebox ol{font-family:Oswald;font-weight:600;font-size:19px;line-height:1.35;padding-left:26px}
 .rbs{font-family:RC;font-size:12px;text-align:right}
 .covhead{font-family:Anton;font-size:96px;line-height:.86;color:#fff;text-shadow:0 4px 0 #c8102e,0 6px 20px #000}
+.covhead .cw{display:block;line-height:.98}
+.covhead .cvs{display:block;font-family:Oswald;font-weight:700;font-size:42px;line-height:1;letter-spacing:.12em;color:#f5b800;text-shadow:0 2px 8px #000;margin:10px 0 8px 4px}
 .covdek{font-family:Oswald;font-weight:500;font-size:20px;line-height:1.2;color:#f5b800;text-shadow:0 2px 6px #000}
 .covline{font-family:Oswald;font-size:17px;line-height:1.2;color:#fff;text-shadow:0 2px 6px #000;border-left:6px solid #f5b800;padding-left:12px;height:auto!important}
 .covline b{font-family:Anton;font-weight:400;font-size:34px;color:#f5b800;letter-spacing:.02em;display:block;line-height:1}
