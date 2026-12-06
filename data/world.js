@@ -388,6 +388,7 @@ const OBSERVER = [
    illustrated/pg/<id>_<n>.webp (pdftoppm -r 150, then WebP). id is ILL_<yyyymm> for the month it covers. d is the 1st of the next month
    (on sale when the World Clock reaches it). cover is the newsstand date printed on the cover. Bump v when an issue's files are replaced. Newest first. */
 const ILLUSTRATED = [
+ {id:"ILL_199107", issue:"July 1991", title:"Texas vs. the Nature Boy", d:"1991-08-01", cover:"October 1991", pages:52, v:1, dek:"Ric Flair brings the big gold belt to the USWA, Luger and Koloff trade the WCW title in four days, Kobashi rises in All Japan, Jeff Jarrett goes Face to Face, the first TWI Ratings, and every result from July."},
 ];
 
 const MAGS = {
