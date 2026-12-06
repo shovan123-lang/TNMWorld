@@ -370,12 +370,19 @@ const FRONT = {
    (SITES[k].base): the page view <id>.HTM, the PDF <id>.pdf and the page images mag/<id>_<n>.webp.
    One entry per issue: {id, mag (magazine name), issue, title, d (last in-game date it covers; hidden until the world reaches it),
    cover (date printed on the cover, optional), dek, pages (number of pages)}. Newest first. */
-/* The TNM World Wrestling Observer: the weekly newsletter archive on the front page (observerSection in index.html).
+/* The TNM Wrestling Observer: the weekly newsletter. Every issue is on the Newsstand (#newsstand); the newest is on the front page (newsstandFront in index.html).
    Each issue: observer/<id>.pdf plus page images observer/pg/<id>_<n>.webp (pdftoppm -r 150, then WebP).
    An issue stays hidden until the World Clock reaches its date d. To add one, add an entry here; no page code changes. Bump v when an issue's files are replaced. */
 const OBSERVER = [
  {id:"OBS_19910729", issue:"July 29, 1991", week:"Week of July 22–28, 1991", title:"All Japan Draws $890,000 in Three Nights; Konnan Passes Hogan on the Draw Index", d:"1991-07-29", pages:21, v:4,
   dek:"The Budokan sellout and the Summer Action Series totals, Owen Hart and the Boss Man hurt, the Rockers, Simmons pins Luger in 63 seconds, the Worldwide cease-and-desist, the GWF's ESPN deal, Verano de Escándalo, TV ratings and gates, a Draw Index feature on why Konnan took the top spot from Hogan, and results from all eleven promotions."}
+];
+
+/* TNM Wrestling Illustrated: the monthly glossy magazine, written in character (no gates, no backstage). Shown on the Newsstand (#newsstand).
+   Each issue: illustrated/<id>.pdf (trimmed screen copy), illustrated/print/<id>-print.pdf (print-ready, 1/8" bleed) and page images
+   illustrated/pg/<id>_<n>.webp (pdftoppm -r 150, then WebP). id is ILL_<yyyymm> for the month it covers. d is the 1st of the next month
+   (on sale when the World Clock reaches it). cover is the newsstand date printed on the cover. Bump v when an issue's files are replaced. Newest first. */
+const ILLUSTRATED = [
 ];
 
 const MAGS = {

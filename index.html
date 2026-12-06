@@ -436,6 +436,14 @@ footer{margin:40px 0 0;border-top:4px double var(--ink);padding:14px 0 30px;font
 .mag details.mprev>summary::-webkit-details-marker{display:none}
 .mag details.mprev>summary::before{content:'▸ Preview the issue'}
 .mag details.mprev[open]>summary::before{content:'▾ Hide the preview'}
+.ns-shelf{margin:8px 0 30px}
+.ns-shelf>h3{font-family:var(--head);font-weight:400;text-transform:uppercase;font-size:30px;line-height:1.05;margin:22px 0 4px;padding-bottom:4px;border-bottom:3px double var(--ink)}
+.ns-shelf>h3 small{font-family:var(--cond);font-size:14px;letter-spacing:.06em;color:var(--mute);margin-left:8px}
+.ns-shelf>p.mute{max-width:780px;margin:6px 0 4px}
+.ns-month{font-family:var(--cond);font-weight:700;font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin:16px 0 2px;padding-top:8px;border-top:1px solid var(--line2,#cfc6b3)}
+.ns-month+.mag{border-top:0}
+.ns-front{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:0 28px}
+.ns-front .mag{border-top:0}
 .mag .mpages{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;margin-top:12px}
 .mag .mpages a{display:block;border:2px solid var(--ink);line-height:0;background:#fff}
 .mag .mpages img{width:100%;height:auto;display:block}
@@ -887,7 +895,7 @@ function bindKindBar(base){
 function viewStories(k){
   const ids=pubArticles(k).filter(id=>ARTICLES[id].date.slice(0,7)===CUR_MONTH);
   return `<h2 class="sec">Stories <small>${monthLabel(CUR_MONTH)} · ${ids.length}</small></h2>
-  <p class="mute" style="font-family:var(--cond);font-size:14px;margin:0 0 6px">Every ${esc(P[k].short)} story, Observer report and diary this month, newest first. Top Storylines on the Overview keep this week and last week. When the month ends, everything here moves to the <a href="#storyarchive">World Story Archive</a>.</p>
+  <p class="mute" style="font-family:var(--cond);font-size:14px;margin:0 0 6px">Every ${esc(P[k].short)} story, show report and diary this month, newest first. Top Storylines on the Overview keep this week and last week. When the month ends, everything here moves to the <a href="#storyarchive">World Story Archive</a>.</p>
   ${ids.length?kindBar(ids)+byWeek(ids,false)+'<div class="empty" id="snone" style="display:none">Nothing of that kind this month.</div>':'<div class="empty">No stories yet this month.</div>'}`;
 }
 let saFilter=new Set();
@@ -895,7 +903,7 @@ function viewStoryArchive(){
   const ids=pubArticles(null), g={};ids.forEach(id=>{const m=ARTICLES[id].date.slice(0,7);(g[m]=g[m]||[]).push(id)});
   const months=Object.keys(g).sort().reverse(), closed=months.filter(m=>m<CUR_MONTH);
   return `<h2 class="sec">Story Archive <small>${ids.length} stories · ${closed.length} closed month${closed.length===1?'':'s'}</small></h2>
-  <p style="max-width:780px;margin:0 0 8px">Every story, Observer report and diary from every promotion, by month and week. A month closes on its last day and moves here from the promotion pages; the month still running is at the top.</p>
+  <p style="max-width:780px;margin:0 0 8px">Every story, show report and diary from every promotion, by month and week. A month closes on its last day and moves here from the promotion pages; the month still running is at the top.</p>
   <div class="efilters safilters">${ORDER.map(k=>`<button data-f="${k}" class="${!saFilter.size||saFilter.has(k)?'':'off'}${LOGO[k]?' logo':''}" style="--c:${P[k].c}" title="${P[k].short}">${plabel(k)}</button>`).join('')}</div>
   ${kindBar(ids)}
   <input class="search" id="sasearch" placeholder="Search titles and names…" style="margin:0 0 6px">
@@ -931,10 +939,10 @@ let spoilers=false; try{spoilers=localStorage.getItem('tnm-spoil')==='1'}catch(e
 /* =========================== NAV =========================== */
 // Talent Exchange is retired for now (the Talent File covers it). Its page and data stay; set TX_ON=true to bring it back.
 const TX_ON=false;
-const NAV=[['home','Front Page'],...Object.keys(REGIONS).map(r=>[r,REGIONS[r].name]),...ORDER.map(k=>[k,P[k].nav||P[k].short]),['calendar','World Calendar'],['showarchive','Show Archive'],['ratings','TV Ratings'],['storyarchive','Story Archive'],['belts','Title Belts'],['file','Talent File'],['draws','Draw Index'],['talent','Talent Exchange'],['around','Around the World'],['arrivals','Arrivals'],['departures','Departures'],['money','Money'],['earnings','Talent Earnings']];
-const SERIES={observer:{label:'Observer Reports',kicker:'Wrestling Observer Newsletter',blurb:'Backstage, business and match observations after every show. Newest first.'},diary:{label:'From the Road',kicker:'Wrestler diaries',blurb:'The same night, told by someone who was there. Newest first.'}};
+const NAV=[['home','Front Page'],...Object.keys(REGIONS).map(r=>[r,REGIONS[r].name]),...ORDER.map(k=>[k,P[k].nav||P[k].short]),['calendar','World Calendar'],['showarchive','Show Archive'],['newsstand','Newsstand'],['ratings','TV Ratings'],['storyarchive','Story Archive'],['belts','Title Belts'],['file','Talent File'],['draws','Draw Index'],['talent','Talent Exchange'],['around','Around the World'],['arrivals','Arrivals'],['departures','Departures'],['money','Money'],['earnings','Talent Earnings']];
+const SERIES={observer:{label:'Show Reports',kicker:'Show Report',blurb:'Backstage, business and match observations after every show. Newest first.'},diary:{label:'From the Road',kicker:'Wrestler diaries',blurb:'The same night, told by someone who was there. Newest first.'}};
 function seriesOf(k,sr){return Object.keys(ARTICLES).filter(id=>aired(id)&&ARTICLES[id].p===k&&ARTICLES[id].series===sr).sort((a,b)=>(ARTICLES[b].date||'').localeCompare(ARTICLES[a].date||'')||b.localeCompare(a));}
-const TAB_LABEL={overview:'Overview',titles:'Title Histories',stories:'Stories',file:'Talent File',roster:'Roster',schedule:'Schedule',archive:'Show Archive',contracts:'Contracts',finance:'Finance',observer:'Observer Reports',diary:'From the Road',apuestas:'Apuestas',rankings:'Rankings',ratings:'Ratings',g1:'G1 Climax'};
+const TAB_LABEL={overview:'Overview',titles:'Title Histories',stories:'Stories',file:'Talent File',roster:'Roster',schedule:'Schedule',archive:'Show Archive',contracts:'Contracts',finance:'Finance',observer:'Show Reports',diary:'From the Road',apuestas:'Apuestas',rankings:'Rankings',ratings:'Ratings',g1:'G1 Climax'};
 function promoTabs(k){const t=['overview',...(hasTitleHist(k)?['titles']:[]),'file','roster','schedule','stories'];if(SITES[k])t.push('archive');if(typeof CONTRACTS!=='undefined'&&CONTRACTS[k])t.push('contracts');if(hasRatings(k))t.push('ratings');if(typeof FINANCE!=='undefined'&&FINANCE[k])t.push('finance');if(typeof APUESTAS!=='undefined'&&APUESTAS[k])t.push('apuestas');if(typeof RANKINGS!=='undefined'&&RANKINGS[k])t.push('rankings');if(typeof TOURNAMENTS!=='undefined'&&TOURNAMENTS[k])t.push(TOURNAMENTS[k].tab);return t;}
 function latestArticle(k){return Object.keys(ARTICLES).filter(id=>aired(id)&&ARTICLES[id].p===k).sort((a,b)=>(ARTICLES[b].date||'').localeCompare(ARTICLES[a].date||''))[0];}
 function renderNav(cur,curT){
@@ -947,12 +955,12 @@ function renderNav(cur,curT){
     return `<div class="dd" style="--c:${p.c}"><a href="#${k}" class="top ${cur===k?'on':''}" aria-haspopup="true">${esc(p.nav||p.short)}<span class="caret">▾</span></a>
     <div class="menu" role="menu"><div class="mlinks${nLinks(L)>8?' cols':''}">${L}</div>
     ${promoLatest(k)}</div></div>`;};
-  const worldLinks=`<a role="menuitem" href="#calendar" class="${cur==='calendar'?'cur':''}">World Calendar</a><a role="menuitem" href="#showarchive" class="${cur==='showarchive'?'cur':''}">Show Archive</a><a role="menuitem" href="#ratings" class="${cur==='ratings'?'cur':''}">TV Ratings &amp; PPV Buys</a><a role="menuitem" href="#storyarchive" class="${cur==='storyarchive'?'cur':''}">Story Archive</a><a role="menuitem" href="#belts" class="${cur==='belts'?'cur':''}">Title Belts</a><a role="menuitem" href="#file" class="${cur==='file'?'cur':''}">Talent File</a><a role="menuitem" href="#draws" class="${cur==='draws'?'cur':''}">Draw Index</a>${TX_ON?`<a role="menuitem" href="#talent" class="${cur==='talent'?'cur':''}">Talent Exchange</a>`:''}<a role="menuitem" href="#around" class="${cur==='around'?'cur':''}">Around the World</a><a role="menuitem" href="#arrivals" class="${cur==='arrivals'?'cur':''}">Arrivals</a><a role="menuitem" href="#departures" class="${cur==='departures'?'cur':''}">Departures</a><a role="menuitem" href="#money" class="${cur==='money'?'cur':''}">Money: Contracts &amp; Finance</a><a role="menuitem" href="#earnings" class="${cur==='earnings'?'cur':''}">Talent Earnings</a><a role="menuitem" href="titles.html">Title Histories</a>`;
+  const worldLinks=`<a role="menuitem" href="#calendar" class="${cur==='calendar'?'cur':''}">World Calendar</a><a role="menuitem" href="#showarchive" class="${cur==='showarchive'?'cur':''}">Show Archive</a><a role="menuitem" href="#newsstand" class="${cur==='newsstand'?'cur':''}">Newsstand</a><a role="menuitem" href="#ratings" class="${cur==='ratings'?'cur':''}">TV Ratings &amp; PPV Buys</a><a role="menuitem" href="#storyarchive" class="${cur==='storyarchive'?'cur':''}">Story Archive</a><a role="menuitem" href="#belts" class="${cur==='belts'?'cur':''}">Title Belts</a><a role="menuitem" href="#file" class="${cur==='file'?'cur':''}">Talent File</a><a role="menuitem" href="#draws" class="${cur==='draws'?'cur':''}">Draw Index</a>${TX_ON?`<a role="menuitem" href="#talent" class="${cur==='talent'?'cur':''}">Talent Exchange</a>`:''}<a role="menuitem" href="#around" class="${cur==='around'?'cur':''}">Around the World</a><a role="menuitem" href="#arrivals" class="${cur==='arrivals'?'cur':''}">Arrivals</a><a role="menuitem" href="#departures" class="${cur==='departures'?'cur':''}">Departures</a><a role="menuitem" href="#money" class="${cur==='money'?'cur':''}">Money: Contracts &amp; Finance</a><a role="menuitem" href="#earnings" class="${cur==='earnings'?'cur':''}">Talent Earnings</a><a role="menuitem" href="titles.html">Title Histories</a>`;
   const regOn=!!REGIONS[cur];
   const regionLinks=`<a role="menuitem" href="#home" class="${cur==='home'?'cur':''}">Front Page</a>${Object.keys(REGIONS).map(r=>`<a role="menuitem" href="#${r}" class="${cur===r?'cur':''}">${REGIONS[r].name}</a>`).join('')}`;
   const worldLatest=`<div class="sep"></div><div class="lbl">Latest</div><a role="menuitem" class="head" href="#world-who-gets-paid">Who Gets Paid</a>`;
-  const worldOn=['calendar','showarchive','ratings','storyarchive','belts','file','draws','talent','around','arrivals','departures','money','earnings'].includes(cur)||cur==='world-who-gets-paid';
-  $('#nav').innerHTML=`<button class="top burger" id="burger" aria-expanded="false">☰ Menu<span class="caret">${cur&&cur!=='home'?esc((P[cur]&&(P[cur].nav||P[cur].short))||({...Object.fromEntries(Object.keys(REGIONS).map(r=>[r,REGIONS[r].name])),calendar:'World Calendar',showarchive:'Show Archive',ratings:'TV Ratings',file:'Talent File',talent:'Talent Exchange',arrivals:'Arrivals',departures:'Departures',money:'Money',earnings:'Talent Earnings'})[cur]||''):'Front Page'}</span></button>
+  const worldOn=['calendar','showarchive','newsstand','ratings','storyarchive','belts','file','draws','talent','around','arrivals','departures','money','earnings'].includes(cur)||cur==='world-who-gets-paid';
+  $('#nav').innerHTML=`<button class="top burger" id="burger" aria-expanded="false">☰ Menu<span class="caret">${cur&&cur!=='home'?esc((P[cur]&&(P[cur].nav||P[cur].short))||({...Object.fromEntries(Object.keys(REGIONS).map(r=>[r,REGIONS[r].name])),calendar:'World Calendar',showarchive:'Show Archive',newsstand:'Newsstand',ratings:'TV Ratings',file:'Talent File',talent:'Talent Exchange',arrivals:'Arrivals',departures:'Departures',money:'Money',earnings:'Talent Earnings'})[cur]||''):'Front Page'}</span></button>
   <div class="items"><div class="dd" style="--c:#f0b429"><a href="#home" class="top ${cur==='home'||regOn?'on':''}" aria-haspopup="true">Front Page<span class="caret">▾</span></a>
     <div class="menu" role="menu"><div class="mlinks">${regionLinks}</div></div></div>
   <div class="dd" style="--c:var(--red)"><a href="#calendar" class="top ${worldOn?'on':''}" aria-haspopup="true">World<span class="caret">▾</span></a>
@@ -1842,7 +1850,7 @@ function viewHome(){
     <div class="cb-btns">${ORDER.map(k=>{const t=P[k].titles[0];return `<button type="button" class="cb-btn" data-k="${k}" style="--c:${P[k].c}" aria-expanded="false"><span class="cb-top">${pchip(k)}<span class="cb-t">${esc(t[0])}</span></span><span class="cb-h">${esc(t[1])}</span></button>`}).join('')}</div>
     <div class="cb-panel" id="cbpanel" hidden></div>
   </div>
-  ${observerSection()}
+  ${newsstandFront()}
 
   <section class="grid g2 col-rule">
     <div>
@@ -2686,15 +2694,47 @@ function bindPromoTalent(k){
   const g=$('#ptftag');if(g)g.onchange=()=>{ptfTag=g.value;redraw();};
 }
 /* The Observer archive on the front page (OBSERVER in data/world.js): every issue up to the World Clock, newest first, collapsed until opened */
-function observerSection(){
-  if(typeof OBSERVER==='undefined')return '';
-  const list=OBSERVER.filter(m=>m.d<=WORLD_DATE).sort((a,b)=>b.d.localeCompare(a.d));if(!list.length)return '';
-  const q=m=>m.v?`?v=${m.v}`:'',img=(m,n)=>`observer/pg/${m.id}_${n}.webp${q(m)}`,pdf=m=>`observer/${m.id}.pdf${q(m)}`;
-  return `<details class="arch-dd mags obs-arch"><summary><h2 class="sec"><span>The Observer Archive</span><small>TNM Wrestling Observer · ${list.length} issue${list.length===1?'':'s'}</small><span class="arch-tog"></span></h2></summary>
-  ${list.map(m=>`<div class="mag"><a class="mcov" href="${pdf(m)}" target="_blank" rel="noopener"><img src="${img(m,1)}" alt="Observer, ${esc(m.issue)}, page 1" loading="lazy"></a>
-    <div><div class="mk">${esc(m.issue)} · ${esc(m.week)}</div><h3>${esc(m.title)}</h3><p>${esc(m.dek)}</p>
-    <div class="mact"><a class="mbtn" href="${pdf(m)}" target="_blank" rel="noopener">Read it here</a><a class="mbtn" href="${pdf(m)}" download="TNM Wrestling Observer ${esc(m.d)}.pdf">Download PDF</a><span class="mute" style="font-family:var(--cond);font-size:13px">${m.pages} pages</span></div></div>
-    <details class="mprev" data-keep><summary class="mbtn"></summary><div class="mpages">${Array.from({length:m.pages},(_,i)=>`<a href="${img(m,i+1)}" target="_blank" rel="noopener"><img src="${img(m,i+1)}" alt="Page ${i+1}" loading="lazy"></a>`).join('')}</div></details></div>`).join('')}</details>`;}
+/* ===================== THE NEWSSTAND =====================
+   #newsstand: the weekly TNM Wrestling Observer (OBSERVER), the monthly TNM Wrestling Illustrated (ILLUSTRATED) and each
+   promotion's own magazines (MAGS), all in data/world.js. An issue stays hidden until the World Clock reaches its date d.
+   Adding an issue is a data change only. The front page shows the newest Observer and Illustrated (newsstandFront). */
+const NS_MON=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const nsList=a=>(a||[]).filter(m=>m.d<=WORLD_DATE).sort((x,y)=>y.d.localeCompare(x.d));
+const nsObs=()=>nsList(typeof OBSERVER==='undefined'?[]:OBSERVER), nsIll=()=>nsList(typeof ILLUSTRATED==='undefined'?[]:ILLUSTRATED);
+function nsCard(m,o,preview){
+  const ext=/^(https?:|[a-z]+\/)/.test(o.read)&&!o.read.startsWith('#');
+  const tgt=ext?' target="_blank" rel="noopener"':'';
+  return `<div class="mag"><a class="mcov" href="${o.read}"${tgt}><img src="${o.img(1)}" alt="${esc(o.alt)}" loading="lazy"></a>
+    <div><div class="mk">${o.kicker}</div><h3>${esc(m.title)}</h3><p>${esc(m.dek)}</p>
+    <div class="mact"><a class="mbtn" href="${o.read}"${tgt}>Read it here</a><a class="mbtn" href="${o.pdf}" download="${esc(o.dl)}">Download PDF</a>${o.print?`<a class="mbtn" href="${o.print}" download="${esc(o.dl.replace(/\.pdf$/,' (print).pdf'))}">Print-ready PDF</a>`:''}<span class="mute" style="font-family:var(--cond);font-size:13px">${m.pages} pages</span></div></div>
+    ${preview?`<details class="mprev" data-keep><summary class="mbtn"></summary><div class="mpages">${Array.from({length:m.pages},(_,i)=>`<a href="${o.img(i+1)}" target="_blank" rel="noopener"><img src="${o.img(i+1)}" alt="Page ${i+1}" loading="lazy"></a>`).join('')}</div></details>`:''}</div>`;}
+function obsCard(m,preview){const q=m.v?`?v=${m.v}`:'',pdf=`observer/${m.id}.pdf${q}`;
+  return nsCard(m,{img:n=>`observer/pg/${m.id}_${n}.webp${q}`,read:pdf,pdf,dl:`TNM Wrestling Observer ${m.d}.pdf`,alt:`Observer, ${m.issue}, page 1`,kicker:`TNM Wrestling Observer · ${esc(m.issue)} · ${esc(m.week)}`},preview);}
+function illCard(m,preview){const q=m.v?`?v=${m.v}`:'',pdf=`illustrated/${m.id}.pdf${q}`;
+  return nsCard(m,{img:n=>`illustrated/pg/${m.id}_${n}.webp${q}`,read:pdf,pdf,print:`illustrated/print/${m.id}-print.pdf${q}`,dl:`TNM Wrestling Illustrated ${m.issue}.pdf`,alt:`TNM Wrestling Illustrated, ${m.issue}, cover`,kicker:`TNM Wrestling Illustrated · ${esc(m.issue)}${m.cover?` · cover date ${esc(m.cover)}`:''}`},preview);}
+function magCard(k,m){const b=SITES[k].base;
+  return nsCard(m,{img:n=>`${b}mag/${m.id}_${n}.webp`,read:`#${k}/page/${m.id}`,pdf:`${b}${m.id}.pdf`,dl:`${(m.mag+' '+m.issue).replace(/[^\w\s'.,-]+/g,'').trim()}.pdf`,alt:`${m.mag} cover`,kicker:`${esc(P[k].short)} · ${esc(m.mag)} · ${esc(m.issue)}${m.cover?` · ${esc(m.cover)}`:''}`},true);}
+const nsByMonth=(list,card)=>{const g={};for(const m of list)(g[m.d.slice(0,7)]=g[m.d.slice(0,7)]||[]).push(m);
+  return Object.entries(g).map(([k,ms])=>{const [y,mo]=k.split('-').map(Number);return `<div class="ns-month">${NS_MON[mo-1]} ${y}</div>${ms.map(card).join('')}`;}).join('');};
+function viewNewsstand(){
+  const obs=nsObs(), ill=nsIll();
+  const mags=typeof MAGS==='undefined'?[]:ORDER.filter(k=>MAGS[k]&&SITES[k]).flatMap(k=>nsList(MAGS[k]).map(m=>[k,m])).sort((a,b)=>b[1].d.localeCompare(a[1].d));
+  return `<h2 class="sec">The Newsstand <small>Every issue, newest first</small></h2>
+  <p style="max-width:780px">The weekly <i>TNM Wrestling Observer</i>, the monthly <i>TNM Wrestling Illustrated</i>, and the promotions' own magazines. Read any issue here, look through its pages, or download the PDF.</p>
+  <section class="ns-shelf"><h3>TNM Wrestling Observer <small>Weekly · ${obs.length} issue${obs.length===1?'':'s'}</small></h3>
+  <p class="mute">The insider's newsletter: results and star ratings from every show, houses and gates, backstage news, and the Draw Index every week. Out every Monday.</p>
+  ${obs.length?nsByMonth(obs,m=>obsCard(m,true)):'<div class="empty">No issues yet.</div>'}</section>
+  <section class="ns-shelf"><h3>TNM Wrestling Illustrated <small>Monthly · ${ill.length} issue${ill.length===1?'':'s'}</small></h3>
+  <p class="mute">The full-color monthly: the cover story, the Ratings, the title picture, features, interviews and letters. On sale the first of every month.</p>
+  ${ill.length?ill.map(m=>illCard(m,true)).join(''):'<div class="empty">The first issue, covering July 1991, goes on sale August 1.</div>'}</section>
+  ${mags.length?`<section class="ns-shelf"><h3>Promotion Magazines <small>${mags.length} issue${mags.length===1?'':'s'}</small></h3>
+  <p class="mute">Tour specials and house magazines from the promotions themselves. Each one is also on its promotion's Overview.</p>
+  ${mags.map(([k,m])=>magCard(k,m)).join('')}</section>`:''}`;}
+function newsstandFront(){
+  const o=nsObs()[0], i=nsIll()[0]; if(!o&&!i) return '';
+  return `<section class="ns-front-wrap"><h2 class="sec">The Newsstand <small>${o?'This week\'s Observer':''}${o&&i?' · ':''}${i?'This month\'s Illustrated':''}</small></h2>
+  <div class="ns-front">${i?illCard(i,false):''}${o?obsCard(o,false):''}</div>
+  <p class="more"><a href="#newsstand">Every issue on the Newsstand →</a></p></section>`;}
 /* Magazines archive at the bottom of a promotion's Overview (MAGS in data/world.js); issues the world hasn't reached stay hidden */
 function magSection(k){
   if(typeof MAGS==='undefined'||!MAGS[k]||!SITES[k])return '';
@@ -3317,6 +3357,7 @@ function route(){
   else if(key==='draws') html=viewDraws();
   else if(key==='talent') html=viewTalent();
   else if(key==='around') html=viewAround();
+  else if(key==='newsstand') html=viewNewsstand();
   else if(key==='arrivals') html=viewArrivals();
   else if(key==='departures') html=viewDepartures();
   else if(key==='money') html=viewMoney();
