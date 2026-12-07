@@ -98,7 +98,7 @@ E.push(...[
 {"d": "1991-11-06", "p": "uswa", "city": "Evansville, IN", "venue": "Veterans Memorial Coliseum", "type": "House show"},
 {"d": "1991-11-09", "p": "uswa", "city": "Memphis, TN", "venue": "WMC-TV Studio", "type": "Championship Wrestling (live TV)"},
 {"d": "1991-11-09", "p": "uswa", "city": "Nashville, TN", "venue": "Fairgrounds", "type": "House show"},
-{"d": "1991-11-11", "p": "uswa", "city": "Memphis, TN", "venue": "Mid South Coliseum", "type": "Coliseum card"},
+{"d": "1991-11-11", "p": "uswa", "city": "Memphis, TN", "venue": "Mid South Coliseum", "type": "Thanksgiving Thunder 1991", "big": 1},
 {"d": "1991-11-12", "p": "uswa", "city": "Louisville, KY", "venue": "Louisville Gardens", "type": "House show"},
 {"d": "1991-11-13", "p": "uswa", "city": "Evansville, IN", "venue": "Veterans Memorial Coliseum", "type": "House show"},
 {"d": "1991-11-16", "p": "uswa", "city": "Memphis, TN", "venue": "WMC-TV Studio", "type": "Championship Wrestling (live TV)"},
