@@ -336,6 +336,16 @@ PER_NIGHT = {
   # Both debut at Sumo Hall 7/30; add the night once it has run.
   "Osamu Nishimura": (275, [("1991-07-30","Sumo Hall · Summer Crush final")]),
   "Michiyoshi Ohara": (275, [("1991-07-30","Sumo Hall · Summer Crush final")]),
+  # Sean, 2026-12-07: UWA talent signed 8/1 for 20 cards, per appearance at $636 a date
+  # (Jim Neidhart's $7,000 tour fee ÷ 11). Add each night once it has run.
+  "Canek": (636, []),
+  "Villano III": (636, []),
+  "Villano IV": (636, []),
+  "Villano V": (636, []),
+  "Dr. Wagner Jr.": (636, []),
+  "Negro Navarro": (636, []),
+  "Solar I": (636, []),
+  "Super Muneco": (636, []),
  },
  "ajpw": {
   # Kawada gave notice 7/13; last date Okayama 7/15. Sean, 2026-11-11: paid per appearance, not the tour fee.
