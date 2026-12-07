@@ -184,6 +184,15 @@ SHOWS+=[
   people=["Eiji Ezaki","Jimmy Backlund","Kevin Sullivan","Yukihide Ueno","Leon Spinks","Katsuji Ueda",
    "Combat Toyoda","Eriko Tsuchiya","Big Titan","The Gladiator","Sambo Asako","Sabu",
    "Atsushi Onita","Ricky Fuji","Tarzan Goto","Mr. Pogo"]),
+ dict(p="fmw",d="1991-08-01",show="Yokkaichi · Summer tour",mult=1,gate=27048,logged=7130,  # per-appearance total
+  people=["Akihito Ichihara","Masashi Honda","Megumi Kudo","Rie Nakamura","Yoshika Maedomari","Keiko Iwami",
+   "Kevin Sullivan","Yukihide Ueno","Big Titan","The Gladiator","Sambo Asako","Ricky Fuji",
+   "Tarzan Goto","Horace Boulder","Atsushi Onita","Sabu","Mr. Pogo","The Sheik"]),
+ dict(p="cmll",d="1991-08-01",show="Mexico City · Jueves de Coliseo (Arena Coliseo)",mult=1,gate=36720,logged=11000,  # per-appearance total; Atlantis and Cien Caras no-showed (not paid)
+  people=["Mascarita Sagrada","Octagoncito","Justicierito","Espectrito","Pierrothito","Pequeño Goliath",
+   "Toshiyo Yamada","Lola González","Pantera Sureña","La Diabólica","Blue Panther","Negro Casas","Felino",
+   "Satánico","MS-1","Pierroth Jr","Octagón","Rayo De Jalisco Jr","Ángel Azteca","Masakre","Kamala","Black Magic",
+   "Konnan","El Hijo Del Santo","El Dandy","Sangre Chicana","Máscara Año 2000","Universo 2000"]),
  dict(p="uswa",d="1991-07-31",show="Jonesboro · Mid-South Showcase Ep 2 (TV taping)",mult=1,gate=3500,logged=0,  # no ledger payroll yet; gate is the projection from 7/17
   people=["Sam Houston","Tom Prichard","Eric Embry",*NH,"Jamie Dundee","Paul Ellering","Tony Williams","Diamond Studd",
    "Brian Christopher","Mark Canterbury","Honky Tonk Man","Moondog Rex","Eddie Gilbert","Doug Gilbert","Steve Austin","Missy Hyatt"],
@@ -334,13 +343,13 @@ PER_NIGHT = {
      ("1991-07-22","Sendai · Night 9"),("1991-07-30","Sumo Hall · Summer Crush final")]),
   # Sean, 2026-11-29: Young Lions signed 7/25 are paid per night, $275 a date ($3,000 tour fee ÷ 11).
   # Both debut at Sumo Hall 7/30; add the night once it has run.
-  "Osamu Nishimura": (275, [("1991-07-30","Sumo Hall · Summer Crush final")]),
-  "Michiyoshi Ohara": (275, [("1991-07-30","Sumo Hall · Summer Crush final")]),
+  "Osamu Nishimura": (275, [("1991-07-30","Sumo Hall · Summer Crush final"),("1991-08-01","Korakuen Hall · Road to the G1 Climax")]),
+  "Michiyoshi Ohara": (275, [("1991-07-30","Sumo Hall · Summer Crush final"),("1991-08-01","Korakuen Hall · Road to the G1 Climax")]),
   # Sean, 2026-12-07: UWA talent signed 8/1 for 20 cards, per appearance at $636 a date
   # (Jim Neidhart's $7,000 tour fee ÷ 11). Add each night once it has run.
   "Canek": (636, []),
-  "Villano III": (636, []),
-  "Villano IV": (636, []),
+  "Villano III": (636, [("1991-08-01","Korakuen Hall · Road to the G1 Climax")]),
+  "Villano IV": (636, [("1991-08-01","Korakuen Hall · Road to the G1 Climax")]),
   "Villano V": (636, []),
   "Dr. Wagner Jr.": (636, []),
   "Negro Navarro": (636, []),
