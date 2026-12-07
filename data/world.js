@@ -335,7 +335,7 @@ const FRONT = {
   ]
  ],
  "desk": [
-  "<b>GWF TV Title final today:</b> The Patriot vs. Makhan Singh on MLW Ep. 5, Fri 8/2. Gary Young's foot was on the ropes when Singh beat him.",
+  "<b>GWF TV Title final today:</b> Makhan Singh is out with a neck injury, so Gary Young, whose foot was on the ropes when Singh beat him, faces the Patriot on MLW Ep. 5, Fri 8/2.",
   "<b>G1 Climax, Nagoya 8/7:</b> Choshu vs. Sting (A Block) and Hashimoto vs. Norton (B Block, in for Vader).",
   "<b>Halme and the referees:</b> he threw Red Shoes Unno into the post at Korakuen, his second attack on an official. Any office response To establish.",
   "<b>Koloff vs. Luger:</b> seven matches, no clean finish. Luger won by count-out in Springfield and Koloff still has the belt.",
