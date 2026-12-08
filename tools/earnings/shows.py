@@ -211,9 +211,9 @@ SHOWS+=[
  dict(p="asw",d="1991-08-02",show="Bognor Regis · Holiday camp tour, Show 7",mult=1,gate=5000,logged=1920,
   people=["Kendo Nagasaki","Bruce Hart","Fit Finlay","Dave Taylor","Ivan Putski","Danny Boy Collins","Johnny Saint","Dan Kroffat",
    "Steve Regal","Robbie Brookside","Dory Funk Jr.","Bob Backlund","Hector Guerrero"]),
- dict(p="twa",d="1991-08-02",show="Wilmington, DE · Spot show",mult=1,gate=6500,logged=0,  # Reggie Bennett and Debbie Malenko not on the TWA pay scale yet: pay To establish
+ dict(p="twa",d="1991-08-02",show="Wilmington, DE · Spot show",mult=1,gate=6500,logged=0,  # Bennett and Malenko paid at their FMW rates
   people=["Bunkhouse Buck","Mr. Sandman","J.T. Smith","Bob Armstrong","Chris Candido",
-   "Billy Joe Travis","Buddy Landell","Bad News Brown","Al Snow","Action Jackson","Don Harris","Ron Harris","Austin Idol","Bam Bam Bigelow"]),
+   "Billy Joe Travis","Buddy Landell","Bad News Brown","Al Snow","Action Jackson","Don Harris","Ron Harris","Austin Idol","Bam Bam Bigelow","Reggie Bennett","Debbie Malenko"]),
  dict(p="gwf",d="1991-08-02",show="Dallas · Global Dome TV taping (Red Zone Ep 2 exclusives + Sportatorium Brawl dark main)",mult=1,gate=0,logged=0,  # no separate gate (Sean); dark main ran as its own FCA card, pay counts
   people=["Jerry Lynn","Doug Somers","Al Perez","Brian Adias","Terry Garvin","Jimmy James","Booker T","Chris Walker"]),
  dict(p="asw",d="1991-07-31",show="Minehead · Holiday camp tour, Show 6",mult=1,gate=5000,logged=0,
