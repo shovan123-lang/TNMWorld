@@ -66,6 +66,10 @@ const SPOTLIGHT = TALENT_FILES[0];
 // Headline ticker: newest first. The site shows at most 15, keeping every promotion's newest.
 const TICKER = [
  [
+  "<b>ASW</b> Bognor Regis: Nagasaki beats Bruce Hart in eight minutes; Saint opens the Mid-Heavyweight tournament with a win",
+  "asw-observer-bognor-0802"
+ ],
+ [
   "<b>GWF</b> Global Dome: G.I. Bro pins Chris Walker in the Sportatorium Brawl dark main",
   "gwf-observer-taping-0802"
  ],
