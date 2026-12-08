@@ -1,6 +1,6 @@
 /* TNM World Wrestling Report: world-wide data (world date, ticker, talent exchange, arrivals, departures). */
 
-const WORLD_DATE = "1991-08-02";   // move this forward as the world advances
+const WORLD_DATE = "1991-08-03";   // move this forward as the world advances
 
 const SHARED = [["Bruise Brothers (Ron & Don Harris)", "WCW", "TWA", "Working both for now. WCW Dark Circle. Lost to Landell & Armstrong at Super Summer Sizzler '91."], ["Billy Joe Travis", "TWA", "AJPW", "On the AJPW Summer Action Series (7/5–7/27). Out of the TWA for July."], ["Bam Bam Bigelow", "TWA", "NJPW", "TWA main eventer. Signed with NJPW 7/4 and on the Summer Crush tour through 7/30. Back for TWA 8/2."], ["Rick Rude", "WCW", "AJPW", "Works both. AJPW 7/1, 7/5, 7/9, 7/11 so far. Flew back for Richmond 7/7. Greenville 7/13 and the Bash 7/14 next."], ["Abdullah the Butcher", "WCW", "AJPW", "AJPW 7/1, 7/3, 7/5, 7/9, 7/11. ⚠ Conflict: worked WCW Columbus 7/8 and AJPW Kanazawa 7/9. Pulled from the Bash."], ["Stan Hansen", "USWA", "AJPW", "Shuttles between them. Missed AJPW Niigata 7/7 while in USWA."], ["Dan Spivey", "USWA", "AJPW", "Same shuttle as Hansen. Both join Ellering's USWA stable 7/27."], ["Toshiaki Kawada", "AJPW", "USWA", "USWA deal over: wanted to re-sign, but All Japan asked for him back full-time. Turned down Ellering."], ["Eddie Guerrero", "CMLL", "USWA", "4–0 in CMLL. Not on the USWA July plan after 7/3."], ["El Hijo Del Santo", "CMLL", "USWA", "On both rosters."], ["Jushin Liger", "WCW", "NJPW", "Guest in CMLL Acapulco 7/17, so he misses NJPW Fukuoka 7/18. IWGP Junior Champion. ⚠ Worked NJPW 7/5 and 7/6 while booked in WCW Philly and Atlanta. Sumo Hall title defense vs. El Samurai (replacing the injured Pegasus Kid) depends on WCW dates."], ["Brian Pillman", "WCW", "NJPW", "⚠ Worked NJPW 7/4 and 7/6 around WCW Philly 7/5. Kept off NJPW while he has U.S. dates."], ["Mike Rotunda (IRS)", "WWF", "NJPW", "CMLL Acapulco 7/17 vs. Atlantis. ⚠ IRS in the WWF. Worked NJPW Osaka 7/6, the same night as WWF Anaheim."], ["Owen Hart (Blue Blazer)", "WWF", "NJPW", "CMLL Acapulco 7/17 as the Blazer, then WWF Richfield 7/18. ⚠ Blue Blazer in NJPW 7/4, 7/5, 7/10 around WWF Calgary 7/8 and Edmonton 7/9."], ["Sting", "WCW", "Gave notice to WCW 7/18. Going to NJPW full-time at New Japan's request: G1 Climax in August as the top babyface foreigner, building to Wrestle Kingdom (January 4, 1992, Tokyo Dome). WCW agreed. Last WCW date To establish.", "Listed in NJPW as \"Sting 1992.\" No NJPW dates."], ["El Gigante", "WCW", "NJPW", "NJPW 7/4 and 7/5, WCW Atlanta 7/6. Tight but doable."], ["Great Muta", "WCW", "NJPW", "Same man as Keiji Mutoh (one Talent File). Never booked in both at once: in Japan for New Japan 7/29–8/11 (Morioka, Sumo Hall, G1), off WCW from 7/26. Last WCW date before the trip: San Bernardino 7/25."], ["Big Van Vader", "WCW", "NJPW", "On the NJPW roster. No NJPW dates booked."], ["Masanobu Fuchi", "AJPW", "(NJPW, released)", "Worked NJPW 7/4 and 7/5, then released. AJPW only."], ["Toshiyo Yamada", "CMLL", "Joshi", "Touring CMLL. 2–0, beat Ultimo Dragón and La Diabólica."], ["Black Magic", "CMLL", "ASW", "Foreign rudo in CMLL. Unused by ASW so far; keep him off July ASW Wednesdays."], ["The Lightning Kid", "CMLL", "Power Pro", "CMLL debut 7/12. Power Pro's Power Hour is 7/28."], ["Kevin Sullivan", "FMW", "CMLL?", "Walked out of WCW 7/8 and signed with FMW (50 cards). Debuted on the Summer tour in Sagamihara 7/19: tombstoned Yukihide Ueno and Ricky Fuji, then shook Mr. Pogo's hand. Still talking to CMLL about Gran Prix dates; check before booking him past July."]];
 
@@ -66,6 +66,18 @@ const SPOTLIGHT = TALENT_FILES[0];
 // Headline ticker: newest first. The site shows at most 15, keeping every promotion's newest.
 const TICKER = [
  [
+  "<b>CMLL</b> Apolo Dantés leaves the company; the Chicana and Dantés team is finished",
+  "cmll-dantes-leaves-0802"
+ ],
+ [
+  "<b>WWF</b> Long Island: Hogan and Slaughter go 20 minutes to a draw; Martel-SATO steals the show",
+  "wwf-observer-nassau-0802"
+ ],
+ [
+  "<b>WWF</b> Virgil leaves the company three weeks before SummerSlam",
+  "wwf-virgil-leaves-0802"
+ ],
+ [
   "<b>ASW</b> Bognor Regis: Nagasaki beats Bruce Hart in eight minutes; Saint opens the Mid-Heavyweight tournament with a win",
   "asw-observer-bognor-0802"
  ],
@@ -106,52 +118,8 @@ const TICKER = [
   "wwf-virgil-dq-hershey-0801"
  ],
  [
-  "<b>WCW</b> Springfield: Luger and Windham win by count-out, both champions keep the gold; Cactus Jack returns",
-  "wcw-luger-countout-springfield-0801"
- ],
- [
-  "<b>GWF</b> MLW Ep. 4: The Patriot and Makhan Singh reach the TV Title final; Lane walks out on the handshake",
-  "gwf-mlw-ep4-0801"
- ],
- [
-  "<b>CMLL</b> Coliseo: Sangre Chicana pins El Dandy; Masakre DQ'd again as Octagón waits for 8/16",
-  "cmll-chicana-coliseo-0801"
- ],
- [
   "<b>FMW</b> Yokkaichi: Goto beats Boulder and runs off Pogo's army with a chair",
   "fmw-goto-alone-yokkaichi-0801"
- ],
- [
-  "<b>WWF</b> Scranton: Jimmy Hart's megaphone robs Tito; Hart turns up for Money Inc.",
-  "wwf-tito-hart-scranton-0731"
- ],
- [
-  "<b>USWA</b> Jonesboro: Gilberts reunite, Eddie demands Austin's Southern title",
-  "uswa-gilberts-reunite-0731"
- ],
- [
-  "<b>ASW</b> Minehead: Big Daddy splashes Albright; Dixon announces a Mid-Heavyweight title tournament",
-  "asw-big-daddy-own-back-0731"
- ],
- [
-  "<b>GWF</b> ESPN: Ebony Experience fire back at Walker & Simpson",
-  "gwf-mlw-ep3-0731"
- ],
- [
-  "<b>GWF</b> ESPN: Lane and Young complete the GWF TV Title semifinals",
-  "gwf-mlw-ep2-0730"
- ],
- [
-  "<b>WCW</b> Corpus Christi: DDP saves the Freebirds again; Luger counted out on Koloff",
-  "wcw-corpus-christi-koloff-0730"
- ],
- [
-  "<b>NJPW</b> Sumo Hall: Choshu keeps the IWGP title; Sting arrives to save Inoki",
-  "njpw-choshu-sting-sumo-0730"
- ],
- [
-  "<b>TWA</b> Trenton: Idol beats Buck in the match of the night but hurts his neck; Snow, Jackson, Smith and Candido advance",
-  "twa-idol-wins-pays-0727"
  ],
  [
   "<b>AJPW</b> Budokan sellout: Jumbo pins Williams to keep the Triple Crown; Rude and Ace go *****1/4",
@@ -254,135 +222,137 @@ FINANCE._deals = [
 ];
 // Front page: lead, rest of the world, backstage, breaking, booker's desk. Refreshed each time the world clock advances.
 const FRONT = {
- "asOf": "1991-08-02",
+ "asOf": "1991-08-03",
  "lead": {
-  "p": "njpw",
-  "kicker": "NJPW · Korakuen Hall · August 1",
-  "id": "njpw-sting-debut-korakuen-0801",
-  "title": "Sting Wins His First Night, and the G1 Gets a New Name",
-  "dek": "Sting made Keiji Mutoh submit in his first New Japan match, and Riki Choshu announced Shinya Hashimoto in for Big Van Vader in the G1 Climax.",
+  "p": "uswa",
+  "kicker": "USWA · Dallas · August 2",
+  "id": "uswa-observer-dallas-0802",
+  "title": "Flair Makes Funk Quit, and Bret Leaves Holding His Elbow",
+  "dek": "Ric Flair won the rematch clean with the figure-four, and the Unified champion got hurt two weeks before his Iron Man with Kerry Von Erich.",
   "paras": [
-   "Sting and Tatsumi Fujinami beat Keiji Mutoh and Masahiro Chono at Korakuen Hall when Sting locked on the Scorpion Deathlock and Mutoh passed out at 17:18, clean, in a **** main event. Afterward Riki Choshu told the crowd Big Van Vader will not be in the G1 Climax and gave his B Block spot to Shinya Hashimoto, who had just pinned Kensuke Sasaki. Then Choshu named his own opponent for Nagoya on 8/7: Sting. They shook hands over the IWGP belt.",
-   "Hashimoto opens the tournament against Scott Norton, and B Block is now Mutoh, Hashimoto, Norton and Fujinami. The undercard was strong too: Mil Mascaras and Dos Caras beat Villano III and IV in the Villanos' New Japan debut (****1/4), and Tony Halme threw a referee into the ringpost for a no contest with Tenzan and Koshinaka. 1,700 paid $30,600 the week before the G1."
+   "Ric Flair beat Terry Funk with the figure-four at 19:37 in the Dallas Convention Center Arena, ***3/4, the clean finish the tights win two weeks ago didn't give anyone. Kevin Von Erich worked Funk's corner and walked him out without a look at Flair. Earlier, Bret Hart kept the Unified title over Eric Embry in 4:09 and came up holding his right elbow.",
+   "Bret is expected back in about ten dates, which is right at the Reunion Arena Iron Man with Kerry on 8/17. The Southern title match between Steve Austin and Doug Gilbert ended in a no contest when Eddie Gilbert and Missy Hyatt got involved, and Kerry beat the Diamond Studd and shook his hand. About 4,200 paid $46,200."
   ]
  },
  "rest": [
   [
    "wwf",
-   "WWF · Hershey",
-   "wwf-virgil-dq-hershey-0801",
-   "Money Inc. Buys an Army, and Virgil Still Wins",
-   "DiBiase brought Jimmy Hart, the Genius and both Beverlys, and Virgil beat him by DQ in four minutes. Bravo-Martel went ****."
-  ],
-  [
-   "wcw",
-   "WCW · Springfield",
-   "wcw-luger-countout-springfield-0801",
-   "Luger Takes the Count-Out, Koloff Keeps the Gold",
-   "Luger and Windham both won by count-out, so both champions kept their belts. Cactus Jack is back, and One Man Gang saved him from El Gigante."
+   "WWF · Long Island",
+   "wwf-observer-nassau-0802",
+   "Hogan and Slaughter Go Twenty",
+   "A 20:00 draw on top before 9,400 at Nassau Coliseum. Martel-SATO went ****1/4, and Shane Douglas celebrated with Jannetty."
   ],
   [
    "cmll",
-   "CMLL · Arena Coliseo",
-   "cmll-chicana-coliseo-0801",
-   "Chicana Answers the Call",
-   "Sangre Chicana filled in for Cien Caras and pinned El Dandy. Yamada German suplexed Pantera Sureña in the match of the night."
+   "CMLL · Arena México",
+   "cmll-observer-arenamexico-0802",
+   "Caras Power Bombs Konnan on the Concrete",
+   "The Dinamitas and Universo 2000 won the main, then Caras laid out the champion. The Guerreros beat the Brazos and get a trios title shot 8/9."
   ],
   [
-   "fmw",
-   "FMW · Yokkaichi",
-   "fmw-goto-alone-yokkaichi-0801",
-   "Onita Pins the Sheik, Goto Stands Alone",
-   "Tarzan Goto beat Boulder on his first night alone and ran Pogo's army off with a chair. Best gate of the tour."
+   "wcw",
+   "WCW · St. Louis",
+   "wcw-observer-stlouis-0802",
+   "1,400 in a Building That Holds 19,000",
+   "Simmons pinned Hughes as Luger watched, and Rude and the Freebirds kept their belts with help. On WorldWide, Rude hit the Rude Awakening twice on Rich."
+  ],
+  [
+   "gwf",
+   "GWF · ESPN",
+   "gwf-mlw-ep5-0802",
+   "The Patriot Is the First GWF Television Champion",
+   "Gary Young took the injured Makhan Singh's spot in the final and the Patriot Missile settled it. G.I. Bro won the Sportatorium Brawl at the Global Dome taping."
   ]
  ],
  "backstage": [
   [
+   "wwf",
+   "WWF · Departure",
+   "wwf-virgil-leaves-0802",
+   "Virgil Leaves the WWF",
+   "His deal ran out after Long Island and he didn't re-sign, three weeks before his SummerSlam match with DiBiase. Insiders say personal reasons."
+  ],
+  [
+   "uswa",
+   "USWA · Injury",
+   "uswa-observer-dallas-0802",
+   "Bret Hart Hurts His Elbow",
+   "About ten dates out, back right at the Iron Man with Kerry at Reunion 8/17."
+  ],
+  [
    "cmll",
-   "CMLL · Backstage",
-   "cmll-observer-coliseo-0801",
-   "Coliseo: Caras and Atlantis No-Show",
-   "Two advertised names missing, and the Konnan-Caras angle had to wait. The office is hot about it."
+   "CMLL · Departure",
+   "cmll-dantes-leaves-0802",
+   "Apolo Dantés Leaves CMLL",
+   "Sangre Chicana loses his partner. Where Dantés goes is To establish."
+  ],
+  [
+   "twa",
+   "Tri-State · Wilmington",
+   "twa-observer-wilmington-0802",
+   "Match Observations: Wilmington",
+   "Bam Bam Bigelow is back and ran off Austin Idol. Philadelphia is tonight."
+  ],
+  [
+   "asw",
+   "ASW · Bognor Regis",
+   "asw-observer-bognor-0802",
+   "Nagasaki Beats Backlund's Time",
+   "Bruce Hart in 8:12, Backlund needed 20:33. Saint opened the Mid-Heavyweight tournament with a win. Seventh straight camp sellout."
+  ],
+  [
+   "wcw",
+   "WCW · TV",
+   "wcw-observer-worldwide2-0802",
+   "WorldWide: Rude Hits It Twice",
+   "A squash-heavy hour at **1/4. Alexandra York took notes from the aisle."
+  ],
+  [
+   "gwf",
+   "GWF · Taping",
+   "gwf-observer-taping-0802",
+   "G.I. Bro Wins the Sportatorium Brawl",
+   "The dark main went ***1/4 and moves the Ebony Experience ahead in the tag title picture."
   ],
   [
    "njpw",
    "NJPW · Backstage",
    "njpw-observer-korakuen-0801",
    "Korakuen: Sting Wins Debut, Hashimoto in the G1",
-   "Choshu made the Vader change official. More on why is coming."
-  ],
-  [
-   "wcw",
-   "WCW · Backstage",
-   "wcw-observer-springfield-0801",
-   "Springfield: 1,200 and Two More Count-Outs",
-   "The August loop opened to a three-quarters-empty Shrine Mosque. Steiner-Rich was ***3/4."
-  ],
-  [
-   "gwf",
-   "GWF · TV",
-   "gwf-observer-mlw-ep4-0801",
-   "Stan Lane Goes for the Mask",
-   "Both semifinals hit **1/2, the show around them 1/2*. Lane pulled at the Patriot's hood and walked out on the handshake."
-  ],
-  [
-   "wwf",
-   "WWF · Injury",
-   "wwf-butch-injured-0801",
-   "Bushwhacker Butch Out With a Knee Injury",
-   "Dislocated right knee in Hershey, about eight weeks. Luke works alone for now."
-  ],
-  [
-   "fmw",
-   "FMW · Backstage",
-   "fmw-observer-yokkaichi-0801",
-   "Yokkaichi: Best Gate, Worst Show",
-   "$27,048 at $12 a ticket, and three matches below zero."
-  ],
-  [
-   "uswa",
-   "USWA · Backstage",
-   "uswa-observer-jonesboro-0731",
-   "Jonesboro: Tony Williams Gives Notice",
-   "Williams told the office after the show. The New Kids are done once he goes; his last date is To establish."
-  ],
-  [
-   "asw",
-   "ASW · News",
-   "asw-mid-heavyweight-tournament-0731",
-   "Dixon Announces a British Mid-Heavyweight Title",
-   "Eight men, quarterfinals at the camps from Bognor 8/2, the final at Bath on November 2."
+   "Choshu made the Vader change official. The G1 opens in Nagoya 8/7."
   ]
  ],
  "breaking": [
   [
-   "njpw-hashimoto-replaces-vader-0801",
-   "Vader out of the G1, Hashimoto in",
-   "Choshu announced the change at Korakuen. Hashimoto opens B Block against Norton in Nagoya 8/7; Choshu vs. Sting is the main."
+   "wwf-virgil-leaves-0802",
+   "Virgil leaves the WWF",
+   "The Million Dollar Belt holder didn't re-sign after Long Island 8/2. His SummerSlam spot with DiBiase is To establish."
   ],
   [
-   "cmll-observer-coliseo-0801",
-   "Cien Caras and Atlantis no-show Arena Coliseo",
-   "Both missed the 8/1 main. Sangre Chicana and El Hijo del Santo filled in, and the Konnan-Caras angle moves to Caras's next date. Reasons To establish."
+   "uswa-observer-dallas-0802",
+   "Bret Hart hurt in Dallas",
+   "Right elbow on the superplex over Embry. Expected back for the Iron Man with Kerry at Reunion 8/17."
   ]
  ],
  "desk": [
-  "<b>GWF TV Title final today:</b> Makhan Singh is out with a neck injury, so Gary Young, whose foot was on the ropes when Singh beat him, faces the Patriot on MLW Ep. 5, Fri 8/2.",
+  "<b>Virgil's exit:</b> the Million Dollar Belt program and his SummerSlam spot with DiBiase are To establish.",
+  "<b>Bret's elbow:</b> about ten dates out. Bret vs. Kerry Iron Man II at Reunion 8/17 depends on it.",
+  "<b>Konnan after the concrete:</b> Caras power bombed him on the Arena México floor 8/2. Title match date To establish.",
+  "<b>CMLL trios titles:</b> Guerreros vs. Brazos for the belts on the 8/9 Arena México taping.",
+  "<b>Hot Stuff International:</b> Austin vs. Doug Gilbert went to a no contest when Eddie and Missy got in. Who's left in HSI?",
+  "<b>Mid-Heavyweight tournament:</b> Saint is through. Regal is next, at Brean Sands 8/7.",
+  "<b>GWF tag titles:</b> G.I. Bro beat Chris Walker in the Sportatorium Brawl. The first tag title card is To establish.",
   "<b>G1 Climax, Nagoya 8/7:</b> Choshu vs. Sting (A Block) and Hashimoto vs. Norton (B Block, in for Vader).",
   "<b>Halme and the referees:</b> he threw Red Shoes Unno into the post at Korakuen, his second attack on an official. Any office response To establish.",
   "<b>Koloff vs. Luger:</b> seven matches, no clean finish. Luger won by count-out in Springfield and Koloff still has the belt.",
   "<b>One Man Gang and Cactus Jack:</b> OMG broke up Gigante's pin for Cactus in Springfield, then turned up against Koloff. Who he's with is To establish.",
-  "<b>Cien Caras vs. Konnan:</b> Caras no-showed Coliseo 8/1, so the angle waits. Title match date To establish (Monterrey 8/18 or Arena Mexico 8/23).",
   "<b>Goto vs. the Kyoki Gundan:</b> he beat Boulder and gets the Gladiator in Tsu 8/3. Sullivan keeps staying in the back.",
-  "<b>Money Inc.'s army:</b> Jimmy Hart, the Genius and the Beverlys all went after Virgil in Hershey. Who's officially with DiBiase is To establish.",
   "<b>Gilberts vs. Austin:</b> Eddie wants the Southern title signed, and Doug is with him. Eddie's contract runs out around 8/10.",
   "<b>Canterbury's dog collar:</b> he challenged the Moondogs after beating Honky by DQ in Jonesboro.",
   "<b>Tito after Scranton:</b> robbed by Hart's megaphone, still in line for Mr. Perfect at SummerSlam.",
   "<b>Nagasaki vs. Backlund:</b> Nagasaki pointed at Backlund at Minehead. Big Daddy still wants Haystacks' title.",
-  "<b>Mid-Heavyweight tournament:</b> Saint vs. Kroffat opens it at Bognor Regis 8/2.",
   "<b>Inoki after Mutoh:</b> pinned clean and his handshake slapped away. Does Inoki answer Mutoh himself? To establish.",
   "<b>Tsuchiya's rematch:</b> she and Toyoda pinned each other in Fukui and Toyoda kept the belt. When they run it back is To establish.",
-  "<b>DDP and the Freebirds:</b> he saved their belts in El Paso and again in Corpus Christi. The explanation comes on TV this weekend (WorldWide 8/2 or Saturday Night 8/3).",
   "<b>Murdoch & Reed vs. Young Pistols:</b> ***3/4 in Corpus Christi. A TV rematch is coming.",
   "<b>Douglas and Jannetty:</b> Shane Douglas shook Jannetty's hand in Portland while Michaels posed alone (airs Prime Time 8/12).",
   "<b>FMW injuries:</b> Eiji Ezaki (neck, back 8/30) and Grigory Verichev (elbow) are off the tour.",

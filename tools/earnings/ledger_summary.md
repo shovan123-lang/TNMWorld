@@ -1,19 +1,19 @@
-**August 1991, world date 8/2 (rebuilt 2026-12-07):** paid out so far $110,748 · Japan tour fees still due $0 · July projected $110,748 · 431 people.
+**August 1991, world date 8/3 (rebuilt 2026-12-08):** paid out so far $191,935 · Japan tour fees still due $0 · July projected $191,935 · 431 people.
 
 | # | Name | Promotions | Paid so far | Tour fees due | July projected |
 |---|---|---|---|---|---|
-| 1 | Hulk Hogan | WWF | $8,065 | — | $8,065 |
-| 2 | The Ultimate Warrior | WWF | $5,806 | — | $5,806 |
-| 3 | Roddy Piper | WWF | $2,581 | — | $2,581 |
-| 4 | Sgt. Slaughter | WWF | $2,581 | — | $2,581 |
-| 5 | Sid Justice | WWF | $2,581 | — | $2,581 |
-| 6 | The Undertaker | WWF | $2,581 | — | $2,581 |
-| 7 | Randy Savage | WWF | $2,258 | — | $2,258 |
-| 8 | Mr. Perfect | WWF | $1,935 | — | $1,935 |
-| 9 | Ted DiBiase | WWF | $1,935 | — | $1,935 |
-| 10 | Jake Roberts | WWF | $1,806 | — | $1,806 |
-| 11 | Sting | WCW, NJPW | $1,667 | — | $1,667 |
-| 12 | Genichiro Tenryu | WWF | $1,613 | — | $1,613 |
-| 13 | Lex Luger | WCW | $1,613 | — | $1,613 |
-| 14 | Road Warrior Animal | WWF | $1,419 | — | $1,419 |
-| 15 | Road Warrior Hawk | WWF | $1,419 | — | $1,419 |
+| 1 | Hulk Hogan | WWF | $14,212 (incl. $2,115 bonus) | — | $14,212 |
+| 2 | The Ultimate Warrior | WWF | $8,710 | — | $8,710 |
+| 3 | Mr. Perfect | WWF | $5,018 (incl. $2,115 bonus) | — | $5,018 |
+| 4 | Konnan | CMLL | $4,057 (incl. $2,257 bonus) | — | $4,057 |
+| 5 | Roddy Piper | WWF | $3,871 | — | $3,871 |
+| 6 | Sgt. Slaughter | WWF | $3,871 | — | $3,871 |
+| 7 | Sid Justice | WWF | $3,871 | — | $3,871 |
+| 8 | The Undertaker | WWF | $3,871 | — | $3,871 |
+| 9 | Randy Savage | WWF | $3,387 | — | $3,387 |
+| 10 | El Hijo del Santo | USWA, CMLL | $3,357 (incl. $2,257 bonus) | — | $3,357 |
+| 11 | Ted DiBiase | WWF | $2,903 | — | $2,903 |
+| 12 | Jake Roberts | WWF | $2,710 | — | $2,710 |
+| 13 | Sting | WCW, NJPW | $2,500 | — | $2,500 |
+| 14 | Genichiro Tenryu | WWF | $2,419 | — | $2,419 |
+| 15 | Lex Luger | WCW | $2,419 | — | $2,419 |
