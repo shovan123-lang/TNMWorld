@@ -125,3 +125,4 @@ P.njpw.stories.unshift(["Halme Snaps Again", "Tony Halme threw referee Red Shoes
 (function(){const r=P.njpw.roster.find(x=>x[0]==="Shinya Hashimoto");if(r)r[1]="G1 B Block (replaces Vader, announced 8/1) · "+r[1];})();
 (function(){const r=P.njpw.roster.find(x=>x[0]==="Big Van Vader");if(r)r[1]="Out of the G1 Climax (announced 8/1) · Also WCW";})();
 (function(){const r=P.njpw.roster.find(x=>x[0]==="Sting");if(r)r[1]=r[1]+" · Beat Mutoh in his first match, Korakuen 8/1";})();
+(function(){const g=SITES.njpw.arch.find(x=>x[0]==="Annual Tours");if(g&&!g[1].some(l=>l[1]==="ROAD_TO_"))g[1].push(["Road to the G1 Climax · Tokyo, Korakuen Hall · 8.1","ROAD_TO_"]);const e=E.find(x=>x.p==="njpw"&&x.d==="1991-08-01"&&/Korakuen/.test(x.venue||""));if(e)e.link="ROAD_TO_";})();
