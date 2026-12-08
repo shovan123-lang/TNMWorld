@@ -66,6 +66,10 @@ const SPOTLIGHT = TALENT_FILES[0];
 // Headline ticker: newest first. The site shows at most 15, keeping every promotion's newest.
 const TICKER = [
  [
+  "<b>TWA</b> Wilmington: Candido goes 4-0 over Travis; Bennett beats Malenko in the women's debut; Snow & Jackson beat the Bruise Brothers",
+  "twa-observer-wilmington-0802"
+ ],
+ [
   "<b>GWF</b> MLW Ep. 5: The Patriot wins the TV Title tournament final over Gary Young; Makhan Singh out with a neck injury",
   "gwf-mlw-ep5-0802"
  ],
