@@ -65,6 +65,7 @@ const SPOTLIGHT = TALENT_FILES[0];
 
 // Headline ticker: newest first. The site shows at most 15, keeping every promotion's newest.
 const TICKER = [
+["<b>USWA</b> Memphis TV: Hansen walks past Ellering's envelope; Houston brings a bullrope for Flamingo","uswa-observer-memphis-tv-0803"],
  [
   "<b>CMLL</b> Apolo Dantés leaves the company; the Chicana and Dantés team is finished",
   "cmll-dantes-leaves-0802"
