@@ -66,6 +66,10 @@ const SPOTLIGHT = TALENT_FILES[0];
 // Headline ticker: newest first. The site shows at most 15, keeping every promotion's newest.
 const TICKER = [
  [
+  "<b>GWF</b> Global Dome: G.I. Bro pins Chris Walker in the Sportatorium Brawl dark main",
+  "gwf-observer-taping-0802"
+ ],
+ [
   "<b>WCW</b> St. Louis: Simmons pins Hughes as Luger watches; Rude and the Freebirds keep their belts with help",
   "wcw-observer-stlouis-0802"
  ],
