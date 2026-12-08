@@ -66,6 +66,10 @@ const SPOTLIGHT = TALENT_FILES[0];
 // Headline ticker: newest first. The site shows at most 15, keeping every promotion's newest.
 const TICKER = [
  [
+  "<b>GWF</b> MLW Ep. 5: The Patriot wins the TV Title tournament final over Gary Young; Makhan Singh out with a neck injury",
+  "gwf-mlw-ep5-0802"
+ ],
+ [
   "<b>NJPW</b> Korakuen: Sting makes Mutoh submit in his debut; Vader out of the G1, Hashimoto in",
   "njpw-sting-debut-korakuen-0801"
  ],
