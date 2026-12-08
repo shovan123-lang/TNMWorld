@@ -66,6 +66,10 @@ const SPOTLIGHT = TALENT_FILES[0];
 // Headline ticker: newest first. The site shows at most 15, keeping every promotion's newest.
 const TICKER = [
  [
+  "<b>WCW</b> St. Louis: Simmons pins Hughes as Luger watches; Rude and the Freebirds keep their belts with help",
+  "wcw-observer-stlouis-0802"
+ ],
+ [
   "<b>USWA</b> Dallas: Flair makes Funk submit; Bret Hart keeps the Unified title but hurts his elbow",
   "uswa-observer-dallas-0802"
  ],
