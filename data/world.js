@@ -66,6 +66,18 @@ const SPOTLIGHT = TALENT_FILES[0];
 // Headline ticker: newest first. The site shows at most 15, keeping every promotion's newest.
 const TICKER = [
  [
+  "<b>USWA</b> Dallas: Flair makes Funk submit; Bret Hart keeps the Unified title but hurts his elbow",
+  "uswa-observer-dallas-0802"
+ ],
+ [
+  "<b>CMLL</b> Arena México: Cien Caras power bombs Konnan on the concrete; Guerreros get a trios title shot 8/9",
+  "cmll-observer-arenamexico-0802"
+ ],
+ [
+  "<b>WCW</b> WorldWide: Rude beats Rich and hits the Rude Awakening twice",
+  "wcw-observer-worldwide2-0802"
+ ],
+ [
   "<b>TWA</b> Wilmington: Bam Bam Bigelow is back and runs off Austin Idol; Candido goes 4-0; Bennett wins the women's debut",
   "twa-observer-wilmington-0802"
  ],
