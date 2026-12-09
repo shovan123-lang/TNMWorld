@@ -13,6 +13,7 @@
 const BIRTHS = {
   /* Talent Files added 2026-12-01 (wrestlers seen in the Aug-Dec 1991 Observers). "~" years are estimates from career histories; the rest still need checking against a source. */
   "Sensational Sherri": "1958-02-08",
+  "Jim Cornette": "1961-09-17",
   "Teddy Long": "1947-09-15",
   "Reggie B Fine": "~1960",
   "Bill Kazmaier": "1953-12-30",
