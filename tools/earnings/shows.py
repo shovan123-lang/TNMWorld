@@ -232,6 +232,23 @@ SHOWS+=[
    "Lola González","Pantera Sureña","Negro Casas","Satánico",
    "Atlantis","Rayo De Jalisco Jr","Ángel Azteca","Cien Caras","Máscara Año 2000","Universo 2000",
    "Konnan",*BRAZOS,"Eddie Guerrero","Chavo Guerrero","Art Barr"]),
+ dict(p="uswa",d="1991-08-03",show="Memphis · Championship Wrestling (WMC-TV studio, live)",mult=1,gate=0,logged=0,  # free studio show; segment talent paid as appearances
+  people=["Sam Houston","Diamond Studd","Scott Taylor","Stan Hansen","Eric Embry","Tom Prichard","Kerry Von Erich",
+   "Scott Steiner","Tully Blanchard","Brickhouse Brown","Sweet Daddy Falcone","Dirty White Boy","Rex King","Jim Powers",
+   "Jeff Jarrett","Dennis Condrey","Terry Funk","Ric Flair","Bret Hart","Steve Austin","Missy Hyatt","Bill Dundee",
+   "Paul Ellering","Mark Canterbury","Dan Spivey"],
+  extra={"Johnny Rich":15}),
+ dict(p="uswa",d="1991-08-03",show="Nashville · House show (Fairgrounds Arena)",mult=1,gate=10000,logged=0,  # 1,000 at $10 projection (estimate)
+  people=["Jim Powers","Rob Zakowski",*NH,"Stan Hansen","Scott Taylor","Doug Gilbert","Eddie Gilbert","Diamond Studd",
+   "Brickhouse Brown","Mark Canterbury","Moondog Spot","Honky Tonk Man","Jeff Jarrett","Sam Houston","Tom Prichard","Eric Embry",
+   "Kerry Von Erich","Dirty White Boy","Ric Flair","Chris Adams","Jamie Dundee","Bill Dundee","Paul Ellering"]),
+ dict(p="fmw",d="1991-08-03",show="Tsu · Summer tour",mult=1,gate=36696,logged=0,
+  people=["Masashi Honda","Yukihide Ueno","Combat Toyoda","Eriko Tsuchiya","Megumi Kudo","Yukie Nabeno",
+   "Katsuji Ueda","The Shooter","Leon Spinks","Boris Gogichashvili","Kevin Sullivan","Sambo Asako",
+   "Sabu","The Sheik","Tarzan Goto","The Gladiator","Atsushi Onita","Mitsuhiro Matsunaga","Mr. Pogo","Horace Boulder"]),
+ dict(p="twa",d="1991-08-03",show="Philadelphia · Summer Sizzler II (Penn Hall)",mult=1,gate=11400,logged=0,  # Bennett paid at her FMW rate
+  people=["Buddy Landell","Mr. Sandman","J.T. Smith","Billy Joe Travis","Reggie Bennett","Debbie Combs","Action Jackson",
+   "Bunkhouse Buck","Al Snow","Chris Candido","Tammy Lynn Sytch","Bam Bam Bigelow","Bad News Brown","Austin Idol"]),
 ]
 
 # ---- Salaried promotions (WWF, WCW): salary accrues day by day through the world date.

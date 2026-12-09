@@ -67,6 +67,9 @@ const SPOTLIGHT = TALENT_FILES[0];
 
 // Headline ticker: newest first. The site shows at most 15, keeping every promotion's newest.
 const TICKER = [
+ ["<b>WCW</b> Tommy Rich joins the York Foundation live on TBS", "wcw-rich-joins-york-kc-0803"],
+ ["<b>WCW</b> Pillman & Zenk are FLYIN' Z; the Freebirds: \"We're payin' Page\"", "wcw-observer-kansas-city-0803"],
+["<b>USWA</b> Nashville: Jamie Dundee beats his father for the TV title","uswa-observer-nashville-0803"],
 ["<b>WWF</b> It's signed: Hogan vs. Sid Justice for the WWF Title at SummerSlam","wwf-superstars-ep4-0803"],
 ["<b>WWF</b> Indianapolis: Perfect keeps the IC title over Davey Boy; the Beverlys jump Virgil after the show","wwf-observer-indy-0803"],
 ["<b>USWA</b> Memphis TV: Hansen walks past Ellering's envelope; Houston brings a bullrope for Flamingo","uswa-observer-memphis-tv-0803"],
