@@ -8,12 +8,12 @@ const FIN_ARCHIVE = {
    "wcw": {
     "shows": 26,
     "gate": 1883476,
-    "merch": 293995,
+    "merch": 350495,
     "other": 2428500,
-    "rev": 4605971,
+    "rev": 4662471,
     "talent": 379495,
-    "costs": 2661347,
-    "profit": 1944624,
+    "costs": 2683947,
+    "profit": 1978524,
     "streams": {
      "Pay-per-view share": 1560000,
      "TV rights": 800000,
@@ -32,7 +32,7 @@ const FIN_ARCHIVE = {
      "travel": 208000,
      "tv": 320000,
      "ppv": 350000,
-     "cogs": 117598,
+     "cogs": 140198,
      "office": 609677,
      "loan": 850
     }
@@ -40,12 +40,12 @@ const FIN_ARCHIVE = {
    "wwf": {
     "shows": 21,
     "gate": 4167660,
-    "merch": 459253,
+    "merch": 624397,
     "other": 3977500,
-    "rev": 8604413,
+    "rev": 8769557,
     "talent": 1182403,
-    "costs": 4781815,
-    "profit": 3822598,
+    "costs": 4847873,
+    "profit": 3921684,
     "streams": {
      "Pay-per-view share": 1562500,
      "Sponsorships": 15000,
@@ -64,7 +64,7 @@ const FIN_ARCHIVE = {
      "travel": 126000,
      "tv": 300000,
      "ppv": 500000,
-     "cogs": 183701,
+     "cogs": 249759,
      "office": 1200000
     }
    },
@@ -102,12 +102,12 @@ const FIN_ARCHIVE = {
    "pp": {
     "shows": 1,
     "gate": 1000,
-    "merch": 0,
+    "merch": 100,
     "other": 7617,
-    "rev": 8617,
+    "rev": 8717,
     "talent": 835,
-    "costs": 3260,
-    "profit": 5357,
+    "costs": 3300,
+    "profit": 5417,
     "streams": {
      "Talent loan fees": 3450,
      "Tuition": 4167
@@ -120,7 +120,8 @@ const FIN_ARCHIVE = {
      "event": 100,
      "ring": 100,
      "ads": 100,
-     "office": 1935
+     "office": 1935,
+     "cogs": 40
     }
    },
    "ajpw": {
@@ -152,12 +153,12 @@ const FIN_ARCHIVE = {
    "njpw": {
     "shows": 11,
     "gate": 1203600,
-    "merch": 44900,
+    "merch": 65225,
     "other": 941350,
-    "rev": 2189850,
+    "rev": 2210175,
     "talent": 445769,
-    "costs": 1285938,
-    "profit": 903912,
+    "costs": 1294068,
+    "profit": 916107,
     "streams": {
      "Programs & magazines": 39350,
      "TV rights": 900000,
@@ -173,7 +174,7 @@ const FIN_ARCHIVE = {
      "ring": 22000,
      "ads": 60880,
      "travel": 132000,
-     "cogs": 17960,
+     "cogs": 26090,
      "office": 270968,
      "loan": 1250
     }
@@ -204,12 +205,12 @@ const FIN_ARCHIVE = {
    "cmll": {
     "shows": 15,
     "gate": 1186617,
-    "merch": 87795,
+    "merch": 280545,
     "other": 119860,
-    "rev": 1394272,
+    "rev": 1587022,
     "talent": 329568,
-    "costs": 684795,
-    "profit": 709477,
+    "costs": 761895,
+    "profit": 825127,
     "streams": {
      "Programs & magazines": 56860,
      "Sponsorships": 23000,
@@ -225,7 +226,7 @@ const FIN_ARCHIVE = {
      "ring": 7500,
      "ads": 35873,
      "travel": 15000,
-     "cogs": 35118,
+     "cogs": 112218,
      "office": 69677,
      "loan": 1350
     }
@@ -233,12 +234,12 @@ const FIN_ARCHIVE = {
    "asw": {
     "shows": 6,
     "gate": 30000,
-    "merch": 0,
+    "merch": 3600,
     "other": 0,
-    "rev": 30000,
+    "rev": 33600,
     "talent": 14535,
-    "costs": 22381,
-    "profit": 7619,
+    "costs": 23821,
+    "profit": 9779,
     "streams": {},
     "costLines": {
      "talent": 13635,
@@ -246,18 +247,19 @@ const FIN_ARCHIVE = {
      "staff": 240,
      "ring": 1800,
      "travel": 3000,
-     "office": 2806
+     "office": 2806,
+     "cogs": 1440
     }
    },
    "twa": {
     "shows": 2,
     "gate": 18390,
-    "merch": 0,
+    "merch": 1659,
     "other": 0,
-    "rev": 18390,
+    "rev": 20049,
     "talent": 5225,
-    "costs": 15521,
-    "profit": 2869,
+    "costs": 16185,
+    "profit": 3864,
     "streams": {},
     "costLines": {
      "talent": 5225,
@@ -268,7 +270,8 @@ const FIN_ARCHIVE = {
      "ring": 800,
      "ads": 1200,
      "travel": 2400,
-     "office": 1258
+     "office": 1258,
+     "cogs": 664
     }
    },
    "gwf": {
