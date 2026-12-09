@@ -36,8 +36,8 @@ if(!dry) fs.writeFileSync(wf,w);
 {const FA=(()=>{try{const t=fs.readFileSync(path.join(ROOT,'data','fin_archive.js'),'utf8');return Object.keys(JSON.parse(t.match(/const FIN_ARCHIVE = (\{[\s\S]*\});/)[1]))}catch(e){return []}})();
  const lastFiled=FA.sort().pop()||'';
  const miss=[];for(const [k,f] of Object.entries(D.FINANCE||{})){if(k.startsWith('_')||!f||!f.rows)continue;
-   f.rows.forEach(r=>{if(r.d<=nd&&String(r.d).slice(0,7)>lastFiled&&r.gate>0&&(r.merch==null||(((D.FINANCE._costs||{})[k]||{}).concHead&&!(r.att>0))))miss.push(`${k} ${r.d} ${r.show}${r.merch==null?' (merch)':''}${(((D.FINANCE._costs||{})[k]||{}).concHead&&!(r.att>0))?' (att, for concessions)':''}`);});}
- if(miss.length)say(`!! Merchandise or attendance missing on ${miss.length} show row(s). Add "merch" (attendance x the promotion's per-head rate) and, where the promotion has concessions (USWA), "att" (paid attendance) before the real run:\n   `+miss.join('\n   '));
+   f.rows.forEach(r=>{if(r.d<=nd&&String(r.d).slice(0,7)>lastFiled&&r.gate>0&&(r.merch==null||(((D.FINANCE._costs||{})[k]||{}).concHead&&!(r.att>0)&&(((D.FINANCE._costs||{})[k]||{}).concDow==null||new Date(r.d+'T12:00:00Z').getUTCDay()===D.FINANCE._costs[k].concDow))))miss.push(`${k} ${r.d} ${r.show}${r.merch==null?' (merch)':''}${(((D.FINANCE._costs||{})[k]||{}).concHead&&!(r.att>0)&&(((D.FINANCE._costs||{})[k]||{}).concDow==null||new Date(r.d+'T12:00:00Z').getUTCDay()===D.FINANCE._costs[k].concDow))?' (att, for concessions)':''}`);});}
+ if(miss.length)say(`!! Merchandise or attendance missing on ${miss.length} show row(s). Add "merch" (attendance x the promotion's per-head rate) and, where the promotion has concessions (USWA every show, GWF Friday tapings), "att" (paid attendance) before the real run:\n   `+miss.join('\n   '));
  else say('Merchandise: every show row through '+nd+' has a figure');}
 
 // 3: earnings

@@ -806,7 +806,7 @@ table.tf-reigns tr.now td{background:color-mix(in srgb,#b8862b 10%,transparent)}
 const P={}, E=[], ARTICLES={}, CONTRACTS={}, FINANCE={}, SITES={}, BANNER_SVG={};
 </script>
 <script src="data/titles.js?v=04e9e436"></script>
-<script src="data/world.js?v=e17abc86"></script>
+<script src="data/world.js?v=5c9ae86e"></script>
 <script src="data/around.js?v=4c89bd90"></script>
 <script src="data/births.js?v=b22cd3f5"></script>
 <script src="tools/talent_engine.js?v=61bf1489"></script>
@@ -820,9 +820,9 @@ const P={}, E=[], ARTICLES={}, CONTRACTS={}, FINANCE={}, SITES={}, BANNER_SVG={}
 <script src="data/asw.js?v=9c512fdd"></script>
 <script src="data/twa.js?v=f65f9123"></script>
 <script src="data/fmw.js?v=d07f7562"></script>
-<script src="data/gwf.js?v=5c0d834c"></script>
+<script src="data/gwf.js?v=9d76c3b7"></script>
 <script src="data/history.js?v=979dca36"></script>
-<script src="data/fin_archive.js?v=2e41f7a9"></script>
+<script src="data/fin_archive.js?v=70492aff"></script>
 <script src="data/earnings.js?v=e50b1b81"></script>
 <script src="data/apuestas.js?v=524b7ab1"></script>
 <script src="data/tournaments.js?v=c094dd90"></script>
@@ -1935,9 +1935,10 @@ function finSum(k,only){
   if(tvOn&&TVd&&TVd.amt&&tvDaysK>0&&!other.some(o=>o.stream==='TV rights'))other=[...other,{d:WORLD_DATE,stream:'TV rights',daily:1,amt:TVd.amt*tvDaysK/dimTV,note:`${TVd.note}: $${TVd.amt.toLocaleString('en-US')} a month × ${tvDaysK} of ${dimTV} days`}];
   (preBooks?[]:FINANCE._recurring||[]).filter(x=>x.p===k&&x.amt).forEach(x=>{other=[...other,{d:WORLD_DATE,stream:x.stream,daily:1,amt:x.amt*tvDays/dimTV,note:`${x.note}: $${x.amt.toLocaleString('en-US')} a month × ${tvDays} of ${dimTV} days`}]});
   /* Concessions (FINANCE._costs.<k>.concHead and concShare): every fan spends concHead dollars at the stand and the
-     promotion keeps concShare of it. Each show row carries its paid attendance as "att". */
+     promotion keeps concShare of it. Each show row carries its paid attendance as "att".
+     concDow (0 Sunday to 6 Saturday) limits it to shows on that weekday: GWF counts only its Friday tapings. */
   const CC=(FINANCE._costs||{})[k]||{};
-  if(CC.concHead&&CC.concShare){const cr=rows.filter(r=>r.att>0), fans=cr.reduce((a,r)=>a+r.att,0);
+  if(CC.concHead&&CC.concShare){const cr=rows.filter(r=>r.att>0&&(CC.concDow==null||dt(String(r.d)).getUTCDay()===CC.concDow)), fans=cr.reduce((a,r)=>a+r.att,0);
     if(fans)other=[...other,{d:WORLD_DATE,stream:'Concessions',amt:fans*CC.concHead*CC.concShare,
       note:`${cr.length} show${cr.length===1?'':'s'}, ${fans.toLocaleString('en-US')} fans at $${CC.concHead} a head; the promotion keeps ${Math.round(CC.concShare*100)}%`}];}
   const oth=other.reduce((a,o)=>a+(o.amt||0),0), rev=gate+merch+oth;

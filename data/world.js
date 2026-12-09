@@ -148,7 +148,7 @@ FINANCE._costs = {
  cmll:{rent:[0.15,1000],home:"Mexico City",homeRent:[0.03,0],tax:0.08,event:1500,ring:500,ads:[0.03,500],travel:1000,tv:0,cogs:0.40,office:80000},
  asw:{rent:[0,0],tax:0,event:0,ring:300,ads:[0,0],travel:500,tv:0,cogs:0.40,office:3000},
  twa:{rent:[0.15,1000],tax:0.05,event:400,ring:400,ads:[0.05,600],travel:1200,tv:0,cogs:0.40,office:3000},
- gwf:{rent:[0.12,800],tax:0.05,event:500,ring:400,ads:[0.05,500],travel:300,tv:2500,cogs:0.40,office:0} /* office 0 until the GWF runs its first card; set to about 15000 a month from the debut month */
+ gwf:{rent:[0.12,800],tax:0.05,event:500,ring:400,ads:[0.05,500],travel:300,tv:2500,cogs:0.40,office:0,concHead:5,concShare:0.07,concDow:5} /* office 0 until the GWF runs its first card; set to about 15000 a month from the debut month */
 };
 /* TV rights: monthly money each promotion gets from its TV partners (1991 US dollars, estimates).
    Counted day by day through the world date, all month long. */
