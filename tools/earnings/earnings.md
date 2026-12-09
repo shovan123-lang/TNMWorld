@@ -21,10 +21,10 @@
 | 19 | Earthquake | WWF | $2,581 | — | — | **$2,581** | — | $2,581 |
 | 20 | Jim Duggan | WWF | $2,581 | — | — | **$2,581** | — | $2,581 |
 | 21 | Atsushi Onita | FMW | — | $2,400 (2 app.) | — | **$2,400** | — | $2,400 |
-| 22 | Volador | CMLL | — | $450 (1 app.) | $1,890 | **$2,340** | — | $2,340 |
-| 23 | Davey Boy Smith | WWF | $2,323 | — | — | **$2,323** | — | $2,323 |
-| 24 | Ricky Steamboat | WWF | $2,323 | — | — | **$2,323** | — | $2,323 |
-| 25 | Rick Rude | WCW | $1,806 | — | $342 | **$2,148** | — | $2,148 |
+| 22 | Rick Rude | WCW | $1,806 | — | $558 | **$2,364** | — | $2,364 |
+| 23 | Volador | CMLL | — | $450 (1 app.) | $1,890 | **$2,340** | — | $2,340 |
+| 24 | Davey Boy Smith | WWF | $2,323 | — | — | **$2,323** | — | $2,323 |
+| 25 | Ricky Steamboat | WWF | $2,323 | — | — | **$2,323** | — | $2,323 |
 | 26 | Barry Windham | WCW | $2,065 | — | — | **$2,065** | — | $2,065 |
 | 27 | Brian Knobbs | WWF | $2,065 | — | — | **$2,065** | — | $2,065 |
 | 28 | Jerry Sags | WWF | $2,065 | — | — | **$2,065** | — | $2,065 |
@@ -35,7 +35,7 @@
 | 33 | Shawn Michaels | WWF | $1,935 | — | — | **$1,935** | — | $1,935 |
 | 34 | Combat Toyoda | FMW | — | $800 (1 app.) | $1,101 | **$1,901** | — | $1,901 |
 | 35 | Ric Flair | USWA | — | $1,875 (3 app.) | — | **$1,875** | — | $1,875 |
-| 36 | Nikita Koloff | WCW | $1,290 | — | $342 | **$1,632** | — | $1,632 |
+| 36 | Nikita Koloff | WCW | $1,290 | — | $558 | **$1,848** | — | $1,848 |
 | 37 | Rayo de Jalisco Jr. | CMLL | — | $1,600 (2 app.) | — | **$1,600** | — | $1,600 |
 | 38 | Arn Anderson | WCW | $1,548 | — | — | **$1,548** | — | $1,548 |
 | 39 | Big Van Vader | WCW | $1,548 | — | — | **$1,548** | — | $1,548 |
@@ -54,37 +54,37 @@
 | 52 | The Mountie | WWF | $1,290 | — | — | **$1,290** | — | $1,290 |
 | 53 | Tito Santana | WWF | $1,290 | — | — | **$1,290** | — | $1,290 |
 | 54 | Typhoon | WWF | $1,290 | — | — | **$1,290** | — | $1,290 |
-| 55 | Bam Bam Bigelow | TWA | — | $1,200 (2 app.) | — | **$1,200** | — | $1,200 |
-| 56 | Satánico | CMLL | — | $1,200 (2 app.) | — | **$1,200** | — | $1,200 |
-| 57 | Jushin Liger | WCW, NJPW | $903 | — | $230 | **$1,133** | — | $1,133 |
-| 58 | Máscara Año 2000 | CMLL | — | $1,100 (2 app.) | — | **$1,100** | — | $1,100 |
-| 59 | Universo 2000 | CMLL | — | $1,100 (2 app.) | — | **$1,100** | — | $1,100 |
-| 60 | Brian Pillman | WCW | $1,032 | — | — | **$1,032** | — | $1,032 |
-| 61 | Cactus Jack | WCW | $1,032 | — | — | **$1,032** | — | $1,032 |
-| 62 | Colonel Mustafa | WWF | $1,032 | — | — | **$1,032** | — | $1,032 |
-| 63 | Haku | WWF | $1,032 | — | — | **$1,032** | — | $1,032 |
-| 64 | Jimmy Snuka | WWF | $1,032 | — | — | **$1,032** | — | $1,032 |
-| 65 | Larry Zbyszko | WCW | $1,032 | — | — | **$1,032** | — | $1,032 |
-| 66 | Miss Elizabeth (manager) | WWF | $1,032 | — | — | **$1,032** | — | $1,032 |
-| 67 | Owen Hart | WWF | $1,032 | — | — | **$1,032** | — | $1,032 |
-| 68 | Ron Simmons | WCW | $1,032 | — | — | **$1,032** | — | $1,032 |
-| 69 | The Barbarian | WWF | $1,032 | — | — | **$1,032** | — | $1,032 |
-| 70 | The Berzerker | WWF | $1,032 | — | — | **$1,032** | — | $1,032 |
-| 71 | Virgil | WWF | $1,032 | — | — | **$1,032** | — | $1,032 |
-| 72 | Warlord | WWF | $1,032 | — | — | **$1,032** | — | $1,032 |
-| 73 | Michael Hayes | WCW | $903 | — | $126 | **$1,029** | — | $1,029 |
-| 74 | Bret Hart | USWA | — | $750 (2 app.) | $277 | **$1,027** | — | $1,027 |
-| 75 | El Dandy | CMLL | — | $650 (1 app.) | $367 | **$1,017** | — | $1,017 |
-| 76 | Kerry Von Erich | USWA | — | $975 (3 app.) | — | **$975** | — | $975 |
-| 77 | Ax | WWF | $903 | — | — | **$903** | — | $903 |
-| 78 | Bobby Eaton | WCW | $903 | — | — | **$903** | — | $903 |
-| 79 | Crush | WWF | $903 | — | — | **$903** | — | $903 |
-| 80 | Dustin Rhodes | WCW | $903 | — | — | **$903** | — | $903 |
-| 81 | El Gigante | WCW | $903 | — | — | **$903** | — | $903 |
-| 82 | Great Muta | WCW | $903 | — | — | **$903** | — | $903 |
-| 83 | Smash | WWF | $903 | — | — | **$903** | — | $903 |
-| 84 | Tom Zenk | WCW | $903 | — | — | **$903** | — | $903 |
-| 85 | Jimmy Garvin | WCW | $774 | — | $126 | **$900** | — | $900 |
+| 55 | Michael Hayes | WCW | $903 | — | $342 | **$1,245** | — | $1,245 |
+| 56 | Bam Bam Bigelow | TWA | — | $1,200 (2 app.) | — | **$1,200** | — | $1,200 |
+| 57 | Satánico | CMLL | — | $1,200 (2 app.) | — | **$1,200** | — | $1,200 |
+| 58 | Jushin Liger | WCW, NJPW | $903 | — | $230 | **$1,133** | — | $1,133 |
+| 59 | Jimmy Garvin | WCW | $774 | — | $342 | **$1,116** | — | $1,116 |
+| 60 | Máscara Año 2000 | CMLL | — | $1,100 (2 app.) | — | **$1,100** | — | $1,100 |
+| 61 | Universo 2000 | CMLL | — | $1,100 (2 app.) | — | **$1,100** | — | $1,100 |
+| 62 | Bret Hart | USWA | — | $750 (2 app.) | $337 | **$1,087** | — | $1,087 |
+| 63 | Brian Pillman | WCW | $1,032 | — | — | **$1,032** | — | $1,032 |
+| 64 | Cactus Jack | WCW | $1,032 | — | — | **$1,032** | — | $1,032 |
+| 65 | Colonel Mustafa | WWF | $1,032 | — | — | **$1,032** | — | $1,032 |
+| 66 | Haku | WWF | $1,032 | — | — | **$1,032** | — | $1,032 |
+| 67 | Jimmy Snuka | WWF | $1,032 | — | — | **$1,032** | — | $1,032 |
+| 68 | Larry Zbyszko | WCW | $1,032 | — | — | **$1,032** | — | $1,032 |
+| 69 | Miss Elizabeth (manager) | WWF | $1,032 | — | — | **$1,032** | — | $1,032 |
+| 70 | Owen Hart | WWF | $1,032 | — | — | **$1,032** | — | $1,032 |
+| 71 | Ron Simmons | WCW | $1,032 | — | — | **$1,032** | — | $1,032 |
+| 72 | The Barbarian | WWF | $1,032 | — | — | **$1,032** | — | $1,032 |
+| 73 | The Berzerker | WWF | $1,032 | — | — | **$1,032** | — | $1,032 |
+| 74 | Virgil | WWF | $1,032 | — | — | **$1,032** | — | $1,032 |
+| 75 | Warlord | WWF | $1,032 | — | — | **$1,032** | — | $1,032 |
+| 76 | El Dandy | CMLL | — | $650 (1 app.) | $367 | **$1,017** | — | $1,017 |
+| 77 | Kerry Von Erich | USWA | — | $975 (3 app.) | — | **$975** | — | $975 |
+| 78 | Ax | WWF | $903 | — | — | **$903** | — | $903 |
+| 79 | Bobby Eaton | WCW | $903 | — | — | **$903** | — | $903 |
+| 80 | Crush | WWF | $903 | — | — | **$903** | — | $903 |
+| 81 | Dustin Rhodes | WCW | $903 | — | — | **$903** | — | $903 |
+| 82 | El Gigante | WCW | $903 | — | — | **$903** | — | $903 |
+| 83 | Great Muta | WCW | $903 | — | — | **$903** | — | $903 |
+| 84 | Smash | WWF | $903 | — | — | **$903** | — | $903 |
+| 85 | Tom Zenk | WCW | $903 | — | — | **$903** | — | $903 |
 | 86 | Blue Panther | CMLL | — | $900 (2 app.) | — | **$900** | — | $900 |
 | 87 | Kevin Sullivan | FMW | — | $900 (2 app.) | — | **$900** | — | $900 |
 | 88 | Sabu | FMW | — | $900 (2 app.) | — | **$900** | — | $900 |
@@ -102,13 +102,13 @@
 | 100 | Paul Bearer (manager) | WWF | $774 | — | — | **$774** | — | $774 |
 | 101 | Paul E. Dangerously (manager) | WCW | $774 | — | — | **$774** | — | $774 |
 | 102 | Paul Roma | WWF | $774 | — | — | **$774** | — | $774 |
-| 103 | Atlantis | CMLL | — | $700 (1 app.) | — | **$700** | — | $700 |
-| 104 | Cien Caras | CMLL | — | $700 (1 app.) | — | **$700** | — | $700 |
-| 105 | Pierroth Jr. | CMLL | — | $700 (2 app.) | — | **$700** | — | $700 |
-| 106 | Don Harris | WCW, TWA | $516 | $175 (1 app.) | — | **$691** | — | $691 |
-| 107 | Ron Harris | WCW, TWA | $516 | $175 (1 app.) | — | **$691** | — | $691 |
-| 108 | Stan Hansen | USWA | — | $675 (3 app.) | — | **$675** | — | $675 |
-| 109 | Bill Dundee | USWA | — | $375 (3 app.) | $277 | **$652** | — | $652 |
+| 103 | Bill Dundee | USWA | — | $375 (3 app.) | $337 | **$712** | — | $712 |
+| 104 | Atlantis | CMLL | — | $700 (1 app.) | — | **$700** | — | $700 |
+| 105 | Cien Caras | CMLL | — | $700 (1 app.) | — | **$700** | — | $700 |
+| 106 | Pierroth Jr. | CMLL | — | $700 (2 app.) | — | **$700** | — | $700 |
+| 107 | Don Harris | WCW, TWA | $516 | $175 (1 app.) | — | **$691** | — | $691 |
+| 108 | Ron Harris | WCW, TWA | $516 | $175 (1 app.) | — | **$691** | — | $691 |
+| 109 | Stan Hansen | USWA | — | $675 (3 app.) | — | **$675** | — | $675 |
 | 110 | Beau Beverly | WWF | $645 | — | — | **$645** | — | $645 |
 | 111 | Blake Beverly | WWF | $645 | — | — | **$645** | — | $645 |
 | 112 | Butch Reed | WCW | $645 | — | — | **$645** | — | $645 |
@@ -118,14 +118,14 @@
 | 116 | Richard Morton | WCW | $645 | — | — | **$645** | — | $645 |
 | 117 | Tanaka | WWF | $645 | — | — | **$645** | — | $645 |
 | 118 | Terry Taylor | WCW | $645 | — | — | **$645** | — | $645 |
-| 119 | Villano III | NJPW | — | $636 (1 app.) | — | **$636** | — | $636 |
-| 120 | Villano IV | NJPW | — | $636 (1 app.) | — | **$636** | — | $636 |
-| 121 | Horace Boulder | FMW | — | $600 (2 app.) | — | **$600** | — | $600 |
-| 122 | Leon Spinks | FMW | — | $600 (1 app.) | — | **$600** | — | $600 |
-| 123 | Reggie Bennett | TWA | — | $600 (2 app.) | — | **$600** | — | $600 |
-| 124 | Scott Steiner | USWA | — | $300 (2 app.) | $277 | **$577** | — | $577 |
-| 125 | Steve Austin | USWA | — | $300 (2 app.) | $277 | **$577** | — | $577 |
-| 126 | Tully Blanchard | USWA | — | $300 (2 app.) | $277 | **$577** | — | $577 |
+| 119 | Scott Steiner | USWA | — | $300 (2 app.) | $337 | **$637** | — | $637 |
+| 120 | Steve Austin | USWA | — | $300 (2 app.) | $337 | **$637** | — | $637 |
+| 121 | Tully Blanchard | USWA | — | $300 (2 app.) | $337 | **$637** | — | $637 |
+| 122 | Villano III | NJPW | — | $636 (1 app.) | — | **$636** | — | $636 |
+| 123 | Villano IV | NJPW | — | $636 (1 app.) | — | **$636** | — | $636 |
+| 124 | Horace Boulder | FMW | — | $600 (2 app.) | — | **$600** | — | $600 |
+| 125 | Leon Spinks | FMW | — | $600 (1 app.) | — | **$600** | — | $600 |
+| 126 | Reggie Bennett | TWA | — | $600 (2 app.) | — | **$600** | — | $600 |
 | 127 | Terry Funk | USWA | — | $550 (2 app.) | — | **$550** | — | $550 |
 | 128 | B. Brian Blair | WCW | $516 | — | — | **$516** | — | $516 |
 | 129 | Coach (manager) | WWF | $516 | — | — | **$516** | — | $516 |
@@ -460,12 +460,14 @@ CHAMPIONS' POOL
 | 1991-08-03 | FMW | Tsu · Summer tour | $36,696 | $1,100.88 | Combat Toyoda (FMW WWA World Women's) | $1,100.88 |
 | 1991-08-01 | NJPW | Tokyo, Korakuen Hall · Road to the G1 Climax | $30,600 | $918.00 | Junji Hirata (NJPW IWGP Tag Team), Jushin Liger (NJPW IWGP Junior Heavyweight), Riki Chōshu (NJPW IWGP Heavyweight), Shinya Hashimoto (NJPW IWGP Tag Team) | $229.50 |
 | 1991-08-02 | USWA | Dallas · House show (Convention Center Arena) | $46,200 | $1,386.00 | Bill Dundee (USWA Television), Bret Hart (USWA Unified World Heavyweight), Scott Steiner (USWA World Tag Team), Steve Austin (USWA Southern Heavyweight), Tully Blanchard (USWA World Tag Team) | $277.20 |
+| 1991-08-03 | USWA | Nashville · House show (Fairgrounds Arena) | $10,000 | $300.00 | Bill Dundee (USWA Television), Bret Hart (USWA Unified World Heavyweight), Scott Steiner (USWA World Tag Team), Steve Austin (USWA Southern Heavyweight), Tully Blanchard (USWA World Tag Team) | $60.00 |
 | 1991-08-01 | WCW | Springfield, MO · House show (Shrine Mosque) | $14,400 | $432.00 | Nikita Koloff (WCW World Heavyweight), Rick Rude (WCW United States Heavyweight) | $216.00 |
 | 1991-08-02 | WCW | St. Louis, MO · House show (The Arena) | $16,800 | $504.00 | Jimmy Garvin (WCW World Tag Team), Michael Hayes (WCW World Tag Team), Nikita Koloff (WCW World Heavyweight), Rick Rude (WCW United States Heavyweight) | $126.00 |
+| 1991-08-03 | WCW | Kansas City, MO · Saturday Night, live TBS (Municipal Auditorium) | $28,800 | $864.00 | Jimmy Garvin (WCW World Tag Team), Michael Hayes (WCW World Tag Team), Nikita Koloff (WCW World Heavyweight), Rick Rude (WCW United States Heavyweight) | $216.00 |
 | 1991-08-02 | WWF | Long Island, NY · House show (Nassau Coliseum) | $141,000 | $4,230.00 | Hulk Hogan (WWF World Heavyweight), Mr. Perfect (WWF Intercontinental Heavyweight) | $2,115.00 |
 | 1991-08-03 | WWF | Indianapolis, IN · House show (Market Square Arena) | $86,800 | $2,604.00 | Mr. Perfect (WWF Intercontinental Heavyweight) | $2,604.00 |
-| 1991-08-03 | USWA | Memphis · Championship Wrestling (WMC-TV studio, live) | no gate logged | — | Bill Dundee, Bret Hart, Scott Steiner, Steve Austin, Tully Blanchard | — |
-| 1991-08-03 | USWA | Nashville · House show | no gate logged | — | Bill Dundee, Bret Hart, Scott Steiner, Steve Austin, Tully Blanchard | — |
+| 1991-08-03 | USWA | Memphis · Championship Wrestling (live TV) | no gate logged | — | Bill Dundee, Bret Hart, Scott Steiner, Steve Austin, Tully Blanchard | — |
+| 1991-08-03 | WCW | TBS · WCW Power Hour, Ep 2 (Sat morning, TBS) | no gate logged | — | Rick Rude | — |
 
 CARDS BEFORE JULY 1991 (career totals only)
 | Date | Promotion | Card | Class | Gate | Paid | Total |
