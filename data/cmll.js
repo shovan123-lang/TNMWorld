@@ -35,7 +35,7 @@ E.push(...[
 {"d": "1991-08-28", "p": "cmll", "city": "Acapulco, Guerrero", "venue": "Arena Coliseo Acapulco", "type": "Miércoles Arena Coliseo Acapulco"},
 {"d": "1991-08-30", "p": "cmll", "city": "Mexico City", "venue": "Arena México", "type": "Super Viernes · Televisa taping", "big": 1},
 {"d": "1991-09-01", "p": "cmll", "city": "Mexico City", "venue": "Arena Coliseo", "type": "Domingos de Coliseo"},
-{"d": "1991-09-06", "p": "cmll", "city": "Mexico City", "venue": "Arena México", "type": "58th Anniversary Show · Televisa taping", "big": 1},
+{"d": "1991-09-06", "p": "cmll", "city": "Mexico City", "venue": "Arena México", "type": "58th Anniversary Show · Televisa taping", "big": 1, "plan": 1, "n": ["Main event (plan): National Heavyweight Title vs. Mask, Konnan (c) vs. Universo 2000, 2 of 3 falls. Result to establish.", "Semi (plan): Mexican National Tag Team Titles, Volador & El Hijo del Santo (c) vs. Los Infernales (Satánico & MS-1), 2 of 3 falls, a rematch of the 7/5 vacant-title final. Result to establish.", "Rest of the card open."]},
 {"d": "1991-09-08", "p": "cmll", "city": "Mexico City", "venue": "Arena México", "type": "Domingos", "big": 1},
 {"d": "1991-09-11", "p": "cmll", "city": "Mexico City", "venue": "To establish", "type": "Wednesday show"},
 {"d": "1991-09-13", "p": "cmll", "city": "Mexico City", "venue": "Arena México", "type": "Super Viernes · Televisa taping"},
