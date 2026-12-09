@@ -422,7 +422,7 @@ POOL_FIX = {
 # before (in the lists above), and the filters below keep the ones dated in MONTH. At the next turnover, run the
 # real advance first (it files the month), then move MONTH/DAYS_IN_MONTH on.
 MONTH = "1991-08"; DAYS_IN_MONTH = 31
-SALARY_START = {}   # July's mid-month starts (Zenk, Mustafa, Maggs) are done; August salaries run from the 1st
+SALARY_START = {"Huracan Castillo Jr.": 3, "Miguel Perez Jr.": 3}   # Caribbean Express signed WCW 8/3/91. July's mid-month starts (Zenk, Mustafa, Maggs) are done; August salaries run from the 1st
 SHOWS = [s for s in SHOWS if s['d'][:7] == MONTH]
 BONUSES = [b for b in BONUSES if b[1][:7] == MONTH]
 TOURS = {k: v for k, v in TOURS.items() if v[1][:7] >= MONTH}

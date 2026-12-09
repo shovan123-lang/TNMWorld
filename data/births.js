@@ -103,7 +103,6 @@ const BIRTHS = {
   "The Cobra": "1958",
   "Rhonda Singh": "1961-02-21",
   "Tama": "~1965",
-  "Jesus Castillo": "~1963",
   "Johnny Hotbody": "~1963",
   /* Free agents added 2026-11-30. Birth years from career histories, not yet checked against a source; refine to full dates when one is found. */
   "Mike Graham": "1951",   // Mike Graham
@@ -598,5 +597,7 @@ const BIRTHS = {
   "Mike Quackenbush": "1976-03-18",   // Michael Spillane · https://en.wikipedia.org/wiki/Mike_Quackenbush,
   "Tony DeVito": "1972-01-20",   // Anthony DeVito · https://en.wikipedia.org/wiki/Tony_DeVito,
   "The Nightstalker": "1964-03-14",   // Bryan Clark · https://en.wikipedia.org/wiki/Bryan_Clark,
-  "The Spellbinder": "1972-09-17",   // Harry Del Rios · https://en.wikipedia.org/wiki/Harry_Del_Rios
+  "The Spellbinder": "1972-09-17",   // Harry Del Rios · https://en.wikipedia.org/wiki/Harry_Del_Rios,
+  "Huracan Castillo Jr.": "1962-07-15",   // Jesús Castillo Ortiz Jr. · https://en.wikipedia.org/wiki/Jes%C3%BAs_Castillo_Jr.,
+  "Miguel Perez Jr.": "1966-04-22",   // Miguel Pérez Jr. · https://en.wikipedia.org/wiki/Miguelito_Perez
 };
