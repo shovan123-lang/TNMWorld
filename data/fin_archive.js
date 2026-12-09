@@ -71,16 +71,17 @@ const FIN_ARCHIVE = {
    "uswa": {
     "shows": 10,
     "gate": 353820,
-    "merch": 12000,
-    "other": 133500,
-    "rev": 499320,
+    "merch": 61055,
+    "other": 144432,
+    "rev": 559307,
     "talent": 113868,
-    "costs": 307270,
-    "profit": 192050,
+    "costs": 326892,
+    "profit": 232415,
     "streams": {
      "Pay-per-view share": 120000,
      "Sponsorships": 1500,
-     "TV rights": 12000
+     "TV rights": 12000,
+     "Concessions": 10932
     },
     "costLines": {
      "talent": 103254,
@@ -94,7 +95,7 @@ const FIN_ARCHIVE = {
      "travel": 5400,
      "tv": 24000,
      "ppv": 25000,
-     "cogs": 4800,
+     "cogs": 24422,
      "office": 40000
     }
    },

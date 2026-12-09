@@ -806,13 +806,13 @@ table.tf-reigns tr.now td{background:color-mix(in srgb,#b8862b 10%,transparent)}
 const P={}, E=[], ARTICLES={}, CONTRACTS={}, FINANCE={}, SITES={}, BANNER_SVG={};
 </script>
 <script src="data/titles.js?v=04e9e436"></script>
-<script src="data/world.js?v=9c22557d"></script>
+<script src="data/world.js?v=e17abc86"></script>
 <script src="data/around.js?v=4c89bd90"></script>
 <script src="data/births.js?v=b22cd3f5"></script>
 <script src="tools/talent_engine.js?v=61bf1489"></script>
 <script src="data/wcw.js?v=099eec69"></script>
 <script src="data/wwf.js?v=fc29e77f"></script>
-<script src="data/uswa.js?v=b9d442fc"></script>
+<script src="data/uswa.js?v=ff40002e"></script>
 <script src="data/pp.js?v=19c1675f"></script>
 <script src="data/ajpw.js?v=5e53b0e9"></script>
 <script src="data/njpw.js?v=f503e376"></script>
@@ -822,7 +822,7 @@ const P={}, E=[], ARTICLES={}, CONTRACTS={}, FINANCE={}, SITES={}, BANNER_SVG={}
 <script src="data/fmw.js?v=d07f7562"></script>
 <script src="data/gwf.js?v=5c0d834c"></script>
 <script src="data/history.js?v=979dca36"></script>
-<script src="data/fin_archive.js?v=5f8c4c06"></script>
+<script src="data/fin_archive.js?v=2e41f7a9"></script>
 <script src="data/earnings.js?v=e50b1b81"></script>
 <script src="data/apuestas.js?v=524b7ab1"></script>
 <script src="data/tournaments.js?v=c094dd90"></script>
@@ -1934,6 +1934,12 @@ function finSum(k,only){
   const tvOn=!preBooks||(FINANCE._tvFrom||{})[k]&&only>=(FINANCE._tvFrom||{})[k];
   if(tvOn&&TVd&&TVd.amt&&tvDaysK>0&&!other.some(o=>o.stream==='TV rights'))other=[...other,{d:WORLD_DATE,stream:'TV rights',daily:1,amt:TVd.amt*tvDaysK/dimTV,note:`${TVd.note}: $${TVd.amt.toLocaleString('en-US')} a month × ${tvDaysK} of ${dimTV} days`}];
   (preBooks?[]:FINANCE._recurring||[]).filter(x=>x.p===k&&x.amt).forEach(x=>{other=[...other,{d:WORLD_DATE,stream:x.stream,daily:1,amt:x.amt*tvDays/dimTV,note:`${x.note}: $${x.amt.toLocaleString('en-US')} a month × ${tvDays} of ${dimTV} days`}]});
+  /* Concessions (FINANCE._costs.<k>.concHead and concShare): every fan spends concHead dollars at the stand and the
+     promotion keeps concShare of it. Each show row carries its paid attendance as "att". */
+  const CC=(FINANCE._costs||{})[k]||{};
+  if(CC.concHead&&CC.concShare){const cr=rows.filter(r=>r.att>0), fans=cr.reduce((a,r)=>a+r.att,0);
+    if(fans)other=[...other,{d:WORLD_DATE,stream:'Concessions',amt:fans*CC.concHead*CC.concShare,
+      note:`${cr.length} show${cr.length===1?'':'s'}, ${fans.toLocaleString('en-US')} fans at $${CC.concHead} a head; the promotion keeps ${Math.round(CC.concShare*100)}%`}];}
   const oth=other.reduce((a,o)=>a+(o.amt||0),0), rev=gate+merch+oth;
   const ledgerPay=rows.filter(r=>r.gate!=null).reduce((a,r)=>a+(r.payroll||0),0);
   let paid=null,due=0,pool=0;
@@ -2431,7 +2437,7 @@ function viewFinance(k){
   ${f.fixed&&S.src==='tracker'?`<p class="mute" style="font-family:var(--cond);font-size:13px">Full ${esc(f.fixed[0].charAt(0).toLowerCase()+f.fixed[0].slice(1))}: ${money(f.fixed[1])}. Talent counts only the days through the world date, the same way the Talent Earnings tracker does.</p>`:''}
   <h2 class="sec">Shows <small>${rows.length} logged</small></h2>
   ${(()=>{const head=`<div class="tbl-wrap"><table><thead><tr><th>Date</th><th>Show</th>${f.fixed?'':'<th>Class</th>'}<th>Gate</th>${hasM?'<th>Merch</th>':''}${f.fixed?'':'<th>Payroll</th><th>Net</th><th>%</th>'}<th>Show costs</th>${hasPool?'<th>Champions\' pool</th>':''}<th>Notes</th></tr></thead><tbody>`,tr=(r,i)=>`<tr><td style="white-space:nowrap">${fmt(r.d)}</td><td>${esc(r.show)}</td>${f.fixed?'':`<td>${esc(r.cls||'')}</td>`}<td class="num">${money(r.gate)}</td>${hasM?`<td class="num">${r.merch?money(r.merch):'—'}</td>`:''}${f.fixed?'':`<td class="num">${money(r.payroll)}</td><td class="num">${r.gate!=null&&r.payroll!=null?money(r.gate+(r.merch||0)-r.payroll):'—'}</td><td class="num">${r.gate&&r.payroll!=null?Math.round(r.payroll/r.gate*100)+'%':'—'}</td>`}<td class="num">${S.per[i]?money(Object.values(S.per[i]).reduce((a,v)=>a+v,0)):'—'}${r.costs?' <span class="mute">logged</span>':''}</td>${hasPool?(()=>{const c=poolOf(r);return c?`<td class="num" data-tip="${esc(c.champs.map(x=>x[0]).join(', '))}: ${kMoney(c.each)} each">${money(c.pool)} <span class="mute">÷ ${c.champs.length}</span></td>`:'<td class="mute">—</td>';})():''}<td>${esc(r.note||'')}</td></tr>`,g={};rows.forEach((r,i)=>{const m=r.d.slice(0,7);(g[m]=g[m]||[]).push(i)});if(!g[CUR_MONTH])g[CUR_MONTH]=[];return Object.keys(g).sort().reverse().map(m=>{const ix=g[m],gt=ix.reduce((a,i)=>a+(rows[i].gate||0),0),t=ix.length?head+ix.map(i=>tr(rows[i],i)).join('')+'</tbody></table></div>':`<div class="empty">No ${monthLabel(m)} shows logged yet.</div>`;return m<CUR_MONTH?`<details class="bk mfold"><summary>${monthLabel(m)} (${ix.length} show${ix.length===1?'':'s'}, gates ${money(gt)})</summary>${t}</details>`:`<h3 class="amonth">${monthLabel(m)} <small>${ix.length} show${ix.length===1?'':'s'}</small></h3>${t}`}).join('')})()}
-  ${f.hist&&f.hist.length?`<details class="bk" style="margin-top:10px"><summary>Shows before July 1991 (${f.hist.length}, newest first, ${esc(fmt(f.hist[f.hist.length-1].d))} ${f.hist[f.hist.length-1].d.slice(0,4)} back to ${esc(fmt(f.hist[0].d))} ${f.hist[0].d.slice(0,4)}): counted month by month above</summary><div class="tbl-wrap"><table><thead><tr><th>Date</th><th>Show</th><th>Class</th><th>Gate</th><th>Payroll</th><th>Notes</th></tr></thead><tbody>${[...f.hist].sort((x,y)=>y.d.localeCompare(x.d)).map(r=>`<tr><td style="white-space:nowrap">${esc(fmt(r.d))} ${r.d.slice(0,4)}</td><td>${r.page&&SITES[k]?siteLink(k,r.page,esc(r.show)):esc(r.show)}</td><td>${esc(r.cls||'')}</td><td class="num">${money(r.gate)}</td><td class="num">${money(r.payroll)}</td><td>${esc(r.note||'')}</td></tr>`).join('')}</tbody></table></div></details>`:''}
+  ${f.hist&&f.hist.length?`<details class="bk" style="margin-top:10px"><summary>Shows before July 1991 (${f.hist.length}, newest first, ${esc(fmt(f.hist[f.hist.length-1].d))} ${f.hist[f.hist.length-1].d.slice(0,4)} back to ${esc(fmt(f.hist[0].d))} ${f.hist[0].d.slice(0,4)}): counted month by month above</summary><div class="tbl-wrap"><table><thead><tr><th>Date</th><th>Show</th><th>Class</th><th>Gate</th><th>Merch</th><th>Payroll</th><th>Notes</th></tr></thead><tbody>${[...f.hist].sort((x,y)=>y.d.localeCompare(x.d)).map(r=>`<tr><td style="white-space:nowrap">${esc(fmt(r.d))} ${r.d.slice(0,4)}</td><td>${r.page&&SITES[k]?siteLink(k,r.page,esc(r.show)):esc(r.show)}</td><td>${esc(r.cls||'')}</td><td class="num">${money(r.gate)}</td><td class="num">${r.merch?money(r.merch):'—'}</td><td class="num">${money(r.payroll)}</td><td>${esc(r.note||'')}</td></tr>`).join('')}</tbody></table></div></details>`:''}
   ${earningsBox(k,10)}
   <h2 class="sec">Other revenue <small>${S.oth?money(S.oth)+' logged':'Coming later'}</small></h2>
   <div class="tbl-wrap"><table><thead><tr><th>Stream</th><th>Amount</th><th>Notes</th></tr></thead><tbody>${streams.map(s=>{const L=byStream[s];

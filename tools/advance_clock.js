@@ -31,6 +31,15 @@ if(tk.length<D.TICKER.length){
 say(`Ticker: ${D.TICKER.length} -> ${tk.length} headlines`);
 if(!dry) fs.writeFileSync(wf,w);
 
+// 2b: merchandise check. Every show row with a gate needs a merch figure (per-head rates: knowledge/booking-sheets/finance-model.md).
+// A row left at merch null shows a dash on the Finance tab and leaves the month's revenue short. Months already filed are skipped.
+{const FA=(()=>{try{const t=fs.readFileSync(path.join(ROOT,'data','fin_archive.js'),'utf8');return Object.keys(JSON.parse(t.match(/const FIN_ARCHIVE = (\{[\s\S]*\});/)[1]))}catch(e){return []}})();
+ const lastFiled=FA.sort().pop()||'';
+ const miss=[];for(const [k,f] of Object.entries(D.FINANCE||{})){if(k.startsWith('_')||!f||!f.rows)continue;
+   f.rows.forEach(r=>{if(r.d<=nd&&String(r.d).slice(0,7)>lastFiled&&r.gate>0&&(r.merch==null||(((D.FINANCE._costs||{})[k]||{}).concHead&&!(r.att>0))))miss.push(`${k} ${r.d} ${r.show}${r.merch==null?' (merch)':''}${(((D.FINANCE._costs||{})[k]||{}).concHead&&!(r.att>0))?' (att, for concessions)':''}`);});}
+ if(miss.length)say(`!! Merchandise or attendance missing on ${miss.length} show row(s). Add "merch" (attendance x the promotion's per-head rate) and, where the promotion has concessions (USWA), "att" (paid attendance) before the real run:\n   `+miss.join('\n   '));
+ else say('Merchandise: every show row through '+nd+' has a figure');}
+
 // 3: earnings
 let eb='';
 try{eb=execFileSync('python3',[path.join(ROOT,'tools','earnings','build.py'),nd],{encoding:'utf8'});execFileSync('python3',[path.join(ROOT,'tools','earnings','doc.py')]);}catch(e){say('!! Earnings rebuild FAILED: '+e.message);}
