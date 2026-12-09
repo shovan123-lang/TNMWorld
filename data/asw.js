@@ -54,3 +54,5 @@ P.asw.stories.unshift(["Nagasaki Beats the Clock", "Kendo Nagasaki beat Bruce Ha
 P.asw.stories.unshift(["Saint First Into the Semifinals", "Johnny Saint cradled Dan Kroffat in the first Mid-Heavyweight tournament quarterfinal at Bognor Regis 8/2. Steve Regal says Saint's cradle won't save him twice.", "asw-observer-bognor-0802"]);
 (function(){if(Array.isArray(P.asw.desk))P.asw.desk.unshift("Bognor Regis 8/2: 1,200 sellout, $5,000 sold show. Card **1/4. Best: Finlay & Taylor and Saint-Kroffat, **3/4. Saint into the tournament semifinals. No injuries.");})();
 FINANCE.asw.rows.push({"d": "1991-08-02", "show": "Bognor Regis · Holiday camp tour, Show 7", "cls": "Regular", "gate": 5000, "payroll": 1920, "note": "Sold show, flat fee; 1,200 sellout. Talent $1,920 for 13 workers (booking sheet). Card **1/4"});
+/* Cash in the bank (Sean, 2026-12-09): opening cash; movements (owner draws, tax, equipment) go in moves. Estimates. */
+FINANCE.asw.bank = {"open": {"d": "1991-07-01", "amt": 40000, "note": "Opening cash: Brian Dixon's All Star Wrestling account for the summer holiday-camp season"}, "moves": []};

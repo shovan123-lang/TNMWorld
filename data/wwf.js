@@ -362,3 +362,5 @@ P.wwf.stories.unshift(["Twenty Minutes, No Winner", "Hulk Hogan and Sgt. Slaught
 (function(){if(Array.isArray(P.wwf.desk))P.wwf.desk.unshift("Long Island 8/2 (Nassau Coliseum): 9,400 at $15 = $141,000, merch $23,500. Card **. Best: Martel-SATO, ****1/4. Hogan-Slaughter 20:00 draw; Perfect retains IC over Jake. Shane Douglas celebrated with Jannetty. Virgil left the company after the show.");})();
 (function(){if(Array.isArray(P.wwf.roster))P.wwf.roster=P.wwf.roster.filter(r=>r[0]!=="Virgil");})();
 FINANCE.wwf.rows.push({"d": "1991-08-02", "show": "Long Island, NY · House show (Nassau Coliseum)", "cls": "", "gate": 141000, "merch": 23500, "payroll": null, "note": "9,400 at $15; merchandise $23,500 ($2.50 a head). Set by Claude, scaled from this week's A-crew houses for the New York market"});
+/* Cash in the bank (Sean, 2026-12-09): opening cash; movements (owner draws, tax, equipment) go in moves. Estimates. */
+FINANCE.wwf.bank = {"open": {"d": "1991-07-01", "amt": 30000000, "note": "Opening cash: Titan Sports' reserves after WrestleMania VII and a strong spring of house shows"}, "moves": []};

@@ -810,17 +810,17 @@ const P={}, E=[], ARTICLES={}, CONTRACTS={}, FINANCE={}, SITES={}, BANNER_SVG={}
 <script src="data/around.js?v=4c89bd90"></script>
 <script src="data/births.js?v=b22cd3f5"></script>
 <script src="tools/talent_engine.js?v=61bf1489"></script>
-<script src="data/wcw.js?v=099eec69"></script>
-<script src="data/wwf.js?v=fc29e77f"></script>
-<script src="data/uswa.js?v=ff40002e"></script>
-<script src="data/pp.js?v=19c1675f"></script>
-<script src="data/ajpw.js?v=5e53b0e9"></script>
-<script src="data/njpw.js?v=f503e376"></script>
-<script src="data/cmll.js?v=718bdf39"></script>
-<script src="data/asw.js?v=9c512fdd"></script>
-<script src="data/twa.js?v=f65f9123"></script>
-<script src="data/fmw.js?v=d07f7562"></script>
-<script src="data/gwf.js?v=9d76c3b7"></script>
+<script src="data/wcw.js?v=ab047bc7"></script>
+<script src="data/wwf.js?v=3611b2e1"></script>
+<script src="data/uswa.js?v=b3e525ba"></script>
+<script src="data/pp.js?v=38772999"></script>
+<script src="data/ajpw.js?v=6ebc49e6"></script>
+<script src="data/njpw.js?v=c4f54833"></script>
+<script src="data/cmll.js?v=931f26a8"></script>
+<script src="data/asw.js?v=72d2669e"></script>
+<script src="data/twa.js?v=e3363bcb"></script>
+<script src="data/fmw.js?v=58f12715"></script>
+<script src="data/gwf.js?v=d56b9637"></script>
 <script src="data/history.js?v=979dca36"></script>
 <script src="data/fin_archive.js?v=70492aff"></script>
 <script src="data/earnings.js?v=e50b1b81"></script>
@@ -2032,6 +2032,21 @@ function booksBlock(P2,th,rows,ncol){
   const tbl=(v,body,wrap)=>`<div class="tbl-wrap bv-${v}"><table><thead>${th}</thead>${wrap?`<tbody>${body}</tbody>`:body}</table></div>`;
   return `<div class="books" data-v="${BOOKS_VIEW}">${now}${sw}${tbl('m',mBody,true)}${tbl('q',qBody,false)}${tbl('y',yBody,false)}<p class="mute bk-hint">Click a quarter or a year to open it.</p></div>`;
 }
+/* Cash in the bank: FINANCE.<k>.bank = {open:{d,amt,note}, moves:[{d,amt,note}]}. Balance = opening cash
+   + operating profit for every month on the books (closed months from the archive, this month live)
+   + movements dated on or before the world date (owner draws, taxes, equipment; negative = money out). */
+function finBank(k){
+  const B=(FINANCE[k]||{}).bank; if(!B||!B.open) return '';
+  const m=v=>(v<0?'−$':'$')+Math.abs(Math.round(v)).toLocaleString('en-US');
+  const P2=finPeriods(k), moves=(B.moves||[]).filter(x=>x.d<=WORLD_DATE);
+  const ys=P2.ys.map(y=>({label:'Operating '+(y.r.profit<0?'loss':'profit')+', '+y.label+(y.r.live?' to '+fmt(WORLD_DATE):''),amt:y.r.profit}));
+  const bal=B.open.amt+ys.reduce((a,y)=>a+y.amt,0)+moves.reduce((a,x)=>a+x.amt,0);
+  const rows=[[fmt(B.open.d)+' '+B.open.d.slice(0,4),B.open.note,B.open.amt],...ys.map(y=>['',y.label,y.amt]),...moves.map(x=>[fmt(x.d)+' '+x.d.slice(0,4),x.note,x.amt])];
+  return `<h2 class="sec">Cash in the bank <small>${m(bal)} at ${esc(fmt(WORLD_DATE))}</small></h2>
+  <div class="tbl-wrap"><table><thead><tr><th>Date</th><th>Item</th><th>Amount</th></tr></thead><tbody>${rows.map(r=>`<tr><td style="white-space:nowrap">${esc(r[0])}</td><td>${esc(r[1])}</td><td class="num">${m(r[2])}</td></tr>`).join('')}
+  <tr><td></td><td><b>Balance</b></td><td class="num"><b>${m(bal)}</b></td></tr></tbody></table></div>
+  <p class="mute" style="font-family:var(--cond);font-size:13px">Opening cash plus every month's operating profit, less owner draws, income tax and equipment. Estimates.</p>`;
+}
 function finPeriodTable(k){
   const P2=finPeriods(k); if(!P2.months.length) return '';
   const m=v=>(v<0?'−$':'$')+Math.abs(Math.round(v)).toLocaleString('en-US');
@@ -2434,6 +2449,7 @@ function viewFinance(k){
   <div class="tbl-wrap"><table><tbody>${tiles.map(([l,v])=>`<tr><td>${esc(l)}</td><td class="num"><b style="font-size:18px">${v}</b></td></tr>`).join('')}</tbody></table></div>
   ${finCharts(k,S)}
   ${finPeriodTable(k)}
+  ${finBank(k)}
   ${pl}
   ${f.fixed&&S.src==='tracker'?`<p class="mute" style="font-family:var(--cond);font-size:13px">Full ${esc(f.fixed[0].charAt(0).toLowerCase()+f.fixed[0].slice(1))}: ${money(f.fixed[1])}. Talent counts only the days through the world date, the same way the Talent Earnings tracker does.</p>`:''}
   <h2 class="sec">Shows <small>${rows.length} logged</small></h2>

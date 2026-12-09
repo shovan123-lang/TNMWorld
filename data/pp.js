@@ -23,3 +23,5 @@ Object.assign(ARTICLES, {"pp-observer-power-hour-0728": {"airs": "1991-07-28", "
 
 /* 7/30/1991 advance: the Power Hour that aired 7/28 is the 7/2 taping, already paid in the earnings tracker (shows.py, 1991-07-02). */
 (function(){const e=E.find(x=>x.p==="pp"&&x.d==="1991-07-28"&&/Power Hour/.test(x.type||""));if(e)e.paidAt="1991-07-02";})();
+/* Cash in the bank (Sean, 2026-12-09): opening cash; movements (owner draws, tax, equipment) go in moves. Estimates. */
+FINANCE.pp.bank = {"open": {"d": "1991-05-01", "amt": 60000, "note": "Opening cash: the owners' start-up money for the school and the first cards"}, "moves": []};

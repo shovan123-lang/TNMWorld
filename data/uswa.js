@@ -180,3 +180,15 @@ P.uswa.asOf = "1991-08-03";
 P.uswa.stories.unshift(["Hansen Walks Past the Money", "Paul Ellering held up an envelope for Stan Hansen on Memphis TV 8/3. Dan Spivey told him to put it away, and Hansen walked out of the studio without a look.", "uswa-observer-memphis-tv-0803"]);
 (function(){if(Array.isArray(P.uswa.desk))P.uswa.desk.unshift("Memphis TV 8/3 (WMC-TV studio): show **3/4. Best: Jarrett-Condrey, ***1/4. Houston names the Texas Bullrope for Louisville 8/6. Funk wants Flair a third time (no date set).");})();
 (function(){const A=SITES.uswa.arch,G=n=>{let g=A.find(x=>x[0]===n);if(!g){g=[n,[]];A.unshift(g);}return g[1];},add=(n,l)=>{const g=G(n);if(!g.some(x=>x[1]===l[1]))g.unshift(l);};add("Championship TV",["7.27.1991 · Nashville taping","USWA_N-1"]);add("Championship TV",["8.3.1991 · WMC-TV Studio, Memphis","USWA_MEM"]);add("Mid-South Showcase",["7.31.1991 · Ep 2 (Jonesboro)","USWA_JON"]);add("House Shows",["Dallas · 8.2.1991 · Convention Center Arena","USWA_DAL"]);const L=[["1991-07-27",/Nashville/,"USWA_N-1"],["1991-07-31",/Jonesboro/,"USWA_JON"],["1991-08-02",/Dallas/,"USWA_DAL"],["1991-08-03",/Memphis/,"USWA_MEM"]];L.forEach(([d,c,id])=>{const e=E.find(x=>x.p==="uswa"&&x.d===d&&c.test(x.city||""));if(e)e.link=id;});})();
+/* Cash in the bank (Sean, 2026-12-09: "make up something reasonable"). Balance = opening cash + operating profit
+   month by month + these movements (negative = money out). Figures are Claude's estimates for a 1990-91 Memphis office. */
+FINANCE.uswa.bank = {"open": {"d": "1990-09-01", "amt": 150000, "note": "Opening cash: working capital Jerry Jarrett and Jerry Lawler put in when the USWA books opened"},
+ "moves": [
+  {"d": "1990-12-31", "amt": -30000, "note": "Owner draws, Q4 1990: Jarrett $15,000, Lawler $15,000"},
+  {"d": "1991-01-15", "amt": -73600, "note": "Estimated income tax on 1990 profit (30%)"},
+  {"d": "1991-01-21", "amt": -25000, "note": "New ring, lighting rig and TV truck refit before Gauntlet for the Gold"},
+  {"d": "1991-03-31", "amt": -30000, "note": "Owner draws, Q1 1991: Jarrett $15,000, Lawler $15,000"},
+  {"d": "1991-04-15", "amt": -124800, "note": "Estimated income tax, Q1 1991 (30%)"},
+  {"d": "1991-06-30", "amt": -30000, "note": "Owner draws, Q2 1991: Jarrett $15,000, Lawler $15,000"},
+  {"d": "1991-07-15", "amt": -56500, "note": "Estimated income tax, Q2 1991 (30%)"}
+ ]};

@@ -109,3 +109,5 @@ P.ajpw.departures.push(["Davey Boy Smith","Last All Japan date Budokan 7/27 (los
 
 /* Magazine (2026-12-04): the Summer Action Series '91 tour special, on the official AJPW site. */
 (function(){let g=SITES.ajpw.arch.find(x=>x[0]==="Magazines");if(!g){g=["Magazines",[]];SITES.ajpw.arch.push(g);}if(!g[1].some(l=>l[1]==="MAG_SAS91"))g[1].push(["Weekly Report · Summer Action Series '91 Tour Special · finale 7.27","MAG_SAS91"]);})();
+/* Cash in the bank (Sean, 2026-12-09): opening cash; movements (owner draws, tax, equipment) go in moves. Estimates. */
+FINANCE.ajpw.bank = {"open": {"d": "1991-07-01", "amt": 3000000, "note": "Opening cash: Giant Baba's conservative reserves, backed by the Nippon TV deal"}, "moves": []};

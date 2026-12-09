@@ -50,3 +50,5 @@ P.twa.stories.unshift(["The Women Arrive", "Reggie Bennett beat Debbie Malenko w
 P.twa.stories.unshift(["Candido 4-0, and Cheered", "Trenton booed Chris Candido. Wilmington cheered him against Billy Joe Travis (***1/4), then booed him again when he posed. He meets J.T. Smith in the semifinals 8/15.", "twa-bam-bam-is-back-0802"]);
 P.twa.desk.unshift("Wilmington 8/2: 650 at $10 = $6,500 (estimate). Card **. Best Candido vs. Travis ***1/4; worst Snow & Jackson vs. Bruise Brothers 3/4* (main ran 15:21 against 13:00 booked). No new injuries.");
 (function(){const r=P.twa.roster.find(x=>x[0]==="Chris Candido");if(r)r[1]=r[1].replace("2–0","4–0");})();
+/* Cash in the bank (Sean, 2026-12-09): opening cash; movements (owner draws, tax, equipment) go in moves. Estimates. */
+FINANCE.twa.bank = {"open": {"d": "1991-06-01", "amt": 20000, "note": "Opening cash: Joel Goodhart's own money for the first Tri-State cards"}, "moves": []};

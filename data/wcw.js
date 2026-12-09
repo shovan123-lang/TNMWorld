@@ -253,3 +253,5 @@ Object.assign(ARTICLES, {"wcw-observer-stlouis-0802": {"p": "wcw", "series": "ob
 P.wcw.stories.unshift(["Luger Won't Get In With Simmons", "Ron Simmons pinned Mr. Hughes in St. Louis 8/2 while Lex Luger stayed on the apron. Simmons and Koloff won the non-title main.", "wcw-observer-stlouis-0802"]);
 (function(){if(Array.isArray(P.wcw.desk))P.wcw.desk.unshift("St. Louis 8/2 (The Arena): 1,400 at $12 = $16,800, merch $3,500. Card **1/2. Simmons pinned Hughes in the main. Rude (DQ, Eaton) and the Freebirds (DDP) kept their belts. No injuries.");})();
 FINANCE.wcw.rows.push({"d": "1991-08-02", "show": "St. Louis, MO · House show (The Arena)", "cls": "", "gate": 16800, "merch": 3500, "payroll": null, "note": "1,400 at $12 (1991 Observer, 8/12 issue). Merchandise $3,500 ($2.50 a head)"});
+/* Cash in the bank (Sean, 2026-12-09): opening cash; movements (owner draws, tax, equipment) go in moves. Estimates. */
+FINANCE.wcw.bank = {"open": {"d": "1991-07-01", "amt": 1000000, "note": "Opening cash: WCW's operating account, topped up by Turner Broadcasting as needed"}, "moves": []};
