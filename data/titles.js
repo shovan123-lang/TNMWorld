@@ -101,7 +101,6 @@ const TITLE_LEDGER = [
    ["7/23/1991","House show, Inglewood: Koloff and Lex Luger went to a double count-out in 16:56. Koloff kept the title.","*3/4"],
    ["7/24/1991","TV taping, San Diego: Koloff beat Mr. Hughes by disqualification in 12:04 when Harley Race and Lex Luger broke up the pin. Ron Simmons made the save.","1/2*"],
    ["7/26/1991","House show, Oakland: Koloff beat Lex Luger by disqualification in 20:54 when Harley Race and Mr. Hughes interfered. Luger laid Koloff out with the belt afterward.","*3/4"],
-   ["7/28/1991","House show, El Paso: Koloff beat Lex Luger by disqualification in 18:05 when Harley Race broke up the piledriver pin.","**1/2"],
    ["7/29/1991","House show, San Antonio: Koloff pinned Arn Anderson with the Russian Sickle in 12:11.","**1/4"],
    ["7/30/1991","House show, Corpus Christi: Koloff beat Lex Luger by count-out in 15:48 after Harley Race and Mr. Hughes interfered.","*1/2"],
    ["8/1/1991","House show, Springfield: Lex Luger won by count-out in 16:36 after Mr. Hughes, One Man Gang and Harley Race interfered. Koloff kept the title.","**"],
@@ -128,7 +127,6 @@ const TITLE_LEDGER = [
    ["7/22/1991","House show, Nashville: the Young Pistols won by disqualification in 18:51 when Paul E. Dangerously interfered against Tracy Smothers. The Freebirds kept the titles.","**1/2"],
    ["7/23/1991","House show, Inglewood: Michael Hayes pinned the Junk Yard Dog with the DDT in 12:42 to beat Tracy Smothers & JYD.","*"],
    ["7/26/1991","House show, Oakland: Michael Hayes pinned Steve Armstrong with the DDT in 15:46 to beat the Young Pistols.","***3/4"],
-   ["7/28/1991","House show, El Paso: Tom Zenk & Brian Pillman won by disqualification in 14:06 when Diamond Dallas Page broke up Zenk's pin on Hayes. The Freebirds kept the titles.","**1/2"],
    ["7/30/1991","House show, Corpus Christi: Michael Hayes pinned B. Brian Blair with the DDT in 12:32 to beat the Killer Bees, after Diamond Dallas Page interfered.","***1/2"],
    ["8/2/1991","House show, St. Louis: Michael Hayes pinned Tom Zenk with the DDT in 14:43 to beat Zenk & Pillman, after Diamond Dallas Page tripped Pillman.","***"],
    ["8/4/1991","House show, Topeka: Jimmy Garvin rolled up Steve Armstrong with his feet on the ropes in 13:35 to beat Armstrong & Ron Simmons.","***1/2"]]}
