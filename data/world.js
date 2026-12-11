@@ -67,6 +67,7 @@ const SPOTLIGHT = TALENT_FILES[0];
 
 // Headline ticker: newest first. The site shows at most 15, keeping every promotion's newest.
 const TICKER = [
+ ["<b>GWF</b> Perez needs three Perez Slams to beat Adias on Red Zone; Garvin calls out Lane", "gwf-red-zone-ep2-0804"],
  ["<b>WCW</b> Orndorff piledrives Steiner backstage in Kansas City", "wcw-observer-kansas-city-0803"],
  [
   "<b>TWA</b> Snow hands Candido his first loss; Bigelow flattens Idol's hired gun",
