@@ -246,9 +246,19 @@ SHOWS+=[
   people=["Masashi Honda","Yukihide Ueno","Combat Toyoda","Eriko Tsuchiya","Megumi Kudo","Yukie Nabeno",
    "Katsuji Ueda","The Shooter","Leon Spinks","Boris Gogichashvili","Kevin Sullivan","Sambo Asako",
    "Sabu","The Sheik","Tarzan Goto","The Gladiator","Atsushi Onita","Mitsuhiro Matsunaga","Mr. Pogo","Horace Boulder"]),
+ dict(p="fmw",d="1991-08-04",show="Nagoya · Summer tour final (Nagoya Racecourse)",mult=1,gate=27660,logged=0,  # Starr no-showed (not paid); Kurtanidze subbed
+  people=["Masashi Honda","Yukihide Ueno","Koba Kurtanidze","Jimmy Backlund","Yuki Morimatsu","Kumiko Matsuda",
+   "Kevin Sullivan","Katsuji Ueda","Sabu","Akihito Ichihara","Tarzan Goto","Mitsuhiro Matsunaga",
+   "Atsushi Onita","Ricky Fuji","Sambo Asako","Mr. Pogo","Horace Boulder","The Gladiator"]),
  dict(p="twa",d="1991-08-03",show="Philadelphia · Summer Sizzler II (Penn Hall)",mult=1,gate=11400,logged=0,  # Bennett paid at her FMW rate
   people=["Buddy Landell","Mr. Sandman","J.T. Smith","Billy Joe Travis","Reggie Bennett","Debbie Combs","Action Jackson",
    "Bunkhouse Buck","Al Snow","Chris Candido","Tammy Lynn Sytch","Bam Bam Bigelow","Bad News Brown","Austin Idol"]),
+ dict(p="cmll",d="1991-08-04",show="Mexico City · Domingos de Coliseo (Arena Coliseo)",mult=1,gate=42120,logged=0,
+  people=["Mascarita Sagrada","Octagoncito","Aguilita Solitaria","Espectrito","Pierrothito","Pequeño Goliath",
+   "Toshiyo Yamada","Xóchitl Hamada","Neftaly","La Diabólica",
+   "Negro Casas","Felino","Sangre Chicana","Satánico","MS-1","Pierroth Jr",
+   "Volador","El Hijo Del Santo","Jerry Estrada","Art Barr",
+   "Atlantis","Rayo De Jalisco Jr","Octagón","Cien Caras","Máscara Año 2000","Universo 2000"]),
 ]
 
 # ---- Salaried promotions (WWF, WCW): salary accrues day by day through the world date.
