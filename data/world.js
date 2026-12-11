@@ -67,6 +67,11 @@ const SPOTLIGHT = TALENT_FILES[0];
 
 // Headline ticker: newest first. The site shows at most 15, keeping every promotion's newest.
 const TICKER = [
+ ["<b>WCW</b> Orndorff wins the vacant TV title over Steiner, feet on the ropes", "wcw-orndorff-tv-title-pro4-0804"],
+ ["<b>WCW</b> Topeka: Paul E. can't stop Windham's superplex, but Rude escapes with the U.S. belt", "wcw-rude-escapes-topeka-0804"],
+ ["<b>WWF</b> Virgil hurt in parking-lot attack; Piper vs. DiBiase signed for SummerSlam", "wwf-challenge-ep3-0804"],
+ ["<b>CMLL</b> Santo tears his meniscus, keeps the tag belts with Volador", "cmll-santo-keeps-belts-coliseo-0804"],
+ ["<b>CMLL</b> Caras: Konnan's belt is next", "cmll-observer-coliseo-0804"],
  ["<b>GWF</b> Perez needs three Perez Slams to beat Adias on Red Zone; Garvin calls out Lane", "gwf-red-zone-ep2-0804"],
  ["<b>WCW</b> Orndorff piledrives Steiner backstage in Kansas City", "wcw-observer-kansas-city-0803"],
  [

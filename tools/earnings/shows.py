@@ -249,6 +249,12 @@ SHOWS+=[
  dict(p="twa",d="1991-08-03",show="Philadelphia · Summer Sizzler II (Penn Hall)",mult=1,gate=11400,logged=0,  # Bennett paid at her FMW rate
   people=["Buddy Landell","Mr. Sandman","J.T. Smith","Billy Joe Travis","Reggie Bennett","Debbie Combs","Action Jackson",
    "Bunkhouse Buck","Al Snow","Chris Candido","Tammy Lynn Sytch","Bam Bam Bigelow","Bad News Brown","Austin Idol"]),
+ dict(p="cmll",d="1991-08-04",show="Mexico City · Domingos de Coliseo (Arena Coliseo)",mult=1,gate=42120,logged=0,
+  people=["Mascarita Sagrada","Octagoncito","Aguilita Solitaria","Espectrito","Pierrothito","Pequeño Goliath",
+   "Toshiyo Yamada","Xóchitl Hamada","Neftaly","La Diabólica",
+   "Negro Casas","Felino","Sangre Chicana","Satánico","MS-1","Pierroth Jr",
+   "Volador","El Hijo Del Santo","Jerry Estrada","Art Barr",
+   "Atlantis","Rayo De Jalisco Jr","Octagón","Cien Caras","Máscara Año 2000","Universo 2000"]),
 ]
 
 # ---- Salaried promotions (WWF, WCW): salary accrues day by day through the world date.

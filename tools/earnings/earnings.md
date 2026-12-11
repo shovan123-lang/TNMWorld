@@ -1,276 +1,276 @@
 | # | Name | Promotions | Salary to date | Show pay | Bonuses | **Earned** | Tour fees due | July projected |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Hulk Hogan | WWF | $16,129 | — | $2,115 | **$18,244** | — | $18,244 |
-| 2 | The Ultimate Warrior | WWF | $11,613 | — | — | **$11,613** | — | $11,613 |
-| 3 | Mr. Perfect | WWF | $3,871 | — | $4,719 | **$8,590** | — | $8,590 |
-| 4 | Roddy Piper | WWF | $5,161 | — | — | **$5,161** | — | $5,161 |
-| 5 | Sgt. Slaughter | WWF | $5,161 | — | — | **$5,161** | — | $5,161 |
-| 6 | Sid Justice | WWF | $5,161 | — | — | **$5,161** | — | $5,161 |
-| 7 | The Undertaker | WWF | $5,161 | — | — | **$5,161** | — | $5,161 |
-| 8 | Randy Savage | WWF | $4,516 | — | — | **$4,516** | — | $4,516 |
-| 9 | Konnan | CMLL | — | $1,800 (2 app.) | $2,257 | **$4,057** | — | $4,057 |
-| 10 | Ted DiBiase | WWF | $3,871 | — | — | **$3,871** | — | $3,871 |
-| 11 | Jake Roberts | WWF | $3,613 | — | — | **$3,613** | — | $3,613 |
-| 12 | El Hijo del Santo | USWA, CMLL | — | $1,100 (2 app.) | $2,257 | **$3,357** | — | $3,357 |
-| 13 | Sting | WCW, NJPW | $3,333 | — | — | **$3,333** | — | $3,333 |
-| 14 | Genichiro Tenryu | WWF | $3,226 | — | — | **$3,226** | — | $3,226 |
-| 15 | Lex Luger | WCW | $3,226 | — | — | **$3,226** | — | $3,226 |
-| 16 | Road Warrior Animal | WWF | $2,839 | — | — | **$2,839** | — | $2,839 |
-| 17 | Road Warrior Hawk | WWF | $2,839 | — | — | **$2,839** | — | $2,839 |
-| 18 | Big Boss Man | WWF | $2,581 | — | — | **$2,581** | — | $2,581 |
-| 19 | Earthquake | WWF | $2,581 | — | — | **$2,581** | — | $2,581 |
-| 20 | Jim Duggan | WWF | $2,581 | — | — | **$2,581** | — | $2,581 |
-| 21 | Atsushi Onita | FMW | — | $2,400 (2 app.) | — | **$2,400** | — | $2,400 |
-| 22 | Rick Rude | WCW | $1,806 | — | $558 | **$2,364** | — | $2,364 |
-| 23 | Volador | CMLL | — | $450 (1 app.) | $1,890 | **$2,340** | — | $2,340 |
-| 24 | Davey Boy Smith | WWF | $2,323 | — | — | **$2,323** | — | $2,323 |
-| 25 | Ricky Steamboat | WWF | $2,323 | — | — | **$2,323** | — | $2,323 |
-| 26 | Barry Windham | WCW | $2,065 | — | — | **$2,065** | — | $2,065 |
-| 27 | Brian Knobbs | WWF | $2,065 | — | — | **$2,065** | — | $2,065 |
-| 28 | Jerry Sags | WWF | $2,065 | — | — | **$2,065** | — | $2,065 |
-| 29 | The Sheik | FMW | — | $2,000 (2 app.) | — | **$2,000** | — | $2,000 |
-| 30 | Bobby Heenan (manager) | WWF | $1,935 | — | — | **$1,935** | — | $1,935 |
-| 31 | Greg Valentine | WWF | $1,935 | — | — | **$1,935** | — | $1,935 |
-| 32 | Marty Jannetty | WWF | $1,935 | — | — | **$1,935** | — | $1,935 |
-| 33 | Shawn Michaels | WWF | $1,935 | — | — | **$1,935** | — | $1,935 |
-| 34 | Combat Toyoda | FMW | — | $800 (1 app.) | $1,101 | **$1,901** | — | $1,901 |
-| 35 | Ric Flair | USWA | — | $1,875 (3 app.) | — | **$1,875** | — | $1,875 |
-| 36 | Nikita Koloff | WCW | $1,290 | — | $558 | **$1,848** | — | $1,848 |
-| 37 | Rayo de Jalisco Jr. | CMLL | — | $1,600 (2 app.) | — | **$1,600** | — | $1,600 |
-| 38 | Arn Anderson | WCW | $1,548 | — | — | **$1,548** | — | $1,548 |
-| 39 | Big Van Vader | WCW | $1,548 | — | — | **$1,548** | — | $1,548 |
-| 40 | Dino Bravo | WWF | $1,548 | — | — | **$1,548** | — | $1,548 |
-| 41 | Irwin R. Schyster | WWF | $1,548 | — | — | **$1,548** | — | $1,548 |
-| 42 | Koji Kitao | WWF | $1,548 | — | — | **$1,548** | — | $1,548 |
-| 43 | Rick Steiner | WCW | $1,548 | — | — | **$1,548** | — | $1,548 |
-| 44 | Mr. Pogo | FMW | — | $1,400 (2 app.) | — | **$1,400** | — | $1,400 |
-| 45 | Negro Casas | CMLL | — | $1,400 (2 app.) | — | **$1,400** | — | $1,400 |
-| 46 | Tarzan Goto | FMW | — | $1,400 (2 app.) | — | **$1,400** | — | $1,400 |
-| 47 | Octagón | CMLL | — | $1,300 (2 app.) | — | **$1,300** | — | $1,300 |
-| 48 | Brutus Beefcake | WWF | $1,290 | — | — | **$1,290** | — | $1,290 |
-| 49 | Jimmy Hart (manager) | WWF | $1,290 | — | — | **$1,290** | — | $1,290 |
-| 50 | Paul Orndorff | WCW | $1,290 | — | — | **$1,290** | — | $1,290 |
-| 51 | Rick Martel | WWF | $1,290 | — | — | **$1,290** | — | $1,290 |
-| 52 | The Mountie | WWF | $1,290 | — | — | **$1,290** | — | $1,290 |
-| 53 | Tito Santana | WWF | $1,290 | — | — | **$1,290** | — | $1,290 |
-| 54 | Typhoon | WWF | $1,290 | — | — | **$1,290** | — | $1,290 |
-| 55 | Michael Hayes | WCW | $903 | — | $342 | **$1,245** | — | $1,245 |
-| 56 | Bam Bam Bigelow | TWA | — | $1,200 (2 app.) | — | **$1,200** | — | $1,200 |
-| 57 | Satánico | CMLL | — | $1,200 (2 app.) | — | **$1,200** | — | $1,200 |
-| 58 | Jushin Liger | WCW, NJPW | $903 | — | $230 | **$1,133** | — | $1,133 |
-| 59 | Jimmy Garvin | WCW | $774 | — | $342 | **$1,116** | — | $1,116 |
-| 60 | Máscara Año 2000 | CMLL | — | $1,100 (2 app.) | — | **$1,100** | — | $1,100 |
-| 61 | Universo 2000 | CMLL | — | $1,100 (2 app.) | — | **$1,100** | — | $1,100 |
-| 62 | Bret Hart | USWA | — | $750 (2 app.) | $337 | **$1,087** | — | $1,087 |
-| 63 | Brian Pillman | WCW | $1,032 | — | — | **$1,032** | — | $1,032 |
-| 64 | Cactus Jack | WCW | $1,032 | — | — | **$1,032** | — | $1,032 |
-| 65 | Colonel Mustafa | WWF | $1,032 | — | — | **$1,032** | — | $1,032 |
-| 66 | Haku | WWF | $1,032 | — | — | **$1,032** | — | $1,032 |
-| 67 | Jimmy Snuka | WWF | $1,032 | — | — | **$1,032** | — | $1,032 |
-| 68 | Larry Zbyszko | WCW | $1,032 | — | — | **$1,032** | — | $1,032 |
-| 69 | Miss Elizabeth (manager) | WWF | $1,032 | — | — | **$1,032** | — | $1,032 |
-| 70 | Owen Hart | WWF | $1,032 | — | — | **$1,032** | — | $1,032 |
-| 71 | Ron Simmons | WCW | $1,032 | — | — | **$1,032** | — | $1,032 |
-| 72 | The Barbarian | WWF | $1,032 | — | — | **$1,032** | — | $1,032 |
-| 73 | The Berzerker | WWF | $1,032 | — | — | **$1,032** | — | $1,032 |
-| 74 | Virgil | WWF | $1,032 | — | — | **$1,032** | — | $1,032 |
-| 75 | Warlord | WWF | $1,032 | — | — | **$1,032** | — | $1,032 |
-| 76 | El Dandy | CMLL | — | $650 (1 app.) | $367 | **$1,017** | — | $1,017 |
-| 77 | Kerry Von Erich | USWA | — | $975 (3 app.) | — | **$975** | — | $975 |
-| 78 | Ax | WWF | $903 | — | — | **$903** | — | $903 |
-| 79 | Bobby Eaton | WCW | $903 | — | — | **$903** | — | $903 |
-| 80 | Crush | WWF | $903 | — | — | **$903** | — | $903 |
-| 81 | Dustin Rhodes | WCW | $903 | — | — | **$903** | — | $903 |
-| 82 | El Gigante | WCW | $903 | — | — | **$903** | — | $903 |
-| 83 | Great Muta | WCW | $903 | — | — | **$903** | — | $903 |
-| 84 | Smash | WWF | $903 | — | — | **$903** | — | $903 |
-| 85 | Tom Zenk | WCW | $903 | — | — | **$903** | — | $903 |
-| 86 | Blue Panther | CMLL | — | $900 (2 app.) | — | **$900** | — | $900 |
-| 87 | Kevin Sullivan | FMW | — | $900 (2 app.) | — | **$900** | — | $900 |
-| 88 | Sabu | FMW | — | $900 (2 app.) | — | **$900** | — | $900 |
-| 89 | Austin Idol | TWA | — | $800 (2 app.) | — | **$800** | — | $800 |
-| 90 | Bad News Brown | TWA | — | $800 (2 app.) | — | **$800** | — | $800 |
-| 91 | Megumi Kudo | FMW | — | $800 (2 app.) | — | **$800** | — | $800 |
-| 92 | Toshiyo Yamada | CMLL | — | $800 (2 app.) | — | **$800** | — | $800 |
-| 93 | Abdullah the Butcher | WCW | $774 | — | — | **$774** | — | $774 |
-| 94 | Bushwhacker Butch | WWF | $774 | — | — | **$774** | — | $774 |
-| 95 | Bushwhacker Luke | WWF | $774 | — | — | **$774** | — | $774 |
-| 96 | Harley Race (manager) | WCW | $774 | — | — | **$774** | — | $774 |
-| 97 | Hercules | WWF | $774 | — | — | **$774** | — | $774 |
-| 98 | Mr. Fuji (manager) | WWF | $774 | — | — | **$774** | — | $774 |
-| 99 | One Man Gang | WCW | $774 | — | — | **$774** | — | $774 |
-| 100 | Paul Bearer (manager) | WWF | $774 | — | — | **$774** | — | $774 |
-| 101 | Paul E. Dangerously (manager) | WCW | $774 | — | — | **$774** | — | $774 |
-| 102 | Paul Roma | WWF | $774 | — | — | **$774** | — | $774 |
-| 103 | Bill Dundee | USWA | — | $375 (3 app.) | $337 | **$712** | — | $712 |
-| 104 | Atlantis | CMLL | — | $700 (1 app.) | — | **$700** | — | $700 |
-| 105 | Cien Caras | CMLL | — | $700 (1 app.) | — | **$700** | — | $700 |
-| 106 | Pierroth Jr. | CMLL | — | $700 (2 app.) | — | **$700** | — | $700 |
-| 107 | Don Harris | WCW, TWA | $516 | $175 (1 app.) | — | **$691** | — | $691 |
-| 108 | Ron Harris | WCW, TWA | $516 | $175 (1 app.) | — | **$691** | — | $691 |
-| 109 | Stan Hansen | USWA | — | $675 (3 app.) | — | **$675** | — | $675 |
-| 110 | Beau Beverly | WWF | $645 | — | — | **$645** | — | $645 |
-| 111 | Blake Beverly | WWF | $645 | — | — | **$645** | — | $645 |
-| 112 | Butch Reed | WCW | $645 | — | — | **$645** | — | $645 |
-| 113 | Dick Murdoch | WCW | $645 | — | — | **$645** | — | $645 |
-| 114 | Junk Yard Dog | WCW | $645 | — | — | **$645** | — | $645 |
-| 115 | Kato | WWF | $645 | — | — | **$645** | — | $645 |
-| 116 | Richard Morton | WCW | $645 | — | — | **$645** | — | $645 |
-| 117 | Tanaka | WWF | $645 | — | — | **$645** | — | $645 |
-| 118 | Terry Taylor | WCW | $645 | — | — | **$645** | — | $645 |
-| 119 | Scott Steiner | USWA | — | $300 (2 app.) | $337 | **$637** | — | $637 |
-| 120 | Steve Austin | USWA | — | $300 (2 app.) | $337 | **$637** | — | $637 |
-| 121 | Tully Blanchard | USWA | — | $300 (2 app.) | $337 | **$637** | — | $637 |
-| 122 | Villano III | NJPW | — | $636 (1 app.) | — | **$636** | — | $636 |
-| 123 | Villano IV | NJPW | — | $636 (1 app.) | — | **$636** | — | $636 |
-| 124 | Horace Boulder | FMW | — | $600 (2 app.) | — | **$600** | — | $600 |
-| 125 | Leon Spinks | FMW | — | $600 (1 app.) | — | **$600** | — | $600 |
-| 126 | Reggie Bennett | TWA | — | $600 (2 app.) | — | **$600** | — | $600 |
-| 127 | Terry Funk | USWA | — | $550 (2 app.) | — | **$550** | — | $550 |
-| 128 | B. Brian Blair | WCW | $516 | — | — | **$516** | — | $516 |
-| 129 | Coach (manager) | WWF | $516 | — | — | **$516** | — | $516 |
-| 130 | Gen. Adnan (manager) | WWF | $516 | — | — | **$516** | — | $516 |
-| 131 | Harvey Wippleman (manager) | WWF | $516 | — | — | **$516** | — | $516 |
-| 132 | Jim Brunzell | WCW | $516 | — | — | **$516** | — | $516 |
-| 133 | Koko B. Ware | WWF | $516 | — | — | **$516** | — | $516 |
-| 134 | Mr. Hughes | WCW | $516 | — | — | **$516** | — | $516 |
-| 135 | PN News | WCW | $516 | — | — | **$516** | — | $516 |
-| 136 | Robert Gibson | WCW | $516 | — | — | **$516** | — | $516 |
-| 137 | SATO | WWF | $516 | — | — | **$516** | — | $516 |
-| 138 | Shane Douglas | WWF | $516 | — | — | **$516** | — | $516 |
-| 139 | Skinner | WWF | $516 | — | — | **$516** | — | $516 |
-| 140 | The Genius (manager) | WWF | $516 | — | — | **$516** | — | $516 |
-| 141 | Tommy Rich | WCW | $516 | — | — | **$516** | — | $516 |
-| 142 | Al Snow | TWA | — | $500 (2 app.) | — | **$500** | — | $500 |
-| 143 | Black Magic | CMLL | — | $500 (2 app.) | — | **$500** | — | $500 |
-| 144 | La Diabólica | CMLL | — | $500 (2 app.) | — | **$500** | — | $500 |
-| 145 | MS-1 | CMLL | — | $500 (1 app.) | — | **$500** | — | $500 |
-| 146 | Sambo Asako | FMW | — | $500 (2 app.) | — | **$500** | — | $500 |
-| 147 | Ultimo Dragón | CMLL | — | $500 (1 app.) | — | **$500** | — | $500 |
-| 148 | Alexandra York (manager) | WCW | $452 | — | — | **$452** | — | $452 |
-| 149 | Steve Armstrong | WCW | $452 | — | — | **$452** | — | $452 |
-| 150 | Tracy Smothers | WCW | $452 | — | — | **$452** | — | $452 |
-| 151 | Al Perez | GWF | — | $450 (1 app.) | — | **$450** | — | $450 |
-| 152 | Buddy Landell | TWA | — | $450 (2 app.) | — | **$450** | — | $450 |
-| 153 | Chris Candido | TWA | — | $450 (2 app.) | — | **$450** | — | $450 |
-| 154 | Eddie Guerrero | USWA, CMLL | — | $450 (1 app.) | — | **$450** | — | $450 |
-| 155 | Fuerza Guerrera | CMLL | — | $450 (1 app.) | — | **$450** | — | $450 |
-| 156 | Jeff Jarrett | USWA | — | $450 (3 app.) | — | **$450** | — | $450 |
-| 157 | Kamala | CMLL | — | $450 (1 app.) | — | **$450** | — | $450 |
-| 158 | Paul Ellering (manager) | USWA | — | $450 (3 app.) | — | **$450** | — | $450 |
-| 159 | Andre the Giant | USWA | — | $400 (1 app.) | — | **$400** | — | $400 |
-| 160 | Art Barr | CMLL | — | $400 (1 app.) | — | **$400** | — | $400 |
-| 161 | Lola González | CMLL | — | $400 (2 app.) | — | **$400** | — | $400 |
-| 162 | Masakre | CMLL | — | $400 (2 app.) | — | **$400** | — | $400 |
-| 163 | Mitsuhiro Matsunaga | FMW | — | $400 (1 app.) | — | **$400** | — | $400 |
-| 164 | Pantera Sureña | CMLL | — | $400 (2 app.) | — | **$400** | — | $400 |
-| 165 | The Gladiator | FMW | — | $400 (2 app.) | — | **$400** | — | $400 |
-| 166 | Big Josh | WCW | $387 | — | — | **$387** | — | $387 |
-| 167 | Bill Irwin | WCW | $387 | — | — | **$387** | — | $387 |
-| 168 | Black Bart | WCW | $387 | — | — | **$387** | — | $387 |
-| 169 | Diamond Dallas Page | WCW | $387 | — | — | **$387** | — | $387 |
-| 170 | Joey Maggs | WCW | $387 | — | — | **$387** | — | $387 |
-| 171 | Diamond Studd | USWA | — | $375 (3 app.) | — | **$375** | — | $375 |
-| 172 | Big Titan | FMW | — | $350 (1 app.) | — | **$350** | — | $350 |
-| 173 | Bunkhouse Buck | TWA | — | $350 (2 app.) | — | **$350** | — | $350 |
-| 174 | Eddie Gilbert | USWA | — | $350 (2 app.) | — | **$350** | — | $350 |
-| 175 | Sangre Chicana | CMLL | — | $350 (1 app.) | — | **$350** | — | $350 |
-| 176 | Brooklyn Brawler | WWF | $323 | — | — | **$323** | — | $323 |
-| 177 | Huracan Castillo Jr. | WCW | $323 | — | — | **$323** | — | $323 |
-| 178 | Miguel Perez Jr. | WCW | $323 | — | — | **$323** | — | $323 |
-| 179 | Ozz | WCW | $323 | — | — | **$323** | — | $323 |
-| 180 | Action Jackson | TWA | — | $300 (2 app.) | — | **$300** | — | $300 |
-| 181 | Billy Joe Travis | TWA | — | $300 (2 app.) | — | **$300** | — | $300 |
-| 182 | Bob Backlund | ASW | — | $300 (1 app.) | — | **$300** | — | $300 |
-| 183 | Brazo de Oro | CMLL | — | $300 (1 app.) | — | **$300** | — | $300 |
-| 184 | Brazo de Plata | CMLL | — | $300 (1 app.) | — | **$300** | — | $300 |
-| 185 | Chavo Guerrero | CMLL | — | $300 (1 app.) | — | **$300** | — | $300 |
-| 186 | Dan Spivey | USWA | — | $300 (2 app.) | — | **$300** | — | $300 |
-| 187 | Debbie Combs | TWA | — | $300 (1 app.) | — | **$300** | — | $300 |
-| 188 | El Brazo | CMLL | — | $300 (1 app.) | — | **$300** | — | $300 |
-| 189 | Espectrito | CMLL | — | $300 (2 app.) | — | **$300** | — | $300 |
-| 190 | Felino | CMLL | — | $300 (1 app.) | — | **$300** | — | $300 |
-| 191 | J.T. Smith | TWA | — | $300 (2 app.) | — | **$300** | — | $300 |
-| 192 | Jerry Estrada | CMLL | — | $300 (1 app.) | — | **$300** | — | $300 |
-| 193 | Masashi Honda | FMW | — | $300 (2 app.) | — | **$300** | — | $300 |
-| 194 | Mascarita Sagrada | CMLL | — | $300 (2 app.) | — | **$300** | — | $300 |
-| 195 | Mr. Sandman | TWA | — | $300 (2 app.) | — | **$300** | — | $300 |
-| 196 | Ricky Fuji | FMW | — | $300 (1 app.) | — | **$300** | — | $300 |
-| 197 | Kevin Von Erich | USWA | — | $275 (1 app.) | — | **$275** | — | $275 |
-| 198 | Michiyoshi Ohara | NJPW | — | $275 (1 app.) | — | **$275** | — | $275 |
-| 199 | Osamu Nishimura | NJPW | — | $275 (1 app.) | — | **$275** | — | $275 |
-| 200 | Kimberly (manager) | WCW | $258 | — | — | **$258** | — | $258 |
-| 201 | Chris Walker | GWF | — | $250 (1 app.) | — | **$250** | — | $250 |
-| 202 | Debbie Malenko | TWA | — | $250 (1 app.) | — | **$250** | — | $250 |
-| 203 | Katsuji Ueda | FMW | — | $250 (1 app.) | — | **$250** | — | $250 |
-| 204 | Missy Hyatt (manager) | USWA | — | $250 (2 app.) | — | **$250** | — | $250 |
-| 205 | Ángel Azteca | CMLL | — | $250 (1 app.) | — | **$250** | — | $250 |
-| 206 | Yukihide Ueno | FMW | — | $240 (2 app.) | — | **$240** | — | $240 |
-| 207 | Junji Hirata | NJPW | — | — | $230 | **$230** | — | $230 |
-| 208 | Riki Chōshu | NJPW | — | — | $230 | **$230** | — | $230 |
-| 209 | Shinya Hashimoto | NJPW | — | — | $230 | **$230** | — | $230 |
-| 210 | Bob Armstrong | TWA | — | $225 (1 app.) | — | **$225** | — | $225 |
-| 211 | Brian Adias | GWF | — | $225 (1 app.) | — | **$225** | — | $225 |
-| 212 | Terry Garvin | GWF | — | $225 (1 app.) | — | **$225** | — | $225 |
-| 213 | Boris Gogichashvili | FMW | — | $200 (1 app.) | — | **$200** | — | $200 |
-| 214 | Eriko Tsuchiya | FMW | — | $200 (1 app.) | — | **$200** | — | $200 |
-| 215 | Kendo Nagasaki | ASW | — | $200 (1 app.) | — | **$200** | — | $200 |
-| 216 | Neftaly | CMLL | — | $200 (1 app.) | — | **$200** | — | $200 |
-| 217 | Xóchitl Hamada | CMLL | — | $200 (1 app.) | — | **$200** | — | $200 |
-| 218 | Yoshika Maedomari | FMW | — | $200 (1 app.) | — | **$200** | — | $200 |
-| 219 | Dirty White Boy | USWA | — | $180 (3 app.) | — | **$180** | — | $180 |
-| 220 | Eric Embry | USWA | — | $180 (3 app.) | — | **$180** | — | $180 |
-| 221 | Sam Houston | USWA | — | $180 (2 app.) | — | **$180** | — | $180 |
-| 222 | Tom Prichard | USWA | — | $180 (3 app.) | — | **$180** | — | $180 |
-| 223 | Dory Funk Jr. | ASW | — | $175 (1 app.) | — | **$175** | — | $175 |
-| 224 | Doug Somers | GWF | — | $175 (1 app.) | — | **$175** | — | $175 |
-| 225 | Ivan Putski | ASW | — | $175 (1 app.) | — | **$175** | — | $175 |
-| 226 | Jerry Lynn | GWF | — | $175 (1 app.) | — | **$175** | — | $175 |
-| 227 | Johnny Saint | ASW | — | $175 (1 app.) | — | **$175** | — | $175 |
-| 228 | Doug Gilbert | USWA | — | $170 (2 app.) | — | **$170** | — | $170 |
-| 229 | Booker T | GWF | — | $150 (1 app.) | — | **$150** | — | $150 |
-| 230 | Brickhouse Brown | USWA | — | $150 (2 app.) | — | **$150** | — | $150 |
-| 231 | Fit Finlay | ASW | — | $150 (1 app.) | — | **$150** | — | $150 |
-| 232 | Justicierito | CMLL | — | $150 (1 app.) | — | **$150** | — | $150 |
-| 233 | Octagoncito | CMLL | — | $150 (1 app.) | — | **$150** | — | $150 |
-| 234 | Pequeño Goliath | CMLL | — | $150 (1 app.) | — | **$150** | — | $150 |
-| 235 | Pierrothito | CMLL | — | $150 (1 app.) | — | **$150** | — | $150 |
-| 236 | Robbie Brookside | ASW | — | $150 (1 app.) | — | **$150** | — | $150 |
-| 237 | The Shooter | FMW | — | $150 (1 app.) | — | **$150** | — | $150 |
-| 238 | Robert Fuller | USWA | — | $125 (1 app.) | — | **$125** | — | $125 |
-| 239 | Steve Regal | ASW | — | $125 (1 app.) | — | **$125** | — | $125 |
-| 240 | Akihito Ichihara | FMW | — | $120 (1 app.) | — | **$120** | — | $120 |
-| 241 | Keiko Iwami | FMW | — | $120 (1 app.) | — | **$120** | — | $120 |
-| 242 | Mark Canterbury | USWA | — | $120 (2 app.) | — | **$120** | — | $120 |
-| 243 | Rie Nakamura | FMW | — | $120 (1 app.) | — | **$120** | — | $120 |
-| 244 | Yukie Nabeno | FMW | — | $120 (1 app.) | — | **$120** | — | $120 |
-| 245 | Bruce Hart | ASW | — | $100 (1 app.) | — | **$100** | — | $100 |
-| 246 | Dan Kroffat | ASW | — | $100 (1 app.) | — | **$100** | — | $100 |
-| 247 | Dave Taylor | ASW | — | $100 (1 app.) | — | **$100** | — | $100 |
-| 248 | Jamie Dundee | USWA | — | $100 (2 app.) | — | **$100** | — | $100 |
-| 249 | Jimmy James | GWF | — | $100 (1 app.) | — | **$100** | — | $100 |
-| 250 | Nightmare Danny Davis | USWA | — | $100 (2 app.) | — | **$100** | — | $100 |
-| 251 | Nightmare Ken Wayne | USWA | — | $100 (2 app.) | — | **$100** | — | $100 |
-| 252 | Tammy Lynn Sytch (manager) | TWA | — | $100 (1 app.) | — | **$100** | — | $100 |
-| 253 | Rob Zakowski | USWA | — | $90 (2 app.) | — | **$90** | — | $90 |
-| 254 | Chris Adams | USWA | — | $85 (1 app.) | — | **$85** | — | $85 |
-| 255 | Danny Boy Collins | ASW | — | $85 (1 app.) | — | **$85** | — | $85 |
-| 256 | Dennis Condrey | USWA | — | $85 (1 app.) | — | **$85** | — | $85 |
-| 257 | Hector Guerrero | ASW | — | $85 (1 app.) | — | **$85** | — | $85 |
-| 258 | Honky Tonk Man | USWA | — | $85 (1 app.) | — | **$85** | — | $85 |
-| 259 | Jim Powers | USWA | — | $80 (2 app.) | — | **$80** | — | $80 |
-| 260 | Jimmy Valiant | USWA | — | $60 (1 app.) | — | **$60** | — | $60 |
-| 261 | Scott Taylor | USWA | — | $60 (2 app.) | — | **$60** | — | $60 |
-| 262 | Moondog Spot | USWA | — | $45 (1 app.) | — | **$45** | — | $45 |
-| 263 | Rex King | USWA | — | $45 (1 app.) | — | **$45** | — | $45 |
-| 264 | Sweet Daddy Falcone | USWA | — | $40 (1 app.) | — | **$40** | — | $40 |
-| 265 | Brian Christopher | USWA | — | $30 (1 app.) | — | **$30** | — | $30 |
-| 266 | Tony Williams | USWA | — | $30 (1 app.) | — | **$30** | — | $30 |
-| 267 | Johnny Rich | USWA | — | $15 (1 app.) | — | **$15** | — | $15 |
-| 268 | Ace Steel | Power Pro | — | — | — | **$0** | — | $0 |
-| 269 | Adrian Street | GWF | — | — | — | **$0** | — | $0 |
-| 270 | Afa | NJPW | — | — | — | **$0** | — | $0 |
-| 271 | Aguilita Solitaria | CMLL | — | — | — | **$0** | — | $0 |
+| 1 | Hulk Hogan | WWF | $20,161 | — | $2,115 | **$22,276** | — | $22,276 |
+| 2 | The Ultimate Warrior | WWF | $14,516 | — | — | **$14,516** | — | $14,516 |
+| 3 | Mr. Perfect | WWF | $4,839 | — | $4,719 | **$9,558** | — | $9,558 |
+| 4 | Roddy Piper | WWF | $6,452 | — | — | **$6,452** | — | $6,452 |
+| 5 | Sgt. Slaughter | WWF | $6,452 | — | — | **$6,452** | — | $6,452 |
+| 6 | Sid Justice | WWF | $6,452 | — | — | **$6,452** | — | $6,452 |
+| 7 | The Undertaker | WWF | $6,452 | — | — | **$6,452** | — | $6,452 |
+| 8 | Randy Savage | WWF | $5,645 | — | — | **$5,645** | — | $5,645 |
+| 9 | Ted DiBiase | WWF | $4,839 | — | — | **$4,839** | — | $4,839 |
+| 10 | El Hijo del Santo | USWA, CMLL | — | $1,650 (3 app.) | $2,889 | **$4,539** | — | $4,539 |
+| 11 | Jake Roberts | WWF | $4,516 | — | — | **$4,516** | — | $4,516 |
+| 12 | Sting | WCW, NJPW | $4,167 | — | — | **$4,167** | — | $4,167 |
+| 13 | Konnan | CMLL | — | $1,800 (2 app.) | $2,257 | **$4,057** | — | $4,057 |
+| 14 | Genichiro Tenryu | WWF | $4,032 | — | — | **$4,032** | — | $4,032 |
+| 15 | Lex Luger | WCW | $4,032 | — | — | **$4,032** | — | $4,032 |
+| 16 | Road Warrior Animal | WWF | $3,548 | — | — | **$3,548** | — | $3,548 |
+| 17 | Road Warrior Hawk | WWF | $3,548 | — | — | **$3,548** | — | $3,548 |
+| 18 | Volador | CMLL | — | $900 (2 app.) | $2,522 | **$3,422** | — | $3,422 |
+| 19 | Big Boss Man | WWF | $3,226 | — | — | **$3,226** | — | $3,226 |
+| 20 | Earthquake | WWF | $3,226 | — | — | **$3,226** | — | $3,226 |
+| 21 | Jim Duggan | WWF | $3,226 | — | — | **$3,226** | — | $3,226 |
+| 22 | Rick Rude | WCW | $2,258 | — | $720 | **$2,978** | — | $2,978 |
+| 23 | Davey Boy Smith | WWF | $2,903 | — | — | **$2,903** | — | $2,903 |
+| 24 | Ricky Steamboat | WWF | $2,903 | — | — | **$2,903** | — | $2,903 |
+| 25 | Barry Windham | WCW | $2,581 | — | — | **$2,581** | — | $2,581 |
+| 26 | Brian Knobbs | WWF | $2,581 | — | — | **$2,581** | — | $2,581 |
+| 27 | Jerry Sags | WWF | $2,581 | — | — | **$2,581** | — | $2,581 |
+| 28 | Bobby Heenan (manager) | WWF | $2,419 | — | — | **$2,419** | — | $2,419 |
+| 29 | Greg Valentine | WWF | $2,419 | — | — | **$2,419** | — | $2,419 |
+| 30 | Marty Jannetty | WWF | $2,419 | — | — | **$2,419** | — | $2,419 |
+| 31 | Shawn Michaels | WWF | $2,419 | — | — | **$2,419** | — | $2,419 |
+| 32 | Atsushi Onita | FMW | — | $2,400 (2 app.) | — | **$2,400** | — | $2,400 |
+| 33 | Rayo de Jalisco Jr. | CMLL | — | $2,400 (3 app.) | — | **$2,400** | — | $2,400 |
+| 34 | Nikita Koloff | WCW | $1,613 | — | $720 | **$2,333** | — | $2,333 |
+| 35 | Negro Casas | CMLL | — | $2,100 (3 app.) | — | **$2,100** | — | $2,100 |
+| 36 | The Sheik | FMW | — | $2,000 (2 app.) | — | **$2,000** | — | $2,000 |
+| 37 | Octagón | CMLL | — | $1,950 (3 app.) | — | **$1,950** | — | $1,950 |
+| 38 | Arn Anderson | WCW | $1,935 | — | — | **$1,935** | — | $1,935 |
+| 39 | Big Van Vader | WCW | $1,935 | — | — | **$1,935** | — | $1,935 |
+| 40 | Dino Bravo | WWF | $1,935 | — | — | **$1,935** | — | $1,935 |
+| 41 | Irwin R. Schyster | WWF | $1,935 | — | — | **$1,935** | — | $1,935 |
+| 42 | Koji Kitao | WWF | $1,935 | — | — | **$1,935** | — | $1,935 |
+| 43 | Rick Steiner | WCW | $1,935 | — | — | **$1,935** | — | $1,935 |
+| 44 | Combat Toyoda | FMW | — | $800 (1 app.) | $1,101 | **$1,901** | — | $1,901 |
+| 45 | Ric Flair | USWA | — | $1,875 (3 app.) | — | **$1,875** | — | $1,875 |
+| 46 | Satánico | CMLL | — | $1,800 (3 app.) | — | **$1,800** | — | $1,800 |
+| 47 | Máscara Año 2000 | CMLL | — | $1,650 (3 app.) | — | **$1,650** | — | $1,650 |
+| 48 | Universo 2000 | CMLL | — | $1,650 (3 app.) | — | **$1,650** | — | $1,650 |
+| 49 | Michael Hayes | WCW | $1,129 | — | $504 | **$1,633** | — | $1,633 |
+| 50 | Brutus Beefcake | WWF | $1,613 | — | — | **$1,613** | — | $1,613 |
+| 51 | Jimmy Hart (manager) | WWF | $1,613 | — | — | **$1,613** | — | $1,613 |
+| 52 | Paul Orndorff | WCW | $1,613 | — | — | **$1,613** | — | $1,613 |
+| 53 | Rick Martel | WWF | $1,613 | — | — | **$1,613** | — | $1,613 |
+| 54 | The Mountie | WWF | $1,613 | — | — | **$1,613** | — | $1,613 |
+| 55 | Tito Santana | WWF | $1,613 | — | — | **$1,613** | — | $1,613 |
+| 56 | Typhoon | WWF | $1,613 | — | — | **$1,613** | — | $1,613 |
+| 57 | Jimmy Garvin | WCW | $968 | — | $504 | **$1,472** | — | $1,472 |
+| 58 | Atlantis | CMLL | — | $1,400 (2 app.) | — | **$1,400** | — | $1,400 |
+| 59 | Cien Caras | CMLL | — | $1,400 (2 app.) | — | **$1,400** | — | $1,400 |
+| 60 | Mr. Pogo | FMW | — | $1,400 (2 app.) | — | **$1,400** | — | $1,400 |
+| 61 | Tarzan Goto | FMW | — | $1,400 (2 app.) | — | **$1,400** | — | $1,400 |
+| 62 | Jushin Liger | WCW, NJPW | $1,129 | — | $230 | **$1,359** | — | $1,359 |
+| 63 | Brian Pillman | WCW | $1,290 | — | — | **$1,290** | — | $1,290 |
+| 64 | Cactus Jack | WCW | $1,290 | — | — | **$1,290** | — | $1,290 |
+| 65 | Colonel Mustafa | WWF | $1,290 | — | — | **$1,290** | — | $1,290 |
+| 66 | Haku | WWF | $1,290 | — | — | **$1,290** | — | $1,290 |
+| 67 | Jimmy Snuka | WWF | $1,290 | — | — | **$1,290** | — | $1,290 |
+| 68 | Larry Zbyszko | WCW | $1,290 | — | — | **$1,290** | — | $1,290 |
+| 69 | Miss Elizabeth (manager) | WWF | $1,290 | — | — | **$1,290** | — | $1,290 |
+| 70 | Owen Hart | WWF | $1,290 | — | — | **$1,290** | — | $1,290 |
+| 71 | Ron Simmons | WCW | $1,290 | — | — | **$1,290** | — | $1,290 |
+| 72 | The Barbarian | WWF | $1,290 | — | — | **$1,290** | — | $1,290 |
+| 73 | The Berzerker | WWF | $1,290 | — | — | **$1,290** | — | $1,290 |
+| 74 | Virgil | WWF | $1,290 | — | — | **$1,290** | — | $1,290 |
+| 75 | Warlord | WWF | $1,290 | — | — | **$1,290** | — | $1,290 |
+| 76 | Bam Bam Bigelow | TWA | — | $1,200 (2 app.) | — | **$1,200** | — | $1,200 |
+| 77 | Toshiyo Yamada | CMLL | — | $1,200 (3 app.) | — | **$1,200** | — | $1,200 |
+| 78 | Ax | WWF | $1,129 | — | — | **$1,129** | — | $1,129 |
+| 79 | Bobby Eaton | WCW | $1,129 | — | — | **$1,129** | — | $1,129 |
+| 80 | Crush | WWF | $1,129 | — | — | **$1,129** | — | $1,129 |
+| 81 | Dustin Rhodes | WCW | $1,129 | — | — | **$1,129** | — | $1,129 |
+| 82 | El Gigante | WCW | $1,129 | — | — | **$1,129** | — | $1,129 |
+| 83 | Great Muta | WCW | $1,129 | — | — | **$1,129** | — | $1,129 |
+| 84 | Smash | WWF | $1,129 | — | — | **$1,129** | — | $1,129 |
+| 85 | Tom Zenk | WCW | $1,129 | — | — | **$1,129** | — | $1,129 |
+| 86 | Bret Hart | USWA | — | $750 (2 app.) | $337 | **$1,087** | — | $1,087 |
+| 87 | Pierroth Jr. | CMLL | — | $1,050 (3 app.) | — | **$1,050** | — | $1,050 |
+| 88 | El Dandy | CMLL | — | $650 (1 app.) | $367 | **$1,017** | — | $1,017 |
+| 89 | MS-1 | CMLL | — | $1,000 (2 app.) | — | **$1,000** | — | $1,000 |
+| 90 | Kerry Von Erich | USWA | — | $975 (3 app.) | — | **$975** | — | $975 |
+| 91 | Abdullah the Butcher | WCW | $968 | — | — | **$968** | — | $968 |
+| 92 | Bushwhacker Butch | WWF | $968 | — | — | **$968** | — | $968 |
+| 93 | Bushwhacker Luke | WWF | $968 | — | — | **$968** | — | $968 |
+| 94 | Harley Race (manager) | WCW | $968 | — | — | **$968** | — | $968 |
+| 95 | Hercules | WWF | $968 | — | — | **$968** | — | $968 |
+| 96 | Mr. Fuji (manager) | WWF | $968 | — | — | **$968** | — | $968 |
+| 97 | One Man Gang | WCW | $968 | — | — | **$968** | — | $968 |
+| 98 | Paul Bearer (manager) | WWF | $968 | — | — | **$968** | — | $968 |
+| 99 | Paul E. Dangerously (manager) | WCW | $968 | — | — | **$968** | — | $968 |
+| 100 | Paul Roma | WWF | $968 | — | — | **$968** | — | $968 |
+| 101 | Blue Panther | CMLL | — | $900 (2 app.) | — | **$900** | — | $900 |
+| 102 | Kevin Sullivan | FMW | — | $900 (2 app.) | — | **$900** | — | $900 |
+| 103 | Sabu | FMW | — | $900 (2 app.) | — | **$900** | — | $900 |
+| 104 | Don Harris | WCW, TWA | $645 | $175 (1 app.) | — | **$820** | — | $820 |
+| 105 | Ron Harris | WCW, TWA | $645 | $175 (1 app.) | — | **$820** | — | $820 |
+| 106 | Beau Beverly | WWF | $806 | — | — | **$806** | — | $806 |
+| 107 | Blake Beverly | WWF | $806 | — | — | **$806** | — | $806 |
+| 108 | Butch Reed | WCW | $806 | — | — | **$806** | — | $806 |
+| 109 | Dick Murdoch | WCW | $806 | — | — | **$806** | — | $806 |
+| 110 | Junk Yard Dog | WCW | $806 | — | — | **$806** | — | $806 |
+| 111 | Kato | WWF | $806 | — | — | **$806** | — | $806 |
+| 112 | Richard Morton | WCW | $806 | — | — | **$806** | — | $806 |
+| 113 | Tanaka | WWF | $806 | — | — | **$806** | — | $806 |
+| 114 | Terry Taylor | WCW | $806 | — | — | **$806** | — | $806 |
+| 115 | Art Barr | CMLL | — | $800 (2 app.) | — | **$800** | — | $800 |
+| 116 | Austin Idol | TWA | — | $800 (2 app.) | — | **$800** | — | $800 |
+| 117 | Bad News Brown | TWA | — | $800 (2 app.) | — | **$800** | — | $800 |
+| 118 | Megumi Kudo | FMW | — | $800 (2 app.) | — | **$800** | — | $800 |
+| 119 | La Diabólica | CMLL | — | $750 (3 app.) | — | **$750** | — | $750 |
+| 120 | Bill Dundee | USWA | — | $375 (3 app.) | $337 | **$712** | — | $712 |
+| 121 | Sangre Chicana | CMLL | — | $700 (2 app.) | — | **$700** | — | $700 |
+| 122 | Stan Hansen | USWA | — | $675 (3 app.) | — | **$675** | — | $675 |
+| 123 | B. Brian Blair | WCW | $645 | — | — | **$645** | — | $645 |
+| 124 | Coach (manager) | WWF | $645 | — | — | **$645** | — | $645 |
+| 125 | Gen. Adnan (manager) | WWF | $645 | — | — | **$645** | — | $645 |
+| 126 | Harvey Wippleman (manager) | WWF | $645 | — | — | **$645** | — | $645 |
+| 127 | Jim Brunzell | WCW | $645 | — | — | **$645** | — | $645 |
+| 128 | Koko B. Ware | WWF | $645 | — | — | **$645** | — | $645 |
+| 129 | Mr. Hughes | WCW | $645 | — | — | **$645** | — | $645 |
+| 130 | PN News | WCW | $645 | — | — | **$645** | — | $645 |
+| 131 | Robert Gibson | WCW | $645 | — | — | **$645** | — | $645 |
+| 132 | SATO | WWF | $645 | — | — | **$645** | — | $645 |
+| 133 | Shane Douglas | WWF | $645 | — | — | **$645** | — | $645 |
+| 134 | Skinner | WWF | $645 | — | — | **$645** | — | $645 |
+| 135 | The Genius (manager) | WWF | $645 | — | — | **$645** | — | $645 |
+| 136 | Tommy Rich | WCW | $645 | — | — | **$645** | — | $645 |
+| 137 | Scott Steiner | USWA | — | $300 (2 app.) | $337 | **$637** | — | $637 |
+| 138 | Steve Austin | USWA | — | $300 (2 app.) | $337 | **$637** | — | $637 |
+| 139 | Tully Blanchard | USWA | — | $300 (2 app.) | $337 | **$637** | — | $637 |
+| 140 | Villano III | NJPW | — | $636 (1 app.) | — | **$636** | — | $636 |
+| 141 | Villano IV | NJPW | — | $636 (1 app.) | — | **$636** | — | $636 |
+| 142 | Felino | CMLL | — | $600 (2 app.) | — | **$600** | — | $600 |
+| 143 | Horace Boulder | FMW | — | $600 (2 app.) | — | **$600** | — | $600 |
+| 144 | Jerry Estrada | CMLL | — | $600 (2 app.) | — | **$600** | — | $600 |
+| 145 | Leon Spinks | FMW | — | $600 (1 app.) | — | **$600** | — | $600 |
+| 146 | Reggie Bennett | TWA | — | $600 (2 app.) | — | **$600** | — | $600 |
+| 147 | Alexandra York (manager) | WCW | $565 | — | — | **$565** | — | $565 |
+| 148 | Steve Armstrong | WCW | $565 | — | — | **$565** | — | $565 |
+| 149 | Tracy Smothers | WCW | $565 | — | — | **$565** | — | $565 |
+| 150 | Terry Funk | USWA | — | $550 (2 app.) | — | **$550** | — | $550 |
+| 151 | Al Snow | TWA | — | $500 (2 app.) | — | **$500** | — | $500 |
+| 152 | Black Magic | CMLL | — | $500 (2 app.) | — | **$500** | — | $500 |
+| 153 | Sambo Asako | FMW | — | $500 (2 app.) | — | **$500** | — | $500 |
+| 154 | Ultimo Dragón | CMLL | — | $500 (1 app.) | — | **$500** | — | $500 |
+| 155 | Big Josh | WCW | $484 | — | — | **$484** | — | $484 |
+| 156 | Bill Irwin | WCW | $484 | — | — | **$484** | — | $484 |
+| 157 | Black Bart | WCW | $484 | — | — | **$484** | — | $484 |
+| 158 | Diamond Dallas Page | WCW | $484 | — | — | **$484** | — | $484 |
+| 159 | Huracan Castillo Jr. | WCW | $484 | — | — | **$484** | — | $484 |
+| 160 | Joey Maggs | WCW | $484 | — | — | **$484** | — | $484 |
+| 161 | Miguel Perez Jr. | WCW | $484 | — | — | **$484** | — | $484 |
+| 162 | Al Perez | GWF | — | $450 (1 app.) | — | **$450** | — | $450 |
+| 163 | Buddy Landell | TWA | — | $450 (2 app.) | — | **$450** | — | $450 |
+| 164 | Chris Candido | TWA | — | $450 (2 app.) | — | **$450** | — | $450 |
+| 165 | Eddie Guerrero | USWA, CMLL | — | $450 (1 app.) | — | **$450** | — | $450 |
+| 166 | Espectrito | CMLL | — | $450 (3 app.) | — | **$450** | — | $450 |
+| 167 | Fuerza Guerrera | CMLL | — | $450 (1 app.) | — | **$450** | — | $450 |
+| 168 | Jeff Jarrett | USWA | — | $450 (3 app.) | — | **$450** | — | $450 |
+| 169 | Kamala | CMLL | — | $450 (1 app.) | — | **$450** | — | $450 |
+| 170 | Mascarita Sagrada | CMLL | — | $450 (3 app.) | — | **$450** | — | $450 |
+| 171 | Paul Ellering (manager) | USWA | — | $450 (3 app.) | — | **$450** | — | $450 |
+| 172 | Brooklyn Brawler | WWF | $403 | — | — | **$403** | — | $403 |
+| 173 | Ozz | WCW | $403 | — | — | **$403** | — | $403 |
+| 174 | Andre the Giant | USWA | — | $400 (1 app.) | — | **$400** | — | $400 |
+| 175 | Lola González | CMLL | — | $400 (2 app.) | — | **$400** | — | $400 |
+| 176 | Masakre | CMLL | — | $400 (2 app.) | — | **$400** | — | $400 |
+| 177 | Mitsuhiro Matsunaga | FMW | — | $400 (1 app.) | — | **$400** | — | $400 |
+| 178 | Neftaly | CMLL | — | $400 (2 app.) | — | **$400** | — | $400 |
+| 179 | Pantera Sureña | CMLL | — | $400 (2 app.) | — | **$400** | — | $400 |
+| 180 | The Gladiator | FMW | — | $400 (2 app.) | — | **$400** | — | $400 |
+| 181 | Xóchitl Hamada | CMLL | — | $400 (2 app.) | — | **$400** | — | $400 |
+| 182 | Diamond Studd | USWA | — | $375 (3 app.) | — | **$375** | — | $375 |
+| 183 | Big Titan | FMW | — | $350 (1 app.) | — | **$350** | — | $350 |
+| 184 | Bunkhouse Buck | TWA | — | $350 (2 app.) | — | **$350** | — | $350 |
+| 185 | Eddie Gilbert | USWA | — | $350 (2 app.) | — | **$350** | — | $350 |
+| 186 | Kimberly (manager) | WCW | $323 | — | — | **$323** | — | $323 |
+| 187 | Action Jackson | TWA | — | $300 (2 app.) | — | **$300** | — | $300 |
+| 188 | Billy Joe Travis | TWA | — | $300 (2 app.) | — | **$300** | — | $300 |
+| 189 | Bob Backlund | ASW | — | $300 (1 app.) | — | **$300** | — | $300 |
+| 190 | Brazo de Oro | CMLL | — | $300 (1 app.) | — | **$300** | — | $300 |
+| 191 | Brazo de Plata | CMLL | — | $300 (1 app.) | — | **$300** | — | $300 |
+| 192 | Chavo Guerrero | CMLL | — | $300 (1 app.) | — | **$300** | — | $300 |
+| 193 | Dan Spivey | USWA | — | $300 (2 app.) | — | **$300** | — | $300 |
+| 194 | Debbie Combs | TWA | — | $300 (1 app.) | — | **$300** | — | $300 |
+| 195 | El Brazo | CMLL | — | $300 (1 app.) | — | **$300** | — | $300 |
+| 196 | J.T. Smith | TWA | — | $300 (2 app.) | — | **$300** | — | $300 |
+| 197 | Masashi Honda | FMW | — | $300 (2 app.) | — | **$300** | — | $300 |
+| 198 | Mr. Sandman | TWA | — | $300 (2 app.) | — | **$300** | — | $300 |
+| 199 | Octagoncito | CMLL | — | $300 (2 app.) | — | **$300** | — | $300 |
+| 200 | Pequeño Goliath | CMLL | — | $300 (2 app.) | — | **$300** | — | $300 |
+| 201 | Pierrothito | CMLL | — | $300 (2 app.) | — | **$300** | — | $300 |
+| 202 | Ricky Fuji | FMW | — | $300 (1 app.) | — | **$300** | — | $300 |
+| 203 | Rob Zakowski | USWA | — | $300 (2 app.) | — | **$300** | — | $300 |
+| 204 | Kevin Von Erich | USWA | — | $275 (1 app.) | — | **$275** | — | $275 |
+| 205 | Michiyoshi Ohara | NJPW | — | $275 (1 app.) | — | **$275** | — | $275 |
+| 206 | Osamu Nishimura | NJPW | — | $275 (1 app.) | — | **$275** | — | $275 |
+| 207 | Chris Walker | GWF | — | $250 (1 app.) | — | **$250** | — | $250 |
+| 208 | Debbie Malenko | TWA | — | $250 (1 app.) | — | **$250** | — | $250 |
+| 209 | Katsuji Ueda | FMW | — | $250 (1 app.) | — | **$250** | — | $250 |
+| 210 | Missy Hyatt (manager) | USWA | — | $250 (2 app.) | — | **$250** | — | $250 |
+| 211 | Ángel Azteca | CMLL | — | $250 (1 app.) | — | **$250** | — | $250 |
+| 212 | Yukihide Ueno | FMW | — | $240 (2 app.) | — | **$240** | — | $240 |
+| 213 | Junji Hirata | NJPW | — | — | $230 | **$230** | — | $230 |
+| 214 | Riki Chōshu | NJPW | — | — | $230 | **$230** | — | $230 |
+| 215 | Shinya Hashimoto | NJPW | — | — | $230 | **$230** | — | $230 |
+| 216 | Bob Armstrong | TWA | — | $225 (1 app.) | — | **$225** | — | $225 |
+| 217 | Brian Adias | GWF | — | $225 (1 app.) | — | **$225** | — | $225 |
+| 218 | Terry Garvin | GWF | — | $225 (1 app.) | — | **$225** | — | $225 |
+| 219 | Boris Gogichashvili | FMW | — | $200 (1 app.) | — | **$200** | — | $200 |
+| 220 | Eriko Tsuchiya | FMW | — | $200 (1 app.) | — | **$200** | — | $200 |
+| 221 | Kendo Nagasaki | ASW | — | $200 (1 app.) | — | **$200** | — | $200 |
+| 222 | Yoshika Maedomari | FMW | — | $200 (1 app.) | — | **$200** | — | $200 |
+| 223 | Dirty White Boy | USWA | — | $180 (3 app.) | — | **$180** | — | $180 |
+| 224 | Eric Embry | USWA | — | $180 (3 app.) | — | **$180** | — | $180 |
+| 225 | Sam Houston | USWA | — | $180 (2 app.) | — | **$180** | — | $180 |
+| 226 | Tom Prichard | USWA | — | $180 (3 app.) | — | **$180** | — | $180 |
+| 227 | Dory Funk Jr. | ASW | — | $175 (1 app.) | — | **$175** | — | $175 |
+| 228 | Doug Somers | GWF | — | $175 (1 app.) | — | **$175** | — | $175 |
+| 229 | Ivan Putski | ASW | — | $175 (1 app.) | — | **$175** | — | $175 |
+| 230 | Jerry Lynn | GWF | — | $175 (1 app.) | — | **$175** | — | $175 |
+| 231 | Johnny Saint | ASW | — | $175 (1 app.) | — | **$175** | — | $175 |
+| 232 | Doug Gilbert | USWA | — | $170 (2 app.) | — | **$170** | — | $170 |
+| 233 | Aguilita Solitaria | CMLL | — | $150 (1 app.) | — | **$150** | — | $150 |
+| 234 | Booker T | GWF | — | $150 (1 app.) | — | **$150** | — | $150 |
+| 235 | Brickhouse Brown | USWA | — | $150 (2 app.) | — | **$150** | — | $150 |
+| 236 | Fit Finlay | ASW | — | $150 (1 app.) | — | **$150** | — | $150 |
+| 237 | Justicierito | CMLL | — | $150 (1 app.) | — | **$150** | — | $150 |
+| 238 | Robbie Brookside | ASW | — | $150 (1 app.) | — | **$150** | — | $150 |
+| 239 | The Shooter | FMW | — | $150 (1 app.) | — | **$150** | — | $150 |
+| 240 | Robert Fuller | USWA | — | $125 (1 app.) | — | **$125** | — | $125 |
+| 241 | Steve Regal | ASW | — | $125 (1 app.) | — | **$125** | — | $125 |
+| 242 | Akihito Ichihara | FMW | — | $120 (1 app.) | — | **$120** | — | $120 |
+| 243 | Keiko Iwami | FMW | — | $120 (1 app.) | — | **$120** | — | $120 |
+| 244 | Mark Canterbury | USWA | — | $120 (2 app.) | — | **$120** | — | $120 |
+| 245 | Rie Nakamura | FMW | — | $120 (1 app.) | — | **$120** | — | $120 |
+| 246 | Yukie Nabeno | FMW | — | $120 (1 app.) | — | **$120** | — | $120 |
+| 247 | Bruce Hart | ASW | — | $100 (1 app.) | — | **$100** | — | $100 |
+| 248 | Dan Kroffat | ASW | — | $100 (1 app.) | — | **$100** | — | $100 |
+| 249 | Dave Taylor | ASW | — | $100 (1 app.) | — | **$100** | — | $100 |
+| 250 | Jamie Dundee | USWA | — | $100 (2 app.) | — | **$100** | — | $100 |
+| 251 | Jimmy James | GWF | — | $100 (1 app.) | — | **$100** | — | $100 |
+| 252 | Nightmare Danny Davis | USWA | — | $100 (2 app.) | — | **$100** | — | $100 |
+| 253 | Nightmare Ken Wayne | USWA | — | $100 (2 app.) | — | **$100** | — | $100 |
+| 254 | Tammy Lynn Sytch (manager) | TWA | — | $100 (1 app.) | — | **$100** | — | $100 |
+| 255 | Chris Adams | USWA | — | $85 (1 app.) | — | **$85** | — | $85 |
+| 256 | Danny Boy Collins | ASW | — | $85 (1 app.) | — | **$85** | — | $85 |
+| 257 | Dennis Condrey | USWA | — | $85 (1 app.) | — | **$85** | — | $85 |
+| 258 | Hector Guerrero | ASW | — | $85 (1 app.) | — | **$85** | — | $85 |
+| 259 | Honky Tonk Man | USWA | — | $85 (1 app.) | — | **$85** | — | $85 |
+| 260 | Jim Powers | USWA | — | $80 (2 app.) | — | **$80** | — | $80 |
+| 261 | Jimmy Valiant | USWA | — | $60 (1 app.) | — | **$60** | — | $60 |
+| 262 | Scott Taylor | USWA | — | $60 (2 app.) | — | **$60** | — | $60 |
+| 263 | Moondog Spot | USWA | — | $45 (1 app.) | — | **$45** | — | $45 |
+| 264 | Rex King | USWA | — | $45 (1 app.) | — | **$45** | — | $45 |
+| 265 | Sweet Daddy Falcone | USWA | — | $40 (1 app.) | — | **$40** | — | $40 |
+| 266 | Brian Christopher | USWA | — | $30 (1 app.) | — | **$30** | — | $30 |
+| 267 | Tony Williams | USWA | — | $30 (1 app.) | — | **$30** | — | $30 |
+| 268 | Johnny Rich | USWA | — | $15 (1 app.) | — | **$15** | — | $15 |
+| 269 | Ace Steel | Power Pro | — | — | — | **$0** | — | $0 |
+| 270 | Adrian Street | GWF | — | — | — | **$0** | — | $0 |
+| 271 | Afa | NJPW | — | — | — | **$0** | — | $0 |
 | 272 | Akira Nogami | NJPW | — | — | — | **$0** | — | $0 |
 | 273 | Akira Taue | AJPW | — | — | — | **$0** | — | $0 |
 | 274 | Alan Martin | USWA | — | — | — | **$0** | — | $0 |
@@ -451,12 +451,14 @@ SHOWS
 | 1991-08-03 | USWA | Nashville · House show (Fairgrounds Arena) | 24 | $2,870 | $0 |
 | 1991-08-03 | FMW | Tsu · Summer tour | 20 | $8,640 | $0 |
 | 1991-08-03 | TWA | Philadelphia · Summer Sizzler II (Penn Hall) | 14 | $3,575 | $0 |
+| 1991-08-04 | CMLL | Mexico City · Domingos de Coliseo (Arena Coliseo) | 26 | $10,400 | $0 |
 
 CHAMPIONS' POOL
 | Date | Promotion | Card | Gate | Pool (3%) | Champions on the card | Each |
 |---|---|---|---|---|---|---|
 | 1991-08-01 | CMLL | Mexico City · Jueves de Coliseo (Arena Coliseo) | $36,720 | $1,101.60 | El Dandy (CMLL Mexican National Light Heavyweight), El Hijo del Santo (CMLL Mexican National Tag Team), Konnan (CMLL Mexican National Heavyweight) | $367.20 |
 | 1991-08-02 | CMLL | Mexico City · Viernes Espectacular, Televisa taping (Arena México) | $189,000 | $5,670.00 | El Hijo del Santo (CMLL Mexican National Tag Team), Konnan (CMLL Mexican National Heavyweight), Volador (CMLL Mexican National Tag Team) | $1,890.00 |
+| 1991-08-04 | CMLL | Mexico City · Domingos de Coliseo (Arena Coliseo) | $42,120 | $1,263.60 | El Hijo del Santo (CMLL Mexican National Tag Team), Volador (CMLL Mexican National Tag Team) | $631.80 |
 | 1991-08-03 | FMW | Tsu · Summer tour | $36,696 | $1,100.88 | Combat Toyoda (FMW WWA World Women's) | $1,100.88 |
 | 1991-08-01 | NJPW | Tokyo, Korakuen Hall · Road to the G1 Climax | $30,600 | $918.00 | Junji Hirata (NJPW IWGP Tag Team), Jushin Liger (NJPW IWGP Junior Heavyweight), Riki Chōshu (NJPW IWGP Heavyweight), Shinya Hashimoto (NJPW IWGP Tag Team) | $229.50 |
 | 1991-08-02 | USWA | Dallas · House show (Convention Center Arena) | $46,200 | $1,386.00 | Bill Dundee (USWA Television), Bret Hart (USWA Unified World Heavyweight), Scott Steiner (USWA World Tag Team), Steve Austin (USWA Southern Heavyweight), Tully Blanchard (USWA World Tag Team) | $277.20 |
@@ -464,10 +466,12 @@ CHAMPIONS' POOL
 | 1991-08-01 | WCW | Springfield, MO · House show (Shrine Mosque) | $14,400 | $432.00 | Nikita Koloff (WCW World Heavyweight), Rick Rude (WCW United States Heavyweight) | $216.00 |
 | 1991-08-02 | WCW | St. Louis, MO · House show (The Arena) | $16,800 | $504.00 | Jimmy Garvin (WCW World Tag Team), Michael Hayes (WCW World Tag Team), Nikita Koloff (WCW World Heavyweight), Rick Rude (WCW United States Heavyweight) | $126.00 |
 | 1991-08-03 | WCW | Kansas City, MO · Saturday Night, live TBS (Municipal Auditorium) | $28,800 | $864.00 | Jimmy Garvin (WCW World Tag Team), Michael Hayes (WCW World Tag Team), Nikita Koloff (WCW World Heavyweight), Rick Rude (WCW United States Heavyweight) | $216.00 |
+| 1991-08-04 | WCW | Topeka, KS · House show (Kansas Expocentre) | $21,600 | $648.00 | Jimmy Garvin (WCW World Tag Team), Michael Hayes (WCW World Tag Team), Nikita Koloff (WCW World Heavyweight), Rick Rude (WCW United States Heavyweight) | $162.00 |
 | 1991-08-02 | WWF | Long Island, NY · House show (Nassau Coliseum) | $141,000 | $4,230.00 | Hulk Hogan (WWF World Heavyweight), Mr. Perfect (WWF Intercontinental Heavyweight) | $2,115.00 |
 | 1991-08-03 | WWF | Indianapolis, IN · House show (Market Square Arena) | $86,800 | $2,604.00 | Mr. Perfect (WWF Intercontinental Heavyweight) | $2,604.00 |
 | 1991-08-03 | USWA | Memphis · Championship Wrestling (live TV) | no gate logged | — | Bill Dundee, Bret Hart, Scott Steiner, Steve Austin, Tully Blanchard | — |
 | 1991-08-03 | WCW | TBS · WCW Power Hour, Ep 2 (Sat morning, TBS) | no gate logged | — | Rick Rude | — |
+| 1991-08-04 | WWF | USA Network · All American Wrestling (Sunday morning) | no gate logged | — | Road Warrior Animal, Road Warrior Hawk | — |
 
 CARDS BEFORE JULY 1991 (career totals only)
 | Date | Promotion | Card | Class | Gate | Paid | Total |
