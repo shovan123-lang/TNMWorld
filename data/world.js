@@ -67,6 +67,8 @@ const SPOTLIGHT = TALENT_FILES[0];
 
 // Headline ticker: newest first. The site shows at most 15, keeping every promotion's newest.
 const TICKER = [
+ ["<b>WWF</b> Hogan pins Slaughter in Pensacola; Tito outlasts the Mountie", "wwf-hogan-pins-slaughter-pensacola-0804"],
+ ["<b>FMW</b> Onita's side wins the barbed-wire six-man; Pogo burns Onita and escapes into the crowd at Nagoya", "fmw-pogo-escapes-nagoya-0804"],
  ["<b>WCW</b> Orndorff wins the vacant TV title over Steiner, feet on the ropes", "wcw-orndorff-tv-title-pro4-0804"],
  ["<b>WCW</b> Topeka: Paul E. can't stop Windham's superplex, but Rude escapes with the U.S. belt", "wcw-rude-escapes-topeka-0804"],
  ["<b>WWF</b> Virgil hurt in parking-lot attack; Piper vs. DiBiase signed for SummerSlam", "wwf-challenge-ep3-0804"],

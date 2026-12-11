@@ -145,7 +145,8 @@ const TITLE_LEDGER = [
    ["7/14/1991","Special referee Jim Duggan: Hogan pinned Sgt. Slaughter with the big leg drop.","**3/4"],
    ["7/21/1991","Hogan pinned the Warlord with the big leg drop in 13:44. Harvey Wippleman interfered; Sid Justice in the Warlord's corner. Maple Leaf Gardens, Toronto.","-*1/2"],
    ["7/26/1991","Flag match: Hogan beat Sgt. Slaughter by taking down the American flag in 20:00. Cow Palace, San Francisco.","**3/4"],
-   ["8/2/1991","House show, Nassau Coliseum: Hogan and Sgt. Slaughter went to a 20:00 time-limit draw.","***"]]}
+   ["8/2/1991","House show, Nassau Coliseum: Hogan and Sgt. Slaughter went to a 20:00 time-limit draw.","***"],
+   ["8/4/1991","House show, Pensacola Civic Center: Hogan pinned Sgt. Slaughter with the Big Leg Drop in 16:49. Slaughter kicked out of the first.","***"]]}
  ]},
  {t:"Intercontinental Heavyweight",L:[
   {c:"Mr. Perfect",cur:1,def:[
