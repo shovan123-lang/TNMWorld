@@ -408,6 +408,10 @@ const MAGS = {
   {id:"MAG_SC91", mag:"Weekly Report", issue:"Summer Crush '91 Tour Special", title:"Chōshu Breaks the STF", d:"1991-07-30", cover:"8/13", pages:8, v:2,
    dek:"The tour special on Summer Crush '91: Chōshu escapes the STF twice to keep the IWGP title over Chono, Mutoh pins Inoki and slaps away the handshake, Sting arrives to save Inoki, Liger keeps the Junior title, and eleven nights for $1,203,600."}
  ],
+ fmw: [
+  {id:"MAG_FMWST91", mag:"Weekly Report", issue:"Summer Tour '91 Tour Special", title:"Pogo Gets Away", d:"1991-08-04", cover:"8/4", pages:5,
+   dek:"The tour special on FMW's Summer Tour: Onita, Fuji and Asako win the barbed-wire six-man at Nagoya Racecourse and Pogo escapes into the crowd, the 35-minute bunkhouse brawl in Kochi at *****1/4, the Kyoki Gundan throw Goto out, and eleven nights for $253,872."}
+ ],
  cmll: [
   {id:"MAG_DDT01", mag:"Dos de Tres", issue:"Año I, No. 1", title:"¡Pelón! Konnan Retiene", d:"1991-07-28", cover:"24 al 28 de julio, 1991", pages:6,
    dek:"The first issue covers the week of July 24 to 28: Konnan keeps the title and shaves Vampiro at Verano de Escándalo, the Guerreros become the first World Trios Champions, Cien Caras says he's next, and the week from El Toreo to Arena Neza."}
