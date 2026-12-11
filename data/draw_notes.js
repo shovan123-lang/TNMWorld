@@ -4,6 +4,33 @@
    title, text. Sections: rise (on the rise), cool (cooling off / lower than the name), watch (ones to watch).
    The numbers on the page (ranks, parts, risers and fallers) come from data/draws.js on their own. */
 const DRAW_NOTES = {
+  "1991-08-05": {
+    title: "Orndorff Is Number One",
+    dek: "Paul Orndorff won the TV title and took the top spot the week WCW's houses fell apart. The WWF's Rockers and Beverly Brothers jump into the top 11, Choshu rides Sumo Hall to sixth, and Konnan slips to seventh without doing much wrong.",
+    paras: [
+      "Paul Orndorff is the new number one at 86.5, up from second. He won the vacant World Television title on WCW Pro on Sunday, beating Rick Steiner with his feet on the ropes, and defended it clean against Tracy Smothers in Topeka that night. He did it in the week WCW's Midwest loop drew 6,800 for four shows, which shows how much the belt and the reaction he gets are worth. Konnan, last week's number one, barely moved and drops to seventh because others jumped past him.",
+      "The story under the top spot is the WWF tag division. Marty Jannetty goes from 92nd to third, Shawn Michaels from 67th to fourth, Beau Beverly from 51st to eighth and Blake Beverly from 69th to 11th. All four worked a full week of house shows and are being seen on TV every weekend. Riki Choshu rode the $440,000 Sumo Hall house from 24th to sixth. Going the other way, El Gigante gives back most of last week's Phoenix jump, from fifth to 35th, and Nikita Koloff drops from 16th to 33rd."
+    ],
+    rise: [
+      {n: "Paul Orndorff", title: "The TV title, and the loudest reaction in WCW", text: "Orndorff beat Rick Steiner for the vacant World Television title on WCW Pro, feet on the ropes (***1/4), and beat Tracy Smothers clean in Topeka that night. His TV score is at the top of the scale, and his star rating jumped with the belt. WCW's houses are small, so he's number one without a big gate behind him."},
+      {n: "Marty Jannetty", title: "From 92nd to third", text: "The Rockers worked Scranton, Hershey, Long Island, Indianapolis and Pensacola, so they have a box-office reading for the first time, and the Prime Time main with Demolition (****) put them all over TV. Jannetty took the pins on Long Island and in Pensacola, and crowds are reacting to him in a way they weren't a month ago. Shawn Michaels is fourth."},
+      {n: "Beau Beverly", title: "The men who took out Virgil", text: "The Beverly Brothers have a box-office reading for the first time after a week of house shows at *** and better, including ***1/2 with the Rockers in Pensacola. The parking-lot attack on Virgil put them on Challenge. Beau is eighth, and Blake is 11th."},
+      {n: "Riki Choshu", title: "$440,000 at Sumo Hall", text: "Choshu kept the IWGP title over Chono in 26:26 (****3/4) in front of 11,000, the biggest house in the world this week. The crowd reaction moved both men: Choshu goes from 24th to sixth, and Chono from 42nd to 21st."},
+      {n: "Mr. Perfect", title: "Three defenses in a week", text: "Perfect beat Owen Hart on Prime Time (****), Jake Roberts on Long Island and Davey Boy Smith in Indianapolis, all with the Perfect-Plex. He goes from 47th to 13th, with Tito at SummerSlam next."},
+      {n: "Ted DiBiase", title: "All over the weekend's TV", text: "The limo promo on All American, the Million Dollar Belt back on Challenge, and Piper vs. DiBiase signed for SummerSlam. DiBiase goes from 146th to 52nd, and Piper from 104th to 62nd."}
+    ],
+    cool: [
+      {n: "El Gigante", title: "One big house, then small ones", text: "Last week's jump came off the Phoenix main event. This week he worked San Antonio and then the Midwest swing, his matches went -*3/4, *1/2, DUD and *, and he drops from fifth to 35th."},
+      {n: "Nikita Koloff", title: "Champion of a cold loop", text: "Koloff headlined four Midwest shows that drew 6,800 between them, and kept the title by DQ again in Topeka. He falls from 16th to 33rd."},
+      {n: "Konnan", title: "Still on top of Mexico", text: "Konnan didn't really go down. His number is nearly the same as last week, but the Verano credit is a week older and six men jumped past him. He's seventh."},
+      {n: "Ron Harris", title: "Small houses", text: "The Bruise Brothers lost the 3/4* tag main in Wilmington and worked WCW's small Kansas City house. Ron drops from 22nd to 72nd, and Don from 21st to 60th."}
+    ],
+    watch: [
+      {n: "Masahiro Chono", title: "The G1 Climax", text: "The G1 starts in Nagoya on 8/7 and ends with three nights at Sumo Hall, 8/9-8/11. Three big houses in a row will move Choshu, Chono, Sting and Mutoh more than anything else."},
+      {n: "El Hijo Del Santo", title: "Out until Acapulco", text: "Santo is 18th, up from 40th, but he tore his meniscus at Arena Coliseo and is out until 8/28. Expect him to slide."},
+      {n: "Tarzan Goto", title: "FMW's best worker this summer", text: "Goto's six FMW matches average about **1/2, on a tour where everything else averaged about 1/4*. FMW is off until Tosu on 8/17, so his number won't move much until then."}
+    ]
+  },
   "1991-07-29": {
     title: "Konnan Takes the Top Spot",
     dek: "Konnan shaved Vampiro in front of 16,200 at Arena México and is the biggest draw in the world this week. Paul Orndorff's TV title run puts him second, El Gigante and One Man Gang jump off the Phoenix house, and Hulk Hogan slips out of first.",
