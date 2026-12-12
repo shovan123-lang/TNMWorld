@@ -197,12 +197,12 @@ SHOWS+=[
   people=["Sam Houston","Tom Prichard","Eric Embry",*NH,"Jamie Dundee","Paul Ellering","Tony Williams","Diamond Studd",
    "Brian Christopher","Mark Canterbury","Honky Tonk Man","Moondog Rex","Eddie Gilbert","Doug Gilbert","Steve Austin","Missy Hyatt"],
   extra={"Johnny Rich":15}),
- dict(p="uswa",d="1991-08-02",show="Dallas · House show (Convention Center Arena)",mult=1,gate=46200,logged=0,
+ dict(p="uswa",d="1991-08-02",show="Dallas · House show (Convention Center Arena)",mult=1,gate=46200,logged=4655,
   people=[*NH,*NK,"Stan Hansen","Rob Zakowski","Kerry Von Erich","Diamond Studd","Jeff Jarrett","Tom Prichard",
    "Scott Steiner","Tully Blanchard","Dirty White Boy","Robert Fuller","Steve Austin","Doug Gilbert","Eddie Gilbert","Missy Hyatt",
    "Jamie Dundee","Andre the Giant","Bill Dundee","Jimmy Valiant","Paul Ellering","Bret Hart","Eric Embry",
    "Ric Flair","Terry Funk","Kevin Von Erich","Dan Spivey"]),
- dict(p="cmll",d="1991-08-02",show="Mexico City · Viernes Espectacular, Televisa taping (Arena México)",mult=1,gate=189000,logged=0,
+ dict(p="cmll",d="1991-08-02",show="Mexico City · Viernes Espectacular, Televisa taping (Arena México)",mult=1,gate=189000,logged=13450,
   people=["Mascarita Sagrada","Espectrito","Pantera Sureña","La Diabólica","Neftaly","Toshiyo Yamada","Lola González","Xóchitl Hamada",
    "Volador","El Hijo Del Santo","Ultimo Dragón","Jerry Estrada","Art Barr","Pierroth Jr",
    "Eddie Guerrero","Chavo Guerrero","Fuerza Guerrera",*BRAZOS,
@@ -211,10 +211,10 @@ SHOWS+=[
  dict(p="asw",d="1991-08-02",show="Bognor Regis · Holiday camp tour, Show 7",mult=1,gate=5000,logged=1920,
   people=["Kendo Nagasaki","Bruce Hart","Fit Finlay","Dave Taylor","Ivan Putski","Danny Boy Collins","Johnny Saint","Dan Kroffat",
    "Steve Regal","Robbie Brookside","Dory Funk Jr.","Bob Backlund","Hector Guerrero"]),
- dict(p="twa",d="1991-08-02",show="Wilmington, DE · Spot show",mult=1,gate=6500,logged=0,  # Bennett and Malenko paid at their FMW rates
+ dict(p="twa",d="1991-08-02",show="Wilmington, DE · Spot show",mult=1,gate=6500,logged=4000,  # Bennett and Malenko paid at their FMW rates
   people=["Bunkhouse Buck","Mr. Sandman","J.T. Smith","Bob Armstrong","Chris Candido",
    "Billy Joe Travis","Buddy Landell","Bad News Brown","Al Snow","Action Jackson","Don Harris","Ron Harris","Austin Idol","Bam Bam Bigelow","Reggie Bennett","Debbie Malenko"]),
- dict(p="gwf",d="1991-08-02",show="Dallas · Global Dome TV taping (Red Zone Ep 2 exclusives + Sportatorium Brawl dark main)",mult=1,gate=0,logged=0,  # no separate gate (Sean); dark main ran as its own FCA card, pay counts
+ dict(p="gwf",d="1991-08-02",show="Dallas · Global Dome TV taping (Red Zone Ep 2 exclusives + Sportatorium Brawl dark main)",mult=1,gate=0,logged=1750,  # no separate gate (Sean); dark main ran as its own FCA card, pay counts
   people=["Jerry Lynn","Doug Somers","Al Perez","Brian Adias","Terry Garvin","Jimmy James","Booker T","Chris Walker"]),
  dict(p="asw",d="1991-07-31",show="Minehead · Holiday camp tour, Show 6",mult=1,gate=5000,logged=0,
   people=["Bruce Hart","Iron Mike Sharpe","Steve Regal","Sonny Beach","Doc Dean","Hector Guerrero","Ivan Putski",
@@ -232,28 +232,28 @@ SHOWS+=[
    "Lola González","Pantera Sureña","Negro Casas","Satánico",
    "Atlantis","Rayo De Jalisco Jr","Ángel Azteca","Cien Caras","Máscara Año 2000","Universo 2000",
    "Konnan",*BRAZOS,"Eddie Guerrero","Chavo Guerrero","Art Barr"]),
- dict(p="uswa",d="1991-08-03",show="Memphis · Championship Wrestling (WMC-TV studio, live)",mult=1,gate=0,logged=0,  # free studio show; segment talent paid as appearances
+ dict(p="uswa",d="1991-08-03",show="Memphis · Championship Wrestling (WMC-TV studio, live)",mult=1,gate=0,logged=3760,  # free studio show; segment talent paid as appearances
   people=["Sam Houston","Diamond Studd","Scott Taylor","Stan Hansen","Eric Embry","Tom Prichard","Kerry Von Erich",
    "Scott Steiner","Tully Blanchard","Brickhouse Brown","Sweet Daddy Falcone","Dirty White Boy","Rex King","Jim Powers",
    "Jeff Jarrett","Dennis Condrey","Terry Funk","Ric Flair","Bret Hart","Steve Austin","Missy Hyatt","Bill Dundee",
    "Paul Ellering","Mark Canterbury","Dan Spivey"],
   extra={"Johnny Rich":15}),
- dict(p="uswa",d="1991-08-03",show="Nashville · House show (Fairgrounds Arena)",mult=1,gate=10000,logged=0,  # 1,000 at $10 projection (estimate)
+ dict(p="uswa",d="1991-08-03",show="Nashville · House show (Fairgrounds Arena)",mult=1,gate=10000,logged=2870,  # 1,000 at $10 projection (estimate)
   people=["Jim Powers","Rob Zakowski",*NH,"Stan Hansen","Scott Taylor","Doug Gilbert","Eddie Gilbert","Diamond Studd",
    "Brickhouse Brown","Mark Canterbury","Moondog Spot","Honky Tonk Man","Jeff Jarrett","Sam Houston","Tom Prichard","Eric Embry",
    "Kerry Von Erich","Dirty White Boy","Ric Flair","Chris Adams","Jamie Dundee","Bill Dundee","Paul Ellering"]),
- dict(p="fmw",d="1991-08-03",show="Tsu · Summer tour",mult=1,gate=36696,logged=0,
+ dict(p="fmw",d="1991-08-03",show="Tsu · Summer tour",mult=1,gate=36696,logged=8640,
   people=["Masashi Honda","Yukihide Ueno","Combat Toyoda","Eriko Tsuchiya","Megumi Kudo","Yukie Nabeno",
    "Katsuji Ueda","The Shooter","Leon Spinks","Boris Gogichashvili","Kevin Sullivan","Sambo Asako",
    "Sabu","The Sheik","Tarzan Goto","The Gladiator","Atsushi Onita","Mitsuhiro Matsunaga","Mr. Pogo","Horace Boulder"]),
- dict(p="fmw",d="1991-08-04",show="Nagoya · Summer tour final (Nagoya Racecourse)",mult=1,gate=27660,logged=0,  # Starr no-showed (not paid); Kurtanidze subbed
+ dict(p="fmw",d="1991-08-04",show="Nagoya · Summer tour final (Nagoya Racecourse)",mult=1,gate=27660,logged=6280,  # Starr no-showed (not paid); Kurtanidze subbed
   people=["Masashi Honda","Yukihide Ueno","Koba Kurtanidze","Jimmy Backlund","Yuki Morimatsu","Kumiko Matsuda",
    "Kevin Sullivan","Katsuji Ueda","Sabu","Akihito Ichihara","Tarzan Goto","Mitsuhiro Matsunaga",
    "Atsushi Onita","Ricky Fuji","Sambo Asako","Mr. Pogo","Horace Boulder","The Gladiator"]),
- dict(p="twa",d="1991-08-03",show="Philadelphia · Summer Sizzler II (Penn Hall)",mult=1,gate=11400,logged=0,  # Bennett paid at her FMW rate
+ dict(p="twa",d="1991-08-03",show="Philadelphia · Summer Sizzler II (Penn Hall)",mult=1,gate=11400,logged=3575,  # Bennett paid at her FMW rate
   people=["Buddy Landell","Mr. Sandman","J.T. Smith","Billy Joe Travis","Reggie Bennett","Debbie Combs","Action Jackson",
    "Bunkhouse Buck","Al Snow","Chris Candido","Tammy Lynn Sytch","Bam Bam Bigelow","Bad News Brown","Austin Idol"]),
- dict(p="cmll",d="1991-08-04",show="Mexico City · Domingos de Coliseo (Arena Coliseo)",mult=1,gate=42120,logged=0,
+ dict(p="cmll",d="1991-08-04",show="Mexico City · Domingos de Coliseo (Arena Coliseo)",mult=1,gate=42120,logged=10400,
   people=["Mascarita Sagrada","Octagoncito","Aguilita Solitaria","Espectrito","Pierrothito","Pequeño Goliath",
    "Toshiyo Yamada","Xóchitl Hamada","Neftaly","La Diabólica",
    "Negro Casas","Felino","Sangre Chicana","Satánico","MS-1","Pierroth Jr",

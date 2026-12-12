@@ -442,17 +442,17 @@ SHOWS
 |---|---|---|---|---|---|
 | 1991-08-01 | FMW | Yokkaichi · Summer tour | 18 | $7,130 | $7,130 |
 | 1991-08-01 | CMLL | Mexico City · Jueves de Coliseo (Arena Coliseo) | 28 | $11,000 | $11,000 |
-| 1991-08-02 | USWA | Dallas · House show (Convention Center Arena) | 29 | $4,655 | $0 |
-| 1991-08-02 | CMLL | Mexico City · Viernes Espectacular, Televisa taping (Arena México) | 32 | $13,450 | $0 |
+| 1991-08-02 | USWA | Dallas · House show (Convention Center Arena) | 29 | $4,655 | $4,655 |
+| 1991-08-02 | CMLL | Mexico City · Viernes Espectacular, Televisa taping (Arena México) | 32 | $13,450 | $13,450 |
 | 1991-08-02 | ASW | Bognor Regis · Holiday camp tour, Show 7 | 13 | $1,920 | $1,920 |
-| 1991-08-02 | TWA | Wilmington, DE · Spot show | 16 | $4,000 | $0 |
-| 1991-08-02 | GWF | Dallas · Global Dome TV taping (Red Zone Ep 2 exclusives + Sportatorium Brawl dark main) | 8 | $1,750 | $0 |
-| 1991-08-03 | USWA | Memphis · Championship Wrestling (WMC-TV studio, live) | 26 | $3,760 | $0 |
-| 1991-08-03 | USWA | Nashville · House show (Fairgrounds Arena) | 24 | $2,870 | $0 |
-| 1991-08-03 | FMW | Tsu · Summer tour | 20 | $8,640 | $0 |
-| 1991-08-04 | FMW | Nagoya · Summer tour final (Nagoya Racecourse) | 18 | $6,280 | $0 |
-| 1991-08-03 | TWA | Philadelphia · Summer Sizzler II (Penn Hall) | 14 | $3,575 | $0 |
-| 1991-08-04 | CMLL | Mexico City · Domingos de Coliseo (Arena Coliseo) | 26 | $10,400 | $0 |
+| 1991-08-02 | TWA | Wilmington, DE · Spot show | 16 | $4,000 | $4,000 |
+| 1991-08-02 | GWF | Dallas · Global Dome TV taping (Red Zone Ep 2 exclusives + Sportatorium Brawl dark main) | 8 | $1,750 | $1,750 |
+| 1991-08-03 | USWA | Memphis · Championship Wrestling (WMC-TV studio, live) | 26 | $3,760 | $3,760 |
+| 1991-08-03 | USWA | Nashville · House show (Fairgrounds Arena) | 24 | $2,870 | $2,870 |
+| 1991-08-03 | FMW | Tsu · Summer tour | 20 | $8,640 | $8,640 |
+| 1991-08-04 | FMW | Nagoya · Summer tour final (Nagoya Racecourse) | 18 | $6,280 | $6,280 |
+| 1991-08-03 | TWA | Philadelphia · Summer Sizzler II (Penn Hall) | 14 | $3,575 | $3,575 |
+| 1991-08-04 | CMLL | Mexico City · Domingos de Coliseo (Arena Coliseo) | 26 | $10,400 | $10,400 |
 
 CHAMPIONS' POOL
 | Date | Promotion | Card | Gate | Pool (3%) | Champions on the card | Each |
@@ -474,6 +474,7 @@ CHAMPIONS' POOL
 | 1991-08-03 | USWA | Memphis · Championship Wrestling (live TV) | no gate logged | — | Bill Dundee, Bret Hart, Scott Steiner, Steve Austin, Tully Blanchard | — |
 | 1991-08-03 | WCW | TBS · WCW Power Hour, Ep 2 (Sat morning, TBS) | no gate logged | — | Rick Rude | — |
 | 1991-08-04 | WWF | USA Network · All American Wrestling (Sunday morning) | no gate logged | — | Road Warrior Animal, Road Warrior Hawk | — |
+| 1991-08-05 | WWF | USA Network · Prime Time Wrestling (USA Network): the round table | no gate logged | — | Hulk Hogan | — |
 
 CARDS BEFORE JULY 1991 (career totals only)
 | Date | Promotion | Card | Class | Gate | Paid | Total |
