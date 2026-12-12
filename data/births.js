@@ -359,6 +359,12 @@ const BIRTHS = {
   "Fuerza Guerrera": "1953-12-13",   // real name not given · https://en.wikipedia.org/wiki/Fuerza_Guerrera
   "Gary Albright": "1963-05-18",   // Gary Mitchell Albright · https://en.wikipedia.org/wiki/Gary_Albright
   "Gen. Adnan": "1939-03-01",   // Adnan Al-Kaissie · https://en.wikipedia.org/wiki/Adnan_Al-Kaissie
+  "Ashura Hara": "1947-01-08",   // Susumu Hara · https://en.wikipedia.org/wiki/Ashura_Hara
+  "Samson Fuyuki": "1960-05-11",   // Hiromichi Fuyuki · https://en.wikipedia.org/wiki/Hiromichi_Fuyuki
+  "Takashi Ishikawa": "1953-02-05",   // Takashi Ishikawa · https://en.wikipedia.org/wiki/Takashi_Ishikawa
+  "Shunji Takano": "1964-02-16",   // Shunji Takano · https://en.wikipedia.org/wiki/Shunji_Takano
+  "Great Kabuki": "1948-09-08",   // Akihisa Mera · https://en.wikipedia.org/wiki/The_Great_Kabuki
+  "Kendo Nagasaki (SWS)": "1948-09-26",   // Kazuo Sakurada · https://en.wikipedia.org/wiki/Kazuo_Sakurada
   "Genichiro Tenryu": "1950-02-02",   // Genichiro Shimada · https://en.wikipedia.org/wiki/Genichiro_Tenryu
   "Giant Baba": "1938-01-23",   // Shohei Baba · https://en.wikipedia.org/wiki/Giant_Baba
   "Giant Haystacks": "1946-10-10",   // Martin Austin Ruane · https://en.wikipedia.org/wiki/Giant_Haystacks

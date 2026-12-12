@@ -402,6 +402,16 @@ PER_NIGHT = {
   "Solar I": (636, []),
   "Super Muneco": (636, []),
  },
+ "wwf": {
+  # Sean, 2026-12-12: SWS imports on joint-tour deals (5 cards) for the WWF/SWS Japan tour are paid per
+  # appearance by the WWF. Tenryu, Kitao and SATO stay on monthly salary. Add each night once it has run.
+  "Great Kabuki": (800, []),
+  "Ashura Hara": (800, []),
+  "Samson Fuyuki": (636, []),
+  "Takashi Ishikawa": (636, []),
+  "Kendo Nagasaki (SWS)": (500, []),
+  "Shunji Takano": (500, []),
+ },
  "ajpw": {
   # Kawada gave notice 7/13; last date Okayama 7/15. Sean, 2026-11-11: paid per appearance, not the tour fee.
   # $1,000 a night = his $14,000 tour fee ÷ 14 nights. Okayama 7/15 was his last night (6 total).
