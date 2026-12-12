@@ -1819,8 +1819,9 @@ function viewHome(){
   const shown=week.filter(e=>weekDays.includes(e.d)).length;
   const weekMore=week.length-shown;
   const lastWeek=E.filter(e=>{const days=(W-dt(e.d))/864e5;return pastE(e) && days>=1 && days<=7 && e.m}).sort((a,b)=>b.d.localeCompare(a.d));
-  const gates=ORDER.map(k=>{const F=typeof FINANCE!=='undefined'&&FINANCE[k];const rows=(F&&Array.isArray(F.rows))?F.rows:[];return [k,rows.filter(r=>String(r.d||'').startsWith('1991-07')&&typeof r.gate==='number').reduce((s,r)=>s+r.gate,0)]}).filter(g=>g[1]>0).sort((a,b)=>b[1]-a[1]);
+  const gates=ORDER.map(k=>{const F=typeof FINANCE!=='undefined'&&FINANCE[k];const rows=(F&&Array.isArray(F.rows))?F.rows:[];return [k,rows.filter(r=>String(r.d||'').startsWith(CUR_MONTH)&&String(r.d)<=WORLD_DATE&&typeof r.gate==='number').reduce((s,r)=>s+r.gate,0)]}).filter(g=>g[1]>0).sort((a,b)=>b[1]-a[1]);
   const maxG=Math.max(...gates.map(g=>g[1]));
+  const ledgerMo=new Date(CUR_MONTH+'-15T12:00:00').toLocaleString('en-US',{month:'long',year:'numeric'});
   const F=FRONT;
   const fst=([p,k,id,t,x])=>`<div class="story sm"><div class="kicker" style="--c:var(--${p})">${esc(k)}</div><h4><a href="#${id}" style="text-decoration:none">${esc(t)}</a></h4><p>${esc(x)}</p></div>`;
   return `
@@ -1864,9 +1865,10 @@ function viewHome(){
       <p style="font-family:var(--cond);font-size:13px" id="lwmore">${lastWeek.length>8?`${lastWeek.length-8} more in the `:'Every result is in the '}<a href="#showarchive">Show Archive →</a></p>
     </div>
     <div>
-      <h2 class="sec">The Ledger <small>July 1991 money</small></h2>
+      <h2 class="sec">The Ledger <small>${ledgerMo} money</small></h2>
+      ${gates.length?'':`<p class="mute" style="font-family:var(--cond);font-size:14px">No gates logged for ${ledgerMo} yet.</p>`}
       ${gates.map(([k,g])=>`<div class="barrow" style="--c:${P[k].c}"><span>${chip(k)}</span><div class="bar" style="width:${(g/maxG*100).toFixed(1)}%"></div><span class="num">$${g.toLocaleString()}</span></div>`).join('')}
-      <p class="mute" style="font-family:var(--cond);font-size:13px;margin-top:6px">Live gates logged for July 1991 so far. TV taping crowds count on the taping date. Pay-per-view buys and merchandise aren't included.</p>
+      <p class="mute" style="font-family:var(--cond);font-size:13px;margin-top:6px">Live gates logged for ${ledgerMo} so far. TV taping crowds count on the taping date. Pay-per-view buys and merchandise aren't included.</p>
       ${(()=>{const t=topEarners(null,5);return t.length?`<h2 class="sec">Top earners <small>${esc(EARNINGS.month)} so far</small></h2>${t.map(([x,v],i)=>`<div style="display:flex;justify-content:space-between;border-bottom:1px dotted var(--soft);padding:4px 0;font-family:var(--cond);font-size:15px"><span>${i+1}. <b>${esc(x.name)}</b> ${x.promos.map(pchip).join('')}</span><span class="num">${eMoney(v)}</span></div>`).join('')}<p style="font-family:var(--cond);font-size:13px;margin-top:6px"><a href="#earnings">Full earnings tracker →</a></p>`:''})()}
       ${talentFileBox()}
     </div>
