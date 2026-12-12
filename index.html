@@ -834,7 +834,7 @@ const P={}, E=[], ARTICLES={}, CONTRACTS={}, FINANCE={}, SITES={}, BANNER_SVG={}
 <script src="data/gwf.js?v=7d95eb10"></script>
 <script src="data/history.js?v=a899718e"></script>
 <script src="data/fin_archive.js?v=a36b2c1a"></script>
-<script src="data/earnings.js?v=2fc5d6c3"></script>
+<script src="data/earnings.js?v=a84abcfa"></script>
 <script src="data/apuestas.js?v=524b7ab1"></script>
 <script src="data/tournaments.js?v=c094dd90"></script>
 <script src="data/ratings.js?v=af99afbb"></script>
@@ -2495,14 +2495,15 @@ function viewMoney(){
 
 /* =========================== TALENT EARNINGS =========================== */
 const EKEY=Object.fromEntries(ORDER.map(k=>[P[k].short,k]));
-let eFilter=new Set(ORDER), eSort='earned', eQ='', eView='month', eTier='all', eAll=false;
+let eFilter=new Set(ORDER), eSort='earned', eQ='', eView='month', eTier='all', eAll=false, eMon=null;
+// eView: 'month' (the World Clock month, live), 'past' (a finished month from EARNINGS.past, picked in the dropdown) or 'career'
 const E_TOP=25;
 // Card position from each person's best contract tier on any roster (EARNINGS.people[].tier, tools/earnings/build.py)
 const E_TIERS=[['all','Everyone',()=>true],['A','Main event',x=>x.role==='Wrestler'&&x.tier==='A'],['B','Upper card',x=>x.role==='Wrestler'&&x.tier==='B'],['C','Midcard',x=>x.role==='Wrestler'&&x.tier==='C'],['DE','Undercard',x=>x.role==='Wrestler'&&(x.tier==='D'||x.tier==='E')],['MS','Managers &amp; staff',x=>x.role!=='Wrestler']];
 // Which column each pay line counts toward
 const E_COL={salary:'salary',show:'shows',tour:'shows',guarantee:'shows',pool:'bonus',bonus:'bonus',due:'due'};
 // Month view sorts on this month's fields; Career view sorts on career fields (all logged pay through the World Clock).
-const E_SORTS={month:[['earned','Paid so far'],['proj','Projected'],['due','Tour fees due'],['shows','Show pay'],['apps','Appearances']],career:[['life','Career earnings'],['prior','Before this month'],['earned','This month'],['lifeBonus','Career bonuses']]};
+const E_SORTS={month:[['earned','Paid so far'],['proj','Projected'],['due','Tour fees due'],['shows','Show pay'],['apps','Appearances']],past:[['ptot','Paid in the month'],['pbonus','Bonuses']],career:[['life','Career earnings'],['prior','Before this month'],['earned','This month'],['lifeBonus','Career bonuses']]};
 const eCareerPromos=x=>{const s=new Set([...Object.keys(x.lifeBy||{}),...x.promos]);return ORDER.filter(k=>s.has(k));};
 const eAllPromos=()=>ORDER.every(k=>eFilter.has(k));
 /* A person's figures for the current filter. With every promotion selected these are the tracker's own totals; with the
@@ -2521,6 +2522,7 @@ function eNums(x){
    The month board only compares within the same month. */
 function eMove(x){
   const R=EARNINGS.ranks; if(!R||!R.prev) return '';
+  if(eView==='past') return '';
   const car=eView==='career', key=car?'c':'m';
   if(!car&&R.prev.month!==R.d.slice(0,7)) return '';
   const now=R[key][x.name], was=R.prev[key][x.name]; if(!now) return '';
@@ -2551,7 +2553,8 @@ function viewEarnings(){
   <h2 class="sec">By promotion <small>Paid so far</small></h2>
   ${(()=>{const mx=Math.max(...byP.map(r=>r[1]),1);return byP.filter(r=>r[1]>0).sort((a,b)=>b[1]-a[1]).map(([k,v,n])=>`<div class="barrow" style="--c:${P[k].c}"><span>${chip(k)}</span><div class="bar" style="width:${(v/mx*100).toFixed(1)}%"></div><span class="num">${eMoney(v)} <span class="mute">· ${n} paid</span></span></div>`).join('')})()}
   <h2 class="sec">Leaderboard <small id="esub"></small></h2>
-  <div class="eview" role="group" aria-label="Leaderboard period">${[['month',esc(X.month)],['career','Entire career']].map(([v,l])=>`<button data-v="${v}" class="${eView===v?'on':''}" aria-pressed="${eView===v}">${l}</button>`).join('')}</div>
+  <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center"><div class="eview" role="group" aria-label="Leaderboard period">${[['month','Month'],['career','Entire career']].map(([v,l])=>{const on=v==='career'?eView==='career':eView!=='career';return `<button data-v="${v}" class="${on?'on':''}" aria-pressed="${on}">${l}</button>`;}).join('')}</div>
+  <label id="emonwrap" style="font-family:var(--cond);font-size:14px;${eView==='career'?'display:none':''}">Month <select id="emonth" style="font:inherit;padding:4px">${[[X.world.slice(0,7),X.month+' (so far)'],...Object.entries(X.past||{}).reverse().map(([m,v])=>[m,v.label])].map(([m,l])=>`<option value="${m}" ${(eMon||X.world.slice(0,7))===m?'selected':''}>${esc(l)}</option>`).join('')}</select></label></div>
   <div class="etier" role="group" aria-label="Card position">${E_TIERS.map(([v,l])=>`<button data-t="${v}" class="${eTier===v?'on':''}" aria-pressed="${eTier===v}">${l}</button>`).join('')}</div>
   <div class="efilters">${ORDER.map(k=>`<button data-f="${k}" class="${eFilter.has(k)?'':'off'}${LOGO[k]?' logo':''}" style="--c:${P[k].c}" title="${P[k].short}">${plabel(k)}</button>`).join('')}</div>
   <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:8px;font-family:var(--cond);font-size:14px">
@@ -2592,6 +2595,7 @@ function poolSection(X){
 }
 function renderEarningsRows(){
   const b=$('#ebody'); if(!b) return; const q=eQ.toLowerCase(), X=EARNINGS, car=eView==='career', mName=String(X.month).split(' ')[0], full=eAllPromos();
+  if(eView==='past') return renderPastRows(q,full);
   const sorts=E_SORTS[eView]; if(!sorts.some(r=>r[0]===eSort)) eSort=sorts[0][0];
   const lab=v=>(sorts.find(r=>r[0]===v)||['',''])[1].replace('Projected',mName+' projected');
   const o=$('#esort'); if(o) o.innerHTML=sorts.map(([v])=>`<option value="${v}" ${eSort===v?'selected':''}>${esc(lab(v))}</option>`).join('');
@@ -2616,18 +2620,43 @@ function renderEarningsRows(){
   if(en) en.textContent=`Tabs sort people by their best contract tier on any roster. The promotion logos narrow the board to that promotion's money${car?' (career bonuses aren\'t split by promotion, so they show "n/a" for anyone who also worked elsewhere)':''}. `+
     (R&&R.prev?(car||R.prev.month===R.d.slice(0,7)?`▲/▼ is the move in overall rank since ${fmt(R.prev.d)}.`:`▲/▼ rank movement on the month board starts a week into ${X.month}; the career board shows it now.`):'Rank movement starts once a week of snapshots is on file.');
 }
+/* A finished month (EARNINGS.past, filed from tools/earnings/lifetime.json when the month closed): final pay by promotion
+   and bonuses per person. No line-by-line detail is kept for closed months. */
+function renderPastRows(q,full){
+  const X=EARNINGS, M=(X.past||{})[eMon]; if(!M){eView='month';return renderEarningsRows();}
+  const sorts=E_SORTS.past; if(!sorts.some(r=>r[0]===eSort)) eSort=sorts[0][0];
+  const lab=v=>(sorts.find(r=>r[0]===v)||['',''])[1].replace('the month',M.label.split(' ')[0]);
+  const o=$('#esort'); if(o) o.innerHTML=sorts.map(([v])=>`<option value="${v}" ${eSort===v?'selected':''}>${esc(lab(v))}</option>`).join('');
+  const sub=$('#esub'); if(sub) sub.textContent=`${M.label}, final`+(full?'':' · '+ORDER.filter(k=>eFilter.has(k)).map(k=>P[k].short).join(', ')+' money only');
+  const h=$('#ehead'); if(h) h.innerHTML=`<tr><th>#</th><th>Name</th><th>Promotions</th><th>Bonuses</th><th>Paid in ${esc(M.label.split(' ')[0])}</th></tr>`;
+  const tf=(E_TIERS.find(t=>t[0]===eTier)||E_TIERS[0])[2];
+  const rows=X.people.map(x=>{const r=M.people[x.name];if(!r)return null;const pk=ORDER.filter(k=>r.by[k]);
+      return [x,{pk,ptot:pk.reduce((a,k)=>a+(eFilter.has(k)?r.by[k]:0),0),pbonus:pk.every(k=>eFilter.has(k))?r.bonus:null,by:r.by}];})
+    .filter(r=>r&&r[1].pk.some(k=>eFilter.has(k))&&r[1].ptot>0&&tf(r[0])&&(!q||r[0].name.toLowerCase().includes(q)))
+    .sort((a,c)=>((c[1][eSort]||0)-(a[1][eSort]||0))||c[1].ptot-a[1].ptot||a[0].name.localeCompare(c[0].name));
+  const shown=(eAll||q)?rows:rows.slice(0,E_TOP), b=$('#ebody');
+  b.innerHTML=shown.map(([x,n],i)=>`<tr class="er" data-i="${X.people.indexOf(x)}"><td class="c-rk">${i+1}</td><td class="c-nm"><b>${esc(x.name)}</b>${x.role!=='Wrestler'?` <span class="mute">${esc(x.role.toLowerCase())}</span>`:''}</td><td class="c-pr">${n.pk.map(pchip).join('')}</td><td class="num">${n.pbonus===null?'<span class="mute" title="Bonuses aren\'t split by promotion">n/a</span>':eMoney(n.pbonus)}</td><td class="num"><b>${eMoney(n.ptot)}</b></td><td class="c-mob num"><b>${eSort==='pbonus'?(n.pbonus===null?'n/a':eMoney(n.pbonus)):eMoney(n.ptot)}</b><small>${esc(lab(eSort))}</small></td></tr>`).join('')||`<tr><td colspan="5" class="mute">Nobody matches.</td></tr>`;
+  const m=$('#emore'); if(m) m.innerHTML=q||rows.length<=E_TOP?(rows.length?`<span class="mute" style="font-family:var(--cond);font-size:13px">${rows.length} ${rows.length===1?'person':'people'}</span>`:'')
+    :`<button class="emore">${eAll?`Show top ${E_TOP} only`:`Show all ${rows.length}`}</button> <span class="mute" style="font-family:var(--cond);font-size:13px">${eAll?'':`Top ${E_TOP} of ${rows.length}`}</span>`;
+  const en=$('#enote'); if(en) en.textContent=`${M.label} is closed: these are the final totals filed at the end of the month, by promotion. Click a name for the split. Bonuses (champions' pool and main-event cuts) aren't split by promotion, so they show "n/a" when the promotion filter leaves out somewhere the person worked.`;
+}
 function bindEarnings(){
   document.querySelectorAll('.efilters button').forEach(b=>b.onclick=()=>{const f=b.dataset.f;eFilter.has(f)?eFilter.delete(f):eFilter.add(f);if(!eFilter.size)ORDER.forEach(k=>eFilter.add(k));b.classList.toggle('off',!eFilter.has(f));document.querySelectorAll('.efilters button').forEach(x=>x.classList.toggle('off',!eFilter.has(x.dataset.f)));renderEarningsRows();});
   const s=$('#esearch'); if(s) s.oninput=()=>{eQ=s.value;renderEarningsRows();};
   const o=$('#esort'); if(o) o.onchange=()=>{eSort=o.value;renderEarningsRows();};
   document.querySelectorAll('.etier button').forEach(b=>b.onclick=()=>{eTier=b.dataset.t;document.querySelectorAll('.etier button').forEach(x=>{const on=x.dataset.t===eTier;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on);});renderEarningsRows();});
   const mo=$('#emore'); if(mo) mo.onclick=ev=>{if(ev.target.closest('button.emore')){eAll=!eAll;renderEarningsRows();}};
-  document.querySelectorAll('.eview button').forEach(b=>b.onclick=()=>{if(eView===b.dataset.v)return;eView=b.dataset.v;eSort=E_SORTS[eView][0][0];
-    document.querySelectorAll('.eview button').forEach(x=>{const on=x.dataset.v===eView;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on);});renderEarningsRows();});
+  const cur=EARNINGS.world.slice(0,7), mv=()=>eMon&&eMon!==cur?'past':'month';
+  const setView=v=>{eView=v;eSort=E_SORTS[eView][0][0];const w=$('#emonwrap');if(w)w.style.display=eView==='career'?'none':'';
+    document.querySelectorAll('.eview button').forEach(x=>{const on=x.dataset.v==='career'?eView==='career':eView!=='career';x.classList.toggle('on',on);x.setAttribute('aria-pressed',on);});renderEarningsRows();};
+  document.querySelectorAll('.eview button').forEach(b=>b.onclick=()=>{const v=b.dataset.v==='career'?'career':mv();if(v!==eView)setView(v);});
+  const ms=$('#emonth'); if(ms) ms.onchange=()=>{eMon=ms.value;setView(mv());};
   const b=$('#ebody'); if(b) b.onclick=ev=>{const tr=ev.target.closest('tr.er'); if(!tr) return;
     const nx=tr.nextElementSibling; if(nx&&nx.classList.contains('ed')){nx.remove();return;}
     const x=EARNINGS.people[+tr.dataset.i];
     const lb=Object.entries(x.lifeBy||{}).filter(r=>r[1]>0).sort((a,c)=>c[1]-a[1]);
+    if(eView==='past'){const r=((EARNINGS.past||{})[eMon]||{people:{}}).people[x.name]||{by:{},bonus:0};
+      tr.insertAdjacentHTML('afterend',`<tr class="ed"><td></td><td colspan="4"><b>${esc(EARNINGS.past[eMon].label)} by promotion:</b> ${ORDER.filter(k=>r.by[k]).map(k=>`${pchip(k)} ${eMoney(r.by[k])}`).join(' &nbsp; ')}${r.bonus?` <span class="mute">· ${eMoney(r.bonus)} of it in bonuses</span>`:''}</td></tr>`);return;}
     const carHead=eView==='career'&&lb.length?`<div style="margin:2px 0 6px"><b>Career by promotion:</b> ${lb.map(([k,v])=>`${pchip(k)} ${eMoney(v)}`).join(' &nbsp; ')}${x.early?` <span class="mute">· includes ${eMoney(x.early)} from ${x.earlyApps} card${x.earlyApps===1?'':'s'} before ${esc((EARNINGS.early||{}).before||EARNINGS.lifeFrom)}</span>`:''}</div><div class="mute">${esc(EARNINGS.month)} pay:</div>`:'';
     tr.insertAdjacentHTML('afterend',`<tr class="ed"><td></td><td colspan="${eView==='career'?7:8}">${carHead}<table><tbody>${x.lines.map(l=>`<tr><td style="white-space:nowrap">${l.kind==='salary'?'To '+fmt(l.d):fmt(l.d)}</td><td>${pchip(l.p)}</td><td>${esc(l.what)}</td><td class="num">${l.kind==='due'?'<span class="mute">due</span> ':''}${eMoney(l.amt)}</td></tr>`).join('')}</tbody></table></td></tr>`);};
   renderEarningsRows();
