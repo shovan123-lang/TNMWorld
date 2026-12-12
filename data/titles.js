@@ -88,7 +88,8 @@ const TITLE_LEDGER = [
   {c:"Bill Dundee",w:"6/21/1991",e:"Friday Night Fights, Nashville",h:"Tournament final: Dundee pinned Brickhouse Brown after a dragon suplex in 3:13.",r:"***",d:43,x:"Lost 8/3/1991",def:[
    ["6/28/1991","Andre the Giant beat Dundee by countout in 12:42.","1/2*"],
    ["7/10/1991","Dundee pinned Chris Adams with the piledriver in 17:10.","**1/2"]]},
-  {c:"Jamie Dundee",w:"8/3/1991",e:"House show, Nashville Fairgrounds",h:"Jamie Dundee, with Paul Ellering, pinned his father Bill Dundee with a flying lariat in 14:07.",r:"****",d:1,cur:1,def:[]}
+  {c:"Jamie Dundee",w:"8/3/1991",e:"House show, Nashville Fairgrounds",h:"Jamie Dundee, with Paul Ellering, pinned his father Bill Dundee with a flying lariat in 14:07.",r:"****",d:2,x:"Vacated 8/5/1991",def:[]},
+  {v:1,w:"8/5/1991",e:"Mid-South Coliseum, Memphis",h:"Vacant: Jamie Dundee left the promotion two days into his reign. New champion To establish."}
  ]}
 ]},
 {id:"wcw",name:"WCW",full:"World Championship Wrestling",home:"Atlanta, GA",c:"#6d6be0",asof:"8/4/1991",url:"https://shovan123-lang.github.io/WCW1/HTML/WELCOME.HTM",titles:[
@@ -264,7 +265,8 @@ const TITLE_LEDGER = [
  {t:"GWF Tag Team",note:"Vacant. No champions yet."},
  {t:"GWF Television",L:[
   {v:1,w:"7/29/1991",e:"Major League Wrestling, Episode 1 (ESPN)",h:"The new GWF Television Title will be decided in an eight-man tournament on ESPN."},
-  {c:"The Patriot",w:"8/2/1991",e:"Major League Wrestling, Episode 5 (ESPN)",h:"Tournament final: The Patriot pinned Gary Young with the Patriot Missile in 10:11. Young replaced the injured Makhan Singh.",r:"*1/2",d:2,cur:1,def:[]}
+  {c:"The Patriot",w:"8/2/1991",e:"Major League Wrestling, Episode 5 (ESPN)",h:"Tournament final: The Patriot pinned Gary Young with the Patriot Missile in 10:11. Young replaced the injured Makhan Singh.",r:"*1/2",d:4,cur:1,def:[
+   ["8/5/1991","MLW Ep. 6 (ESPN, taped 8/2): The Patriot pinned Barry Horowitz with the Patriot Missile in 9:03.","*1/4"]]}
  ]},
  {t:"GWF Light Heavyweight",note:"Vacant. No champion yet."},
  {t:"GWF Texas Heavyweight",note:"Vacant. No champion yet."},

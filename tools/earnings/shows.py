@@ -216,6 +216,8 @@ SHOWS+=[
    "Billy Joe Travis","Buddy Landell","Bad News Brown","Al Snow","Action Jackson","Don Harris","Ron Harris","Austin Idol","Bam Bam Bigelow","Reggie Bennett","Debbie Malenko"]),
  dict(p="gwf",d="1991-08-02",show="Dallas · Global Dome TV taping (Red Zone Ep 2 exclusives + Sportatorium Brawl dark main)",mult=1,gate=0,logged=1750,  # no separate gate (Sean); dark main ran as its own FCA card, pay counts
   people=["Jerry Lynn","Doug Somers","Al Perez","Brian Adias","Terry Garvin","Jimmy James","Booker T","Chris Walker"]),
+ dict(p="gwf",d="1991-08-05",show="ESPN · Major League Wrestling Ep 6 (taped 8/2, Dallas Sportatorium)",mult=1,gate=0,logged=2063,  # air slot, no gate; Jim Cornette's first paid appearance ($288)
+  people=["Stevie Ray","Randy Rhodes","Gary Young","Axl Rotten","Stan Lane","Pvt. Terry Daniels","The Patriot","Barry Horowitz","Jim Cornette"]),
  dict(p="asw",d="1991-07-31",show="Minehead · Holiday camp tour, Show 6",mult=1,gate=5000,logged=0,
   people=["Bruce Hart","Iron Mike Sharpe","Steve Regal","Sonny Beach","Doc Dean","Hector Guerrero","Ivan Putski",
    "Danny Boy Collins","Fit Finlay","Skull Murphy","Robbie Brookside","Dave Taylor","Johnny Saint","Tony St. Clair",
@@ -242,6 +244,11 @@ SHOWS+=[
   people=["Jim Powers","Rob Zakowski",*NH,"Stan Hansen","Scott Taylor","Doug Gilbert","Eddie Gilbert","Diamond Studd",
    "Brickhouse Brown","Mark Canterbury","Moondog Spot","Honky Tonk Man","Jeff Jarrett","Sam Houston","Tom Prichard","Eric Embry",
    "Kerry Von Erich","Dirty White Boy","Ric Flair","Chris Adams","Jamie Dundee","Bill Dundee","Paul Ellering"]),
+ dict(p="uswa",d="1991-08-05",show="Memphis · Coliseum card (Mid-South Coliseum)",mult=1,gate=26000,logged=4695,  # 2,600 at $10 projection (estimate)
+  people=["Scott Taylor","Tony Williams","Andre the Giant","Jimmy Valiant","Mark Canterbury","Robert Fuller","Moondog Spot","Moondog Rex",
+   *NH,"Tom Prichard","Eric Embry","Bret Hart","Kerry Von Erich","Tully Blanchard","Diamond Studd","Steve Austin","Missy Hyatt",
+   "Eddie Gilbert","Doug Gilbert","Stan Hansen","Dan Spivey","Bill Dundee","Brickhouse Brown","Paul Ellering",
+   "Terry Funk","Kevin Von Erich","Ric Flair","Jeff Jarrett","Brian Christopher","Honky Tonk Man"]),
  dict(p="fmw",d="1991-08-03",show="Tsu · Summer tour",mult=1,gate=36696,logged=8640,
   people=["Masashi Honda","Yukihide Ueno","Combat Toyoda","Eriko Tsuchiya","Megumi Kudo","Yukie Nabeno",
    "Katsuji Ueda","The Shooter","Leon Spinks","Boris Gogichashvili","Kevin Sullivan","Sambo Asako",
@@ -405,12 +412,12 @@ PER_NIGHT = {
  "wwf": {
   # Sean, 2026-12-12: SWS imports on joint-tour deals (5 cards) for the WWF/SWS Japan tour are paid per
   # appearance by the WWF. Tenryu, Kitao and SATO stay on monthly salary. Add each night once it has run.
-  "Great Kabuki": (800, []),
-  "Ashura Hara": (800, []),
-  "Samson Fuyuki": (636, []),
-  "Takashi Ishikawa": (636, []),
-  "Kendo Nagasaki (SWS)": (500, []),
-  "Shunji Takano": (500, []),
+  "Great Kabuki": (800, [("1991-08-05","Takasaki · WWF/SWS Night 1")]),
+  "Ashura Hara": (800, [("1991-08-05","Takasaki · WWF/SWS Night 1")]),
+  "Samson Fuyuki": (636, [("1991-08-05","Takasaki · WWF/SWS Night 1")]),
+  "Takashi Ishikawa": (636, [("1991-08-05","Takasaki · WWF/SWS Night 1")]),
+  "Kendo Nagasaki (SWS)": (500, [("1991-08-05","Takasaki · WWF/SWS Night 1")]),
+  "Shunji Takano": (500, [("1991-08-05","Takasaki · WWF/SWS Night 1")]),
  },
  "ajpw": {
   # Kawada gave notice 7/13; last date Okayama 7/15. Sean, 2026-11-11: paid per appearance, not the tour fee.

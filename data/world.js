@@ -1,6 +1,6 @@
 /* TNM World Wrestling Report: world-wide data (world date, ticker, talent exchange, arrivals, departures). */
 
-const WORLD_DATE = "1991-08-05";   // move this forward as the world advances
+const WORLD_DATE = "1991-08-06";   // move this forward as the world advances
 
 const SHARED = [["Bruise Brothers (Ron & Don Harris)", "WCW", "TWA", "Working both for now. WCW Dark Circle. Lost to Landell & Armstrong at Super Summer Sizzler '91."], ["Billy Joe Travis", "TWA", "AJPW", "On the AJPW Summer Action Series (7/5–7/27). Out of the TWA for July."], ["Bam Bam Bigelow", "TWA", "NJPW", "TWA main eventer. Signed with NJPW 7/4 and on the Summer Crush tour through 7/30. Back for TWA 8/2."], ["Rick Rude", "WCW", "AJPW", "Works both. AJPW 7/1, 7/5, 7/9, 7/11 so far. Flew back for Richmond 7/7. Greenville 7/13 and the Bash 7/14 next."], ["Abdullah the Butcher", "WCW", "AJPW", "AJPW 7/1, 7/3, 7/5, 7/9, 7/11. ⚠ Conflict: worked WCW Columbus 7/8 and AJPW Kanazawa 7/9. Pulled from the Bash."], ["Stan Hansen", "USWA", "AJPW", "Shuttles between them. Missed AJPW Niigata 7/7 while in USWA."], ["Dan Spivey", "USWA", "AJPW", "Same shuttle as Hansen. Both join Ellering's USWA stable 7/27."], ["Toshiaki Kawada", "AJPW", "USWA", "USWA deal over: wanted to re-sign, but All Japan asked for him back full-time. Turned down Ellering."], ["Eddie Guerrero", "CMLL", "USWA", "4–0 in CMLL. Not on the USWA July plan after 7/3."], ["El Hijo Del Santo", "CMLL", "USWA", "On both rosters."], ["Jushin Liger", "WCW", "NJPW", "Guest in CMLL Acapulco 7/17, so he misses NJPW Fukuoka 7/18. IWGP Junior Champion. ⚠ Worked NJPW 7/5 and 7/6 while booked in WCW Philly and Atlanta. Sumo Hall title defense vs. El Samurai (replacing the injured Pegasus Kid) depends on WCW dates."], ["Brian Pillman", "WCW", "NJPW", "⚠ Worked NJPW 7/4 and 7/6 around WCW Philly 7/5. Kept off NJPW while he has U.S. dates."], ["Mike Rotunda (IRS)", "WWF", "NJPW", "CMLL Acapulco 7/17 vs. Atlantis. ⚠ IRS in the WWF. Worked NJPW Osaka 7/6, the same night as WWF Anaheim."], ["Owen Hart (Blue Blazer)", "WWF", "NJPW", "CMLL Acapulco 7/17 as the Blazer, then WWF Richfield 7/18. ⚠ Blue Blazer in NJPW 7/4, 7/5, 7/10 around WWF Calgary 7/8 and Edmonton 7/9."], ["Sting", "WCW", "Gave notice to WCW 7/18. Going to NJPW full-time at New Japan's request: G1 Climax in August as the top babyface foreigner, building to Wrestle Kingdom (January 4, 1992, Tokyo Dome). WCW agreed. Last WCW date To establish.", "Listed in NJPW as \"Sting 1992.\" No NJPW dates."], ["El Gigante", "WCW", "NJPW", "NJPW 7/4 and 7/5, WCW Atlanta 7/6. Tight but doable."], ["Great Muta", "WCW", "NJPW", "Same man as Keiji Mutoh (one Talent File). Never booked in both at once: in Japan for New Japan 7/29–8/11 (Morioka, Sumo Hall, G1), off WCW from 7/26. Last WCW date before the trip: San Bernardino 7/25."], ["Big Van Vader", "WCW", "NJPW", "On the NJPW roster. No NJPW dates booked."], ["Masanobu Fuchi", "AJPW", "(NJPW, released)", "Worked NJPW 7/4 and 7/5, then released. AJPW only."], ["Toshiyo Yamada", "CMLL", "Joshi", "Touring CMLL. 2–0, beat Ultimo Dragón and La Diabólica."], ["Black Magic", "CMLL", "ASW", "Foreign rudo in CMLL. Unused by ASW so far; keep him off July ASW Wednesdays."], ["The Lightning Kid", "CMLL", "Power Pro", "CMLL debut 7/12. Power Pro's Power Hour is 7/28."], ["Kevin Sullivan", "FMW", "CMLL?", "Walked out of WCW 7/8 and signed with FMW (50 cards). Debuted on the Summer tour in Sagamihara 7/19: tombstoned Yukihide Ueno and Ricky Fuji, then shook Mr. Pogo's hand. Still talking to CMLL about Gran Prix dates; check before booking him past July."]];
 
@@ -68,6 +68,22 @@ const SPOTLIGHT = TALENT_FILES[0];
 // Headline ticker: newest first. The site shows at most 15, keeping every promotion's newest.
 const TICKER = [
  [
+  "<b>USWA</b> Jamie Dundee quits two days into his TV title reign; the title is vacant",
+  "uswa-observer-coliseum-0805"
+ ],
+ [
+  "<b>USWA</b> Kevin Von Erich trips Jarrett for Funk at the Coliseum; Eddie Gilbert puts his career on the line against Austin",
+  "uswa-texas-takes-coliseum-0805"
+ ],
+ [
+  "<b>GWF</b> Jim Cornette arrives in the GWF in Stan Lane's corner",
+  "gwf-mlw-ep6-0805"
+ ],
+ [
+  "<b>WWF</b> Heenan steals Takasaki: Tenryu pins Perfect, loses on the restart",
+  "wwf-heenan-steals-takasaki-0805"
+ ],
+ [
   "<b>WWF</b> Hogan pins Slaughter in Pensacola; Tito outlasts the Mountie",
   "wwf-hogan-pins-slaughter-pensacola-0804"
  ],
@@ -96,24 +112,8 @@ const TICKER = [
   "cmll-observer-coliseo-0804"
  ],
  [
-  "<b>GWF</b> Perez needs three Perez Slams to beat Adias on Red Zone; Garvin calls out Lane",
-  "gwf-red-zone-ep2-0804"
- ],
- [
-  "<b>WCW</b> Orndorff piledrives Steiner backstage in Kansas City",
-  "wcw-observer-kansas-city-0803"
- ],
- [
   "<b>TWA</b> Snow hands Candido his first loss; Bigelow flattens Idol's hired gun",
   "twa-snow-candido-sizzler-0803"
- ],
- [
-  "<b>FMW</b> Goto wins over Tsu; Pogo's army leaves Onita alone and bleeding",
-  "fmw-onita-alone-tsu-0803"
- ],
- [
-  "<b>USWA</b> Nashville: Jamie Dundee beats his father for the TV title",
-  "uswa-observer-nashville-0803"
  ],
  [
   "<b>ASW</b> Bognor Regis: Nagasaki beats Bruce Hart in eight minutes; Saint opens the Mid-Heavyweight tournament with a win",
@@ -224,49 +224,70 @@ FINANCE._deals = [
 ];
 // Front page: lead, rest of the world, backstage, breaking, booker's desk. Refreshed each time the world clock advances.
 const FRONT = {
- "asOf": "1991-08-05",
+ "asOf": "1991-08-06",
  "lead": {
-  "p": "wcw",
-  "kicker": "WCW · WCW Pro, Episode 4 · August 4",
-  "id": "wcw-orndorff-tv-title-pro4-0804",
-  "title": "Orndorff Takes the TV Title with His Feet on the Ropes",
-  "dek": "Paul Orndorff beat Rick Steiner for the vacant World Television title on WCW Pro, then beat Tracy Smothers clean in Topeka that night.",
+  "p": "wwf",
+  "kicker": "WWF/SWS · Takasaki City Gymnasium · August 5",
+  "id": "wwf-heenan-steals-takasaki-0805",
+  "title": "Tenryu Wins, Then Loses: Heenan Steals Takasaki",
+  "dek": "Genichiro Tenryu pinned Mr. Perfect with the Power Bomb on the first night of the WWF/SWS tour, then lost on a restart when Danny Davis fast-counted the Perfect-Plex.",
   "paras": [
-   "Rick Steiner did most of the work in the tournament final on Sunday's WCW Pro, but Paul Orndorff rolled him up at 14:39 with his feet on the ropes and is the World Television Champion (***1/4). It's the first title Orndorff has held in WCW, a night after he piledrove Steiner on the concrete in Kansas City. That night in Topeka he beat Tracy Smothers with a piledriver in his first defense (***).",
-   "Topeka was the best card of the Midwest swing at ***, but only 1,800 came, for $21,600. Rick Rude kept the U.S. title over Barry Windham (****) after Paul E. shoved Windham off the top, Nikita Koloff kept the World title by DQ over Lex Luger again, and the Enforcers beat FLYIN' Z in their first match. Orndorff is the new number one on the Draw Index."
+   "The WWF's Japan tour with Super World of Sports opened in Takasaki on Monday, and its main event ended twice. Tenryu pinned Mr. Perfect clean with the Power Bomb at 15:09, Bobby Heenan got the match restarted, Perfect bumped Earl Hebner, and Danny Davis ran in to count three on the Perfect-Plex at 16:53 (***1/2). SATO beat Rick Martel clean (***1/2), and the rest of the joint undercard was rough, with the card at ** overall.",
+   "About 4,300 paid an estimated $163,400, plus $12,900 in merchandise, without Hogan, who was in Pensacola Sunday. The SWS side is said to be unhappy that its ace lost on opening night. Tenryu gets Hogan in Yokohama on Friday 8/9, head to head with New Japan's G1 Climax, which opens in Nagoya on Wednesday."
   ]
  },
  "rest": [
   [
-   "wwf",
-   "WWF · Wrestling Challenge",
-   "wwf-challenge-ep3-0804",
-   "Virgil Hurt, Piper Gets DiBiase at SummerSlam",
-   "The Beverlys' parking-lot attack aired Sunday, the Million Dollar Belt is back with DiBiase, and Tunney signed Piper vs. DiBiase. In Pensacola, Hogan pinned Sgt. Slaughter."
+   "uswa",
+   "USWA · Mid-South Coliseum",
+   "uswa-texas-takes-coliseum-0805",
+   "Kevin Does the Dirty Work for Funk",
+   "Kevin Von Erich tripped Jarrett from the apron and Funk's DDT beat Flair & Jarrett. Studd pinned Austin, and Eddie Gilbert put his career on the line for Reunion 8/17."
+  ],
+  [
+   "gwf",
+   "GWF · Major League Wrestling",
+   "gwf-mlw-ep6-0805",
+   "Stan Lane Brings In Jim Cornette",
+   "Lane turned on the Dome and brought out his old Midnight Express manager. The Patriot kept the TV title over Horowitz."
+  ],
+  [
+   "wcw",
+   "WCW · WCW Pro, Episode 4",
+   "wcw-orndorff-tv-title-pro4-0804",
+   "Orndorff Takes the TV Title with His Feet on the Ropes",
+   "Orndorff beat Rick Steiner for the vacant title, then beat Tracy Smothers in Topeka the same night. WCW taped Power Hour and WorldWide in St. Joseph 8/5 before 3,249."
   ],
   [
    "cmll",
    "CMLL · Arena Coliseo",
    "cmll-santo-keeps-belts-coliseo-0804",
    "Santo Keeps the Belts and Leaves on One Leg",
-   "Volador and Santo kept the National tag titles over Estrada and the Love Machine in three falls, but Santo tore his meniscus and is out until Acapulco 8/28."
-  ],
-  [
-   "fmw",
-   "FMW · Nagoya",
-   "fmw-pogo-escapes-nagoya-0804",
-   "Onita's Side Wins the Wire, but Pogo Gets Away",
-   "Onita, Fuji and Asako won the barbed-wire six-man (***3/4) to end the tour. Pogo burned Onita, escaped into the crowd and called FMW his company."
-  ],
-  [
-   "gwf",
-   "GWF · Red Zone",
-   "gwf-red-zone-ep2-0804",
-   "Perez Needs Three Slams to Put Adias Away",
-   "Adias kicked out of the Perez Slam twice on the second Red Zone, and Jerry Lynn went to 3-0."
+   "Volador and Santo kept the National tag titles, but Santo tore his meniscus and is out until Acapulco 8/28."
   ]
  ],
  "backstage": [
+  [
+   "uswa",
+   "USWA · Departures",
+   "uswa-observer-coliseum-0805",
+   "Jamie Dundee Walks Out",
+   "Two days into his first singles title reign, Jamie quit over money and his role. Louisville, Reunion and the Ellering group all need rebooking. Tony Williams also worked his last date."
+  ],
+  [
+   "wwf",
+   "WWF · Japan",
+   "wwf-observer-takasaki-0805",
+   "SWS Not Happy with the Finish",
+   "Tenryu lost on the opening night of the tour that was supposed to make him. Yokohama against the G1 is the real test."
+  ],
+  [
+   "gwf",
+   "GWF · Business",
+   "gwf-observer-mlw-ep6-0805",
+   "Cornette Arrives, the Show Doesn't",
+   "The Dome reacted to Cornette more than to anything in weeks. The show went 1/2*, with a -**** opener."
+  ],
   [
    "wcw",
    "WCW · Topeka",
@@ -282,25 +303,11 @@ const FRONT = {
    "Two power bombs off the top did it. CMLL has to defend the National tag titles without him for eight dates."
   ],
   [
-   "wwf",
-   "WWF · Pensacola",
-   "wwf-observer-pensacola-0804",
-   "Tito Outlasts the Mountie",
-   "Tito caught Jimmy Hart's megaphone and the Mountie walked out for the count-out, 16:18, ***3/4. Duggan finally pinned Mustafa."
-  ],
-  [
    "fmw",
    "FMW · Nagoya",
    "fmw-observer-nagoya-0804",
    "Nagoya Boos Goto",
    "A night after Tsu cheered him, Nagoya booed Goto out after three power bombs on Matsunaga. Mark Starr missed the show."
-  ],
-  [
-   "wwf",
-   "WWF · Business",
-   "wwf-observer-challenge3-0804",
-   "The Virgil Fix Goes on the Air",
-   "Two days after Virgil walked, the WWF had the angle on TV and a better SummerSlam match than the one it lost."
   ],
   [
    "wcw",
@@ -315,43 +322,38 @@ const FRONT = {
    "ajpw-aguayo-signs-0803",
    "All Japan Answers Back: Perro Aguayo Signs",
    "Thirty cards for the UWA star, two days after New Japan took the UWA group. He's off limits to New Japan now."
-  ],
-  [
-   "uswa",
-   "USWA · Business",
-   "uswa-observer-nashville-0803",
-   "Eddie Gilbert Is Leaving; Honky Signs Long Term",
-   "Gilbert's deal was up and he isn't staying. Honky's new deal keeps the August 31 cage with Canterbury."
   ]
  ],
  "breaking": [
   [
-   "wcw-orndorff-tv-title-pro4-0804",
-   "Paul Orndorff is the WCW Television Champion",
-   "He beat Rick Steiner in the tournament final on WCW Pro with his feet on the ropes, and defended it in Topeka the same night."
+   "uswa-observer-coliseum-0805",
+   "Jamie Dundee quits the USWA; the TV title is vacant",
+   "He won it from his father in Nashville on Saturday. His Louisville defense Tuesday has to be rebooked."
   ],
   [
-   "cmll-santo-keeps-belts-coliseo-0804",
-   "El Hijo del Santo tears his meniscus",
-   "He kept the National tag titles at Arena Coliseo but is out until 8/28 in Acapulco."
+   "wwf-heenan-steals-takasaki-0805",
+   "Heenan steals Takasaki",
+   "Tenryu pinned Perfect with the Power Bomb, then lost on the restart to Danny Davis' fast count. Hogan vs. Tenryu is Yokohama 8/9."
   ]
  ],
  "desk": [
+  "<b>Kevin Von Erich and the Outlaws:</b> he tripped Jarrett on Funk's orders and half smiled. Flair saw it. Is he one of them now?",
+  "<b>Lane vs. Garvin:</b> one on one on ESPN Wednesday, and now Jim Cornette is in Lane's corner.",
   "<b>Orndorff, TV champion:</b> his first title in WCW. Steiner did the work in the final and has a neck to tape after Kansas City. Is a rematch next?",
   "<b>Koloff vs. Luger:</b> another DQ in Topeka, Hughes breaking up the pin. Eight matches, no clean finish, and Koloff still has the belt.",
   "<b>Windham after Topeka:</b> he hit the superplex and still lost when Paul E. shoved him off the top. He decked Paul E. for it.",
   "<b>FLYIN' Z after the loss:</b> the Enforcers beat them in their first match. Who gets the Freebirds now?",
   "<b>Piper vs. DiBiase:</b> signed for SummerSlam. Virgil is out with a neck injury and the Million Dollar Belt is back with DiBiase.",
-  "<b>Tito vs. Perfect:</b> Tito has beaten the Mountie twice running. The IC title match is at the Garden on 8/25.",
-  "<b>WWF in Japan:</b> the tour starts in Takasaki on 8/5.",
+  "<b>Tito vs. Perfect:</b> Tito has beaten the Mountie twice running. Perfect's Takasaki win came on a fast count. The IC title match is at the Garden on 8/25.",
+  "<b>Hogan vs. Tenryu, Yokohama 8/9:</b> SWS wants back what Heenan took in Takasaki, and it runs head to head with the G1.",
   "<b>Santo's knee:</b> out until Acapulco 8/28. Do Volador and a substitute defend the tag titles?",
   "<b>Pogo vs. Onita:</b> a street fight at the Tosu festival show 8/17, after Pogo got away in Nagoya.",
   "<b>Which side is Goto on?</b> Tsu cheered him and Nagoya booed him. Goto vs. Big Titan is at Tosu 8/17.",
-  "<b>Tommy Rich, York client:</b> his first match for the Foundation is on the Power Hour taping in St. Joseph 8/5.",
+  "<b>Tommy Rich, York client:</b> his first Foundation match was taped in St. Joseph 8/5 and airs on Power Hour 8/10.",
   "<b>Murdoch & Reed vs. Young Pistols:</b> the Pistols made the save on TBS. The rematch is set for Greensboro 8/10.",
   "<b>Perro Aguayo in All Japan:</b> debut and role To establish.",
-  "<b>Jamie Dundee, TV champion:</b> Bill sat in the corner a long time. The Coliseum is tonight.",
-  "<b>Hot Stuff without Eddie:</b> Eddie Gilbert is leaving the territory. The Austin feud and Reunion 8/17 have to be rebuilt.",
+  "<b>USWA TV title, vacant:</b> Jamie Dundee quit. Louisville 8/6 had him against Brian Christopher; how the title gets filled is To establish.",
+  "<b>Eddie vs. Austin, Loser Leaves Town:</b> Southern title against Eddie's career, Reunion 8/17. Diamond Studd pinned Austin and is next in line.",
   "<b>Canterbury vs. Honky:</b> Canterbury won the dog collar match over Moondog Spot. The cage with Honky is August 31.",
   "<b>Houston's bullrope:</b> Sam Houston named the Texas Bullrope match with Scotty Flamingo for Louisville Tuesday.",
   "<b>Bret's elbow:</b> about ten dates out. Bret vs. Kerry Iron Man II at Reunion 8/17 depends on it.",
