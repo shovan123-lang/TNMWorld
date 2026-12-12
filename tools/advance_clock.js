@@ -47,7 +47,7 @@ try{eb=execFileSync('python3',[path.join(ROOT,'tools','earnings','build.py'),nd]
 const closed=[];{let m=old.slice(0,7);while(m<nd.slice(0,7)){closed.push(m);const y=+m.slice(0,4),n=+m.slice(5,7);m=n===12?(y+1)+'-01':y+'-'+String(n+1).padStart(2,'0');}}
 for(const m of closed){try{say(execFileSync('node',[path.join(ROOT,'tools','finance','close_month.js'),m,'--world',nd,...(dry?['--dry']:[])],{encoding:'utf8'}).trim());}catch(e){say('!! Month close FAILED for '+m+': '+((e.stderr||'')+e.message).trim());}}
 if(dry){ // put the earnings file back the way it was
-  try{execFileSync('git',['checkout','--','data/earnings.js','tools/earnings/earnings.md','tools/earnings/tracker_doc.md','tools/earnings/ledger_summary.md','tools/earnings/lifetime.json'],{cwd:ROOT});}catch(e){}
+  try{execFileSync('git',['checkout','--','data/earnings.js','tools/earnings/earnings.md','tools/earnings/tracker_doc.md','tools/earnings/ledger_summary.md','tools/earnings/lifetime.json','tools/earnings/ranks.json'],{cwd:ROOT});}catch(e){}
 } else {
   try{say(execFileSync('python3',[path.join(ROOT,'tools','cache_bust.py')],{encoding:'utf8'}).trim());}catch(e){say('!! cache_bust failed: '+e.message);}
   // share pages (s/<id>.html) for every story that is out by the new date

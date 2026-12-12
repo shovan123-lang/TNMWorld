@@ -1,4 +1,4 @@
-| # | Name | Promotions | Salary to date | Show pay | Bonuses | **Earned** | Tour fees due | July projected |
+| # | Name | Promotions | Salary to date | Show pay | Bonuses | **Earned** | Tour fees due | Projected |
 |---|---|---|---|---|---|---|---|---|
 | 1 | Hulk Hogan | WWF | $20,161 | — | $4,767 | **$24,928** | — | $24,928 |
 | 2 | The Ultimate Warrior | WWF | $14,516 | — | — | **$14,516** | — | $14,516 |
