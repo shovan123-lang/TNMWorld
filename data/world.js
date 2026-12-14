@@ -233,7 +233,7 @@ const FRONT = {
   "dek": "Sting kicked out of every lariat Riki Choshu threw and the IWGP champion's first G1 match ended in a double count-out at 26:02.",
   "paras": [
    "New Japan's first G1 Climax opened in Nagoya on Wednesday with no winner in the main event. Choshu hit Sting with the Riki lariato more than a dozen times, Sting kicked out of every one that counted, and the fight went to the floor and stayed there until the referee reached twenty. Masahiro Chono made Bam Bam Bigelow tap to the STF in the best match of the night to lead A Block, while Keiji Mutoh and Shinya Hashimoto both won in B Block.",
-   "About 11,000 filled the Aichi Prefectural Gymnasium for an estimated $330,000, in the same week the WWF and SWS tour Japan. Night 2 is Friday at Ryogoku Kokugikan, with Chono against Choshu in the main event, the same night Hogan meets Tenryu in Yokohama."
+   "About 11,000 filled the Aichi Prefectural Gymnasium for $330,000, in the same week the WWF and SWS tour Japan. Night 2 is Friday at Ryogoku Kokugikan, with Chono against Choshu in the main event, the same night Hogan meets Tenryu in Yokohama."
   ]
  },
  "rest": [
