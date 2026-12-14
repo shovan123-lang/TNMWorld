@@ -218,6 +218,8 @@ SHOWS+=[
   people=["Jerry Lynn","Doug Somers","Al Perez","Brian Adias","Terry Garvin","Jimmy James","Booker T","Chris Walker"]),
  dict(p="gwf",d="1991-08-05",show="ESPN · Major League Wrestling Ep 6 (taped 8/2, Dallas Sportatorium)",mult=1,gate=0,logged=2063,  # air slot, no gate; Jim Cornette's first paid appearance ($288)
   people=["Stevie Ray","Randy Rhodes","Gary Young","Axl Rotten","Stan Lane","Pvt. Terry Daniels","The Patriot","Barry Horowitz","Jim Cornette"]),
+ dict(p="gwf",d="1991-08-06",show="ESPN · Major League Wrestling Ep 7 (taped 8/2, Dallas Sportatorium)",mult=1,gate=0,logged=2050,  # air slot, no gate
+  people=["Steve Simpson","The Zebra Kid","John Hawk","Rasta the Voodoo Mon","Adrian Street","Billy Black","Big Bully Busick","Gary Young","Booker T","Stevie Ray","Al Perez"]),
  dict(p="asw",d="1991-07-31",show="Minehead · Holiday camp tour, Show 6",mult=1,gate=5000,logged=0,
   people=["Bruce Hart","Iron Mike Sharpe","Steve Regal","Sonny Beach","Doc Dean","Hector Guerrero","Ivan Putski",
    "Danny Boy Collins","Fit Finlay","Skull Murphy","Robbie Brookside","Dave Taylor","Johnny Saint","Tony St. Clair",
@@ -249,6 +251,11 @@ SHOWS+=[
    *NH,"Tom Prichard","Eric Embry","Bret Hart","Kerry Von Erich","Tully Blanchard","Diamond Studd","Steve Austin","Missy Hyatt",
    "Eddie Gilbert","Doug Gilbert","Stan Hansen","Dan Spivey","Bill Dundee","Brickhouse Brown","Paul Ellering",
    "Terry Funk","Kevin Von Erich","Ric Flair","Jeff Jarrett","Brian Christopher","Honky Tonk Man"]),
+ dict(p="uswa",d="1991-08-06",show="Louisville · House show (Louisville Gardens)",mult=1,gate=16000,logged=3405,  # 1,600 at $10 projection (estimate)
+  people=["The Spellbinder","The Masked Avenger","Brian Christopher","Moondog Spot","Steve Austin","Scott Taylor","Doug Gilbert","Nightmare Danny Davis",
+   "Eddie Gilbert","Dennis Condrey","Honky Tonk Man","Moondog Rex","Mark Canterbury","Stan Hansen","Paul Ellering","Jeff Jarrett",
+   "Kerry Von Erich","Jim Powers","Scott Steiner","Tully Blanchard","Ric Flair","Eric Embry","Tojo Yamamoto","Tom Prichard","Kevin Von Erich",
+   "Sam Houston","Scotty Flamingo"]),
  dict(p="fmw",d="1991-08-03",show="Tsu · Summer tour",mult=1,gate=36696,logged=8640,
   people=["Masashi Honda","Yukihide Ueno","Combat Toyoda","Eriko Tsuchiya","Megumi Kudo","Yukie Nabeno",
    "Katsuji Ueda","The Shooter","Leon Spinks","Boris Gogichashvili","Kevin Sullivan","Sambo Asako",
@@ -401,9 +408,9 @@ PER_NIGHT = {
   # Sean, 2026-12-07: UWA talent signed 8/1 for 20 cards, per appearance at $636 a date
   # (Jim Neidhart's $7,000 tour fee ÷ 11). Add each night once it has run.
   "Canek": (636, []),
-  "Villano III": (636, [("1991-08-01","Korakuen Hall · Road to the G1 Climax")]),
-  "Villano IV": (636, [("1991-08-01","Korakuen Hall · Road to the G1 Climax")]),
-  "Villano V": (636, []),
+  "Villano III": (636, [("1991-08-01","Korakuen Hall · Road to the G1 Climax"),("1991-08-07","Nagoya · G1 Climax Night 1")]),
+  "Villano IV": (636, [("1991-08-01","Korakuen Hall · Road to the G1 Climax"),("1991-08-07","Nagoya · G1 Climax Night 1")]),
+  "Villano V": (636, [("1991-08-07","Nagoya · G1 Climax Night 1")]),
   "Dr. Wagner Jr.": (636, []),
   "Negro Navarro": (636, []),
   "Solar I": (636, []),
