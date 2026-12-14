@@ -473,6 +473,10 @@ POOL_FIX = {
 # before (in the lists above), and the filters below keep the ones dated in MONTH. At the next turnover, run the
 # real advance first (it files the month), then move MONTH/DAYS_IN_MONTH on.
 MONTH = "1991-08"; DAYS_IN_MONTH = 31
+# Salaries paid only in months the wrestler works a date for that promotion: {promotion: {name: regex matched against
+# that month's card match names}}. A month with no date pays nothing. Too Cold Scorpio signed WCW 8/7/91 at $4,000 a
+# month (mid tier C), non-exclusive around his AJPW tours, paid only for months he works WCW dates (Sean, 2026-12-14).
+WORKED_MONTHS_ONLY = {"wcw": {"Too Cold Scorpio": r"Scorpio"}}
 SALARY_START = {"Huracan Castillo Jr.": 3, "Miguel Perez Jr.": 3}   # Caribbean Express signed WCW 8/3/91. July's mid-month starts (Zenk, Mustafa, Maggs) are done; August salaries run from the 1st
 SHOWS = [s for s in SHOWS if s['d'][:7] == MONTH]
 BONUSES = [b for b in BONUSES if b[1][:7] == MONTH]

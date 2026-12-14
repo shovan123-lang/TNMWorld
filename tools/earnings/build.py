@@ -24,6 +24,8 @@ rate={k:{r[1]:r[2] for r in c['rows']} for k,c in C.items()}
 for k in ("wwf","wcw"):
   for t,n,r,note in C[k]['rows']:
     if t=="O": continue
+    wm=getattr(S,'WORKED_MONTHS_ONLY',{}).get(k,{}).get(n)   # paid only in months he works a date here
+    if wm and not any(c['p']==k and c['d'][:7]==S.MONTH and c['d']<=WORLD and any(re.search(wm,m) for m in c['m']) for c in dump['cards']): continue
     end=getattr(S,'SALARY_END',{}).get(k,{}).get(n)   # (last day, why) when the salary stopped mid-month
     last=(int(end[0][8:10]) if end[0][:7]==S.MONTH else (S.DAYS_IN_MONTH if end[0][:7]>S.MONTH else 0)) if end else day
     d=max(0,min(day,last)-S.SALARY_START.get(n,1)+1); amt=r*d/S.DAYS_IN_MONTH
