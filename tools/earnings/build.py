@@ -92,6 +92,8 @@ for s in S.SHOWS:
   R=rate[s['p']]; RB=getattr(S,'RATE_BEFORE',{}).get(s['p'],{})
   base=lambda n:RB[n][1] if n in RB and s['d']<RB[n][0] else R[n]
   pay={n:base(n)*s['mult'] for n in s['people']}; pay.update(s.get('extra',{}))
+  SH=s.get('share',{})   # {name: (fraction, label)}: paid a fraction of base, e.g. lumberjacks at 2/3 (Sean, 2026-12-16)
+  for n,(f,_) in SH.items(): pay[n]=round(base(n)*s['mult']*f,2)
   cut={}
   for pct,names in s.get('main',[])+s.get('semi',[]):
     for n in names: cut[n]=cut.get(n,0)+s['gate']*pct/len(names)
@@ -99,7 +101,7 @@ for s in S.SHOWS:
   for n,v in pay.items():
     c=cut.get(n,0); amt=v+c; tot+=amt
     p=get(n,s['p'],tier.get((s['p'],n),"F")); p["shows"]+=amt; p["apps"]+=1
-    lab=("{}× base (${:,})".format(s['mult'],base(n)) if n in R else s.get("extra_label","enhancement fee"))+(" + ${:,.2f} gate cut".format(c) if c else "")
+    lab=("{} of base (${:,})".format(SH[n][1],base(n)) if n in SH else "{}× base (${:,})".format(s['mult'],base(n)) if n in R else s.get("extra_label","enhancement fee"))+(" + ${:,.2f} gate cut".format(c) if c else "")
     p["lines"].append(dict(p=s['p'],d=s['d'],what=s['show']+" · "+lab,amt=round(amt,2),kind="show"))
   showlist.append(dict(p=s['p'],d=s['d'],show=s['show'],n=len(pay),total=round(tot,2),logged=s['logged']))
 # ---- Weekly guarantees (S.GUARANTEES): top a week's pay up to the floor once the week is over ----

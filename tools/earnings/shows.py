@@ -220,8 +220,10 @@ SHOWS+=[
   people=["Stevie Ray","Randy Rhodes","Gary Young","Axl Rotten","Stan Lane","Pvt. Terry Daniels","The Patriot","Barry Horowitz","Jim Cornette"]),
  dict(p="gwf",d="1991-08-06",show="ESPN · Major League Wrestling Ep 7 (taped 8/2, Dallas Sportatorium)",mult=1,gate=0,logged=2050,  # air slot, no gate
   people=["Steve Simpson","The Zebra Kid","John Hawk","Rasta the Voodoo Mon","Adrian Street","Billy Black","Big Bully Busick","Gary Young","Booker T","Stevie Ray","Al Perez"]),
- dict(p="gwf",d="1991-08-07",show="ESPN · Major League Wrestling Ep 8 (taped 8/2, Dallas Sportatorium)",mult=1,gate=0,logged=2313,  # air slot, no gate; first TNM7 Modern card. Lumberjacks' pay To establish (not counted)
-  people=["Scott Anthony","Brian Adias","Jerry Lynn","Axl Rotten","Al Perez","Barry Horowitz","Stan Lane","Terry Garvin","Jim Cornette"]),
+ dict(p="gwf",d="1991-08-07",show="ESPN · Major League Wrestling Ep 8 (taped 8/2, Dallas Sportatorium)",mult=1,gate=0,logged=3863,  # air slot, no gate; first TNM7 Modern card. 12 lumberjacks at 2/3 of their rate ($1,550; Sean's standing rule 2026-12-16)
+  people=["Scott Anthony","Brian Adias","Jerry Lynn","Axl Rotten","Al Perez","Barry Horowitz","Stan Lane","Terry Garvin","Jim Cornette"],
+  share={n:(2/3,"lumberjack, 2/3") for n in ["Adrian Street","Big Bully Busick","Gary Young","Doug Somers","Stevie Ray","Booker T",
+   "The Patriot","Chris Walker","Steve Simpson","Pvt. Terry Daniels","Randy Rhodes","Jimmy James"]}),
  dict(p="asw",d="1991-08-07",show="Brean Sands · Holiday camp tour, Show 8",mult=1,gate=5000,logged=1570,  # first ASW card in TNM7 Modern
   people=["Dan Kroffat","Tony St. Clair","Black Magic","Hector Guerrero","Steve Regal","Danny Boy Collins","Gary Albright","Dory Funk Jr.",
    "Bob Backlund","Fit Finlay","Kendo Nagasaki"]),
