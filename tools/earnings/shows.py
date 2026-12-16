@@ -220,6 +220,11 @@ SHOWS+=[
   people=["Stevie Ray","Randy Rhodes","Gary Young","Axl Rotten","Stan Lane","Pvt. Terry Daniels","The Patriot","Barry Horowitz","Jim Cornette"]),
  dict(p="gwf",d="1991-08-06",show="ESPN · Major League Wrestling Ep 7 (taped 8/2, Dallas Sportatorium)",mult=1,gate=0,logged=2050,  # air slot, no gate
   people=["Steve Simpson","The Zebra Kid","John Hawk","Rasta the Voodoo Mon","Adrian Street","Billy Black","Big Bully Busick","Gary Young","Booker T","Stevie Ray","Al Perez"]),
+ dict(p="gwf",d="1991-08-07",show="ESPN · Major League Wrestling Ep 8 (taped 8/2, Dallas Sportatorium)",mult=1,gate=0,logged=2313,  # air slot, no gate; first TNM7 Modern card. Lumberjacks' pay To establish (not counted)
+  people=["Scott Anthony","Brian Adias","Jerry Lynn","Axl Rotten","Al Perez","Barry Horowitz","Stan Lane","Terry Garvin","Jim Cornette"]),
+ dict(p="asw",d="1991-08-07",show="Brean Sands · Holiday camp tour, Show 8",mult=1,gate=5000,logged=1570,  # first ASW card in TNM7 Modern
+  people=["Dan Kroffat","Tony St. Clair","Black Magic","Hector Guerrero","Steve Regal","Danny Boy Collins","Gary Albright","Dory Funk Jr.",
+   "Bob Backlund","Fit Finlay","Kendo Nagasaki"]),
  dict(p="asw",d="1991-07-31",show="Minehead · Holiday camp tour, Show 6",mult=1,gate=5000,logged=0,
   people=["Bruce Hart","Iron Mike Sharpe","Steve Regal","Sonny Beach","Doc Dean","Hector Guerrero","Ivan Putski",
    "Danny Boy Collins","Fit Finlay","Skull Murphy","Robbie Brookside","Dave Taylor","Johnny Saint","Tony St. Clair",
@@ -256,6 +261,10 @@ SHOWS+=[
    "Eddie Gilbert","Dennis Condrey","Honky Tonk Man","Moondog Rex","Mark Canterbury","Stan Hansen","Paul Ellering","Jeff Jarrett",
    "Kerry Von Erich","Jim Powers","Scott Steiner","Tully Blanchard","Ric Flair","Eric Embry","Tojo Yamamoto","Tom Prichard","Kevin Von Erich",
    "Sam Houston","Scotty Flamingo"]),
+ dict(p="uswa",d="1991-08-07",show="Evansville · Mid-South Showcase Ep 3 (TV taping)",mult=1,gate=14400,logged=3025,  # 1,800 at $8 projection (estimate)
+  people=["Sam Houston","Diamond Studd","Steve Austin","Missy Hyatt","Stan Hansen","Dan Spivey","Paul Ellering","The Spellbinder","The Masked Avenger",
+   "Bill Dundee","Brian Christopher","Kerry Von Erich","Rob Zakowski","Miss Texas","Terri Power","Ric Flair","Tom Prichard","Kevin Von Erich","Terry Funk"],
+  extra={"Jody Burt":15,"Jan Vang":15}),
  dict(p="fmw",d="1991-08-03",show="Tsu · Summer tour",mult=1,gate=36696,logged=8640,
   people=["Masashi Honda","Yukihide Ueno","Combat Toyoda","Eriko Tsuchiya","Megumi Kudo","Yukie Nabeno",
    "Katsuji Ueda","The Shooter","Leon Spinks","Boris Gogichashvili","Kevin Sullivan","Sambo Asako",
