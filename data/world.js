@@ -233,7 +233,7 @@ const FRONT = {
   "dek": "Terry Garvin made Stan Lane submit to the Garvin-Lock in a lumberjack match, the best match the GWF has had on ESPN.",
   "paras": [
    "A day after the weakest hour of its run, the GWF put out its best. Stan Lane had Jim Cornette on the apron, half the lumberjacks on his side and the Savate Kick for a near fall, and still tapped to the Garvin-Lock in the middle of the ring at 9:51. Scotty Anthony debuted for The Cartel with a piledriver on Brian Adias, then broke his right wrist going after Adias after the bell. He's out until about mid-October.",
-   "There's no gate on an ESPN air date, but the show came in at ***, with the main event at ****1/4, and it was the first GWF card run on the new TNM7 Modern system. Garvin is now the top babyface in the Dome; what Lane and Cornette do after a clean submission loss is the open question. Jerry Lynn is 4-0 and Al Perez is still waiting on the vacant North American title."
+   "There's no gate on an ESPN air date, but the show came in at ***, with the main event at ****1/4. Garvin is now the top babyface in the Dome; what Lane and Cornette do after a clean submission loss is the open question. Jerry Lynn is 4-0 and Al Perez is still waiting on the vacant North American title."
   ]
  },
  "rest": [
@@ -293,7 +293,7 @@ const FRONT = {
    "All Star · Business",
    "asw-observer-brean-0807",
    "Eight Camps, Eight Sellouts",
-   "Brean Sands made it $40,000 in sold-show fees. The new system rated the card ****1/4; take it with a grain of salt."
+   "Brean Sands made it $40,000 in sold-show fees. The card rated ****1/4, the best of the summer."
   ],
   [
    "njpw",
