@@ -250,3 +250,12 @@ P.gwf.stories.unshift(["Lane Says Nothing", "Jim Cornette told Boni Blackstone o
 P.gwf.stories.unshift(["One Apiece", "Chris Walker pinned G.I. Bro with the powerslam on MLW Ep. 9 (8/8), evening it with the Ebony Experience after the Sportatorium Brawl.", "gwf-mlw-ep9-0808"]);
 (function(){if(Array.isArray(P.gwf.desk))P.gwf.desk.unshift("MLW Ep. 9 aired on ESPN 8/8 (taped 8/2): show **1/4. Walker & Simpson d. Ebony Experience (Walker pins G.I. Bro) **1/2; Busick d. James ***; Daniels d. Somers *1/4 (Sherri at ringside). Cornette promo, Lane silent. No injuries. Payroll $2,163.");})();
 P.gwf.status = "ONE APIECE. On Major League Wrestling Ep. 9 (ESPN, Thu 8/8, taped 8/2), Chris Walker pinned G.I. Bro to even it with the Ebony Experience. Jim Cornette said Stan Lane never quit to Terry Garvin and promised this is not over; Lane walked off without a word. Scotty Anthony's wrist is broken, out until about mid-October. Show **1/4. Next: Ep. 10, Fri 8/9.";
+/* 12/16/2026 card-money audit (Sean: every card and recap carries attendance, gate and merch). tapedAt points an air-date episode at its taping, whose crowd shows on the card (counted once, at the taping). */
+(function(){const e=E.find(x=>x.p==="gwf"&&x.d==="1991-08-07"&&/Ep 8\b/.test(x.type||""));if(e&&e.n)e.n=e.n.filter(s=>!/TNM|Modern/.test(s));})();
+(function(){const T=[["1991-07-28", "Red Zone, Ep 1", ["1991-07-26", "Dallas"]], ["1991-07-29", "Ep 1 ", ["1991-07-26", "Dallas"]], ["1991-07-30", "Ep 2 ", ["1991-07-26", "Dallas"]], ["1991-07-31", "Ep 3 ", ["1991-07-26", "Dallas"]], ["1991-08-01", "Ep 4 ", ["1991-07-26", "Dallas"]], ["1991-08-02", "Major League Wrestling, Ep 5 ", ["1991-07-26", "Dallas"]]];T.forEach(([d,re,src])=>{const e=E.find(x=>x.p==="gwf"&&x.d===d&&new RegExp(re).test(x.type||""));if(e&&!e.gate)e.tapedAt=src;});})();
+
+/* 12/16/2026 card-money audit: recap fact boxes carry attendance, gate and merch (from the show's finance row). */
+(function(){const F={"gwf-global-dome-opens-0726": [["Red Zone main", "Adrian Street d. Gary Young (sleeper), 10:25"], ["Dark main", "Walker & Simpson vs. Ebony Experience, double count-out"], ["Crowd", "3,060"], ["Gate", "$21,420"], ["Merch", "$1,530"]]};for(const id in F)if(ARTICLES[id])ARTICLES[id].facts=F[id];})();
+
+/* 12/16/2026: the site talks storylines only (Sean's rule), so card notes drop simulator references. */
+(function(){const RX=/\s*Card \d+ in TNM\./g;E.forEach(e=>{if(Array.isArray(e.n))e.n=e.n.map(s=>typeof s==="string"?s.replace(RX,"").replace(/ \(card \d+ in TNM\)/g,"").trim():s).filter(s=>s!=="");});})();

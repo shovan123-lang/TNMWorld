@@ -23,3 +23,9 @@ Object.assign(ARTICLES, {"pp-observer-power-hour-0728": {"airs": "1991-07-28", "
 
 /* 7/30/1991 advance: the Power Hour that aired 7/28 is the 7/2 taping, already paid in the earnings tracker (shows.py, 1991-07-02). */
 (function(){const e=E.find(x=>x.p==="pp"&&x.d==="1991-07-28"&&/Power Hour/.test(x.type||""));if(e)e.paidAt="1991-07-02";})();
+
+/* 12/16/2026 card-money audit (Sean: every card and recap carries attendance, gate and merch). tapedAt points an air-date episode at its taping, whose crowd shows on the card (counted once, at the taping). */
+(function(){[["1991-05-10","425 · $2,125"],["1991-06-30","350 · $1,750"]].forEach(([d,gt])=>{const e=E.find(x=>x.p==="pp"&&x.d===d);if(e&&!/\$/.test(e.gate||""))e.gate=gt;});})();
+
+/* 12/16/2026 card-money audit: recap fact boxes carry attendance, gate and merch (from the show's finance row). */
+(function(){const F={"pp-observer-power-hour-0728": [["Venue", "Fairgrounds, Nashville, TN"], ["Date", "July 28, 1991 · Card 3"], ["Attendance", "200"], ["Average ticket", "$5.00"], ["Gate", "$1,000"], ["Merch", "$100"], ["Card rating", "*3/4"], ["Best match", "Lightning Kid vs. Judge Dread, ***1/2"]]};for(const id in F)if(ARTICLES[id])ARTICLES[id].facts=F[id];})();

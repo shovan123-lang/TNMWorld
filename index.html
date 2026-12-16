@@ -1053,6 +1053,17 @@ document.addEventListener('click',ev=>{if(!ev.target.closest('nav.main'))documen
 document.addEventListener('keydown',ev=>{if(ev.key==='Escape'){document.querySelectorAll('nav.main .dd.open').forEach(o=>o.classList.remove('open'));if(document.activeElement)document.activeElement.blur();}});
 
 /* =========================== COMPONENTS =========================== */
+/* Card money line (Sean's rule: every card shows attendance, gate and merch). Merch comes from the show's FINANCE row
+   (same promotion, date and city). An air-date episode with tapedAt:["YYYY-MM-DD","City"] shows its taping crowd instead,
+   labelled as counted at the taping, so nothing is counted twice. */
+function finRowOf(p,d,city){const F=typeof FINANCE!=='undefined'&&FINANCE[p];if(!F||!Array.isArray(F.rows))return null;const c=String(city||'').split(/[,(]/)[0].trim().toLowerCase();if(!c)return null;return F.rows.find(r=>r.d===d&&String(r.show||'').toLowerCase().includes(c))||null;}
+function merchTxt(r){return r&&typeof r.merch==='number'&&r.merch>0?'Merch $'+r.merch.toLocaleString('en-US'):'';}
+function gateLine(e){
+  if(e.gate) return [e.gate,merchTxt(finRowOf(e.p,e.paidAt||e.d,e.city))].filter(Boolean).join(' · ');
+  if(Array.isArray(e.tapedAt)){const [td,tc]=e.tapedAt,src=E.find(x=>x.p===e.p&&x.d===td&&x.gate&&String(x.city||'').toLowerCase().startsWith(String(tc).toLowerCase()));
+    if(src) return `Taping crowd ${fmt(td)}, ${tc}: `+[src.gate,merchTxt(finRowOf(src.p,src.d,src.city))].filter(Boolean).join(' · ');}
+  return '';
+}
 function showCard(e,opts={}){
   const past=pastE(e), today=!past&&isToday(e.d);
   const label = past?'Results':(today?'Tonight':'Booked');
@@ -1063,7 +1074,7 @@ function showCard(e,opts={}){
   }).join('');
   return `<article class="show" style="--c:${P[e.p].c}">
     <header><div>${opts.chip?chip(e.p)+' ':''}${evIcon(e)?`<img class="evicon" src="${evIcon(e)}" alt="">`:''}<b>${esc(e.type)}</b>${e.plan?'<span class="flag plan">plan</span>':''}</div>
-    <span>${fmt(e.d)} · ${esc([e.city,e.venue].filter(Boolean).join(', '))}${e.gate?' · '+esc(e.gate):''}${e.rate&&past?' · Card '+esc(e.rate):''}${past&&tvLabel(e)?' · '+tvLabel(e):''} · <b style="font-family:var(--cond);font-size:13px;color:${past?'var(--mute)':'var(--red)'}">${label}</b></span></header>
+    <span>${fmt(e.d)} · ${esc([e.city,e.venue].filter(Boolean).join(', '))}${gateLine(e)?' · '+esc(gateLine(e)):''}${e.rate&&past?' · Card '+esc(e.rate):''}${past&&tvLabel(e)?' · '+tvLabel(e):''} · <b style="font-family:var(--cond);font-size:13px;color:${past?'var(--mute)':'var(--red)'}">${label}</b></span></header>
     ${rows?`<div class="tbl-wrap"><table><thead><tr><th>Match</th><th>${past?'Result':'Finish'}</th>${opts.ratings!==false?'<th>Rating</th>':''}</tr></thead><tbody>${rows}</tbody></table></div>`:''}
     ${e.taped?`<div class="notes"><b>${esc(e.taped)}</b></div>`:''}
     ${e.n?`<div class="notes"><ul>${e.n.map(x=>`<li>${past?esc(x):`<span class="spoil">${esc(x)}</span>`}</li>`).join('')}</ul></div>`:''}
@@ -3331,7 +3342,7 @@ let _hResize;window.addEventListener('resize',()=>{clearTimeout(_hResize);_hResi
 function showRow(e,withDate,withIcon){
   const best=e=>(e.m||[]).filter(x=>x[2]).map(x=>[x,starVal(x[2])]).filter(x=>x[1]!==null).sort((a,b)=>b[1]-a[1])[0];
   return (()=>{const b=best(e);return `<div class="ev ${e.big?'big':''}">${withDate?`<span class="lwd">${fmt(e.d)}</span>`:''}${chip(e.p)}${withIcon&&evIcon(e)?`<img class="evicon" src="${evIcon(e)}" alt="">`:''}<b>${esc(e.type)}</b> <span class="mute">· ${esc([e.city,e.venue].filter(Boolean).join(', '))}</span>${e.rate?` <span class="num arate">${esc(e.rate)}</span>`:''}
-    <div class="adet">${e.gate?`<span>${esc(e.gate)}</span>`:''}${tvLabel(e)?`<span>${tvLabel(e)}</span>`:''}${b?`<span>Best: ${esc(b[0][0])} ${esc(b[0][2])}</span>`:''}${(e.reads||[]).filter(r=>ARTICLES[r[1]]).map(r=>`<a href="#${r[1]}">${esc(r[0])}</a>`).join('')}${e.link&&SITES[e.p]?siteLink(e.p,e.link,'Full show →'):''}</div></div>`})();
+    <div class="adet">${gateLine(e)?`<span>${esc(gateLine(e))}</span>`:''}${tvLabel(e)?`<span>${tvLabel(e)}</span>`:''}${b?`<span>Best: ${esc(b[0][0])} ${esc(b[0][2])}</span>`:''}${(e.reads||[]).filter(r=>ARTICLES[r[1]]).map(r=>`<a href="#${r[1]}">${esc(r[0])}</a>`).join('')}${e.link&&SITES[e.p]?siteLink(e.p,e.link,'Full show →'):''}</div></div>`})();
 }
 /* Shows grouped by month, then by day, newest first (the Show Archive format). */
 function archiveMonths(shows){
