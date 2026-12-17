@@ -224,6 +224,9 @@ SHOWS+=[
   people=["Scott Anthony","Brian Adias","Jerry Lynn","Axl Rotten","Al Perez","Barry Horowitz","Stan Lane","Terry Garvin","Jim Cornette"],
   share={n:(2/3,"lumberjack, 2/3") for n in ["Adrian Street","Big Bully Busick","Gary Young","Doug Somers","Stevie Ray","Booker T",
    "The Patriot","Chris Walker","Steve Simpson","Pvt. Terry Daniels","Randy Rhodes","Jimmy James"]}),
+ dict(p="gwf",d="1991-08-08",show="ESPN · Major League Wrestling Ep 9 (taped 8/2, Dallas Sportatorium)",mult=1,gate=0,logged=2163,  # air slot, no gate; second TNM Modern GWF card. Lane in the Cornette segment; Sherri ringside for Somers (Site to-do)
+  people=["Pvt. Terry Daniels","Doug Somers","Sensational Sherri","Big Bully Busick","Jimmy James","Jim Cornette","Stan Lane",
+   "Chris Walker","Steve Simpson","Booker T","Stevie Ray"]),
  dict(p="asw",d="1991-08-07",show="Brean Sands · Holiday camp tour, Show 8",mult=1,gate=5000,logged=1570,  # first ASW card in TNM7 Modern
   people=["Dan Kroffat","Tony St. Clair","Black Magic","Hector Guerrero","Steve Regal","Danny Boy Collins","Gary Albright","Dory Funk Jr.",
    "Bob Backlund","Fit Finlay","Kendo Nagasaki"]),
