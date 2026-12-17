@@ -214,7 +214,7 @@ SHOWS+=[
  dict(p="twa",d="1991-08-02",show="Wilmington, DE · Spot show",mult=1,gate=6500,logged=4000,  # Bennett and Malenko paid at their FMW rates
   people=["Bunkhouse Buck","Mr. Sandman","J.T. Smith","Bob Armstrong","Chris Candido",
    "Billy Joe Travis","Buddy Landell","Bad News Brown","Al Snow","Action Jackson","Don Harris","Ron Harris","Austin Idol","Bam Bam Bigelow","Reggie Bennett","Debbie Malenko"]),
- dict(p="gwf",d="1991-08-02",show="Dallas · Global Dome TV taping (Red Zone Ep 2 exclusives + Sportatorium Brawl dark main)",mult=1,gate=0,logged=1750,  # no separate gate (Sean); dark main ran as its own FCA card, pay counts
+ dict(p="gwf",d="1991-08-02",show="Dallas · Global Dome TV taping (Red Zone Ep 2 exclusives + Sportatorium Brawl dark main)",mult=1,gate=12600,logged=1750,  # 1,800 at $7 (estimate, Sean OK 12/17); dark main ran as its own FCA card, pay counts
   people=["Jerry Lynn","Doug Somers","Al Perez","Brian Adias","Terry Garvin","Jimmy James","Booker T","Chris Walker"]),
  dict(p="gwf",d="1991-08-05",show="ESPN · Major League Wrestling Ep 6 (taped 8/2, Dallas Sportatorium)",mult=1,gate=0,logged=2063,  # air slot, no gate; Jim Cornette's first paid appearance ($288)
   people=["Stevie Ray","Randy Rhodes","Gary Young","Axl Rotten","Stan Lane","Pvt. Terry Daniels","The Patriot","Barry Horowitz","Jim Cornette"]),
