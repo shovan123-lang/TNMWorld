@@ -259,3 +259,8 @@ P.gwf.status = "ONE APIECE. On Major League Wrestling Ep. 9 (ESPN, Thu 8/8, tape
 
 /* 12/16/2026: the site talks storylines only (Sean's rule), so card notes drop simulator references. */
 (function(){const RX=/\s*Card \d+ in TNM\./g;E.forEach(e=>{if(Array.isArray(e.n))e.n=e.n.map(s=>typeof s==="string"?s.replace(RX,"").replace(/ \(card \d+ in TNM\)/g,"").trim():s).filter(s=>s!=="");});})();
+
+/* 12/17/2026 (Sean picked the estimate on the decision card): Dallas 8/2 taping gets its own crowd. 1,800 paid at $7 = $12,600 (estimate, about 60% of the 3,060 debut crowd); merch 50 cents a head. MLW Eps 6-10 and Red Zone Ep 2 show this taping crowd. */
+(function(){const e=E.find(x=>x.p==="gwf"&&x.d==="1991-08-02"&&/TV taping, Week 2/.test(x.type||""));if(e){e.gate="1,800 · $12,600";if(Array.isArray(e.n))e.n=e.n.map(s=>/^Same building as the week's taping crowd; no separate gate\.?$/.test(s)?"1,800 paid at $7 = $12,600 (estimate; no real figure), plus $900 merchandise (50 cents a head).":s);}
+const T=[["1991-08-04","Red Zone, Ep 2"],["1991-08-05","Ep 6 "],["1991-08-06","Ep 7 "],["1991-08-07","Ep 8 "],["1991-08-08","Ep 9 "],["1991-08-09","Ep 10 "]];T.forEach(([d,re])=>{const x=E.find(y=>y.p==="gwf"&&y.d===d&&(y.type||"").includes(re));if(x&&!x.gate)x.tapedAt=["1991-08-02","Dallas"];});})();
+FINANCE.gwf.rows.push({"d": "1991-08-02", "show": "Dallas · TV taping, Week 2 (Sportatorium)", "cls": "TV taping", "gate": 12600, "att": 1800, "merch": 900, "payroll": 1750, "note": "1,800 paid at $7 (estimate, about 60% of the 3,060 debut crowd; Sean OK'd 12/17); merch 50 cents a head"});
