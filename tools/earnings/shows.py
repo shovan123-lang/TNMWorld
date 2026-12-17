@@ -287,6 +287,17 @@ SHOWS+=[
    "Negro Casas","Felino","Sangre Chicana","Satánico","MS-1","Pierroth Jr",
    "Volador","El Hijo Del Santo","Jerry Estrada","Art Barr",
    "Atlantis","Rayo De Jalisco Jr","Octagón","Cien Caras","Máscara Año 2000","Universo 2000"]),
+ dict(p="cmll",d="1991-08-09",show="Mexico City · Viernes Espectacular, Televisa taping (Arena México)",mult=1,gate=209250,logged=13150,  # 15,500 at $13.50 (estimate)
+  people=["Mascarita Sagrada","Octagoncito","Aguilita Solitaria","Espectrito","Pierrothito","Pequeño Goliath",
+   "Pantera Sureña","Neftaly","Toshiyo Yamada","Lola González",
+   "Volador","Ultimo Dragón","Atlantis","Art Barr","Jerry Estrada","Pierroth Jr",
+   "Máscara Año 2000","Universo 2000","Black Magic","Sangre Chicana","Ángel Azteca","Rayo De Jalisco Jr",
+   "Eddie Guerrero","Chavo Guerrero","Fuerza Guerrera",*BRAZOS,
+   "Konnan","Octagón","El Dandy","Cien Caras","Masakre","Satánico"]),
+ dict(p="gwf",d="1991-08-09",show="ESPN · Major League Wrestling Ep 10 (taped 8/2, Dallas Sportatorium)",mult=1,gate=0,logged=1900,  # air slot, no gate
+  people=["John Hawk","Billy Black","Rasta the Voodoo Mon","The Zebra Kid","The Patriot","Adrian Street","Terry Garvin","Al Perez"]),
+ dict(p="gwf",d="1991-08-09",show="Dallas · Global Dome TV taping (Red Zone Ep 3 exclusives + dark main)",mult=1,gate=11200,logged=2000,  # 1,600 at $7 (estimate)
+  people=["Jerry Lynn","Barry Horowitz","Big Bully Busick","Randy Rhodes","Al Perez","Gary Young","Chris Walker","Steve Simpson","Booker T","Stevie Ray"]),
 ]
 
 # ---- Salaried promotions (WWF, WCW): salary accrues day by day through the world date.
@@ -421,24 +432,24 @@ PER_NIGHT = {
   "Michiyoshi Ohara": (275, [("1991-07-30","Sumo Hall · Summer Crush final"),("1991-08-01","Korakuen Hall · Road to the G1 Climax")]),
   # Sean, 2026-12-07: UWA talent signed 8/1 for 20 cards, per appearance at $636 a date
   # (Jim Neidhart's $7,000 tour fee ÷ 11). Add each night once it has run.
-  "Canek": (636, []),
+  "Canek": (636, [("1991-08-09","Ryogoku Kokugikan · G1 Climax Night 2")]),
   "Villano III": (636, [("1991-08-01","Korakuen Hall · Road to the G1 Climax"),("1991-08-07","Nagoya · G1 Climax Night 1")]),
   "Villano IV": (636, [("1991-08-01","Korakuen Hall · Road to the G1 Climax"),("1991-08-07","Nagoya · G1 Climax Night 1")]),
   "Villano V": (636, [("1991-08-07","Nagoya · G1 Climax Night 1")]),
-  "Dr. Wagner Jr.": (636, []),
-  "Negro Navarro": (636, []),
+  "Dr. Wagner Jr.": (636, [("1991-08-09","Ryogoku Kokugikan · G1 Climax Night 2")]),
+  "Negro Navarro": (636, [("1991-08-09","Ryogoku Kokugikan · G1 Climax Night 2")]),
   "Solar I": (636, []),
   "Super Muneco": (636, []),
  },
  "wwf": {
   # Sean, 2026-12-12: SWS imports on joint-tour deals (5 cards) for the WWF/SWS Japan tour are paid per
   # appearance by the WWF. Tenryu, Kitao and SATO stay on monthly salary. Add each night once it has run.
-  "Great Kabuki": (800, [("1991-08-05","Takasaki · WWF/SWS Night 1")]),
-  "Ashura Hara": (800, [("1991-08-05","Takasaki · WWF/SWS Night 1")]),
-  "Samson Fuyuki": (636, [("1991-08-05","Takasaki · WWF/SWS Night 1")]),
-  "Takashi Ishikawa": (636, [("1991-08-05","Takasaki · WWF/SWS Night 1")]),
-  "Kendo Nagasaki (SWS)": (500, [("1991-08-05","Takasaki · WWF/SWS Night 1")]),
-  "Shunji Takano": (500, [("1991-08-05","Takasaki · WWF/SWS Night 1")]),
+  "Great Kabuki": (800, [("1991-08-05","Takasaki · WWF/SWS Night 1"),("1991-08-09","Yokohama · WWF/SWS joint show")]),
+  "Ashura Hara": (800, [("1991-08-05","Takasaki · WWF/SWS Night 1"),("1991-08-09","Yokohama · WWF/SWS joint show")]),
+  "Samson Fuyuki": (636, [("1991-08-05","Takasaki · WWF/SWS Night 1"),("1991-08-09","Yokohama · WWF/SWS joint show")]),
+  "Takashi Ishikawa": (636, [("1991-08-05","Takasaki · WWF/SWS Night 1"),("1991-08-09","Yokohama · WWF/SWS joint show")]),
+  "Kendo Nagasaki (SWS)": (500, [("1991-08-05","Takasaki · WWF/SWS Night 1"),("1991-08-09","Yokohama · WWF/SWS joint show")]),
+  "Shunji Takano": (500, [("1991-08-05","Takasaki · WWF/SWS Night 1"),("1991-08-09","Yokohama · WWF/SWS joint show")]),
  },
  "ajpw": {
   # Kawada gave notice 7/13; last date Okayama 7/15. Sean, 2026-11-11: paid per appearance, not the tour fee.
