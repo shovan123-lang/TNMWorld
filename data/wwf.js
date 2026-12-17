@@ -453,3 +453,39 @@ P.wwf.status = "HOGAN BEATS TENRYU, THEN SHAKES HIS HAND. In Yokohama 8/9 (10,50
 FINANCE.wwf.rows.push({"d": "1991-08-09", "show": "Yokohama, Japan · WWF/SWS joint show (Yokohama Arena)", "cls": "big", "gate": 420000, "merch": 31500, "payroll": null, "note": "10,500 at $40 (estimate). Merchandise $3 a head. Card ***1/4"});
 FINANCE.wwf.rows.push({"d": "1991-08-09", "show": "Los Angeles, CA · House show (Los Angeles Memorial Sports Arena)", "cls": "", "gate": 97500, "merch": 9750, "payroll": null, "note": "6,500 at $15 (estimate). Merchandise $1.50 a head. Card ***1/4"});
 P.wwf.asOf = "1991-08-09";
+/* archive-auto:start (publish_archives.py writes this block on every run; do not edit) */
+(function(){const k="wwf",C=[["1991-07-01", "WWF_NEW_", "WWF New York City, NY - Madison Square Garden"], ["1991-07-05", "WWF_DES_", "WWF Des Moines, IA - Veterans Memorial Auditorium"], ["1991-07-06", "WWF_ANAH", "WWF Anaheim, CA - Convention Center"], ["1991-07-08", "WWF_CALG", "WWF Calgary Alberta, Canada - Saddledome"], ["1991-07-09", "WWF_EDMO", "WWF Edmonton Alberta, Canada - Northlands Coliseum"], ["1991-07-10", "WWF_SASK", "WWF Saskatoon, Saskatchewan - Saskatchewan Center"], ["1991-07-11", "WWF_REGI", "WWF Regina, Saskatchewan - Agridome"], ["1991-07-12", "WWF_WINN", "WWF Winnipeg, Manitoba - Winnipeg Arena"], ["1991-07-13", "WWF_SUPE", "WWF Superstars, Sat 7/13 Wrestlefest Go Home"], ["1991-07-13", "WWF_MILW", "WWF Milwaukee, WI - Bradley Center"], ["1991-07-14", "WWF_WRES", "WWF Wrestlefest 91 - St. Louis, MO, Busch Stadium"], ["1991-07-18", "WWF_RICH", "WWF Richfield, OH - Richfield Coliseum TV Taping"], ["1991-07-19", "WWF_DAYT", "WWF Dayton, OH - Hara Arena"], ["1991-07-20", "WWF_SU-1", "WWF Superstars Episode 2"], ["1991-07-20", "WWF_PHIL", "WWF Philadelphia, PA, Spectrum (Broadcast)"], ["1991-07-21", "WWF_CHAL", "WWF Challenge Episode 1"], ["1991-07-21", "WWF_TORO", "WWF Toronto, ON, Maple Leaf Gardens (Broadcast)"], ["1991-07-25", "WWF_AMAR", "WWF Amarillo, TX - Civic Center"], ["1991-07-26", "WWF_SAN_", "WWF San Francisco, CA Premier Event (Live to tape)"], ["1991-07-27", "WWF_SU-2", "WWF Superstars Episode 3"], ["1991-07-27", "CHICAGO_", "Chicago, IL - Rosemont Horizon"], ["1991-07-28", "WWF_CH-1", "WWF Challenge Episode 2"], ["1991-07-28", "WWF_NE-1", "WWF New Haven, CT - New Haven Coliseum"], ["1991-07-29", "WWF_WORC", "WWF Worcester, MA - Centrum (Superstars and AAW Tape)"], ["1991-07-30", "WWF_PORT", "WWF Portland, ME - Primetime and Challenge tapings"], ["1991-07-31", "WWF_SCRA", "WWF Scranton, PA - Catholic Youth Center"], ["1991-08-01", "WWF_HERS", "WWF Hershey, PA - Hersheypark Arena"], ["1991-08-02", "WWF_UNIO", "WWF Uniondale, NY - Nassau Coliseum"], ["1991-08-03", "WWF_SU-3", "WWF Superstars Episode 4 8.3.1991"], ["1991-08-03", "WWF_INDI", "WWF Indianapolis, IN - Market Square Arena"], ["1991-08-04", "WWF_WR-1", "WWF Wrestling Challenge Episode 3"], ["1991-08-04", "WWF_PENS", "WWF Pensacola, FL - Pensacola Civic Center"], ["1991-08-05", "WWF_SWS_", "WWF/SWS Takasaki, Japan - Takasaki City Gymnasium"], ["1991-08-08", "WWF_ROCK", "WWF Rockford, IL 8.8.1991 - Rockford MetroCentre"], ["1991-08-09", "WWF_SW-1", "WWF/SWS Yokohama, Kanagawa 8.9.1991 - Yokohama Arena"], ["1991-08-09", "WWF_LOS_", "WWF Los Angeles, CA 8.9.1991 - Los Angeles Memorial Sports Arena"]];
+if(typeof SITES==="undefined"||!SITES[k]||typeof E==="undefined")return;
+const A=SITES[k].arch||(SITES[k].arch=[]);
+const STOP=new Set(["the","and","wcw","wwf","gwf","njpw","cmll","uswa","asw","fmw","ajpw","twa","tsw","show","house","live","taped","taping","episode","syndicated","syndication","1991","arena","center","centre","night"]);
+const W=s=>new Set(String(s||"").toLowerCase().replace(/[^a-z0-9 ]+/g," ").split(/\s+/).filter(w=>w.length>2&&!STOP.has(w)));
+const ov=(a,b)=>{let n=0;for(const w of a)if(b.has(w))n++;return n;};
+const md=d=>(+d.slice(5,7))+"."+(+d.slice(8,10));
+const firstMD=l=>{const m=/(?:^|[^\d.])(\d{1,2})\.(\d{1,2})(?![\d])/.exec(String(l));return m?(+m[1])*100+(+m[2]):0;};
+const hasMD=(l,t)=>new RegExp("(^|[^\\d.])"+t.replace(".","\\.")+"(?![\\d])").test(String(l));
+const linked=new Set(E.filter(e=>e.p===k&&e.link).map(e=>e.link));
+const inMenu=id=>A.some(g=>g[1].some(x=>x[1]===id));
+for(const [d,id,name] of C){
+  if(linked.has(id))continue;
+  const es=E.filter(e=>e.p===k&&e.d===d&&!e.link);
+  if(!es.length)continue;
+  const cw=W(name);let best=null,bs=-1,tie=false;
+  for(const e of es){const s=ov(cw,W([e.type,e.city,e.venue].join(" ")));if(s>bs){bs=s;best=e;tie=false;}else if(s===bs)tie=true;}
+  if(tie||(es.length>1&&bs<1))continue;
+  best.link=id;linked.add(id);
+  if(inMenu(id))continue;
+  const taping=/\bTV\b|Taping/i.test(name),ep=!taping&&/\bEp(?:isode)?\.?\s*(\d+)/i.exec(name);
+  let label;
+  if(ep){const t=/\(taped ([^)]*?)\s*(\d{1,2}\.\d{1,2})\.\d{4}\)/i.exec(name);label="Ep "+ep[1]+" · "+md(d)+(t?" (taped "+t[1]+" "+t[2]+")":"");}
+  else{const n=/Night\s*(\d+)/i.exec(name),tour=n&&(/^(.*?)(?:,|\s·)\s*Night\s*\d+/i.exec(best.type||"")||[])[1];
+    label=(tour?tour+" · ":"")+(n?"Night "+n[1]+" · ":"")+[best.city,best.venue].filter(Boolean).join(" · ")+" · "+md(d);}
+  let g=null;
+  if(taping)g=A.find(x=>/taping/i.test(x[0]))||(A.push(["TV Tapings",[]]),A[A.length-1]);
+  else{let gs=0;for(const x of A){if(/magazine|pay-per-view|title/i.test(x[0]))continue;const s=ov(cw,W(x[0]));if(s>gs){gs=s;g=x;}}}
+  if(!g)g=A.find(x=>/house show/i.test(x[0]))||A.find(x=>/tour/i.test(x[0]))||(A.push(["Shows",[]]),A[A.length-1]);
+  const L=g[1],lw=W(label);
+  if(L.some(x=>hasMD(x[0],md(d))&&ov(W(x[0]),lw)>=2))continue;
+  const newestFirst=L.length>1&&firstMD(L[0][0])>firstMD(L[L.length-1][0]);
+  newestFirst?L.unshift([label,id]):L.push([label,id]);
+}})();
+/* archive-auto:end */

@@ -180,8 +180,8 @@ FINANCE.cmll.rows.push({"d": "1991-08-04", "show": "Mexico City · Domingos de C
 (FINANCE.cmll.other=FINANCE.cmll.other||[]).push({"d": "1991-08-04", "stream": "Sponsorships", "amt": 750, "note": "Cerveza Montealto pouring rights, Arena Coliseo 8/4"});
 P.cmll.asOf = "1991-08-04";
 /* Official-site archive links, 2026-12-11 upload. The new export renumbered the Viernes pages (VIERNES_ is now 8/2), so that group is rebuilt here. */
-(function(){const A=SITES.cmll.arch,G=n=>{let g=A.find(x=>x[0]===n);if(!g){g=[n,[]];A.push(g);}return g[1];},add=(n,l,top)=>{const g=G(n);if(!g.some(x=>x[1]===l[1]))top?g.unshift(l):g.push(l);},lk=(f,id)=>{const e=E.find(x=>x.p==="cmll"&&f(x));if(e)e.link=id;};const v=A.find(x=>x[0]==="Viernes Espectacular (Televisa)");if(v)v[1]=[["8.2 · Super Viernes (aired 8.4)", "VIERNE-3"],["7.19 · Tercias semifinals (aired 7.21)", "VIERNE-2"],["7.12 (aired 7.14)", "VIERNE-1"],["7.5 (aired 7.7)", "VIERNES_"]];const am=x=>/México/.test(x.venue||"");lk(x=>x.d==="1991-08-02"&&am(x),"VIERNES_");lk(x=>x.d==="1991-07-19"&&am(x),"VIERNE-1");lk(x=>x.d==="1991-07-12"&&am(x),"VIERNE-2");lk(x=>x.d==="1991-07-05"&&am(x),"VIERNE-3");add("House Shows",["Jueves de Coliseo · Arena Coliseo · 8.1","JUEVES_D"],1);lk(x=>x.d==="1991-08-01"&&/Coliseo/.test(x.venue||""),"JUEVES_D");add("House Shows",["Domingos de Coliseo · Arena Coliseo · 8.4","DOMINGOS"],1);lk(x=>x.d==="1991-08-04"&&/Coliseo/.test(x.venue||""),"DOMINGOS");})();
-(function(){const A=SITES.cmll.arch,G=n=>{let g=A.find(x=>x[0]===n);if(!g){g=[n,[]];A.push(g);}return g[1];},add=(n,l,top)=>{const g=G(n);if(!g.some(x=>x[1]===l[1]))top?g.unshift(l):g.push(l);},lk=(f,id)=>{const e=E.find(x=>x.p==="cmll"&&f(x));if(e)e.link=id;};const v=A.find(x=>x[0]==="Viernes Espectacular (Televisa)");if(v)v[1]=[["8.2 · Super Viernes (aired 8.4)", "VIERNE-3"],["7.19 · Tercias semifinals (aired 7.21)", "VIERNE-2"],["7.12 (aired 7.14)", "VIERNE-1"],["7.5 (aired 7.7)", "VIERNES_"]];const am=x=>/México/.test(x.venue||"");lk(x=>x.d==="1991-08-02"&&am(x),"VIERNES_");lk(x=>x.d==="1991-07-19"&&am(x),"VIERNE-1");lk(x=>x.d==="1991-07-12"&&am(x),"VIERNE-2");lk(x=>x.d==="1991-07-05"&&am(x),"VIERNE-3");add("House Shows",["Jueves de Coliseo · Arena Coliseo · 8.1","JUEVES_D"],1);lk(x=>x.d==="1991-08-01"&&/Coliseo/.test(x.venue||""),"JUEVES_D");add("House Shows",["Domingos de Coliseo · Arena Coliseo · 8.4","DOMINGOS"],1);lk(x=>x.d==="1991-08-04"&&/Coliseo/.test(x.venue||""),"DOMINGOS");})();
+(function(){const A=SITES.cmll.arch,G=n=>{let g=A.find(x=>x[0]===n);if(!g){g=[n,[]];A.push(g);}return g[1];},add=(n,l,top)=>{const g=G(n);if(!g.some(x=>x[1]===l[1]))top?g.unshift(l):g.push(l);},lk=(f,id)=>{const e=E.find(x=>x.p==="cmll"&&f(x));if(e)e.link=id;};const v=A.find(x=>x[0]==="Viernes Espectacular (Televisa)");if(v)v[1]=[["8.2 · Super Viernes (aired 8.4)", "VIERNE-3"],["7.19 · Tercias semifinals (aired 7.21)", "VIERNE-2"],["7.12 (aired 7.14)", "VIERNE-1"],["7.5 (aired 7.7)", "VIERNES_"]];const am=x=>/México/.test(x.venue||"");lk(x=>x.d==="1991-08-02"&&am(x),"VIERNE-3");lk(x=>x.d==="1991-07-19"&&am(x),"VIERNE-2");lk(x=>x.d==="1991-07-12"&&am(x),"VIERNE-1");lk(x=>x.d==="1991-07-05"&&am(x),"VIERNES_");add("House Shows",["Jueves de Coliseo · Arena Coliseo · 8.1","JUEVES_D"],1);lk(x=>x.d==="1991-08-01"&&/Coliseo/.test(x.venue||""),"JUEVES_D");add("House Shows",["Domingos de Coliseo · Arena Coliseo · 8.4","DOMINGOS"],1);lk(x=>x.d==="1991-08-04"&&/Coliseo/.test(x.venue||""),"DOMINGOS");})();
+(function(){const A=SITES.cmll.arch,G=n=>{let g=A.find(x=>x[0]===n);if(!g){g=[n,[]];A.push(g);}return g[1];},add=(n,l,top)=>{const g=G(n);if(!g.some(x=>x[1]===l[1]))top?g.unshift(l):g.push(l);},lk=(f,id)=>{const e=E.find(x=>x.p==="cmll"&&f(x));if(e)e.link=id;};const v=A.find(x=>x[0]==="Viernes Espectacular (Televisa)");if(v)v[1]=[["8.2 · Super Viernes (aired 8.4)", "VIERNE-3"],["7.19 · Tercias semifinals (aired 7.21)", "VIERNE-2"],["7.12 (aired 7.14)", "VIERNE-1"],["7.5 (aired 7.7)", "VIERNES_"]];const am=x=>/México/.test(x.venue||"");lk(x=>x.d==="1991-08-02"&&am(x),"VIERNE-3");lk(x=>x.d==="1991-07-19"&&am(x),"VIERNE-2");lk(x=>x.d==="1991-07-12"&&am(x),"VIERNE-1");lk(x=>x.d==="1991-07-05"&&am(x),"VIERNES_");add("House Shows",["Jueves de Coliseo · Arena Coliseo · 8.1","JUEVES_D"],1);lk(x=>x.d==="1991-08-01"&&/Coliseo/.test(x.venue||""),"JUEVES_D");add("House Shows",["Domingos de Coliseo · Arena Coliseo · 8.4","DOMINGOS"],1);lk(x=>x.d==="1991-08-04"&&/Coliseo/.test(x.venue||""),"DOMINGOS");})();
 
 /* 12/16/2026 card-money audit (Sean: every card and recap carries attendance, gate and merch). tapedAt points an air-date episode at its taping, whose crowd shows on the card (counted once, at the taping). */
 (function(){const e=E.find(x=>x.p==="cmll"&&x.d==="1991-07-08"&&x.city==="Puebla");if(e)e.gate="~4,200 · ~$7,515 (140,000 pesos)";})();
@@ -207,3 +207,39 @@ P.cmll.stories.unshift(["Konnan Is Back, and It's Five Stars", "Konnan returned 
 P.cmll.status = "CHICANA TURNS, KONNAN COMES BACK. 15,500 filled Arena México 8/9 ($209,250). Sangre Chicana power bombed his own partner and walked away from the técnicos, and Konnan, back a week after the concrete power bomb, led Octagón and El Dandy past Caras, Masakre and Satánico in a ***** main event. Dandy hurt his neck. Afterward Universo 2000 told Cien Caras the title belongs to him. The Guerreros kept the trios belts over Los Brazos. Next: Domingos at Arena México 8/11; the Televisa hour airs the same day.";
 FINANCE.cmll.rows.push({"d": "1991-08-09", "show": "Mexico City · Viernes Espectacular, Televisa taping (Arena México)", "cls": "TV taping", "gate": 209250, "merch": 46500, "payroll": 13150, "note": "15,500 at $13.50 (estimate); merch $3 a head. Card ****1/4"});
 P.cmll.asOf = "1991-08-09";
+/* archive-auto:start (publish_archives.py writes this block on every run; do not edit) */
+(function(){const k="cmll",C=[["1991-07-05", "VIERNES_", "Viernes Espectacular, Arena Mexico 7.5.1991"], ["1991-07-06", "ARENA_CO", "Arena Coliseo, Mexico City, 7.6.1991"], ["1991-07-08", "ARENA_PU", "Arena Puebla, Puebla, MX 7.8.1991"], ["1991-07-10", "EL_TOREO", "El Toreo, Nacalpan 7.10.1991"], ["1991-07-12", "VIERNE-1", "Viernes Espectacular 7.12.1991"], ["1991-07-13", "SABADO_D", "Sabado de Lucha Libre, Arena Coliseo 7.13.1991"], ["1991-07-14", "ARENA_-1", "Arena Coliseo Guadalajara 7.14.1991"], ["1991-07-17", "ACAPULCO", "Acapulco, Coilseo Acapulco 7.17.1991"], ["1991-07-19", "VIERNE-2", "Viernes Espectacular, Arena Mexico 7.19.1991"], ["1991-07-20", "SABADO-1", "Sabado de Lucha Libre,Arena Coliseo 7.20.1991"], ["1991-07-21", "DOMINGO_", "Domingo de Coliseo - Puebla, Arena Puebla 7.21.1991"], ["1991-07-24", "NAUCALPA", "Naucalpan, Verano 7.24.1991 (Wed)"], ["1991-07-26", "VERANO_D", "Verano de Escandalo supercard (Fri) 7.26.1991"], ["1991-07-27", "SABADO-2", "Sabado de Lucha Libre, Arena Coliseo 7.27.1991"], ["1991-07-28", "ARENA_NE", "Arena Neza, Nezahualcoyotl 7.28.1991 (Sun)"], ["1991-08-01", "JUEVES_D", "Jueves de Coliseo, Arena Coliseo 8.1.1991"], ["1991-08-02", "VIERNE-3", "Viernes Espectacular, Arena Mexico 8.2.1991 (Televisa)"], ["1991-08-04", "DOMINGOS", "Domingos de Coliseo, Arena Coliseo 8.4.1991"], ["1991-08-09", "CMLL_VIE", "CMLL Viernes Espectacular, Arena Mexico 8.9.1991 (Televisa)"]];
+if(typeof SITES==="undefined"||!SITES[k]||typeof E==="undefined")return;
+const A=SITES[k].arch||(SITES[k].arch=[]);
+const STOP=new Set(["the","and","wcw","wwf","gwf","njpw","cmll","uswa","asw","fmw","ajpw","twa","tsw","show","house","live","taped","taping","episode","syndicated","syndication","1991","arena","center","centre","night"]);
+const W=s=>new Set(String(s||"").toLowerCase().replace(/[^a-z0-9 ]+/g," ").split(/\s+/).filter(w=>w.length>2&&!STOP.has(w)));
+const ov=(a,b)=>{let n=0;for(const w of a)if(b.has(w))n++;return n;};
+const md=d=>(+d.slice(5,7))+"."+(+d.slice(8,10));
+const firstMD=l=>{const m=/(?:^|[^\d.])(\d{1,2})\.(\d{1,2})(?![\d])/.exec(String(l));return m?(+m[1])*100+(+m[2]):0;};
+const hasMD=(l,t)=>new RegExp("(^|[^\\d.])"+t.replace(".","\\.")+"(?![\\d])").test(String(l));
+const linked=new Set(E.filter(e=>e.p===k&&e.link).map(e=>e.link));
+const inMenu=id=>A.some(g=>g[1].some(x=>x[1]===id));
+for(const [d,id,name] of C){
+  if(linked.has(id))continue;
+  const es=E.filter(e=>e.p===k&&e.d===d&&!e.link);
+  if(!es.length)continue;
+  const cw=W(name);let best=null,bs=-1,tie=false;
+  for(const e of es){const s=ov(cw,W([e.type,e.city,e.venue].join(" ")));if(s>bs){bs=s;best=e;tie=false;}else if(s===bs)tie=true;}
+  if(tie||(es.length>1&&bs<1))continue;
+  best.link=id;linked.add(id);
+  if(inMenu(id))continue;
+  const taping=/\bTV\b|Taping/i.test(name),ep=!taping&&/\bEp(?:isode)?\.?\s*(\d+)/i.exec(name);
+  let label;
+  if(ep){const t=/\(taped ([^)]*?)\s*(\d{1,2}\.\d{1,2})\.\d{4}\)/i.exec(name);label="Ep "+ep[1]+" · "+md(d)+(t?" (taped "+t[1]+" "+t[2]+")":"");}
+  else{const n=/Night\s*(\d+)/i.exec(name),tour=n&&(/^(.*?)(?:,|\s·)\s*Night\s*\d+/i.exec(best.type||"")||[])[1];
+    label=(tour?tour+" · ":"")+(n?"Night "+n[1]+" · ":"")+[best.city,best.venue].filter(Boolean).join(" · ")+" · "+md(d);}
+  let g=null;
+  if(taping)g=A.find(x=>/taping/i.test(x[0]))||(A.push(["TV Tapings",[]]),A[A.length-1]);
+  else{let gs=0;for(const x of A){if(/magazine|pay-per-view|title/i.test(x[0]))continue;const s=ov(cw,W(x[0]));if(s>gs){gs=s;g=x;}}}
+  if(!g)g=A.find(x=>/house show/i.test(x[0]))||A.find(x=>/tour/i.test(x[0]))||(A.push(["Shows",[]]),A[A.length-1]);
+  const L=g[1],lw=W(label);
+  if(L.some(x=>hasMD(x[0],md(d))&&ov(W(x[0]),lw)>=2))continue;
+  const newestFirst=L.length>1&&firstMD(L[0][0])>firstMD(L[L.length-1][0]);
+  newestFirst?L.unshift([label,id]):L.push([label,id]);
+}})();
+/* archive-auto:end */

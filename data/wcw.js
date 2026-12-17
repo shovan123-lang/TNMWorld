@@ -385,3 +385,39 @@ P.wcw.stories.unshift(["Hughes Takes the Long Way Out", "On Power Hour 8/10 Ron 
 P.wcw.status = "THIRTY MINUTES, NO WINNER. In Charlotte 8/9 Nikita Koloff and Lex Luger went the full half hour (****1/2) and Koloff kept the World title. Barry Windham beat Rick Rude by count-out and Rude kept the U.S. belt, the Enforcers evened it with FLYIN' Z, and only 980 came ($11,760). On WorldWide Steiner pinned Mr. Hughes and Koloff cleared the ring with the belt; on Power Hour 8/10 Hughes walked out on Simmons. Next: Saturday Night live from Greensboro 8/10, Roanoke 8/11.";
 FINANCE.wcw.rows.push({"d": "1991-08-09", "show": "Charlotte, NC · House show (Charlotte Coliseum)", "cls": "", "gate": 11760, "merch": 2450, "payroll": null, "note": "980 at $12 (attendance: 1991 crowd figure; ticket as Myrtle Beach). Merchandise $2,450 ($2.50 a head). Card ***3/4"});
 P.wcw.asOf = "1991-08-09";
+/* archive-auto:start (publish_archives.py writes this block on every run; do not edit) */
+(function(){const k="wcw",C=[["1991-07-01", "WCW_MACO", "WCW Macon, GA - Macon Coliseum"], ["1991-07-02", "WCW_FT__", "WCW Ft. Bragg, NC - Ritz-Epps Center"], ["1991-07-03", "WCW_PRO_", "WCW Pro Wrestling TV Taping"], ["1991-07-04", "WCW_WILD", "WCW Wildwood, NJ - Convention Center"], ["1991-07-05", "WCW_PHIL", "WCW Philadelphia, PA -Civic Center"], ["1991-07-06", "WCW_SATU", "WCW Saturday Night 7.6.1991 - Atlanta, Ga"], ["1991-07-07", "WCW_RICH", "WCW Richmond, VA - Richmond Coliseum"], ["1991-07-08", "WCW_COLU", "WCW Columbus, GA - Civic Center"], ["1991-07-11", "WCW_CO-1", "WCW Columbia, SC - Carolina Coliseum"], ["1991-07-12", "WCW_CHAR", "WCW Charleston, SC - McAllister Fieldhouse"], ["1991-07-13", "WCW_PR-1", "WCW Pro Episode 1"], ["1991-07-13", "WCW_SA-1", "WCW Saturday Night Episode 1"], ["1991-07-14", "WCW_GREA", "WCW Great American Bash 1991"], ["1991-07-15", "WCW_SALI", "WCW Salisbury, MD - 7.15.1991"], ["1991-07-16", "WCW_FARM", "WCW Farmland, IN 7.16.1991"], ["1991-07-17", "WCW_POWE", "WCW Power Hour taped 7.17.1991 Dayton, OH"], ["1991-07-18", "WCW_CLEV", "WCW Cleveland, OH 7.18.1991"], ["1991-07-19", "WCW_CH-1", "WCW Charleston, WV 7.19.1991"], ["1991-07-20", "WCW_PR-2", "WCW Pro Episode 2"], ["1991-07-20", "WCW_SA-2", "WCW Saturday Night, Johnson City, TN 7.20.1991"], ["1991-07-21", "WCW_KNOX", "WCW Knoxville, TN 7.21.1991"], ["1991-07-22", "WCW_NASH", "WCW Nashville, TN 7.22.1991"], ["1991-07-23", "WCW_INGL", "WCW Inglewood, CA 7.23.1991"], ["1991-07-24", "WCW_PO-1", "WCW Power Hour, Worldwide, Main Event TV 7.24.1991"], ["1991-07-25", "WCW_SAN_", "WCW San Bernardino, CA 7.25.1991"], ["1991-07-26", "WCW_WORL", "WCW Worldwide Episode 1"], ["1991-07-26", "WCW_OAKL", "WCW Oakland, CA 7.26.1991"], ["1991-07-27", "WCW_SA-3", "WCW Saturday Night, Phoenix, AZ 7.27.1991"], ["1991-07-28", "WCW_PR-3", "WCW Pro Episode 3"], ["1991-07-28", "WCW_EL_P", "WCW El Paso, TX 7.28.1991"], ["1991-07-29", "WCW_SA-4", "WCW San Antonio, TX 7.29.1991"], ["1991-07-30", "WCW_CORP", "WCW Corpus Christi, TX 7.30.1991"], ["1991-07-31", "WCW_MAIN", "WCW Main Event, Power Hour TV New Orleans, LA 7.31.1991"], ["1991-08-01", "WCW_SPRI", "WCW Springfield, MO 8.1.1991"], ["1991-08-02", "WCW_WO-1", "WCW WorldWide Ep. 2 (taped San Diego 7.24.1991) 8.2.1991"], ["1991-08-02", "WCW_ST__", "WCW St. Louis, MO 8.2.1991 - The Arena"], ["1991-08-03", "WCW_SA-5", "WCW Saturday Night Kansas City, MO 8.3.1991 - Municipal Auditorium"], ["1991-08-04", "WCW_PR-4", "WCW Pro Episode 4"], ["1991-08-04", "WCW_TOPE", "WCW Topeka, KS 8.4.1991 - Expocentre"], ["1991-08-05", "WCW_PO-2", "WCW Power Hour TV St. Joseph, MO 8.5.1991"], ["1991-08-06", "WCW_PO-3", "WCW Power Hour TV Sioux City, IA 8.6.1991"], ["1991-08-08", "WCW_MYRT", "WCW Myrtle Beach, SC 8.8.1991 - Municipal Stadium"], ["1991-08-09", "WCW_CH-2", "WCW Charlotte, NC 8.9.1991 - Charlotte Coliseum"], ["1991-08-09", "WCW_WO-2", "WCW WorldWide Ep. 3 (taped San Diego 7.24.1991) 8.9.1991"]];
+if(typeof SITES==="undefined"||!SITES[k]||typeof E==="undefined")return;
+const A=SITES[k].arch||(SITES[k].arch=[]);
+const STOP=new Set(["the","and","wcw","wwf","gwf","njpw","cmll","uswa","asw","fmw","ajpw","twa","tsw","show","house","live","taped","taping","episode","syndicated","syndication","1991","arena","center","centre","night"]);
+const W=s=>new Set(String(s||"").toLowerCase().replace(/[^a-z0-9 ]+/g," ").split(/\s+/).filter(w=>w.length>2&&!STOP.has(w)));
+const ov=(a,b)=>{let n=0;for(const w of a)if(b.has(w))n++;return n;};
+const md=d=>(+d.slice(5,7))+"."+(+d.slice(8,10));
+const firstMD=l=>{const m=/(?:^|[^\d.])(\d{1,2})\.(\d{1,2})(?![\d])/.exec(String(l));return m?(+m[1])*100+(+m[2]):0;};
+const hasMD=(l,t)=>new RegExp("(^|[^\\d.])"+t.replace(".","\\.")+"(?![\\d])").test(String(l));
+const linked=new Set(E.filter(e=>e.p===k&&e.link).map(e=>e.link));
+const inMenu=id=>A.some(g=>g[1].some(x=>x[1]===id));
+for(const [d,id,name] of C){
+  if(linked.has(id))continue;
+  const es=E.filter(e=>e.p===k&&e.d===d&&!e.link);
+  if(!es.length)continue;
+  const cw=W(name);let best=null,bs=-1,tie=false;
+  for(const e of es){const s=ov(cw,W([e.type,e.city,e.venue].join(" ")));if(s>bs){bs=s;best=e;tie=false;}else if(s===bs)tie=true;}
+  if(tie||(es.length>1&&bs<1))continue;
+  best.link=id;linked.add(id);
+  if(inMenu(id))continue;
+  const taping=/\bTV\b|Taping/i.test(name),ep=!taping&&/\bEp(?:isode)?\.?\s*(\d+)/i.exec(name);
+  let label;
+  if(ep){const t=/\(taped ([^)]*?)\s*(\d{1,2}\.\d{1,2})\.\d{4}\)/i.exec(name);label="Ep "+ep[1]+" · "+md(d)+(t?" (taped "+t[1]+" "+t[2]+")":"");}
+  else{const n=/Night\s*(\d+)/i.exec(name),tour=n&&(/^(.*?)(?:,|\s·)\s*Night\s*\d+/i.exec(best.type||"")||[])[1];
+    label=(tour?tour+" · ":"")+(n?"Night "+n[1]+" · ":"")+[best.city,best.venue].filter(Boolean).join(" · ")+" · "+md(d);}
+  let g=null;
+  if(taping)g=A.find(x=>/taping/i.test(x[0]))||(A.push(["TV Tapings",[]]),A[A.length-1]);
+  else{let gs=0;for(const x of A){if(/magazine|pay-per-view|title/i.test(x[0]))continue;const s=ov(cw,W(x[0]));if(s>gs){gs=s;g=x;}}}
+  if(!g)g=A.find(x=>/house show/i.test(x[0]))||A.find(x=>/tour/i.test(x[0]))||(A.push(["Shows",[]]),A[A.length-1]);
+  const L=g[1],lw=W(label);
+  if(L.some(x=>hasMD(x[0],md(d))&&ov(W(x[0]),lw)>=2))continue;
+  const newestFirst=L.length>1&&firstMD(L[0][0])>firstMD(L[L.length-1][0]);
+  newestFirst?L.unshift([label,id]):L.push([label,id]);
+}})();
+/* archive-auto:end */
