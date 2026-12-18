@@ -2010,7 +2010,8 @@ function finSum(k,only){
       pool=L.filter(l=>l.kind==='pool').reduce((a,l)=>a+l.amt,0);}}
   const pre=only?0:rows.filter(r=>r.gate!=null&&!String(r.d).startsWith(mo)).reduce((a,r)=>a+(r.payroll||0),0);
   let pay,payLabel,src;
-  if(paid==null){pay=f.fixed?f.fixed[1]:ledgerPay;payLabel=f.fixed?f.fixed[0]:'Talent payroll, shows logged';src='ledger';}
+  if(paid==null){/* a tour's flat fee (f.fixed) belongs to the month(s) the tour ran; a month with no shows owes no tour fee */
+    const fx=f.fixed&&(!only||rows.some(r=>r.gate!=null));pay=fx?f.fixed[1]:ledgerPay;payLabel=fx?f.fixed[0]:'Talent payroll, shows logged';src='ledger';}
   else if(f.fixed){pay=paid;payLabel=f.period==='Per tour'?'Talent earned to '+fmt(WORLD_DATE)+' (tour fees day by day)':'Talent paid to '+fmt(WORLD_DATE)+' (salaries day by day, plus bonuses)';src='tracker';}
   else {pay=paid+pre;payLabel='Talent payroll, shows run'+(pre?' (June from the ledger)':'');src='tracker';}
   // Costs
