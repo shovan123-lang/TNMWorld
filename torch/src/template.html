@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>TNM Wrestling Torch %ISSUE%</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+@page{size:8.5in 11in;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#fff}
+body{font-family:'Libre Baskerville',Baskerville,serif;font-size:8.15pt;line-height:1.40;color:#111;
+  -webkit-print-color-adjust:exact;print-color-adjust:exact;hyphens:auto;-webkit-hyphens:auto}
+.page{width:816px;height:1056px;position:relative;overflow:hidden;page-break-after:always;break-after:page}
+.col{position:absolute;overflow:hidden}
+p{margin:0;text-align:justify;text-indent:1.4em}
+p.split{text-align-last:justify}
+p.cont{text-indent:0}
+h2.box{font-family:'Archivo',Helvetica,sans-serif;font-weight:400;font-size:11pt;letter-spacing:.01em;color:#fff;background:#7a7a7a;
+  border:1.6px solid #c8202f;margin:6px 0 5px;padding:2px 7px 1px;line-height:1.3;text-transform:uppercase}
+h2.box small{font-size:7.5pt;text-transform:none;letter-spacing:0}
+.col>*:first-child{margin-top:0}
+.showhd{font-family:'Archivo',Helvetica,sans-serif;font-weight:700;font-size:7.6pt;line-height:1.3;margin:9px 0 2px;text-transform:uppercase}
+.showhd b{display:block;font-family:'Archivo',sans-serif;font-weight:800;font-size:10.4pt;line-height:1.15}
+p.cred{font-style:italic;text-indent:0;padding-left:1.4em;text-align:left;margin-bottom:1px}
+p.m{font-weight:700;text-transform:uppercase;text-indent:1.4em;text-align:left;margin-top:2px}
+p.w{text-indent:1.4em}
+p.an{font-style:italic;text-indent:1.4em}
+/* page 1 */
+.mast{position:absolute;left:34px;top:30px;width:503px}
+.logo{font-family:'Archivo Black',sans-serif;font-size:39px;letter-spacing:-1.2px;line-height:1;white-space:nowrap}
+.logo .r{color:#c8202f}
+.issue{display:flex;align-items:center;gap:10px;font-family:'Archivo',sans-serif;font-size:13.5px;letter-spacing:.02em;margin-top:3px}
+.issue:before,.issue:after{content:"";flex:1;height:3px;background:#c8202f}
+h1.hl{font-family:'Archivo',sans-serif;font-weight:800;font-size:27px;line-height:1.05;letter-spacing:-.6px;margin:7px 0 2px;text-align:center}
+.dek{font-family:'Archivo',sans-serif;font-weight:700;font-size:12.4px;text-align:center;line-height:1.2}
+.graphic{background:#111;color:#fff;font-family:'Archivo',sans-serif;text-align:center;padding:7px 6px 7px;margin-bottom:6px}
+.graphic .k{font-size:8pt;letter-spacing:.12em;color:#ddd}
+.graphic .ph{display:flex;justify-content:center;gap:6px;margin:5px 0 4px}
+.graphic img{width:84px;height:104px;object-fit:cover;border:2px solid #c8202f}
+.graphic .vs{font-family:'Archivo Black',sans-serif;font-size:19px;line-height:1;letter-spacing:-.3px}
+.graphic .vs i{color:#c8202f;font-style:normal;font-size:14px;padding:0 3px}
+.tops p{font-family:'Archivo',sans-serif;font-weight:700;font-size:9.6pt;line-height:1.2;text-indent:0;text-align:left;margin:0 0 6px;padding-left:.45em;text-indent:-.45em}
+.tops p:last-child{margin-bottom:0}
+.tag{font-family:'Archivo',sans-serif;font-size:8pt;color:#fff;background:#7a7a7a;border:1.6px solid #c8202f;padding:1px 6px;text-align:right;position:absolute}
+.foot{position:absolute;left:34px;right:34px;bottom:20px;height:15px;display:flex;justify-content:space-between;align-items:center;
+  font-family:'Archivo',sans-serif;font-size:7.5pt;color:#fff;background:#7a7a7a;padding:0 8px;letter-spacing:.03em}
+/* column */
+.colrow{display:flex;gap:8px;align-items:flex-start;margin:4px 0 8px}
+.colrow img{width:76px;height:95px;object-fit:cover;border:1px solid #999}
+.colrow h3{font-family:'Archivo',sans-serif;font-weight:800;font-size:15px;line-height:1.12;margin:0;letter-spacing:-.2px}
+.colrow h3:first-letter{font-size:30px;float:left;line-height:.9;margin-right:2px}
+.topten ol{margin:3px 0 4px;padding-left:1.6em;font-size:7.9pt;line-height:1.28}
+.topten li{margin-bottom:3px}
+.topten .st{font-family:'Archivo',sans-serif;font-weight:700;color:#c8202f}
+.pub p{font-family:'Archivo',sans-serif;font-size:7pt;line-height:1.35;text-indent:0;text-align:center}
+.tbl table{width:100%;border-collapse:collapse;font-family:'Archivo',sans-serif;font-size:7.4pt;line-height:1.25;margin:2px 0 3px}
+.tbl td{padding:1.5px 3px;border-bottom:.5px solid #bbb;vertical-align:top}
+.tbl td.n{text-align:right;white-space:nowrap}
+.tbl tr.h td{font-weight:700;border-bottom:1px solid #333}
+.tbl p.note,.coming p{font-family:'Archivo',sans-serif;font-size:7.2pt;line-height:1.3;text-indent:0;text-align:left;margin-bottom:3px}
+.coming p{font-size:7.6pt;padding-left:.6em;text-indent:-.6em}
+p.hs{text-indent:0;margin-bottom:2px}
+#src{display:none}
+</style></head>
+<body>
+<div id="src">
+<div id="leadsrc">%LEAD%</div>
+<div id="mastersrc">%MASTER%</div>
+</div>
+<div id="pages"></div>
+<script>
+window.addEventListener('load',()=>Promise.all(['8pt "Libre Baskerville"','bold 8pt "Libre Baskerville"','italic 8pt "Libre Baskerville"','8pt Archivo','bold 8pt Archivo','800 8pt Archivo','8pt "Archivo Black"'].map(f=>document.fonts.load(f))).then(()=>document.fonts.ready).then(run));
+function run(){
+const ISSUE='%ISSUE%', DATE='%DATE%';
+const PW=816, PH=1056, M=34, GAP=15, FOOTY=1056-20-15-8; // columns end above the footer
+const pages=document.getElementById('pages');
+let nPage=0;
+function newPage(){nPage++;const p=document.createElement('div');p.className='page';
+  p.innerHTML=`<div class="foot"><span>${ISSUE.replace('ISSUE ','')} &bull; ${DATE}</span><span>TNM WRESTLING TORCH &bull; PAGE ${nPage}</span><span>TNM World Wrestling Report</span></div>`;
+  pages.appendChild(p);return p;}
+function mkCol(page,x,y,w,h){const c=document.createElement('div');c.className='col';Object.assign(c.style,{left:x+'px',top:y+'px',width:w+'px',height:h+'px'});page.appendChild(c);return c;}
+const fits=c=>c.scrollHeight<=c.clientHeight+0.5;
+const KWN=e=>e.matches&&(e.matches('h2.box')||e.matches('.showhd')||e.matches('p.m')||e.matches('p.cred')||e.matches('.colhd'));
+function wrapWords(p){const tw=document.createTreeWalker(p,NodeFilter.SHOW_TEXT);const ts=[];while(tw.nextNode())ts.push(tw.currentNode);
+  for(const t of ts){const parts=t.nodeValue.split(/(\s+)/);const f=document.createDocumentFragment();
+    for(const s of parts){if(!s)continue;if(/^\s+$/.test(s))f.appendChild(document.createTextNode(s));else{const sp=document.createElement('span');sp.className='w';sp.textContent=s;f.appendChild(sp);}}
+    t.parentNode.replaceChild(f,t);}}
+function splitAt(root,node){const clone=root.cloneNode(false);const path=[];for(let n=node;n!==root;n=n.parentNode)path.unshift(n);
+  let pc=clone;for(let i=0;i<path.length;i++){const n=path[i];
+    if(i===path.length-1){let x=n;while(x){const nx=x.nextSibling;pc.appendChild(x);x=nx;}}
+    else{const c=n.cloneNode(false);pc.appendChild(c);let x=n.nextSibling;while(x){const nx=x.nextSibling;pc.appendChild(x);x=nx;}pc=c;}}
+  return clone;}
+function splitPara(p,col){ // returns the remainder, or null if not even one line fits
+  if(!p.matches('p')||p.closest('.keep'))return null;
+  wrapWords(p);const bottom=col.getBoundingClientRect().bottom;const ws=[...p.querySelectorAll('span.w')];
+  let k=ws.findIndex(s=>s.getBoundingClientRect().bottom>bottom+0.5);if(k<=0)return null;
+  // break at the start of the line that overflows
+  const top=ws[k].getBoundingClientRect().top;while(k>0&&Math.abs(ws[k-1].getBoundingClientRect().top-top)<2)k--;
+  if(k<=0)return null;
+  const rest=splitAt(p,ws[k]);p.classList.add('split');rest.classList.remove('split');rest.classList.add('cont');
+  if(!fits(col)){return null;}
+  return rest;}
+function flow(blocks,nextCol){let col=nextCol();
+  while(blocks.length){const b=blocks.shift();col.appendChild(b);if(fits(col))continue;
+    let rest=null;
+    if(!b.classList.contains('keep')){const snap=b.cloneNode(true);rest=splitPara(b,col);if(!rest){col.replaceChild(snap,b);}
+      else{blocks.unshift(rest);col=moveKWN(col,nextCol);continue;}}
+    // a box that doesn't fit: if there's real space left, fill it with the next plain paragraphs and float the box after them
+    if(b.classList.contains('keep')&&!b.dataset.def){const used=col.lastElementChild===b?(b.previousElementSibling?b.previousElementSibling.getBoundingClientRect().bottom-col.getBoundingClientRect().top:0):0;
+      if(col.clientHeight-used>70){let j=blocks.findIndex(x=>x.matches('p')&&!x.classList.contains('keep')&&!KWN(x));
+        if(j>=0&&!blocks.slice(0,j).some(x=>x.matches('h2.box'))){let i0=j;while(i0>0&&KWN(blocks[i0-1]))i0--;const pulled=blocks.splice(i0,j-i0+1);col.removeChild(b);b.dataset.def='1';blocks.unshift(...pulled,b);continue;}}}
+    // didn't split: move block (and any keep-with-next headers before it) to the next column
+    const moved=[col.lastElementChild];col.removeChild(col.lastElementChild);
+    while(col.lastElementChild&&KWN(col.lastElementChild)&&col.children.length>0){moved.unshift(col.lastElementChild);col.removeChild(col.lastElementChild);}
+    if(!col.children.length){ // nothing fits in an empty column: force it
+      const c2=col;moved.forEach(x=>c2.appendChild(x));col=nextCol();continue;}
+    blocks.unshift(...moved);col=nextCol();}
+  return col;}
+function moveKWN(col,nextCol){const moved=[];while(col.lastElementChild&&KWN(col.lastElementChild)&&col.children.length>1){moved.unshift(col.lastElementChild);col.removeChild(col.lastElementChild);}
+  const n=nextCol();moved.forEach(x=>n.appendChild(x));return n;}
+
+/* ---------- page 1 ---------- */
+const p1=newPage();
+const src=document.getElementById('leadsrc');
+const mast=document.createElement('div');mast.className='mast';
+mast.innerHTML=`<div class="logo">TNM WRESTLING <span class="r">TORCH</span></div><div class="issue">${ISSUE} &bull; ${DATE}</div>`;
+mast.appendChild(src.querySelector('h1.hl'));mast.appendChild(src.querySelector('.dek'));p1.appendChild(mast);
+const SW=232, SX=PW-M-SW, LW=SX-GAP-M, CW=(LW-GAP)/2;
+const mh=mast.getBoundingClientRect().height, LY=30+mh+8;
+// top stories box at the bottom of the first lead column
+const tops=src.querySelector('#tops');tops.classList.add('tops');const tbox=mkCol(p1,M,0,CW,600);tbox.appendChild(tops);
+const th=tops.getBoundingClientRect().height;tbox.style.top=(FOOTY-th)+'px';tbox.style.height=th+'px';
+const leadA=mkCol(p1,M,LY,CW,FOOTY-th-LY-6), leadB=mkCol(p1,M+CW+GAP,LY,CW,FOOTY-LY);
+leadB.innerHTML=`<div class="graphic keep"><div class="k">SUMMERSLAM &bull; AUG. 25 &bull; MADISON SQUARE GARDEN</div><div class="ph"><img src="img/roddy-piper.jpg"><img src="img/ted-dibiase.jpg"></div><div class="vs">PIPER<i>vs.</i>DiBIASE</div></div>`;
+const lb=[...src.querySelector('#lead').children];let lcols=[leadA,leadB],li=0;
+const spill=mkCol(p1,0,2000,CW,5000);const endLead=flow(lb,()=>{if(li<lcols.length)return lcols[li++];return spill;});window.LEADSPILL=spill.textContent.split(/\s+/).length;spill.remove();
+// sidebar: TV reports start here
+const side=mkCol(p1,SX,30,SW,FOOTY-30-20);
+side.innerHTML='<h2 class="box">TORCH TV REPORTS</h2>';
+const tag1=document.createElement('div');tag1.className='tag';Object.assign(tag1.style,{left:SX+'px',top:(FOOTY-16)+'px',width:SW+'px'});tag1.textContent='TV REPORTS continued on pg. 2';p1.appendChild(tag1);
+/* ---------- master flow ---------- */
+const mblocks=[...document.getElementById('mastersrc').children];
+let first=true,cols=[];
+function nextMaster(){if(first){first=false;return side;}
+  if(!cols.length){const pg=newPage();const w=(PW-2*M-2*GAP)/3;for(let i=0;i<3;i++)cols.push(mkCol(pg,M+i*(w+GAP),30,w,FOOTY-30));
+    if(nPage===2){cols[0].innerHTML='<h2 class="box">TV REPORTS <small>continued from pg. 1</small></h2>';}}
+  return cols.shift();}
+const last=flow(mblocks,nextMaster);
+window.LAYOUT={pages:nPage,lastFill:last.scrollHeight/last.clientHeight,leftover:cols.length,leadSpill:window.LEADSPILL};
+document.getElementById('src').remove();
+window.done=true;
+}
+</script></body></html>

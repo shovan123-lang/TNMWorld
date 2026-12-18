@@ -2866,7 +2866,7 @@ function bindPromoTalent(k){
 const NS_MON=['January','February','March','April','May','June','July','August','September','October','November','December'];
 const nsList=a=>(a||[]).filter(m=>m.d<=WORLD_DATE).sort((x,y)=>y.d.localeCompare(x.d));
 const nsMags=()=>typeof MAGS==='undefined'?[]:ORDER.filter(k=>MAGS[k]&&SITES[k]).flatMap(k=>nsList(MAGS[k]).map(m=>[k,m])).sort((a,b)=>b[1].d.localeCompare(a[1].d));
-const nsObs=()=>nsList(typeof OBSERVER==='undefined'?[]:OBSERVER), nsIll=()=>nsList(typeof ILLUSTRATED==='undefined'?[]:ILLUSTRATED);
+const nsObs=()=>nsList(typeof OBSERVER==='undefined'?[]:OBSERVER), nsIll=()=>nsList(typeof ILLUSTRATED==='undefined'?[]:ILLUSTRATED), nsTorch=()=>nsList(typeof TORCH==='undefined'?[]:TORCH);
 function nsCard(m,o,preview){
   const ext=/^(https?:|[a-z]+\/)/.test(o.read)&&!o.read.startsWith('#');
   const tgt=ext?' target="_blank" rel="noopener"':'';
@@ -2876,6 +2876,8 @@ function nsCard(m,o,preview){
     ${preview?`<details class="mprev" data-keep><summary class="mbtn"></summary><div class="mpages">${Array.from({length:m.pages},(_,i)=>`<a href="${o.img(i+1)}" target="_blank" rel="noopener"><img src="${o.img(i+1)}" alt="Page ${i+1}" loading="lazy"></a>`).join('')}</div></details>`:''}</div>`;}
 function obsCard(m,preview){const q=m.v?`?v=${m.v}`:'',pdf=`observer/${m.id}.pdf${q}`;
   return nsCard(m,{img:n=>`observer/pg/${m.id}_${n}.webp${q}`,read:pdf,pdf,dl:`TNM Wrestling Observer ${m.d}.pdf`,alt:`Observer, ${m.issue}, page 1`,kicker:`TNM Wrestling Observer · ${esc(m.issue)} · ${esc(m.week)}`},preview);}
+function torchCard(m,preview){const q=m.v?`?v=${m.v}`:'',pdf=`torch/${m.id}.pdf${q}`;
+  return nsCard(m,{img:n=>`torch/pg/${m.id}_${n}.webp${q}`,read:pdf,pdf,dl:`TNM Wrestling Torch ${m.d}.pdf`,alt:`Torch, ${m.issue}, page 1`,kicker:`TNM Wrestling Torch · ${esc(m.issue)} · ${esc(m.week)}`},preview);}
 function illCard(m,preview){const q=m.v?`?v=${m.v}`:'',pdf=`illustrated/${m.id}.pdf${q}`;
   return nsCard(m,{img:n=>`illustrated/pg/${m.id}_${n}.webp${q}`,read:pdf,pdf,print:`illustrated/print/${m.id}-print.pdf${q}`,dl:`TNM Wrestling Illustrated ${m.issue}.pdf`,alt:`TNM Wrestling Illustrated, ${m.issue}, cover`,kicker:`TNM Wrestling Illustrated · ${esc(m.issue)}${m.cover?` · cover date ${esc(m.cover)}`:''}`},preview);}
 function magCard(k,m,preview=true){const b=SITES[k].base,q=m.v?`?v=${m.v}`:'';
@@ -2883,13 +2885,16 @@ function magCard(k,m,preview=true){const b=SITES[k].base,q=m.v?`?v=${m.v}`:'';
 const nsByMonth=(list,card)=>{const g={};for(const m of list)(g[m.d.slice(0,7)]=g[m.d.slice(0,7)]||[]).push(m);
   return Object.entries(g).map(([k,ms])=>{const [y,mo]=k.split('-').map(Number);return `<div class="ns-month">${NS_MON[mo-1]} ${y}</div>${ms.map(card).join('')}`;}).join('');};
 function viewNewsstand(){
-  const obs=nsObs(), ill=nsIll();
+  const obs=nsObs(), ill=nsIll(), tor=nsTorch();
   const mags=nsMags();
   return `<h2 class="sec">The Newsstand <small>Every issue, newest first</small></h2>
-  <p style="max-width:780px">The weekly <i>TNM Wrestling Observer</i>, the monthly <i>TNM Wrestling Illustrated</i>, and the promotions' own magazines. Read any issue here, look through its pages, or download the PDF.</p>
+  <p style="max-width:780px">The weekly <i>TNM Wrestling Observer</i> and <i>TNM Wrestling Torch</i>, the monthly <i>TNM Wrestling Illustrated</i>, and the promotions' own magazines. Read any issue here, look through its pages, or download the PDF.</p>
   <section class="ns-shelf"><h3>TNM Wrestling Observer <small>Weekly · ${obs.length} issue${obs.length===1?'':'s'}</small></h3>
   <p class="mute">The insider's newsletter: results and star ratings from every show, houses and gates, backstage news, and the Draw Index every week. Out every Monday.</p>
   ${obs.length?nsByMonth(obs,m=>obsCard(m,true)):'<div class="empty">No issues yet.</div>'}</section>
+  <section class="ns-shelf"><h3>TNM Wrestling Torch <small>Weekly · ${tor.length} issue${tor.length===1?'':'s'}</small></h3>
+  <p class="mute">The TV newsletter: full reports on every major wrestling show of the week, the news report, the Torch Newswire, a weekly column and house show results. Out every Tuesday.</p>
+  ${tor.length?nsByMonth(tor,m=>torchCard(m,true)):'<div class="empty">No issues yet.</div>'}</section>
   <section class="ns-shelf"><h3>TNM Wrestling Illustrated <small>Monthly · ${ill.length} issue${ill.length===1?'':'s'}</small></h3>
   <p class="mute">The full-color monthly: the cover story, the Ratings, the title picture, features, interviews and letters. On sale the first of every month.</p>
   ${ill.length?ill.map(m=>illCard(m,true)).join(''):'<div class="empty">The first issue, covering July 1991, goes on sale August 1.</div>'}</section>
@@ -2898,13 +2903,14 @@ function viewNewsstand(){
   ${mags.map(([k,m])=>magCard(k,m)).join('')}</section>`:''}`;}
 function newsstandFront(){
   /* newest Illustrated, newest Observer, and each promotion's magazines from the last 30 days */
-  const o=nsObs()[0], i=nsIll()[0];
+  const o=nsObs()[0], i=nsIll()[0], t=nsTorch()[0];
   const cut=new Date(new Date(WORLD_DATE+'T00:00:00Z')-30*864e5).toISOString().slice(0,10);
-  const mags=nsMags().filter(([k,m])=>m.d>=cut);
-  if(!o&&!i&&!mags.length) return '';
-  const sub=[i?'This month\'s Illustrated':'',o?'This week\'s Observer':'',mags.length?'The promotions\' magazines':''].filter(Boolean).join(' · ');
+  /* at most six cards, so the grid fills its rows: the newest magazines fill whatever the weeklies and monthly leave */
+  const mags=nsMags().filter(([k,m])=>m.d>=cut).slice(0,Math.max(0,6-[o,i,t].filter(Boolean).length));
+  if(!o&&!i&&!t&&!mags.length) return '';
+  const sub=[i?'This month\'s Illustrated':'',o?'This week\'s Observer':'',t?'This week\'s Torch':'',mags.length?'The promotions\' magazines':''].filter(Boolean).join(' · ');
   return `<section class="ns-front-wrap"><h2 class="sec">The Newsstand <small>${sub}</small></h2>
-  <div class="ns-front">${i?illCard(i,false):''}${o?obsCard(o,false):''}${mags.map(([k,m])=>magCard(k,m,false)).join('')}</div>
+  <div class="ns-front">${i?illCard(i,false):''}${o?obsCard(o,false):''}${t?torchCard(t,false):''}${mags.map(([k,m])=>magCard(k,m,false)).join('')}</div>
   <p class="more"><a href="#newsstand">Every issue on the Newsstand →</a></p></section>`;}
 /* Magazines archive at the bottom of a promotion's Overview (MAGS in data/world.js); issues the world hasn't reached stay hidden */
 function magSection(k){

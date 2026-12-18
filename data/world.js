@@ -402,6 +402,14 @@ const OBSERVER = [
   dek:"The Budokan sellout and the Summer Action Series totals, Owen Hart and the Boss Man hurt, the Rockers, Simmons pins Luger in 63 seconds, the Worldwide cease-and-desist, the GWF's ESPN deal, Verano de Escándalo, TV ratings and gates, a Draw Index feature on why Konnan took the top spot from Hogan, and results from all eleven promotions."}
 ];
 
+/* The TNM Wrestling Torch: the weekly TV-first newsletter (TV reports with play-by-play, news report, column, Newswire, house shows), dated Tuesday.
+   Each issue: torch/<id>.pdf plus page images torch/pg/<id>_<n>.webp (pdftoppm -r 150, then WebP). Source: torch/src/ (build.py, then render.js).
+   An issue stays hidden until the World Clock reaches its date d. Bump v when an issue's files are replaced. Newest first. */
+const TORCH = [
+ {id:"TORCH_19910806", issue:"Issue #1 \u00b7 August 6, 1991", week:"Week of July 29\u2013August 4, 1991", title:"Virgil Walks; Piper Gets DiBiase", d:"1991-08-06", pages:9, v:1,
+  dek:"The WWF patches Virgil's exit with a parking-lot angle and Hogan vs. Sid is signed, full TV reports on every major show of the week from Saturday Night in Kansas City to Challenge, Prime Time and the GWF's first week on ESPN, a column on fixing the GWF's TV, the Torch Newswire, house show results and the week's top ten matches."}
+];
+
 /* TNM Wrestling Illustrated: the monthly glossy magazine, written in character (no gates, no backstage). Shown on the Newsstand (#newsstand).
    Each issue: illustrated/<id>.pdf (trimmed screen copy), illustrated/print/<id>-print.pdf (print-ready, 1/8" bleed) and page images
    illustrated/pg/<id>_<n>.webp (pdftoppm -r 150, then WebP). id is ILL_<yyyymm> for the month it covers. d is the 1st of the next month
