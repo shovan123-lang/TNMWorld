@@ -406,7 +406,7 @@ const OBSERVER = [
    Each issue: torch/<id>.pdf plus page images torch/pg/<id>_<n>.webp (pdftoppm -r 150, then WebP). Source: torch/src/ (build.py, then render.js).
    An issue stays hidden until the World Clock reaches its date d. Bump v when an issue's files are replaced. Newest first. */
 const TORCH = [
- {id:"TORCH_19910806", issue:"Issue #1 \u00b7 August 6, 1991", week:"Week of July 29\u2013August 4, 1991", title:"Virgil Walks; Piper Gets DiBiase", d:"1991-08-06", pages:9, v:2,
+ {id:"TORCH_19910806", issue:"Issue #1 \u00b7 August 6, 1991", week:"Week of July 29\u2013August 4, 1991", title:"Virgil Walks; Piper Gets DiBiase", d:"1991-08-06", pages:9, v:3,
   dek:"The WWF patches Virgil's exit with a parking-lot angle and Hogan vs. Sid is signed, full TV reports on every major show of the week from Saturday Night in Kansas City to Challenge, Prime Time and the GWF's first week on ESPN, a column on fixing the GWF's TV, the Torch Newswire, house show results and the week's top ten matches."}
 ];
 
