@@ -493,6 +493,22 @@ POOL_FIX = {
  ("wcw", "1991-07-20"): {"out": {"Rick Rude": "on tape only; he was on his way to All Japan's Sapporo card"}},
 }
 
+# ---- Japan tours paid by the night: each contracted wrestler earns (tour fee ÷ nights the fee is set for) for every night
+# he works. New Japan's fees are set for the 11-date Summer Crush tour; the G1 Climax tour (Road to the G1 Korakuen 8/1,
+# then the G1 nights) is short and part-time for many, so it's paid per night worked (2026-12-18, after AJPW/NJPW
+# August finances showed no tour fees). Add each night's workers once it has run. Monthly-deal wrestlers (Sting) and
+# PER_NIGHT wrestlers are skipped automatically.
+NIGHT_TOURS = {"njpw": ("G1 Climax 1991 tour fee", 11, {
+  "1991-08-01": ["Mil Mascaras","Dos Caras","Tony Halme","Tiger Jeet Singh","Hiroyoshi Tenzan","Shiro Koshinaka","Bam Bam Bigelow",
+                 "Ken Patera","Scott Norton","Jim Neidhart","Jushin Liger","Gran Hamada","El Samurai","Norio Honaga","Junji Hirata",
+                 "Shinya Hashimoto","Hiroshi Hase","Kensuke Sasaki","Tatsumi Fujinami","Masahiro Chono","Keiji Mutoh","Riki Chōshu"],
+  "1991-08-07": ["Mil Mascaras","Dos Caras","Gran Hamada","Tony Halme","Hiroyoshi Tenzan","El Samurai","Norio Honaga","Jushin Liger",
+                 "Osamu Kido","Shinya Hashimoto","Scott Norton","Keiji Mutoh","Tatsumi Fujinami","Masahiro Chono","Bam Bam Bigelow","Riki Chōshu"],
+  "1991-08-09": ["Dos Caras","Tony Halme","Tiger Jeet Singh","Hiroyoshi Tenzan","Shiro Koshinaka","El Samurai","Norio Honaga",
+                 "Akira Nogami","Jushin Liger","Tatsumi Fujinami","Shinya Hashimoto","Keiji Mutoh","Scott Norton","Bam Bam Bigelow",
+                 "Masahiro Chono","Riki Chōshu"],
+})}
+
 # ---- Month switch (8/1/1991 clock advance). July 1991 is filed in lifetime.json; the July lists above stay as the
 # record. From here the tracker counts only the current MONTH: add new shows, bonuses, tours and per-night dates as
 # before (in the lists above), and the filters below keep the ones dated in MONTH. At the next turnover, run the
@@ -506,4 +522,5 @@ SALARY_START = {"Huracan Castillo Jr.": 3, "Miguel Perez Jr.": 3}   # Caribbean 
 SHOWS = [s for s in SHOWS if s['d'][:7] == MONTH]
 BONUSES = [b for b in BONUSES if b[1][:7] == MONTH]
 TOURS = {k: v for k, v in TOURS.items() if v[1][:7] >= MONTH}
+NIGHT_TOURS = {k: (lab, n, {d: w for d, w in nights.items() if d[:7] == MONTH}) for k, (lab, n, nights) in NIGHT_TOURS.items()}
 PER_NIGHT = {k: {n: (r, [x for x in nights if x[0][:7] == MONTH]) for n, (r, nights) in who.items()} for k, who in PER_NIGHT.items()}

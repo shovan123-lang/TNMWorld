@@ -71,6 +71,18 @@ for k,(st,d,lab) in S.TOURS.items():
       what=(lab+" still to earn to {}/{} ({} tour days left before his monthly deal)".format(last.month,last.day,cap-dn) if md
             else lab+" still to earn ({} tour days left)".format(span-dn))
       p["lines"].append(dict(p=k,d=min(d,last.isoformat()) if md else d,what=what,amt=round(left,2),kind="due"))
+for k,(lab,nfee,nights) in getattr(S,'NIGHT_TOURS',{}).items():
+  fee={n:(t,r) for t,n,r,note in C[k]['rows'] if t!="O"}
+  base=lambda n:n.rsplit(" ",1)[0] if n[-4:].isdigit() else n
+  fee.update({base(n):v for n,v in list(fee.items())})
+  for d,who in sorted(nights.items()):
+    if d>WORLD: continue
+    for n in who:
+      if n in S.PER_NIGHT.get(k,{}) or n in getattr(S,'MONTHLY_DEALS',{}).get(k,{}): continue
+      if n not in fee: print("NIGHT_TOURS: no",k,"contract for",n); continue
+      t,r=fee[n]; p=get(n,k,t); amt=r/nfee
+      p["shows"]+=amt; p["apps"]+=1
+      p["lines"].append(dict(p=k,d=d,what="{}: ${:,} ÷ {} nights, for this night".format(lab,r,nfee),amt=round(amt,2),kind="tour"))
 for k,who in getattr(S,'MONTHLY_DEALS',{}).items():
   for n,g in who.items():
     a=_dd(g['start']); m0=_dd(S.MONTH+"-01")
