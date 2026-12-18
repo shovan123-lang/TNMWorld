@@ -161,7 +161,7 @@ SHOWS+=[
  dict(p="gwf",d="1991-07-26",show="Dallas · Global Dome debut (TV taping: MLW Eps 1-5, Red Zone Ep 1)",mult=1,gate=21420,logged=5385,  # per-appearance total
   people=["The Patriot","Al Perez","Stan Lane","Chris Walker","Steve Simpson","Makhan Singh","Terry Garvin","Gary Young",
    "Brian Adias","Adrian Street","Jerry Lynn","Doug Somers","John Hawk","Booker T","Stevie Ray","Axl Rotten",
-   "Barry Horowitz","Rasta the Voodoo Mon","Randy Rhodes","Billy Black","Pvt. Terry Daniels","The Zebra Kid",
+   "Barry Horowitz","Rasta the Voodoo Man","Randy Rhodes","Billy Black","Pvt. Terry Daniels","The Zebra Kid",
    "Jimmy James","Big Bully Busick","Craig Johnson","Scott Hudson","Boni Blackstone","Sensational Sherri","J.R. Foley"]),
  dict(p="uswa",d="1991-07-27",show="Nashville · Championship TV taping (Fairgrounds)",mult=1,gate=19800,logged=4235,  # per-appearance total
   people=["Jim Powers","Rob Zakowski","Diamond Studd","Doug Gilbert","Scotty Flamingo","Tony Williams","Rex King","Dirty White Boy",
@@ -219,7 +219,7 @@ SHOWS+=[
  dict(p="gwf",d="1991-08-05",show="ESPN · Major League Wrestling Ep 6 (taped 8/2, Dallas Sportatorium)",mult=1,gate=0,logged=2063,  # air slot, no gate; Jim Cornette's first paid appearance ($288)
   people=["Stevie Ray","Randy Rhodes","Gary Young","Axl Rotten","Stan Lane","Pvt. Terry Daniels","The Patriot","Barry Horowitz","Jim Cornette"]),
  dict(p="gwf",d="1991-08-06",show="ESPN · Major League Wrestling Ep 7 (taped 8/2, Dallas Sportatorium)",mult=1,gate=0,logged=2050,  # air slot, no gate
-  people=["Steve Simpson","The Zebra Kid","John Hawk","Rasta the Voodoo Mon","Adrian Street","Billy Black","Big Bully Busick","Gary Young","Booker T","Stevie Ray","Al Perez"]),
+  people=["Steve Simpson","The Zebra Kid","John Hawk","Rasta the Voodoo Man","Adrian Street","Billy Black","Big Bully Busick","Gary Young","Booker T","Stevie Ray","Al Perez"]),
  dict(p="gwf",d="1991-08-07",show="ESPN · Major League Wrestling Ep 8 (taped 8/2, Dallas Sportatorium)",mult=1,gate=0,logged=3863,  # air slot, no gate; first TNM7 Modern card. 12 lumberjacks at 2/3 of their rate ($1,550; Sean's standing rule 2026-12-16)
   people=["Scott Anthony","Brian Adias","Jerry Lynn","Axl Rotten","Al Perez","Barry Horowitz","Stan Lane","Terry Garvin","Jim Cornette"],
   share={n:(2/3,"lumberjack, 2/3") for n in ["Adrian Street","Big Bully Busick","Gary Young","Doug Somers","Stevie Ray","Booker T",
@@ -295,7 +295,7 @@ SHOWS+=[
    "Eddie Guerrero","Chavo Guerrero","Fuerza Guerrera",*BRAZOS,
    "Konnan","Octagón","El Dandy","Cien Caras","Masakre","Satánico"]),
  dict(p="gwf",d="1991-08-09",show="ESPN · Major League Wrestling Ep 10 (taped 8/2, Dallas Sportatorium)",mult=1,gate=0,logged=1900,  # air slot, no gate
-  people=["John Hawk","Billy Black","Rasta the Voodoo Mon","The Zebra Kid","The Patriot","Adrian Street","Terry Garvin","Al Perez"]),
+  people=["John Hawk","Billy Black","Rasta the Voodoo Man","The Zebra Kid","The Patriot","Adrian Street","Terry Garvin","Al Perez"]),
  dict(p="gwf",d="1991-08-09",show="Dallas · Global Dome TV taping (Red Zone Ep 3 exclusives + dark main)",mult=1,gate=11200,logged=2000,  # 1,600 at $7 (estimate)
   people=["Jerry Lynn","Barry Horowitz","Big Bully Busick","Randy Rhodes","Al Perez","Gary Young","Chris Walker","Steve Simpson","Booker T","Stevie Ray"]),
 ]

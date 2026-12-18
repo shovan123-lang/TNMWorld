@@ -447,7 +447,7 @@ CARDS BEFORE JULY 1991 (career totals only)
 | 243 | J.T. Smith | TWA | — | $300 (2 app.) | — | **$300** | — | $300 |
 | 244 | John Hawk | GWF | — | $300 (2 app.) | — | **$300** | — | $300 |
 | 245 | Mr. Sandman | TWA | — | $300 (2 app.) | — | **$300** | — | $300 |
-| 246 | Rasta the Voodoo Mon | GWF | — | $300 (2 app.) | — | **$300** | — | $300 |
+| 246 | Rasta the Voodoo Man | GWF | — | $300 (2 app.) | — | **$300** | — | $300 |
 | 247 | Michiyoshi Ohara | NJPW | — | $275 (1 app.) | — | **$275** | — | $275 |
 | 248 | Osamu Nishimura | NJPW | — | $275 (1 app.) | — | **$275** | — | $275 |
 | 249 | Jimmy James | GWF | — | $267 (3 app.) | — | **$267** | — | $267 |

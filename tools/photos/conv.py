@@ -21,7 +21,7 @@ def face(im):
         if best is not None: break
     return best
 done={}
-OV={'Big Bully Busick.png':(.45,.17,.55),'India Sioux.png':(.46,.12,.3),'Masanobu Fuchi.png':(.5,.1,.4),'La Briosa.png':(.42,.12,.35),'brick1.jpg':(.28,.12,.35),'Pierrothito.png':(.45,.12,.45),'Rasta the Voodoo Mon.png':(.48,.17,.45),'Super Muneco.png':(.4,.37,.4),'Skull Murphy.png':(.5,.17,.45),'Solar I.png':(.48,.12,.3),'Red Tyler.png':(.45,.22,.5),'Akihito Ichihara.png':(.48,.18,.45),'Chris Walker.png':(.48,.17,.5),'Dynamite Kid.png':(.58,.2,.3),'Zuleyma.png':(.2,.25,.45),'Big Titan.png':(.48,.14,.3),'Danny Davis.jpg':(.45,.18,.3),'Sambo Asako.png':(.48,.15,.4)}
+OV={'Big Bully Busick.png':(.45,.17,.55),'India Sioux.png':(.46,.12,.3),'Masanobu Fuchi.png':(.5,.1,.4),'La Briosa.png':(.42,.12,.35),'brick1.jpg':(.28,.12,.35),'Pierrothito.png':(.45,.12,.45),'Rasta the Voodoo Man.png':(.48,.17,.45),'Super Muneco.png':(.4,.37,.4),'Skull Murphy.png':(.5,.17,.45),'Solar I.png':(.48,.12,.3),'Red Tyler.png':(.45,.22,.5),'Akihito Ichihara.png':(.48,.18,.45),'Chris Walker.png':(.48,.17,.5),'Dynamite Kid.png':(.58,.2,.3),'Zuleyma.png':(.2,.25,.45),'Big Titan.png':(.48,.14,.3),'Danny Davis.jpg':(.45,.18,.3),'Sambo Asako.png':(.48,.15,.4)}
 for slug,f in sorted(m.items()):
     if f in done: continue
     im=load(f); kind='plain'

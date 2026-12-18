@@ -265,7 +265,7 @@
 | 263 | J.T. Smith | TWA | — | $300 (2 app.) | — | **$300** | — | $300 |
 | 264 | John Hawk | GWF | — | $300 (2 app.) | — | **$300** | — | $300 |
 | 265 | Mr. Sandman | TWA | — | $300 (2 app.) | — | **$300** | — | $300 |
-| 266 | Rasta the Voodoo Mon | GWF | — | $300 (2 app.) | — | **$300** | — | $300 |
+| 266 | Rasta the Voodoo Man | GWF | — | $300 (2 app.) | — | **$300** | — | $300 |
 | 267 | Michiyoshi Ohara | NJPW | — | $275 (1 app.) | — | **$275** | — | $275 |
 | 268 | Osamu Nishimura | NJPW | — | $275 (1 app.) | — | **$275** | — | $275 |
 | 269 | Jimmy James | GWF | — | $267 (3 app.) | — | **$267** | — | $267 |
