@@ -851,8 +851,8 @@ const P={}, E=[], ARTICLES={}, CONTRACTS={}, FINANCE={}, SITES={}, BANNER_SVG={}
 <script src="data/cmll.js?v=c7fe8a57"></script>
 <script src="data/asw.js?v=1b15c2df"></script>
 <script src="data/twa.js?v=ecc97b38"></script>
-<script src="data/fmw.js?v=eda5bc70"></script>
-<script src="data/gwf.js?v=fcef6e04"></script>
+<script src="data/fmw.js?v=07bbcc9b"></script>
+<script src="data/gwf.js?v=a9ae5304"></script>
 <script src="data/history.js?v=86229a21"></script>
 <script src="data/fin_archive.js?v=fd362cc0"></script>
 <script src="data/earnings.js?v=687206ac"></script>
@@ -1435,7 +1435,7 @@ function tfChampionships(f){
   <div class="tbl-wrap"><table class="tf-reigns"><thead><tr><th></th><th>Title</th><th>Won</th><th class="num">Days</th><th class="num">Defenses</th></tr></thead><tbody>
   ${b.map(x=>`<tr${x.cur?' class="now"':''}><td style="width:1%">${beltSVG(x.k,x.title,'row')}</td><td><b>${hasTitleHist(x.k)?`<a href="#${x.k}/titles/${x.ti}">${esc(tName(x.k,x.title))}</a>`:esc(tName(x.k,x.title))}</b>${x.cur?' <span class="cur">Current</span>':''}${tfNorm(x.champ)!==tfNorm(f.name)?`<br><span class="mute" style="font-size:13px">as ${esc(x.champ)}</span>`:''}<div class="mute" style="font-size:13px">${esc(x.how)}</div></td><td style="white-space:nowrap">${esc(x.won)}<br><span class="mute" style="font-size:13px">${esc(x.event)}</span></td><td class="num">${x.days!=null?x.days+(x.cur?'+':''):'—'}</td><td class="num">${x.defs}</td></tr>`).join('')}
   </tbody></table></div>
-  <p class="mute" style="font-family:var(--cond);font-size:12.5px;margin:4px 0 0">Title reigns from the TNM game's own records (each promotion's Title Histories tab, and all together in the <a href="titles.html">Championship Ledger</a>). Click a title for its full history. Nothing from outside the game is counted.</p>`;
+  <p class="mute" style="font-family:var(--cond);font-size:12.5px;margin:4px 0 0">Title reigns from each promotion's official records (its Title Histories tab, and all together in the <a href="titles.html">Championship Ledger</a>). Click a title for its full history.</p>`;
 }
 
 /* =========================== TITLE BELTS ===========================
@@ -1640,7 +1640,7 @@ function viewPromoTitles(k){
       <ol class="th-line">${items}</ol></section>`;
   }).join('');
   return `<h2 class="sec">Title Histories <small>${led.titles.length} title${led.titles.length===1?'':'s'} · records through ${tlNice(led.asof)}</small></h2>
-  <p class="mute th-intro">Every reign on record, newest first, from the TNM game's own results. Click a champion for their Talent File, or an event for its story.${SITES[k]?` <a href="#${k}/page/TITLES">Official title page</a>`:''}</p><div id="tl-live"></div>
+  <p class="mute th-intro">Every reign on record, newest first. Click a champion for their Talent File, or an event for its story.${SITES[k]&&!SITES[k].noTitlesPage?` <a href="#${k}/page/TITLES">Official title page</a>`:''}</p><div id="tl-live"></div>
   <div class="th-jump">${led.titles.map((t,i)=>`<a href="#${k}/titles/${i}">${esc(t.t)}</a>`).join('')}</div>
   ${cards}`;
 }
@@ -3216,7 +3216,7 @@ function viewPromo(k,tab){
   } else if(tab==='archive'){
     const S=SITES[k], n=new Set(S.arch.flatMap(g=>g[1].map(x=>x[1]))).size;
     body=`<div class="box" style="margin:16px 0;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><div><div class="kicker">${p.short} Official Archive</div><b style="font-family:var(--head);font-weight:400;font-size:24px;text-transform:uppercase">${S.label}</b><div class="mute" style="font-family:var(--cond);font-size:14px">${n} show pages. They open here, read live from the ${p.short} site.</div></div><a class="ext" href="#${k}/page/WELCOME">Open the ${p.short} site</a></div><div id="av-new"></div>
-    ${S.arch.map(([g,items0])=>{const items=archSort(k,items0),ic=showIcon(k,g);return `<details class="arch-dd"><summary><h2 class="sec">${ic?`<span class="aicon-h"><img class="aicon" src="${ic}" alt="">${g}</span>`:`<span>${g}</span>`}<small>${items.length} show${items.length===1?'':'s'}</small><span class="arch-tog"></span></h2></summary>${!items.length?'<div class="empty">Nothing archived here yet.</div>':(S.byTour||[]).includes(g)?archTours(k,items,ic):(S.byCity||[]).includes(g)?archCities(k,items,ic):archList(k,items,ic)}</details>`;}).join('')}`;
+    ${S.arch.filter(([g,items0])=>(items0||[]).length).map(([g,items0])=>{const items=archSort(k,items0),ic=showIcon(k,g);return `<details class="arch-dd"><summary><h2 class="sec">${ic?`<span class="aicon-h"><img class="aicon" src="${ic}" alt="">${g}</span>`:`<span>${g}</span>`}<small>${items.length} show${items.length===1?'':'s'}</small><span class="arch-tog"></span></h2></summary>${!items.length?'<div class="empty">Nothing archived here yet.</div>':(S.byTour||[]).includes(g)?archTours(k,items,ic):(S.byCity||[]).includes(g)?archCities(k,items,ic):archList(k,items,ic)}</details>`;}).join('')}`;
   } else if(tab==='contracts'){
     body=viewContracts(k);
   } else if(tab==='ratings'){
