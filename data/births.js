@@ -226,7 +226,8 @@ const BIRTHS = {
   "Vicky Carranza": "1959-05-19",   // Angélica Hernández · https://en.wikipedia.org/wiki/Vicky_Carranza
   "Xóchitl Hamada": "1970-05-01",   // Xóchitl Guadalupe Hamada Villarreal · https://en.wikipedia.org/wiki/X%C3%B3chitl_Hamada
   "Zuleyma": "1964-01-13",   // Elvia Fragoso Alonso · https://en.wikipedia.org/wiki/Zuleyma
-  /* GWF opening roster (added 2026-11-28). No public birth date found for Terry Garvin (Terry Simms), Randy Rhodes, Pvt. Terry Daniels or The Zebra Kid. Rasta the Voodoo Mon is not Kamala (Sean, 2026-12-18): his birth date is To establish. */
+  /* GWF opening roster (added 2026-11-28). No public birth date found for Terry Garvin (Terry Simms), Randy Rhodes, Pvt. Terry Daniels or The Zebra Kid. Rasta the Voodoo Mon is not Kamala (Sean, 2026-12-18). */
+  "Rasta the Voodoo Mon": "1963-08-23",   // Sean, 2026-12-18
   "Billy Black": "1961-06",   // June 1961: Sean, 2026-11-29 (30 at the 7/25/91 world date, born in June)
   "Jimmy James": "1967-03",   // birth month and year from Sean, 2026-11-29
   "The Patriot": "1961-12-21",   // Delbert Alexander Wilkes Jr. · https://en.wikipedia.org/wiki/Del_Wilkes
