@@ -126,7 +126,7 @@ const SW=232, SX=PW-M-SW, LW=SX-GAP-M, CW=(LW-GAP)/2;
 const mh=mast.getBoundingClientRect().height, LY=30+mh+8;
 // top stories box at the bottom of the first lead column
 const tops=src.querySelector('#tops');tops.classList.add('tops');const tbox=mkCol(p1,M,0,CW,600);tbox.appendChild(tops);
-const th=tops.getBoundingClientRect().height;tbox.style.top=(FOOTY-th)+'px';tbox.style.height=th+'px';
+tbox.style.height='auto';const th=Math.ceil(tbox.getBoundingClientRect().height);tbox.style.top=(FOOTY-th)+'px';tbox.style.height=th+'px';
 const leadA=mkCol(p1,M,LY,CW,FOOTY-th-LY-6), leadB=mkCol(p1,M+CW+GAP,LY,CW,FOOTY-LY);
 leadB.innerHTML=`<div class="graphic keep"><div class="k">SUMMERSLAM &bull; AUG. 25 &bull; MADISON SQUARE GARDEN</div><div class="ph"><img src="img/roddy-piper.jpg"><img src="img/ted-dibiase.jpg"></div><div class="vs">PIPER<i>vs.</i>DiBIASE</div></div>`;
 const lb=[...src.querySelector('#lead').children];let lcols=[leadA,leadB],li=0;
