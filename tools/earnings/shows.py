@@ -324,7 +324,8 @@ NOT_ON_SCALE = ["Sting (WCW, NJPW): WCW's $25,000 a month stops at 7/19, when he
 
 # ---- Rate changes: shows before the date pay the old base rate (CONTRACTS has the new one).
 RATE_BEFORE = {
- "uswa": {"Rob Zakowski": ("1991-07-22", 30)},   # re-signed 7/22/91 at $45 (was $30). Sean, 2026-11-26.
+ "uswa": {"Rob Zakowski": ("1991-07-22", 30),   # re-signed 7/22/91 at $45 (was $30). Sean, 2026-11-26.
+          "Terry Funk": ("1991-08-11", 275), "Eddie Gilbert": ("1991-08-11", 175)},   # re-signed after Memphis TV 8/10/91, 52 cards, $600 = just under Flair's $625 (Sean, 2026-12-19)
  "fmw": {"Combat Toyoda": ("1991-07-27", 400)},   # gave notice; the office doubled her pay to $800 to keep her, from 7/27. Sean, 2026-11-30.
 }
 
