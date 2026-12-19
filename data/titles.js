@@ -90,6 +90,9 @@ const TITLE_LEDGER = [
    ["7/10/1991","Dundee pinned Chris Adams with the piledriver in 17:10.","**1/2"]]},
   {c:"Jamie Dundee",w:"8/3/1991",e:"House show, Nashville Fairgrounds",h:"Jamie Dundee, with Paul Ellering, pinned his father Bill Dundee with a flying lariat in 14:07.",r:"****",d:2,x:"Vacated 8/5/1991",def:[]},
   {v:1,w:"8/5/1991",e:"Mid-South Coliseum, Memphis",h:"Vacant: Jamie Dundee left the promotion two days into his reign. New champion To establish."}
+ ]},
+ {t:"Women's",L:[
+  {v:1,w:"8/10/1991",e:"Championship Wrestling (WMC-TV)",h:"New title. Eddie Marlin announces the first champion will be crowned at the One Year Anniversary Show 9/2."}
  ]}
 ]},
 {id:"wcw",name:"WCW",full:"World Championship Wrestling",home:"Atlanta, GA",c:"#6d6be0",asof:"8/4/1991",url:"https://shovan123-lang.github.io/WCW1/HTML/WELCOME.HTM",titles:[

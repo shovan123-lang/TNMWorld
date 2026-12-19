@@ -270,6 +270,16 @@ SHOWS+=[
   people=["Sam Houston","Diamond Studd","Steve Austin","Missy Hyatt","Stan Hansen","Dan Spivey","Paul Ellering","The Spellbinder","The Masked Avenger",
    "Bill Dundee","Brian Christopher","Kerry Von Erich","Rob Zakowski","Miss Texas","Terri Power","Ric Flair","Tom Prichard","Kevin Von Erich","Terry Funk"],
   extra={"Jody Burt":15,"Jan Vang":15}),
+ dict(p="uswa",d="1991-08-10",show="Memphis · Championship Wrestling (WMC-TV studio, live)",mult=1,gate=0,logged=4150,  # free studio show; studio segment talent paid as appearances (monitor inserts not)
+  people=["Ric Flair","Rex King","Dirty White Boy","Ronnie P. Gossett","The Dirty White Girl","Sam Houston","The Masked Avenger","Stan Hansen","Dan Spivey",
+   "Sweet Daddy Falcone","Moondog Spot","Brian Christopher","Moondog Rex","Steve Austin","Missy Hyatt","Jim Powers","Kerry Von Erich","Mark Canterbury",
+   "Scott Steiner","Tully Blanchard","Rob Zakowski","The Spellbinder","Jeff Jarrett","Doug Gilbert","Jerry Lawler","Eric Embry","Tom Prichard",
+   "Paul Ellering","Andre the Giant","Miss Texas","Terri Power","Bill Dundee"],
+  extra={"Oliver Peters":15,"Red Tyler":15,"Alan Martin":15}),
+ dict(p="uswa",d="1991-08-10",show="Nashville · House show (Fairgrounds Arena)",mult=1,gate=10000,logged=4300,  # 1,000 at $10 projection (estimate)
+  people=["Mark Canterbury","Brickhouse Brown","Stan Hansen","Dan Spivey",*NH,"Kerry Von Erich","Doug Gilbert","Steve Austin","Missy Hyatt","Sam Houston",
+   "Andre the Giant","Paul Ellering","Jimmy Valiant","Rex King","Dirty White Boy","The Dirty White Girl","Tom Prichard","Eric Embry","Miss Texas","Tojo Yamamoto",
+   "Scott Steiner","Tully Blanchard","Moondog Spot","Moondog Rex","Ric Flair","Jeff Jarrett","Chris Adams","Terry Funk","Kevin Von Erich"]),
  dict(p="fmw",d="1991-08-03",show="Tsu · Summer tour",mult=1,gate=36696,logged=8640,
   people=["Masashi Honda","Yukihide Ueno","Combat Toyoda","Eriko Tsuchiya","Megumi Kudo","Yukie Nabeno",
    "Katsuji Ueda","The Shooter","Leon Spinks","Boris Gogichashvili","Kevin Sullivan","Sambo Asako",
@@ -429,18 +439,18 @@ PER_NIGHT = {
      ("1991-07-22","Sendai · Night 9"),("1991-07-30","Sumo Hall · Summer Crush final")]),
   # Sean, 2026-11-29: Young Lions signed 7/25 are paid per night, $275 a date ($3,000 tour fee ÷ 11).
   # Both debut at Sumo Hall 7/30; add the night once it has run.
-  "Osamu Nishimura": (275, [("1991-07-30","Sumo Hall · Summer Crush final"),("1991-08-01","Korakuen Hall · Road to the G1 Climax")]),
-  "Michiyoshi Ohara": (275, [("1991-07-30","Sumo Hall · Summer Crush final"),("1991-08-01","Korakuen Hall · Road to the G1 Climax")]),
+  "Osamu Nishimura": (275, [("1991-07-30","Sumo Hall · Summer Crush final"),("1991-08-01","Korakuen Hall · Road to the G1 Climax"),("1991-08-10","Ryogoku Kokugikan · G1 Climax Night 3")]),
+  "Michiyoshi Ohara": (275, [("1991-07-30","Sumo Hall · Summer Crush final"),("1991-08-01","Korakuen Hall · Road to the G1 Climax"),("1991-08-10","Ryogoku Kokugikan · G1 Climax Night 3")]),
   # Sean, 2026-12-07: UWA talent signed 8/1 for 20 cards, per appearance at $636 a date
   # (Jim Neidhart's $7,000 tour fee ÷ 11). Add each night once it has run.
   "Canek": (636, [("1991-08-09","Ryogoku Kokugikan · G1 Climax Night 2")]),
-  "Villano III": (636, [("1991-08-01","Korakuen Hall · Road to the G1 Climax"),("1991-08-07","Nagoya · G1 Climax Night 1")]),
-  "Villano IV": (636, [("1991-08-01","Korakuen Hall · Road to the G1 Climax"),("1991-08-07","Nagoya · G1 Climax Night 1")]),
-  "Villano V": (636, [("1991-08-07","Nagoya · G1 Climax Night 1")]),
+  "Villano III": (636, [("1991-08-01","Korakuen Hall · Road to the G1 Climax"),("1991-08-07","Nagoya · G1 Climax Night 1"),("1991-08-10","Ryogoku Kokugikan · G1 Climax Night 3")]),
+  "Villano IV": (636, [("1991-08-01","Korakuen Hall · Road to the G1 Climax"),("1991-08-07","Nagoya · G1 Climax Night 1"),("1991-08-10","Ryogoku Kokugikan · G1 Climax Night 3")]),
+  "Villano V": (636, [("1991-08-07","Nagoya · G1 Climax Night 1"),("1991-08-10","Ryogoku Kokugikan · G1 Climax Night 3")]),
   "Dr. Wagner Jr.": (636, [("1991-08-09","Ryogoku Kokugikan · G1 Climax Night 2")]),
   "Negro Navarro": (636, [("1991-08-09","Ryogoku Kokugikan · G1 Climax Night 2")]),
-  "Solar I": (636, []),
-  "Super Muneco": (636, []),
+  "Solar I": (636, [("1991-08-10","Ryogoku Kokugikan · G1 Climax Night 3")]),
+  "Super Muneco": (636, [("1991-08-10","Ryogoku Kokugikan · G1 Climax Night 3")]),
  },
  "wwf": {
   # Sean, 2026-12-12: SWS imports on joint-tour deals (5 cards) for the WWF/SWS Japan tour are paid per
@@ -508,6 +518,9 @@ NIGHT_TOURS = {"njpw": ("G1 Climax 1991 tour fee", 11, {
   "1991-08-09": ["Dos Caras","Tony Halme","Tiger Jeet Singh","Hiroyoshi Tenzan","Shiro Koshinaka","El Samurai","Norio Honaga",
                  "Akira Nogami","Jushin Liger","Tatsumi Fujinami","Shinya Hashimoto","Keiji Mutoh","Scott Norton","Bam Bam Bigelow",
                  "Masahiro Chono","Riki Chōshu"],
+  "1991-08-10": ["Mil Mascaras","Kuniaki Kobayashi","El Samurai","Jushin Liger","Gran Hamada","Hiroyoshi Tenzan","Kengo Kimura","Tiger Jeet Singh",
+                 "Tony Halme","Samu","Kokina","Kensuke Sasaki","Hiroshi Hase","Scott Norton","Tatsumi Fujinami","Bam Bam Bigelow","Riki Chōshu",
+                 "Keiji Mutoh","Shinya Hashimoto","Masahiro Chono"],
 })}
 
 # ---- Month switch (8/1/1991 clock advance). July 1991 is filed in lifetime.json; the July lists above stay as the
