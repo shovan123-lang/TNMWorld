@@ -2,7 +2,7 @@
    Championships section of each Talent File. One entry per reign: c = champion, w = date won, e = event,
    h = how, r = rating, d = days held, cur = current champion, def = defenses [date, how, rating], v = vacancy. */
 const TITLE_LEDGER = [
-{id:"uswa",name:"USWA",full:"United States Wrestling Association",home:"Memphis, TN",c:"#4f78c4",asof:"8/4/1991",url:"https://shovan123-lang.github.io/USWA/HTML/WELCOME.HTM",titles:[
+{id:"uswa",name:"USWA",full:"United States Wrestling Association",home:"Memphis, TN",c:"#4f78c4",asof:"8/11/1991",url:"https://shovan123-lang.github.io/USWA/HTML/WELCOME.HTM",titles:[
  {t:"Unified World Heavyweight",L:[
   {v:1,w:"9/1/1990",e:"Championship TV S1E1",h:"Vacant. Eddie Marlin announces a one-night tournament for October 8 at the Mid-South Coliseum."},
   {c:"Jerry Lawler",w:"10/8/1990",e:"Unified Title Tournament, Memphis",h:"Tournament final: Lawler made Terry Funk submit to a sleeperhold in 9:26.",r:"***3/4",d:105,def:[
@@ -95,7 +95,7 @@ const TITLE_LEDGER = [
   {v:1,w:"8/10/1991",e:"Championship Wrestling (WMC-TV)",h:"New title. Eddie Marlin announces the first champion will be crowned at the One Year Anniversary Show 9/2."}
  ]}
 ]},
-{id:"wcw",name:"WCW",full:"World Championship Wrestling",home:"Atlanta, GA",c:"#6d6be0",asof:"8/4/1991",url:"https://shovan123-lang.github.io/WCW1/HTML/WELCOME.HTM",titles:[
+{id:"wcw",name:"WCW",full:"World Championship Wrestling",home:"Atlanta, GA",c:"#6d6be0",asof:"8/11/1991",url:"https://shovan123-lang.github.io/WCW1/HTML/WELCOME.HTM",titles:[
  {t:"World Heavyweight",L:[
   {v:1,w:"7/6/1991",e:"Saturday Night, Atlanta",h:"Jim Herd announces Ric Flair is gone and the title is vacant. A new belt is unveiled; the champion will be crowned in a cage at the Great American Bash."},
   {c:"Lex Luger",w:"7/14/1991",e:"Great American Bash 1991",h:"Cage match for the vacant title: Luger pinned Barry Windham after a piledriver in 23:07.",r:"****",d:4,def:[]},
@@ -108,7 +108,10 @@ const TITLE_LEDGER = [
    ["7/29/1991","House show, San Antonio: Koloff pinned Arn Anderson with the Russian Sickle in 12:11.","**1/4"],
    ["7/30/1991","House show, Corpus Christi: Koloff beat Lex Luger by count-out in 15:48 after Harley Race and Mr. Hughes interfered.","*1/2"],
    ["8/1/1991","House show, Springfield: Lex Luger won by count-out in 16:36 after Mr. Hughes, One Man Gang and Harley Race interfered. Koloff kept the title.","**"],
-   ["8/4/1991","House show, Topeka: Koloff beat Lex Luger by disqualification in 16:39 when Mr. Hughes broke up the pin. Race and Hughes both interfered.","**3/4"]]}
+   ["8/4/1991","House show, Topeka: Koloff beat Lex Luger by disqualification in 16:39 when Mr. Hughes broke up the pin. Race and Hughes both interfered.","**3/4"],
+   ["8/8/1991","House show, Myrtle Beach: Koloff beat Lex Luger by count-out in 16:00 when Luger walked out with Harley Race after Race interfered.","***1/4"],
+   ["8/9/1991","House show, Charlotte: Koloff and Lex Luger went to a 30:00 time-limit draw. Referee Mike Atkins ejected Race at 6:08; Mr. Hughes interfered.","****1/2"],
+   ["8/11/1991","House show, Roanoke Civic Center: Koloff pinned Lex Luger with the Russian Sickle in 17:10 after Ron Simmons ran Race and Hughes to the back.","****"]]}
  ]},
  {t:"United States Heavyweight",L:[
   {c:"Sting",w:null,e:null,h:null,x:"Lost 7/19/1991",def:[
@@ -122,7 +125,11 @@ const TITLE_LEDGER = [
    ["7/29/1991","House show, San Antonio: Barry Windham won by disqualification in 18:15 when Arn Anderson interfered. Rude kept the title.","**1/2"],
    ["8/1/1991","House show, Springfield: Barry Windham won by count-out in 14:08. Rude kept the title.","***1/4"],
    ["8/2/1991","House show, St. Louis: Barry Windham won by disqualification in 15:08 when Bobby Eaton interfered. Rude kept the title.","***"],
-   ["8/4/1991","House show, Topeka: Rude rolled up Barry Windham with a handful of tights in 15:07, after Paul E. shoved Windham off the top rope.","****"]]}
+   ["8/4/1991","House show, Topeka: Rude rolled up Barry Windham with a handful of tights in 15:07, after Paul E. shoved Windham off the top rope.","****"],
+   ["8/8/1991","House show, Myrtle Beach: Rude rolled up Barry Windham with his feet on the ropes in 14:09. Paul E. interfered.","****1/4"],
+   ["8/9/1991","House show, Charlotte: Barry Windham won by count-out in 15:00. Rude keeps the title. Paul E. interfered.","****"],
+   ["8/10/1991","WCW Saturday Night (TBS, live), Greensboro: Barry Windham won by disqualification in 14:00 when Paul E. interfered. Rude keeps the title.","****"],
+   ["8/11/1991","House show, Roanoke Civic Center: Rude pinned Barry Windham with the Rude Awakening in 15:00. Paul E. was ejected at 3:45.","****1/2"]]}
  ]},
  {t:"World Tag Team",L:[
   {v:1,w:"7/2/1991",e:"Ritz-Epps Center, Ft. Bragg, NC",h:"The tag titles are vacant. A one-night tournament is advertised for Johnson City on 7/20."},
@@ -133,22 +140,27 @@ const TITLE_LEDGER = [
    ["7/26/1991","House show, Oakland: Michael Hayes pinned Steve Armstrong with the DDT in 15:46 to beat the Young Pistols.","***3/4"],
    ["7/30/1991","House show, Corpus Christi: Michael Hayes pinned B. Brian Blair with the DDT in 12:32 to beat the Killer Bees, after Diamond Dallas Page interfered.","***1/2"],
    ["8/2/1991","House show, St. Louis: Michael Hayes pinned Tom Zenk with the DDT in 14:43 to beat Zenk & Pillman, after Diamond Dallas Page tripped Pillman.","***"],
-   ["8/4/1991","House show, Topeka: Jimmy Garvin rolled up Steve Armstrong with his feet on the ropes in 13:35 to beat Armstrong & Ron Simmons.","***1/2"]]}
+   ["8/4/1991","House show, Topeka: Jimmy Garvin rolled up Steve Armstrong with his feet on the ropes in 13:35 to beat Armstrong & Ron Simmons.","***1/2"],
+   ["8/9/1991","House show, Charlotte: Michael Hayes pinned Tracy Smothers with the DDT in 14:04 to beat the Young Pistols.","****1/4"]]}
  ]},
  {t:"World Television",L:[
   {v:1,w:"7/9/1991",e:"WCW Pro TV taping",h:"The title is vacant. A tournament on WCW Pro will crown the new champion; it is under way."},
   {c:"Paul Orndorff",w:"8/4/1991",e:"WCW Pro, Episode 4 (taped Tallahassee 7/9)",h:"Tournament final for the vacant title: Orndorff rolled up Rick Steiner with his feet on the ropes in 14:39.",r:"***1/4",d:0,cur:1,def:[
-   ["8/4/1991","House show, Topeka: Orndorff pinned Tracy Smothers with the piledriver in 10:34.","***"]]}
+   ["8/4/1991","House show, Topeka: Orndorff pinned Tracy Smothers with the piledriver in 10:34.","***"],
+   ["8/8/1991","House show, Myrtle Beach: Orndorff rolled up Rick Steiner with his feet on the ropes in 13:00.","****1/2"],
+   ["8/9/1991","House show, Charlotte: Orndorff pinned Jim Brunzell with the piledriver in 10:10, clean.","****1/4"],
+   ["8/11/1991","House show, Roanoke Civic Center: Orndorff pinned Junk Yard Dog with the piledriver in 11:00.","*3/4"]]}
  ]}
 ]},
-{id:"wwf",name:"WWF",full:"World Wrestling Federation",home:"Stamford, CT",c:"#3b9be0",asof:"8/4/1991",url:"https://shovan123-lang.github.io/WWF/HTML/WELCOME.HTM",titles:[
+{id:"wwf",name:"WWF",full:"World Wrestling Federation",home:"Stamford, CT",c:"#3b9be0",asof:"8/11/1991",url:"https://shovan123-lang.github.io/WWF/HTML/WELCOME.HTM",titles:[
  {t:"World Heavyweight",L:[
   {c:"Hulk Hogan",cur:1,def:[
    ["7/14/1991","Special referee Jim Duggan: Hogan pinned Sgt. Slaughter with the big leg drop.","**3/4"],
    ["7/21/1991","Hogan pinned the Warlord with the big leg drop in 13:44. Harvey Wippleman interfered; Sid Justice in the Warlord's corner. Maple Leaf Gardens, Toronto.","-*1/2"],
    ["7/26/1991","Flag match: Hogan beat Sgt. Slaughter by taking down the American flag in 20:00. Cow Palace, San Francisco.","**3/4"],
    ["8/2/1991","House show, Nassau Coliseum: Hogan and Sgt. Slaughter went to a 20:00 time-limit draw.","***"],
-   ["8/4/1991","House show, Pensacola Civic Center: Hogan pinned Sgt. Slaughter with the Big Leg Drop in 16:49. Slaughter kicked out of the first.","***"]]}
+   ["8/4/1991","House show, Pensacola Civic Center: Hogan pinned Sgt. Slaughter with the Big Leg Drop in 16:49. Slaughter kicked out of the first.","***"],
+   ["8/11/1991","House show, Five Seasons Center, Cedar Rapids: Hogan pinned the Berzerker with the leg drop in 11:00.","**3/4"]]}
  ]},
  {t:"Intercontinental Heavyweight",L:[
   {c:"Mr. Perfect",cur:1,def:[
@@ -173,7 +185,7 @@ const TITLE_LEDGER = [
  ]},
  {t:"Million Dollar Championship",holder:"Ted DiBiase",note:"No title matches in the archive yet. Virgil had the belt from WrestleFest until the Beverly Brothers took it from his bag in the Indianapolis parking lot on 8/3 and returned it to DiBiase (aired on Wrestling Challenge, 8/4/1991). DiBiase defends against Roddy Piper at SummerSlam."}
 ]},
-{id:"ajpw",name:"AJPW",full:"All Japan Pro Wrestling",home:"Tokyo",c:"#e8252d",asof:"8/4/1991",url:"https://shovan123-lang.github.io/AJPW/HTML/WELCOME.HTM",titles:[
+{id:"ajpw",name:"AJPW",full:"All Japan Pro Wrestling",home:"Tokyo",c:"#e8252d",asof:"8/11/1991",url:"https://shovan123-lang.github.io/AJPW/HTML/WELCOME.HTM",titles:[
  {t:"Triple Crown Heavyweight",L:[
   {c:"Jumbo Tsuruta",cur:1,def:[
    ["7/3/1991","Jumbo pinned Toshiaki Kawada with the Jumbo knee in 9:13.","***"],
@@ -199,7 +211,7 @@ const TITLE_LEDGER = [
  ]},
  {t:"World Junior Heavyweight",note:"To confirm. No title matches in the archive yet."}
 ]},
-{id:"njpw",name:"NJPW",full:"New Japan Pro Wrestling",home:"Tokyo",c:"#f0a800",asof:"8/4/1991",url:"https://shovan123-lang.github.io/NJPW/HTML/WELCOME.HTM",titles:[
+{id:"njpw",name:"NJPW",full:"New Japan Pro Wrestling",home:"Tokyo",c:"#f0a800",asof:"8/11/1991",url:"https://shovan123-lang.github.io/NJPW/HTML/WELCOME.HTM",titles:[
  {t:"IWGP Heavyweight",L:[
   {c:"Riki Choshu",cur:1,def:[
    ["7/4/1991","Choshu pinned Bam Bam Bigelow with the Riki lariat in 25:55.","*****"],
@@ -211,7 +223,8 @@ const TITLE_LEDGER = [
    ["7/4/1991","Beat Junji Hirata & Shinya Hashimoto.","***"]]},
   {c:"Hirata & Hashimoto",m:"Junji Hirata & Shinya Hashimoto",w:"7/5/1991",e:"Summer Crush '91, Niigata City Gym",h:"Hirata pinned Hase with the Machine Suplex in 15:37.",r:"**",d:30,cur:1,def:[
    ["7/19/1991","Hashimoto pinned Hiroshi Hase with an ax kick in 18:21 to beat Hase & Sasaki.","**1/4"],
-   ["7/30/1991","Summer Crush finale, Sumo Hall: Shinya Hashimoto pinned Kokina with the DDT in 14:17 to beat the Samoans.","*3/4"]]}
+   ["7/30/1991","Summer Crush finale, Sumo Hall: Shinya Hashimoto pinned Kokina with the DDT in 14:17 to beat the Samoans.","*3/4"],
+   ["8/11/1991","G1 Climax final, Ryogoku Kokugikan: Hashimoto pinned Kokina with the DDT in 15:04 to beat the Samoans again.","***3/4"]]}
  ]},
  {t:"IWGP Junior Heavyweight",L:[
   {c:"Jushin Liger",cur:1,def:[
@@ -219,7 +232,7 @@ const TITLE_LEDGER = [
    ["7/30/1991","Summer Crush finale, Sumo Hall: Liger pinned El Samurai with a moonsault in 18:48.","****"]]}
  ]}
 ]},
-{id:"cmll",name:"CMLL",full:"Consejo Mundial de Lucha Libre",home:"Arena México",c:"#3f6fd8",asof:"8/4/1991",url:"https://shovan123-lang.github.io/CMLL/HTML/WELCOME.HTM",titles:[
+{id:"cmll",name:"CMLL",full:"Consejo Mundial de Lucha Libre",home:"Arena México",c:"#3f6fd8",asof:"8/11/1991",url:"https://shovan123-lang.github.io/CMLL/HTML/WELCOME.HTM",titles:[
  {t:"Mexican National Heavyweight",L:[
   {c:"Konnan",cur:1,def:[
    ["7/8/1991","Konnan beat Vampiro Canadiense by disqualification in 14:30.","*1/4"],
@@ -236,10 +249,11 @@ const TITLE_LEDGER = [
    ["8/4/1991","Domingos de Coliseo, Arena Coliseo: Volador & El Hijo del Santo beat Jerry Estrada & The Love Machine two falls to one in 19:16; Santo made the Love Machine submit to the camel clutch. Santo tore his left meniscus.","****"]]}
  ]},
  {t:"CMLL World Trios",L:[
-  {c:"Eddie Guerrero, Chavo Guerrero & Fuerza Guerrera",w:"7/26/1991",e:"Verano de Escándalo, Arena México",h:"Torneo de Tercias final, two out of three falls, for the new titles: beat El Hijo del Santo, Volador & Último Dragón 2 falls to 0. Chavo pinned Dragón with the moonsault, then Santo, 30:16.",r:"****",d:9,cur:1,def:[]}
+  {c:"Eddie Guerrero, Chavo Guerrero & Fuerza Guerrera",w:"7/26/1991",e:"Verano de Escándalo, Arena México",h:"Torneo de Tercias final, two out of three falls, for the new titles: beat El Hijo del Santo, Volador & Último Dragón 2 falls to 0. Chavo pinned Dragón with the moonsault, then Santo, 30:16.",r:"****",d:9,cur:1,def:[
+   ["8/9/1991","Super Viernes, Arena México (Televisa, aired 8/11): Los Guerreros beat Los Brazos two falls to one in 20:00; Chavo pinned Brazo de Oro with the moonsault.","****1/4"]]}
  ]}
 ]},
-{id:"asw",name:"ASW",full:"All Star Wrestling",home:"Great Britain",c:"#e0202f",asof:"8/4/1991",url:"https://shovan123-lang.github.io/ASW/HTML/WELCOME.HTM",titles:[
+{id:"asw",name:"ASW",full:"All Star Wrestling",home:"Great Britain",c:"#e0202f",asof:"8/11/1991",url:"https://shovan123-lang.github.io/ASW/HTML/WELCOME.HTM",titles:[
  {t:"British Heavyweight",L:[
   {c:"Giant Haystacks",cur:1,def:[
    ["7/6/1991","Haystacks beat Johnny Saint by countout in 16:00.","1/2*"],
@@ -249,7 +263,7 @@ const TITLE_LEDGER = [
  {t:"British Mid-Heavyweight",note:"To establish. No title matches in the archive yet."},
  {t:"British Tag Team",note:"To establish. No title matches in the archive yet."}
 ]},
-{id:"fmw",name:"FMW",full:"Frontier Martial-Arts Wrestling",home:"Tokyo",c:"#1f55a6",asof:"8/4/1991",url:"https://shovan123-lang.github.io/FMW/",titles:[
+{id:"fmw",name:"FMW",full:"Frontier Martial-Arts Wrestling",home:"Tokyo",c:"#1f55a6",asof:"8/11/1991",url:"https://shovan123-lang.github.io/FMW/",titles:[
  {t:"WWA World Martial Arts Heavyweight",note:"Vacant. No champion yet."},
  {t:"WWA World Women's",L:[
   {c:"Combat Toyoda",cur:1,def:[
@@ -258,27 +272,30 @@ const TITLE_LEDGER = [
  ]},
  {t:"WWA World Martial Arts Tag Team",note:"Vacant. No champions yet."}
 ]},
-{id:"twa",name:"TWA",full:"Tri-State Wrestling Alliance",home:"Philadelphia, PA",c:"#c93a46",asof:"8/4/1991",url:"https://shovan123-lang.github.io/TriState/HTML/WELCOME.HTM",titles:[
+{id:"twa",name:"TWA",full:"Tri-State Wrestling Alliance",home:"Philadelphia, PA",c:"#c93a46",asof:"8/11/1991",url:"https://shovan123-lang.github.io/TriState/HTML/WELCOME.HTM",titles:[
  {t:"TWA Heavyweight",note:"Vacant. A tournament is under way."},
  {t:"TWA Tag Team",note:"To establish. No title matches in the archive yet."},
  {t:"TWA Television",note:"To establish. No title matches in the archive yet."}
 ]},
-{id:"gwf",name:"GWF",full:"Global Wrestling Federation",home:"Dallas, TX",c:"#d01f2a",asof:"8/4/1991",url:"https://shovan123-lang.github.io/GWF/",titles:[
+{id:"gwf",name:"GWF",full:"Global Wrestling Federation",home:"Dallas, TX",c:"#d01f2a",asof:"8/11/1991",url:"https://shovan123-lang.github.io/GWF/",titles:[
  {t:"GWF North American Heavyweight",note:"Vacant. The first champion will be crowned in a tournament."},
  {t:"GWF Tag Team",note:"Vacant. No champions yet."},
  {t:"GWF Television",L:[
   {v:1,w:"7/29/1991",e:"Major League Wrestling, Episode 1 (ESPN)",h:"The new GWF Television Title will be decided in an eight-man tournament on ESPN."},
   {c:"The Patriot",w:"8/2/1991",e:"Major League Wrestling, Episode 5 (ESPN)",h:"Tournament final: The Patriot pinned Gary Young with the Patriot Missile in 10:11. Young replaced the injured Makhan Singh.",r:"*1/2",d:4,cur:1,def:[
-   ["8/5/1991","MLW Ep. 6 (ESPN, taped 8/2): The Patriot pinned Barry Horowitz with the Patriot Missile in 9:03.","*1/4"]]}
+   ["8/5/1991","MLW Ep. 6 (ESPN, taped 8/2): The Patriot pinned Barry Horowitz with the Patriot Missile in 9:03.","*1/4"],
+   ["8/9/1991","MLW Ep. 10 (ESPN, taped 8/2): The Patriot pinned Adrian Street with the Patriot Missile in 10:02.","****1/4"],
+   ["8/11/1991","House show, Century II Exhibition Hall, Wichita: The Patriot pinned G.I. Bro with the Patriot Missile in 13:00.","****1/4"]]}
  ]},
  {t:"GWF Light Heavyweight",note:"Vacant. No champion yet."},
  {t:"GWF Texas Heavyweight",note:"Vacant. No champion yet."},
  {t:"GWF Brass Knuckles",note:"Vacant. No champion yet."}
 ]},
-{id:"powerpro",name:"Power Pro",full:"Power Pro Wrestling",home:"Memphis, TN",c:"#f28c28",asof:"8/4/1991",url:"https://shovan123-lang.github.io/Powerpro/HTML/WELCOME.HTM",titles:[
+{id:"powerpro",name:"Power Pro",full:"Power Pro Wrestling",home:"Memphis, TN",c:"#f28c28",asof:"8/11/1991",url:"https://shovan123-lang.github.io/Powerpro/HTML/WELCOME.HTM",titles:[
  {t:"Power Pro Heavyweight",L:[
   {c:"Chris Jericho",w:"6/30/1991",e:"First Strike",h:"For the vacant title: Jericho pinned Marcus Alexander Bagwell with a German suplex in 13:03.",r:"**1/2",d:35,cur:1,def:[
-   ["7/28/1991","Jericho beat Bart Gunn, who passed out in the Lion Tamer, in 10:02.","***1/2"]]}
+   ["7/28/1991","Jericho beat Bart Gunn, who passed out in the Lion Tamer, in 10:02.","***1/2"],
+   ["8/11/1991","Unfinished Business, Nashville: Jericho made Michael Modest submit to the Lion Tamer in 20:00. Modest refused the handshake.","***1/4"]]}
  ]},
  {t:"Power Pro Tag Team",note:"To establish. No title matches in the archive yet."}
 ]}

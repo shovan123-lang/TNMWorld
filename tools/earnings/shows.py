@@ -308,6 +308,21 @@ SHOWS+=[
   people=["John Hawk","Billy Black","Rasta the Voodoo Man","The Zebra Kid","The Patriot","Adrian Street","Terry Garvin","Al Perez"]),
  dict(p="gwf",d="1991-08-09",show="Dallas · Global Dome TV taping (Red Zone Ep 3 exclusives + dark main)",mult=1,gate=11200,logged=2000,  # 1,600 at $7 (estimate)
   people=["Jerry Lynn","Barry Horowitz","Big Bully Busick","Randy Rhodes","Al Perez","Gary Young","Chris Walker","Steve Simpson","Booker T","Stevie Ray"]),
+ dict(p="cmll",d="1991-08-11",show="Mexico City · Domingos (Arena México)",mult=1,gate=85500,logged=13600,  # 9,500 at $9 (estimate)
+  people=["Mascarita Sagrada","Octagoncito","Justicierito","Espectrito","MS 1/2","Fuercita Guerrera",
+   "Toshiyo Yamada","Xóchitl Hamada","Lady Apache","Pantera Sureña","La Diabólica","Neftaly",
+   "Blue Panther","Negro Casas","Felino","Art Barr","Jerry Estrada","Jaque Mate",
+   "Ángel Azteca","Rayo De Jalisco Jr","Brazo De Plata","Sangre Chicana","Máscara Año 2000","Black Magic",
+   "Octagón","Volador","Ultimo Dragón","Masakre","Satánico","MS-1",
+   "Konnan","Atlantis","Brazo De Oro","Cien Caras","Universo 2000","Pierroth Jr"]),
+ dict(p="gwf",d="1991-08-11",show="Wichita · House show (Century II Exhibition Hall)",mult=1,gate=8800,logged=4313,  # 1,100 at $8 (estimate)
+  people=["Jerry Lynn","Brian Adias","Doug Somers","Randy Rhodes","Sensational Sherri","Big Bully Busick","Billy Black",
+   "Stan Lane","Jim Cornette","Pvt. Terry Daniels","Chris Walker","Steve Simpson","Gary Young","Barry Horowitz",
+   "Terry Garvin","Stevie Ray","Al Perez","Jimmy James","The Patriot","Booker T"]),
+ dict(p="pp",d="1991-08-11",show="Nashville · Card 4: Unfinished Business",mult=1,gate=1250,logged=800,
+  people=["Ace Steel","Tony DeVito","Devon Hughes","Brian Armstrong","Glenn Gilbertti","Simon Diamond","Johnny B. Badd","Judge Dread",
+   "Leatherface","Paul Bearer","Bart Gunn","Mike Awesome","Buzz Sawyer","Lance Storm","Tatanka","Brad Armstrong","Bobby Duncum Jr.",
+   "Chris Jericho","Michael Modest","Bill Watts","Rocky Johnson"]),
 ]
 
 # ---- Salaried promotions (WWF, WCW): salary accrues day by day through the world date.
@@ -439,14 +454,14 @@ PER_NIGHT = {
      ("1991-07-22","Sendai · Night 9"),("1991-07-30","Sumo Hall · Summer Crush final")]),
   # Sean, 2026-11-29: Young Lions signed 7/25 are paid per night, $275 a date ($3,000 tour fee ÷ 11).
   # Both debut at Sumo Hall 7/30; add the night once it has run.
-  "Osamu Nishimura": (275, [("1991-07-30","Sumo Hall · Summer Crush final"),("1991-08-01","Korakuen Hall · Road to the G1 Climax"),("1991-08-10","Ryogoku Kokugikan · G1 Climax Night 3")]),
+  "Osamu Nishimura": (275, [("1991-07-30","Sumo Hall · Summer Crush final"),("1991-08-01","Korakuen Hall · Road to the G1 Climax"),("1991-08-10","Ryogoku Kokugikan · G1 Climax Night 3"),("1991-08-11","Ryogoku Kokugikan · G1 Climax Final")]),
   "Michiyoshi Ohara": (275, [("1991-07-30","Sumo Hall · Summer Crush final"),("1991-08-01","Korakuen Hall · Road to the G1 Climax"),("1991-08-10","Ryogoku Kokugikan · G1 Climax Night 3")]),
   # Sean, 2026-12-07: UWA talent signed 8/1 for 20 cards, per appearance at $636 a date
   # (Jim Neidhart's $7,000 tour fee ÷ 11). Add each night once it has run.
-  "Canek": (636, [("1991-08-09","Ryogoku Kokugikan · G1 Climax Night 2")]),
-  "Villano III": (636, [("1991-08-01","Korakuen Hall · Road to the G1 Climax"),("1991-08-07","Nagoya · G1 Climax Night 1"),("1991-08-10","Ryogoku Kokugikan · G1 Climax Night 3")]),
-  "Villano IV": (636, [("1991-08-01","Korakuen Hall · Road to the G1 Climax"),("1991-08-07","Nagoya · G1 Climax Night 1"),("1991-08-10","Ryogoku Kokugikan · G1 Climax Night 3")]),
-  "Villano V": (636, [("1991-08-07","Nagoya · G1 Climax Night 1"),("1991-08-10","Ryogoku Kokugikan · G1 Climax Night 3")]),
+  "Canek": (636, [("1991-08-09","Ryogoku Kokugikan · G1 Climax Night 2"),("1991-08-11","Ryogoku Kokugikan · G1 Climax Final")]),
+  "Villano III": (636, [("1991-08-01","Korakuen Hall · Road to the G1 Climax"),("1991-08-07","Nagoya · G1 Climax Night 1"),("1991-08-10","Ryogoku Kokugikan · G1 Climax Night 3"),("1991-08-11","Ryogoku Kokugikan · G1 Climax Final")]),
+  "Villano IV": (636, [("1991-08-01","Korakuen Hall · Road to the G1 Climax"),("1991-08-07","Nagoya · G1 Climax Night 1"),("1991-08-10","Ryogoku Kokugikan · G1 Climax Night 3"),("1991-08-11","Ryogoku Kokugikan · G1 Climax Final")]),
+  "Villano V": (636, [("1991-08-07","Nagoya · G1 Climax Night 1"),("1991-08-10","Ryogoku Kokugikan · G1 Climax Night 3"),("1991-08-11","Ryogoku Kokugikan · G1 Climax Final")]),
   "Dr. Wagner Jr.": (636, [("1991-08-09","Ryogoku Kokugikan · G1 Climax Night 2")]),
   "Negro Navarro": (636, [("1991-08-09","Ryogoku Kokugikan · G1 Climax Night 2")]),
   "Solar I": (636, [("1991-08-10","Ryogoku Kokugikan · G1 Climax Night 3")]),

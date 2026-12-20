@@ -128,7 +128,7 @@ const mh=mast.getBoundingClientRect().height, LY=30+mh+8;
 const tops=src.querySelector('#tops');tops.classList.add('tops');const tbox=mkCol(p1,M,0,CW,600);tbox.appendChild(tops);
 tbox.style.height='auto';const th=Math.ceil(tbox.getBoundingClientRect().height);tbox.style.top=(FOOTY-th)+'px';tbox.style.height=th+'px';
 const leadA=mkCol(p1,M,LY,CW,FOOTY-th-LY-6), leadB=mkCol(p1,M+CW+GAP,LY,CW,FOOTY-LY);
-leadB.innerHTML=`<div class="graphic keep"><div class="k">SUMMERSLAM &bull; AUG. 25 &bull; MADISON SQUARE GARDEN</div><div class="ph"><img src="img/roddy-piper.jpg"><img src="img/ted-dibiase.jpg"></div><div class="vs">PIPER<i>vs.</i>DiBIASE</div></div>`;
+leadB.innerHTML=`<div class="graphic keep">%GRAPHIC%</div>`;
 const lb=[...src.querySelector('#lead').children];let lcols=[leadA,leadB],li=0;
 const spill=mkCol(p1,0,2000,CW,5000);const endLead=flow(lb,()=>{if(li<lcols.length)return lcols[li++];return spill;});window.LEADSPILL=spill.textContent.split(/\s+/).length;spill.remove();
 // sidebar: TV reports start here
