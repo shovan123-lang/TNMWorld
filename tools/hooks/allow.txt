@@ -1,0 +1,2 @@
+# Site guard exceptions (tools/hooks/site_guard.js). One text snippet per line: any flagged string
+# or spoiler message containing it is let through. Add a line ONLY with Sean's OK, with the date.

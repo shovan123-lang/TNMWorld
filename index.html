@@ -1059,7 +1059,7 @@ function showCard(e,opts={}){
   const rows=(e.m||[]).map(([mt,res,r])=>{
     let resCell='';
     if(res){ resCell = past ? esc(res) : `<span class="spoil">${esc(res)}</span>`; }
-    return `<tr><td>${esc(mt)}</td><td>${resCell}</td>${opts.ratings!==false?`<td class="stars">${esc(r||'')}</td>`:''}</tr>`;
+    return `<tr><td>${esc(mt)}</td><td>${resCell}</td>${opts.ratings!==false?`<td class="stars">${r&&!past?`<span class="spoil">${esc(r)}</span>`:esc(r||'')}</td>`:''}</tr>`;
   }).join('');
   return `<article class="show" style="--c:${P[e.p].c}">
     <header><div>${opts.chip?chip(e.p)+' ':''}${evIcon(e)?`<img class="evicon" src="${evIcon(e)}" alt="">`:''}<b>${esc(e.type)}</b>${e.plan?'<span class="flag plan">plan</span>':''}</div>
@@ -3362,7 +3362,7 @@ let _hResize;window.addEventListener('resize',()=>{clearTimeout(_hResize);_hResi
 function showRow(e,withDate,withIcon){
   const best=e=>(e.m||[]).filter(x=>x[2]).map(x=>[x,starVal(x[2])]).filter(x=>x[1]!==null).sort((a,b)=>b[1]-a[1])[0];
   return (()=>{const b=best(e);return `<div class="ev ${e.big?'big':''}">${withDate?`<span class="lwd">${fmt(e.d)}</span>`:''}${chip(e.p)}${withIcon&&evIcon(e)?`<img class="evicon" src="${evIcon(e)}" alt="">`:''}<b>${esc(e.type)}</b> <span class="mute">· ${esc([e.city,e.venue].filter(Boolean).join(', '))}</span>${e.rate?` <span class="num arate">${esc(e.rate)}</span>`:''}
-    <div class="adet">${e.gate?`<span>${esc(e.gate)}</span>`:''}${tvLabel(e)?`<span>${tvLabel(e)}</span>`:''}${b?`<span>Best: ${esc(b[0][0])} ${esc(b[0][2])}</span>`:''}${(e.reads||[]).filter(r=>ARTICLES[r[1]]).map(r=>`<a href="#${r[1]}">${esc(r[0])}</a>`).join('')}${e.link&&SITES[e.p]?siteLink(e.p,e.link,'Full show →'):''}</div></div>`})();
+    <div class="adet">${e.gate?`<span>${esc(e.gate)}</span>`:''}${tvLabel(e)?`<span>${tvLabel(e)}</span>`:''}${b?(pastE(e)?`<span>Best: ${esc(b[0][0])} ${esc(b[0][2])}</span>`:`<span class="spoil">Best: ${esc(b[0][0])} ${esc(b[0][2])}</span>`):''}${(e.reads||[]).filter(r=>ARTICLES[r[1]]).map(r=>`<a href="#${r[1]}">${esc(r[0])}</a>`).join('')}${e.link&&SITES[e.p]?siteLink(e.p,e.link,'Full show →'):''}</div></div>`})();
 }
 /* Shows grouped by month, then by day, newest first (the Show Archive format). */
 function archiveMonths(shows){
