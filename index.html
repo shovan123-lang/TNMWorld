@@ -2051,6 +2051,32 @@ function finMonthRec(k,mo){
     talent:R(S.pay),costs:R(S.costTot),profit:R(S.profit),streams,costLines:costs};
 }
 /* FIN-CORE:end */
+/* Everything on the books to the world date (the Finance tab's profit and loss and the world Money table).
+   It adds up month by month, the same way The Books does: each closed month comes from FIN_ARCHIVE, the current month
+   (and any month before the books started) is worked out live. The show tables still list every row (finSum(k)).
+   Before 2026-12-20 the to-date view counted monthly items (TV rights, licensing, office, WWF TV production, salaries,
+   tour fees) for the current month only, so every earlier month's were missing. */
+function finToDate(k){
+  const S=finSum(k); if(!S) return null;
+  const A=typeof FIN_ARCHIVE!=='undefined'?FIN_ARCHIVE:{}, cur=WORLD_DATE.slice(0,7);
+  const from=[...(S.f.rows||[]).map(r=>String(r.d).slice(0,7)),FIN_BOOKS_FROM].sort()[0];
+  const recs=finMonths().filter(mo=>mo>=from&&mo<=cur).map(mo=>{
+    if(A[mo]){const r=A[mo].p[k];return r?{mo,r,closed:true}:null;}
+    if(mo!==cur&&mo>=FIN_BOOKS_FROM) return null;
+    const L=finSum(k,mo); if(!L) return null;
+    const r=finMonthRec(k,mo); return r&&(r.shows||mo===cur)?{mo,r,L}:null;}).filter(Boolean);
+  if(!recs.length) return S;
+  const sum=f=>recs.reduce((a,x)=>a+(x.r[f]||0),0), cost={};
+  recs.forEach(x=>Object.entries(x.L?x.L.cost:x.r.costLines||{}).forEach(([c,v])=>cost[c]=(cost[c]||0)+v));
+  const other=recs.flatMap(x=>x.L?x.L.other.map(o=>({...o,note:`${moLabel(x.mo)}: ${o.note||''}`})):
+    Object.entries(x.r.streams||{}).map(([stream,amt])=>({d:x.mo+'-01',stream,amt,note:`${moLabel(x.mo)} (closed books)`})));
+  const gate=sum('gate'), merch=sum('merch'), oth=other.reduce((a,o)=>a+(o.amt||0),0), rev=gate+merch+oth;
+  const pay=(cost.talent||0)+(cost.pool||0), costTot=Object.values(cost).reduce((a,v)=>a+v,0), profit=rev-costTot;
+  const live=recs.find(x=>x.mo===cur);
+  return {...S,other,gate,merch,oth,rev,pay,pool:cost.pool||0,net:rev-pay,cost,costTot,profit,
+    payLabel:'Talent pay, month by month'+(live?` (${moLabel(cur)}: ${live.L.payLabel})`:''),
+    margin:rev?Math.round(profit/rev*100):null,share:rev?Math.round(pay/rev*100):null,gshare:gate?Math.round(pay/gate*100):null};
+}
 /* ---------- Months, quarters and years ----------
    Closed months come from FIN_ARCHIVE (filed at each month end); the current month is live, to the world date.
    Quarters and years add up their months. k=null adds up every promotion (the world). */
@@ -2467,7 +2493,7 @@ function finDeals(k){
   <p class="mute" style="font-family:var(--cond);font-size:13px">${D.some(x=>x.kind==='Tuition')?'Tuition':'Licensing'} is counted month by month in Other revenue above.${sp?' Sponsorship money is counted show by show once each sponsored show has aired.':''}</p>`;
 }
 function viewFinance(k){
-  const S=finSum(k); if(!S) return `<div class="empty" style="margin-top:20px">No finance records yet.</div>`;
+  const S=finToDate(k); if(!S) return `<div class="empty" style="margin-top:20px">No finance records yet.</div>`;
   const f=S.f, rows=S.rows;
   const money=v=>v==null?'—':(v<0?'−$':'$')+Math.abs(Math.round(v)).toLocaleString('en-US');
   const hasM=S.merch>0, hasPool=S.poolCards.length>0;
@@ -2524,7 +2550,7 @@ function worldPeriodTable(){
 function viewMoney(){
   const m=v=>(v<0?'−$':'$')+Math.abs(Math.round(v)).toLocaleString('en-US');
   const a=ARTICLES['world-who-gets-paid'];
-  const all=ORDER.filter(k=>CONTRACTS[k]).map(k=>[k,finSum(k)||{gate:0,merch:0,oth:0,rev:0,pay:0,net:0,share:null,f:{}}]);
+  const all=ORDER.filter(k=>CONTRACTS[k]).map(k=>[k,finToDate(k)||{gate:0,merch:0,oth:0,rev:0,pay:0,net:0,share:null,f:{}}]);
   const T=all.reduce((t,[,S])=>({rev:t.rev+S.rev,pay:t.pay+S.pay,oc:t.oc+((S.costTot||0)-S.pay),pr:t.pr+(S.profit||0)}),{rev:0,pay:0,oc:0,pr:0});
   const rows=all.map(([k,S])=>{const c=CONTRACTS[k];
     const top=c.rows.filter(r=>!'MOS'.includes(r[0])).sort((x,y)=>y[2]-x[2])[0];
