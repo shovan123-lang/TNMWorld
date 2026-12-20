@@ -69,3 +69,39 @@ P.asw.status = "EIGHT FOR EIGHT. Brean Sands 8/7 sold out like every camp date. 
 FINANCE.asw.rows.push({"d": "1991-08-07", "show": "Brean Sands · Holiday camp tour, Show 8", "cls": "Regular", "gate": 5000, "merch": 600, "payroll": 1570, "note": "Sold show, flat fee; 1,200 sellout; merch 50 cents a head on 1,200 campers: programmes and photos (estimated). Talent $1,570 for 11 workers (booking sheet). Card ****1/4"});
 /* 2026-12-18 archive check after the full re-upload: every uploaded show page is on the Show Archive, and links follow the re-export's renumbered page ids. */
 (function(){const k="asw",S=SITES[k],L=[["1991-08-07", "Brean", "ASW_BREA"]],A=[["House Shows", "Show 8 · Pontins Brean Sands · 8.7", "ASW_BREA", null]];for(const [d,re,id] of L){E.filter(e=>e.p===k&&e.d===d&&new RegExp(re,"i").test([e.type,e.city,e.venue].join(" "))).forEach(e=>e.link=id);}for(const [g,label,id,old] of A){let G=S.arch.find(x=>x[0]===g);if(!G){G=[g,[]];S.arch.push(G);}const it=G[1].find(x=>x[1]===(old||id));if(it){it[1]=id;continue;}if(!G[1].some(x=>x[1]===id))G[1].push([label,id]);}})();
+/* archive-auto:start (publish_archives.py writes this block on every run; do not edit) */
+(function(){const k="asw",C=[["1991-07-03", "PONTINS_", "Pontins Southpoint 7.3.1991"], ["1991-07-06", "BUTLINS_", "Butlins Bogno Regis 7.6.1991"], ["1991-07-10", "THE_CAMB", "The Camber Sands 7.10.1991"], ["1991-07-17", "SKEGNESS", "Skegness 7.17.1991"], ["1991-07-24", "PONTIN-1", "Pontins Prestatyn 7.24.1991"], ["1991-07-31", "ASW_MINE", "ASW Minehead 7.31.1991 - Butlins Minehead"], ["1991-08-02", "ASW_BOGN", "ASW Bognor Regis 8.2.1991 - Butlins Bognor Regis"], ["1991-08-07", "ASW_BREA", "ASW Brean Sands 8.7.1991 - Pontins Brean Sands"]];
+if(typeof SITES==="undefined"||!SITES[k]||typeof E==="undefined")return;
+const A=SITES[k].arch||(SITES[k].arch=[]);
+const STOP=new Set(["the","and","wcw","wwf","gwf","njpw","cmll","uswa","asw","fmw","ajpw","twa","tsw","show","house","live","taped","taping","episode","syndicated","syndication","1991","arena","center","centre","night"]);
+const W=s=>new Set(String(s||"").toLowerCase().replace(/[^a-z0-9 ]+/g," ").split(/\s+/).filter(w=>w.length>2&&!STOP.has(w)));
+const ov=(a,b)=>{let n=0;for(const w of a)if(b.has(w))n++;return n;};
+const md=d=>(+d.slice(5,7))+"."+(+d.slice(8,10));
+const firstMD=l=>{const m=/(?:^|[^\d.])(\d{1,2})\.(\d{1,2})(?![\d])/.exec(String(l));return m?(+m[1])*100+(+m[2]):0;};
+const hasMD=(l,t)=>new RegExp("(^|[^\\d.])"+t.replace(".","\\.")+"(?![\\d])").test(String(l));
+const linked=new Set(E.filter(e=>e.p===k&&e.link).map(e=>e.link));
+const inMenu=id=>A.some(g=>g[1].some(x=>x[1]===id));
+for(const [d,id,name] of C){
+  if(linked.has(id))continue;
+  const es=E.filter(e=>e.p===k&&e.d===d&&!e.link);
+  if(!es.length)continue;
+  const cw=W(name);let best=null,bs=-1,tie=false;
+  for(const e of es){const s=ov(cw,W([e.type,e.city,e.venue].join(" ")));if(s>bs){bs=s;best=e;tie=false;}else if(s===bs)tie=true;}
+  if(tie||(es.length>1&&bs<1))continue;
+  best.link=id;linked.add(id);
+  if(inMenu(id))continue;
+  const taping=/\bTV\b|Taping/i.test(name),ep=!taping&&/\bEp(?:isode)?\.?\s*(\d+)/i.exec(name);
+  let label;
+  if(ep){const t=/\(taped ([^)]*?)\s*(\d{1,2}\.\d{1,2})\.\d{4}\)/i.exec(name);label="Ep "+ep[1]+" · "+md(d)+(t?" (taped "+t[1]+" "+t[2]+")":"");}
+  else{const n=/Night\s*(\d+)/i.exec(name),tour=n&&(/^(.*?)(?:,|\s·)\s*Night\s*\d+/i.exec(best.type||"")||[])[1];
+    label=(tour?tour+" · ":"")+(n?"Night "+n[1]+" · ":"")+[best.city,best.venue].filter(Boolean).join(" · ")+" · "+md(d);}
+  let g=null;
+  if(taping)g=A.find(x=>/taping/i.test(x[0]))||(A.push(["TV Tapings",[]]),A[A.length-1]);
+  else{let gs=0;for(const x of A){if(/magazine|pay-per-view|title/i.test(x[0]))continue;const s=ov(cw,W(x[0]));if(s>gs){gs=s;g=x;}}}
+  if(!g)g=A.find(x=>/house show/i.test(x[0]))||A.find(x=>/tour/i.test(x[0]))||(A.push(["Shows",[]]),A[A.length-1]);
+  const L=g[1],lw=W(label);
+  if(L.some(x=>hasMD(x[0],md(d))&&ov(W(x[0]),lw)>=2))continue;
+  const newestFirst=L.length>1&&firstMD(L[0][0])>firstMD(L[L.length-1][0]);
+  newestFirst?L.unshift([label,id]):L.push([label,id]);
+}})();
+/* archive-auto:end */

@@ -66,3 +66,39 @@ P.twa.status = "Summer Sizzler II at Penn Hall 8/3 drew about 950 (estimate). Al
 
 /* 12/16/2026 card-money audit: recap fact boxes carry attendance, gate and merch (from the show's finance row). */
 (function(){const F={"twa-observer-notes-sizzler": [["Show", "Super Summer Sizzler '91, 6/29"], ["Attendance", "1,180 (about 1,050 paid)"], ["Card", "**"], ["Merch", "$1,180"]], "twa-observer-allentown-0719": [["Venue", "Agricultural Hall, Allentown, PA"], ["Date", "July 19, 1991 · Spot show"], ["Attendance", "900 (about 1,500 capacity)"], ["Average ticket", "$12"], ["Gate", "$10,800"], ["Merch", "$900"], ["Talent payroll", "About $2,875 (27%)"], ["Card", "**1/4"]], "twa-allentown-report": [["Date", "Fri, July 19, 1991"], ["Venue", "Agricultural Hall, Allentown"], ["Crowd", "900 (1,500 capacity)"], ["Gate", "$10,800 · $12 avg"], ["Merch", "$900"], ["Card rating", "**1/4"], ["Best match", "Candido d. Smith, ***"]], "twa-idol-wins-pays-0727": [["MOTN", "Idol d. Buck (Las Vegas Leglock), ****"], ["Semifinals", "Snow vs. Jackson, Candido vs. Smith"], ["Crowd", "759"], ["Gate", "$7,590"], ["Merch", "$759"]], "twa-observer-trenton-0727": [["Attendance", "759"], ["Average ticket", "$10"], ["Gate", "$7,590 (estimate)"], ["Merch", "$759"], ["Card rating", "***"], ["Best match", "Idol vs. Buck, ****"]], "twa-bam-bam-is-back-0802": [["Angle", "Bigelow returns: \"Philadelphia. Tomorrow night.\""], ["Best match", "Candido d. Travis, ***1/4"], ["Crowd", "650"], ["Gate", "$6,500"], ["Merch", "$650"]], "twa-observer-wilmington-0802": [["Attendance", "650 (estimate)"], ["Average ticket", "$10"], ["Gate", "$6,500 (estimate)"], ["Merch", "$650"], ["Card rating", "**"], ["Best match", "Candido vs. Travis, ***1/4"]], "twa-snow-candido-sizzler-0803": [["Venue", "Penn Hall, Philadelphia"], ["Attendance", "950 (estimate)"], ["Main event", "Bigelow d. Bad News Brown, **1/2"], ["Match of the night", "Snow d. Candido, ***3/4"], ["Gate", "$11,400"], ["Merch", "$950"]]};for(const id in F)if(ARTICLES[id])ARTICLES[id].facts=F[id];})();
+/* archive-auto:start (publish_archives.py writes this block on every run; do not edit) */
+(function(){const k="twa",C=[["1991-06-29", "SUPER_SU", "Super Summer Sizzler 91"], ["1991-07-19", "TSW_AGRI", "TSW Agricultural Hall 7.19.1991"], ["1991-07-27", "TSW_CYO_", "TSW CYO Center 7.27.1991"], ["1991-08-02", "TSW_WILM", "TSW Wilmington 8.2.1991"], ["1991-08-03", "TSW_SUMM", "TSW Summer Sizzler II Penn Hall 8.3.1991"]];
+if(typeof SITES==="undefined"||!SITES[k]||typeof E==="undefined")return;
+const A=SITES[k].arch||(SITES[k].arch=[]);
+const STOP=new Set(["the","and","wcw","wwf","gwf","njpw","cmll","uswa","asw","fmw","ajpw","twa","tsw","show","house","live","taped","taping","episode","syndicated","syndication","1991","arena","center","centre","night"]);
+const W=s=>new Set(String(s||"").toLowerCase().replace(/[^a-z0-9 ]+/g," ").split(/\s+/).filter(w=>w.length>2&&!STOP.has(w)));
+const ov=(a,b)=>{let n=0;for(const w of a)if(b.has(w))n++;return n;};
+const md=d=>(+d.slice(5,7))+"."+(+d.slice(8,10));
+const firstMD=l=>{const m=/(?:^|[^\d.])(\d{1,2})\.(\d{1,2})(?![\d])/.exec(String(l));return m?(+m[1])*100+(+m[2]):0;};
+const hasMD=(l,t)=>new RegExp("(^|[^\\d.])"+t.replace(".","\\.")+"(?![\\d])").test(String(l));
+const linked=new Set(E.filter(e=>e.p===k&&e.link).map(e=>e.link));
+const inMenu=id=>A.some(g=>g[1].some(x=>x[1]===id));
+for(const [d,id,name] of C){
+  if(linked.has(id))continue;
+  const es=E.filter(e=>e.p===k&&e.d===d&&!e.link);
+  if(!es.length)continue;
+  const cw=W(name);let best=null,bs=-1,tie=false;
+  for(const e of es){const s=ov(cw,W([e.type,e.city,e.venue].join(" ")));if(s>bs){bs=s;best=e;tie=false;}else if(s===bs)tie=true;}
+  if(tie||(es.length>1&&bs<1))continue;
+  best.link=id;linked.add(id);
+  if(inMenu(id))continue;
+  const taping=/\bTV\b|Taping/i.test(name),ep=!taping&&/\bEp(?:isode)?\.?\s*(\d+)/i.exec(name);
+  let label;
+  if(ep){const t=/\(taped ([^)]*?)\s*(\d{1,2}\.\d{1,2})\.\d{4}\)/i.exec(name);label="Ep "+ep[1]+" · "+md(d)+(t?" (taped "+t[1]+" "+t[2]+")":"");}
+  else{const n=/Night\s*(\d+)/i.exec(name),tour=n&&(/^(.*?)(?:,|\s·)\s*Night\s*\d+/i.exec(best.type||"")||[])[1];
+    label=(tour?tour+" · ":"")+(n?"Night "+n[1]+" · ":"")+[best.city,best.venue].filter(Boolean).join(" · ")+" · "+md(d);}
+  let g=null;
+  if(taping)g=A.find(x=>/taping/i.test(x[0]))||(A.push(["TV Tapings",[]]),A[A.length-1]);
+  else{let gs=0;for(const x of A){if(/magazine|pay-per-view|title/i.test(x[0]))continue;const s=ov(cw,W(x[0]));if(s>gs){gs=s;g=x;}}}
+  if(!g)g=A.find(x=>/house show/i.test(x[0]))||A.find(x=>/tour/i.test(x[0]))||(A.push(["Shows",[]]),A[A.length-1]);
+  const L=g[1],lw=W(label);
+  if(L.some(x=>hasMD(x[0],md(d))&&ov(W(x[0]),lw)>=2))continue;
+  const newestFirst=L.length>1&&firstMD(L[0][0])>firstMD(L[L.length-1][0]);
+  newestFirst?L.unshift([label,id]):L.push([label,id]);
+}})();
+/* archive-auto:end */

@@ -148,3 +148,39 @@ FINANCE.fmw.rows.push({"d": "1991-08-04", "show": "Nagoya · Summer tour final (
 (function(){const F={"fmw-goto-chair-pogo-0720": [["Main", "Onita & Verichev d. Goto & Pogo"], ["Match of the night", "Big Titan d. Sambo Asako"], ["Crowd", "2,654"], ["Gate", "$26,540"], ["Merch", "$1,327"]], "fmw-war-in-kochi-0722": [["Main", "Pogo, Titan & Boulder d. Onita, Asako & Fuji"], ["Rating", "*****1/4"], ["Crowd", "2,215"], ["Gate", "$22,150"], ["Merch", "$1,108"]], "fmw-toyoda-breaks-kudo-0726": [["Main", "Goto & Pogo d. Onita & Sabu, 18:08"], ["Title", "Toyoda d. Kudo, WWA Women's, 17:20 (****1/4)"], ["Crowd", "2,012"], ["Gate", "$20,120"], ["Merch", "$1,006"]], "fmw-pogo-burns-onita-0727": [["Main", "Onita d. Pogo (DQ, fire), 19:36"], ["Best match", "Titan & Gladiator d. Asako & Fuji, ****1/4"], ["Crowd", "1,952"], ["Gate", "$19,520"], ["Merch", "$976"]], "fmw-pogo-kendo-onita-0729": [["Main", "Pogo & Boulder d. Onita & Fuji (street fight), 15:12"], ["Next", "Pogo vs. Fuji deathmatch, Haibara 7/30"], ["Crowd", "1,752"], ["Gate", "$17,520"], ["Merch", "$876"]], "fmw-pogo-breaks-fuji-0730": [["Main", "Pogo d. Fuji (power bomb), 16:25"], ["Semi", "Onita & Sabu d. Matsunaga & The Sheik, 14:23"], ["Next", "Onita & Fuji vs. Goto & Pogo, Fukui 7/31"], ["Crowd", "2,155"], ["Gate", "$21,550"], ["Merch", "$1,078"]], "fmw-goto-thrown-out-0731": [["Main", "Onita & Fuji d. Goto & Pogo (Thunder Fire Powerbomb), 22:23"], ["Women's title", "Toyoda vs. Tsuchiya, double pinfall, 15:00. Toyoda retains"], ["New", "The Kyoki Gundan: Pogo, Titan, Boulder, Gladiator, Sullivan"], ["Crowd", "1,624"], ["Gate", "$19,488"], ["Merch", "$812"]], "fmw-goto-alone-yokkaichi-0801": [["Main", "Onita & Sabu d. Pogo & Sheik (Onita pins Sheik), 19:13"], ["Semi", "Goto d. Boulder (power bomb), 11:08"], ["Best match", "Titan & Gladiator d. Asako & Fuji, **1/2"], ["Next", "Tsu, 8/3"], ["Gate", "$27,048"], ["Merch", "$1,127"]], "fmw-onita-alone-tsu-0803": [["Venue", "Tsu City Gymnasium"], ["Attendance", "3,058"], ["Main event", "Onita d. Matsunaga, ***1/2"], ["Match of the night", "Goto d. Gladiator, ****1/4"], ["Gate", "$36,696"], ["Merch", "$1,529"]], "fmw-pogo-escapes-nagoya-0804": [["Venue", "Nagoya Racecourse (outdoors)"], ["Attendance", "2,305"], ["Main event", "Onita, Fuji & Asako d. Pogo, Boulder & Gladiator, ***3/4"], ["Semi-main", "Goto d. Matsunaga, ***1/4"], ["Gate", "$27,660"], ["Merch", "$1,153"]]};for(const id in F)if(ARTICLES[id])ARTICLES[id].facts=F[id];})();
 /* 2026-12-18: no official title page (TITLES.HTM) on this archive site; the Title Histories tab is the record. */
 SITES.fmw.noTitlesPage=1;
+/* archive-auto:start (publish_archives.py writes this block on every run; do not edit) */
+(function(){const k="fmw",C=[["1991-07-19", "FMW_SAGA", "FMW Sagamihara, Kanagawa - Sagamihara City General Gym"], ["1991-07-20", "FMW_KONA", "FMW Konan, Aichi - Aichi Konan Citizen Gym"], ["1991-07-22", "FMW_KOCH", "FMW Kochi, Kochi Prefectural Gym"], ["1991-07-26", "FMW_TOKU", "FMW Tokuyama, Yamaguchi City Gym"], ["1991-07-27", "FMW_HIME", "FMW Himeji, Hyogo City Welfare Hall"], ["1991-07-29", "FMW_SETT", "FMW Settsu, Osaka - Pachinko Diana Parking Lot"], ["1991-07-30", "FMW_HAIB", "FMW Haibara, Nara - Prefectural Hagiwara Gym"], ["1991-07-31", "FMW_FUKU", "FMW Fukui, Fukui - Fukui City Gym"], ["1991-08-01", "FMW_YOKK", "FMW Yokkaichi, Mie - Yokkaichi City Gym"], ["1991-08-03", "FMW_TSU_", "FMW Tsu, Mie - Tsu City Gym"], ["1991-08-04", "FMW_NAGO", "FMW Nagoya, Aichi - Nagoya Racecourse"]];
+if(typeof SITES==="undefined"||!SITES[k]||typeof E==="undefined")return;
+const A=SITES[k].arch||(SITES[k].arch=[]);
+const STOP=new Set(["the","and","wcw","wwf","gwf","njpw","cmll","uswa","asw","fmw","ajpw","twa","tsw","show","house","live","taped","taping","episode","syndicated","syndication","1991","arena","center","centre","night"]);
+const W=s=>new Set(String(s||"").toLowerCase().replace(/[^a-z0-9 ]+/g," ").split(/\s+/).filter(w=>w.length>2&&!STOP.has(w)));
+const ov=(a,b)=>{let n=0;for(const w of a)if(b.has(w))n++;return n;};
+const md=d=>(+d.slice(5,7))+"."+(+d.slice(8,10));
+const firstMD=l=>{const m=/(?:^|[^\d.])(\d{1,2})\.(\d{1,2})(?![\d])/.exec(String(l));return m?(+m[1])*100+(+m[2]):0;};
+const hasMD=(l,t)=>new RegExp("(^|[^\\d.])"+t.replace(".","\\.")+"(?![\\d])").test(String(l));
+const linked=new Set(E.filter(e=>e.p===k&&e.link).map(e=>e.link));
+const inMenu=id=>A.some(g=>g[1].some(x=>x[1]===id));
+for(const [d,id,name] of C){
+  if(linked.has(id))continue;
+  const es=E.filter(e=>e.p===k&&e.d===d&&!e.link);
+  if(!es.length)continue;
+  const cw=W(name);let best=null,bs=-1,tie=false;
+  for(const e of es){const s=ov(cw,W([e.type,e.city,e.venue].join(" ")));if(s>bs){bs=s;best=e;tie=false;}else if(s===bs)tie=true;}
+  if(tie||(es.length>1&&bs<1))continue;
+  best.link=id;linked.add(id);
+  if(inMenu(id))continue;
+  const taping=/\bTV\b|Taping/i.test(name),ep=!taping&&/\bEp(?:isode)?\.?\s*(\d+)/i.exec(name);
+  let label;
+  if(ep){const t=/\(taped ([^)]*?)\s*(\d{1,2}\.\d{1,2})\.\d{4}\)/i.exec(name);label="Ep "+ep[1]+" · "+md(d)+(t?" (taped "+t[1]+" "+t[2]+")":"");}
+  else{const n=/Night\s*(\d+)/i.exec(name),tour=n&&(/^(.*?)(?:,|\s·)\s*Night\s*\d+/i.exec(best.type||"")||[])[1];
+    label=(tour?tour+" · ":"")+(n?"Night "+n[1]+" · ":"")+[best.city,best.venue].filter(Boolean).join(" · ")+" · "+md(d);}
+  let g=null;
+  if(taping)g=A.find(x=>/taping/i.test(x[0]))||(A.push(["TV Tapings",[]]),A[A.length-1]);
+  else{let gs=0;for(const x of A){if(/magazine|pay-per-view|title/i.test(x[0]))continue;const s=ov(cw,W(x[0]));if(s>gs){gs=s;g=x;}}}
+  if(!g)g=A.find(x=>/house show/i.test(x[0]))||A.find(x=>/tour/i.test(x[0]))||(A.push(["Shows",[]]),A[A.length-1]);
+  const L=g[1],lw=W(label);
+  if(L.some(x=>hasMD(x[0],md(d))&&ov(W(x[0]),lw)>=2))continue;
+  const newestFirst=L.length>1&&firstMD(L[0][0])>firstMD(L[L.length-1][0]);
+  newestFirst?L.unshift([label,id]):L.push([label,id]);
+}})();
+/* archive-auto:end */
