@@ -409,6 +409,16 @@ const TORCH = [
   dek:"The WWF patches Virgil's exit with a parking-lot angle and Hogan vs. Sid is signed, full TV reports on every major show of the week from Saturday Night in Kansas City to Challenge, Prime Time and the GWF's first week on ESPN, a column on fixing the GWF's TV, the Torch Newswire, house show results and the week's top ten matches."}
 ];
 
+/* The TNM Wrestling Chatterbox: the weekly fan-club newsletter (typewritten cut-and-paste zine: editor's letter, 'Rasslin' Newsline,
+   results sent in by members, a member column, birthdays, Fan-Land, nostalgia), dated Wednesday, covering Monday-Sunday of the week before.
+   Each issue: chatterbox/<id>.pdf plus page images chatterbox/pg/<id>_<n>.webp (pdftoppm -r 150, then WebP). Source: chatterbox/src/ (render.js).
+   An issue stays hidden until the World Clock reaches d. Issue I went up early at Sean's request (2026-12-19), so its d is 8/11.
+   Bump v when an issue's files are replaced. Newest first. */
+const CHATTERBOX = [
+ {id:"CHAT_19910814", issue:"Issue I \u00b7 August 14, 1991", week:"Week of August 5\u201311, 1991", title:"Iron Man II: Bret vs. Kerry", d:"1991-08-11", pages:11, v:1,
+  dek:"The first issue of the fans' newsletter: the editor's letter, the 'Rasslin' Newsline (the Freebirds turn, Lawler joins the Mafia, Flamingo's wrist, the WWF in Japan, Chicana goes rudo), members' results from six towns, a fan's view of the Greensboro crowd, a letter from Tokyo on the G1 Climax, birthdays, Fan-Land and a look back at the USWA's first year."}
+];
+
 /* TNM Wrestling Illustrated: the monthly glossy magazine, written in character (no gates, no backstage). Shown on the Newsstand (#newsstand).
    Each issue: illustrated/<id>.pdf (trimmed screen copy), illustrated/print/<id>-print.pdf (print-ready, 1/8" bleed) and page images
    illustrated/pg/<id>_<n>.webp (pdftoppm -r 150, then WebP). id is ILL_<yyyymm> for the month it covers. d is the 1st of the next month
