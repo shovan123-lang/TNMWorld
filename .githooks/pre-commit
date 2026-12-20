@@ -1,0 +1,4 @@
+#!/bin/sh
+# TNMWorld site guard (tools/hooks/site_guard.js): simulator wording, spoilers, cache tags.
+command -v node >/dev/null 2>&1 || { echo "site guard: node not found, skipped" >&2; exit 0; }
+exec node "$(git rev-parse --show-toplevel)/tools/hooks/site_guard.js" commit
