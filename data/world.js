@@ -441,6 +441,8 @@ const MAGS = {
    dek:"The tour special on FMW's Summer Tour: Onita, Fuji and Asako win the barbed-wire six-man at Nagoya Racecourse and Pogo escapes into the crowd, the 35-minute bunkhouse brawl in Kochi at *****1/4, the Kyoki Gundan throw Goto out, and eleven nights for $253,872."}
  ],
  cmll: [
+  {id:"MAG_DDT02", mag:"Dos de Tres", issue:"Año I, No. 2", title:"¡En el Concreto!", d:"1991-08-04", cover:"29 de julio al 4 de agosto, 1991", pages:6,
+   dek:"Issue 2 covers the week of July 29 to August 4: Cien Caras power-bombs Konnan on the Arena México concrete, Universo 2000 keeps winning, Santo keeps the tag titles and tears his meniscus, Sangre Chicana gets cheered, and Apolo Dantés leaves."},
   {id:"MAG_DDT01", mag:"Dos de Tres", issue:"Año I, No. 1", title:"¡Pelón! Konnan Retiene", d:"1991-07-28", cover:"24 al 28 de julio, 1991", pages:6,
    dek:"The first issue covers the week of July 24 to 28: Konnan keeps the title and shaves Vampiro at Verano de Escándalo, the Guerreros become the first World Trios Champions, Cien Caras says he's next, and the week from El Toreo to Arena Neza."}
  ]
