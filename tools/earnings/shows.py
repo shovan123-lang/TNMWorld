@@ -280,6 +280,14 @@ SHOWS+=[
   people=["Mark Canterbury","Brickhouse Brown","Stan Hansen","Dan Spivey",*NH,"Kerry Von Erich","Doug Gilbert","Steve Austin","Missy Hyatt","Sam Houston",
    "Andre the Giant","Paul Ellering","Jimmy Valiant","Rex King","Dirty White Boy","The Dirty White Girl","Tom Prichard","Eric Embry","Miss Texas","Tojo Yamamoto",
    "Scott Steiner","Tully Blanchard","Moondog Spot","Moondog Rex","Ric Flair","Jeff Jarrett","Chris Adams","Terry Funk","Kevin Von Erich"]),
+ dict(p="uswa",d="1991-08-12",show="Memphis · Coliseum card (Mid-South Coliseum)",mult=1,gate=24000,logged=4460,  # 2,400 at $10 projection (estimate); Gossett in the King's Court; Condrey's last match
+  people=["Scott Taylor","Eddie Guerrero","Rob Zakowski","Doug Gilbert","Eddie Gilbert","Sam Houston","Missy Hyatt","Dennis Condrey",*NH,
+   "Andre the Giant","Paul Ellering","Jimmy Valiant","Miss Texas","Eric Embry","Terri Power","Steve Austin","Brickhouse Brown","Jerry Lawler","Terry Funk",
+   "Kevin Von Erich","Dirty White Boy","Rex King","The Dirty White Girl","Ronnie P. Gossett","Scott Steiner","Tully Blanchard","Jim Powers","The Spellbinder",
+   "Stan Hansen","Jeff Jarrett"]),
+ dict(p="gwf",d="1991-08-12",show="ESPN · Major League Wrestling Ep 11 (taped 8/9, Dallas Sportatorium)",mult=1,gate=0,logged=3113,  # air slot, no gate; the Patriot's taped insert not paid
+  people=["Al Perez","Brian Adias","Chris Walker","Steve Simpson","Pvt. Terry Daniels","Jimmy James","Booker T","Axl Rotten","Doug Somers","Sensational Sherri",
+   "Barry Horowitz","Terry Garvin","Stan Lane","Jim Cornette"]),
  dict(p="fmw",d="1991-08-03",show="Tsu · Summer tour",mult=1,gate=36696,logged=8640,
   people=["Masashi Honda","Yukihide Ueno","Combat Toyoda","Eriko Tsuchiya","Megumi Kudo","Yukie Nabeno",
    "Katsuji Ueda","The Shooter","Leon Spinks","Boris Gogichashvili","Kevin Sullivan","Sambo Asako",

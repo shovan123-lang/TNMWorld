@@ -28,7 +28,7 @@ E.push(...[
 {"d": "1991-08-10", "p": "wcw", "city": "Greensboro, NC", "venue": "Coliseum", "type": "WCW Saturday Night (TBS, live)"},
 {"d": "1991-08-11", "p": "wcw", "city": "Roanoke, VA", "venue": "Civic Center", "type": "House show"},
 {"d": "1991-08-12", "p": "wcw", "city": "Gainesville, GA", "venue": "Georgia Mountains Center", "type": "WCW Pro/Worldwide TV taping"},
-{"d": "1991-08-13", "p": "wcw", "city": "Anderson, SC", "venue": "", "type": "WCW Pro/Worldwide TV taping"},
+{"d": "1991-08-13", "p": "wcw", "city": "Anderson, SC", "venue": "", "type": "Pro/WorldWide taping (WorldWide Eps 8-9, Pro Eps 9-11)"},
 {"d": "1991-08-14", "p": "wcw", "city": "Fayetteville, NC", "venue": "", "type": "House show"},
 {"d": "1991-08-16", "p": "wcw", "city": "Chattanooga, TN", "venue": "UTC Arena", "type": "House show"},
 {"d": "1991-08-17", "p": "wcw", "city": "Chicago, IL", "venue": "UIC Pavilion", "type": "WCW Saturday Night (TBS, live)"},
@@ -43,7 +43,7 @@ E.push(...[
 {"d": "1991-08-30", "p": "wcw", "city": "Philadelphia, PA", "venue": "Civic Center", "type": "House show"},
 {"d": "1991-08-31", "p": "wcw", "city": "Baltimore, MD", "venue": "Arena", "type": "WCW Saturday Night (TBS, live)"},
 {"d": "1991-09-01", "p": "wcw", "city": "Norfolk, VA", "venue": "Scope", "type": "House show"},
-{"d": "1991-09-03", "p": "wcw", "city": "Perry, GA", "venue": "", "type": "WCW Pro/Worldwide TV taping"},
+{"d": "1991-09-03", "p": "wcw", "city": "Perry, GA", "venue": "", "type": "Pro/WorldWide taping (WorldWide Eps 10-12, Pro Eps 12-14)"},
 {"d": "1991-09-04", "p": "wcw", "city": "Altoona, PA", "venue": "", "type": "House show"},
 
 {"d": "1991-09-07", "p": "wcw", "city": "Oakland, CA", "venue": "Kaiser Convention Center", "type": "WCW Saturday Night (TBS, live)"},
@@ -52,14 +52,12 @@ E.push(...[
 {"d": "1991-09-13", "p": "wcw", "city": "Charleston, SC", "venue": "McAllister Fieldhouse", "type": "House show"},
 {"d": "1991-09-14", "p": "wcw", "city": "Greensboro, NC", "venue": "Coliseum", "type": "WCW Saturday Night (TBS, live)"},
 {"d": "1991-09-15", "p": "wcw", "city": "Bristol, TN", "venue": "Viking Hall", "type": "House show"},
-{"d": "1991-09-16", "p": "wcw", "city": "Atlanta, GA", "venue": "Center Stage Theatre", "type": "WCW Saturday Night & Main Event TV taping"},
-{"d": "1991-09-17", "p": "wcw", "city": "Albany, GA", "venue": "Civic Center", "type": "WCW Pro/Worldwide TV taping"},
+{"d": "1991-09-16", "p": "wcw", "city": "Atlanta, GA", "venue": "Center Stage Theatre", "type": "House show"},
 {"d": "1991-09-19", "p": "wcw", "city": "Nashville, TN", "venue": "Municipal Auditorium", "type": "House show"},
 {"d": "1991-09-20", "p": "wcw", "city": "Charlottesville, VA", "venue": "University Hall", "type": "House show"},
 {"d": "1991-09-21", "p": "wcw", "city": "Raleigh, NC", "venue": "Dorton Arena", "type": "WCW Saturday Night (TBS, live)"},
 {"d": "1991-09-22", "p": "wcw", "city": "Asheville, NC", "venue": "Civic Center", "type": "House show"},
-{"d": "1991-09-23", "p": "wcw", "city": "Dothan, AL", "venue": "Civic Center", "type": "WCW Pro/Worldwide TV taping"},
-{"d": "1991-09-24", "p": "wcw", "city": "Atlanta, GA", "venue": "Center Stage Theatre", "type": "WCW Saturday Night TV taping"},
+{"d": "1991-09-23", "p": "wcw", "city": "Dothan, AL", "venue": "Civic Center", "type": "Pro/WorldWide taping (WorldWide Eps 13-15, Pro Eps 15-17)"},
 {"d": "1991-09-26", "p": "wcw", "city": "Terre Haute, IN", "venue": "Hulman Center", "type": "House show"},
 {"d": "1991-09-27", "p": "wcw", "city": "Marion, OH", "venue": "Memorial Coliseum", "type": "House show"},
 {"d": "1991-09-28", "p": "wcw", "city": "St. Paul, MN", "venue": "Civic Center", "type": "WCW Saturday Night (TBS, live)"},
@@ -452,3 +450,11 @@ P.wcw.stories.unshift(["Vader Won't Stop", "Koloff beat Vader by DQ on WCW Pro 8
 P.wcw.status = "KOLOFF STANDS TALL. In Roanoke 8/11 (1,800, $21,600) Nikita Koloff kept the World title over Lex Luger after Ron Simmons ran Harley Race and Mr. Hughes to the back; Rick Rude kept the U.S. title over Barry Windham with Paul E. thrown out; and Richard Morton beat Robert Gibson in Gibson's return. On WCW Pro, Koloff beat Vader by DQ and Simmons called out Hughes; on Main Event, Zenk beat Zbyszko by DQ when Arn hit the ring and Paul E. promised the Enforcers a title match. Next: TV tapings in Gainesville 8/12 and Anderson 8/13, Saturday Night live from Chicago 8/17.";
 FINANCE.wcw.rows.push({"d": "1991-08-11", "show": "Roanoke, VA · House show (Civic Center)", "cls": "", "gate": 21600, "merch": 4500, "payroll": null, "note": "1,800 (real 1991 crowd) at $12 (ticket estimate); merch $2.50 a head. Card ***3/4"});
 P.wcw.asOf = "1991-08-11";
+
+/* 2026-12-22 (8/13 advance): Gainesville 8/12 TV taping, listed without finishes. Power Hour Ep 5 held to 8/24, WorldWide Ep 7 to 9/6. */
+(function(){const i=E.findIndex(x=>x.p==="wcw"&&x.d==="1991-08-12"&&(/Gainesville/.test(x.city||"")));const o={"d": "1991-08-12", "p": "wcw", "city": "Gainesville, GA", "venue": "Georgia Mountains Center", "type": "TV taping: Power Hour & WorldWide", "ran": 1, "gate": "1,500 · $18,000", "m": [["Power Hour (airs 8/24): Caribbean Express vs. Jody Burt & Jude Franklin", "Result on Power Hour 8/24", ""], ["Power Hour (airs 8/24): Steve Armstrong vs. Ozz", "Result on Power Hour 8/24", ""], ["Power Hour (airs 8/24): Barry Windham vs. Bobby Eaton", "Result on Power Hour 8/24", ""], ["WorldWide (airs 9/6): Young Pistols vs. Corey Carpenter & partner", "Result on WorldWide 9/6", ""], ["WorldWide (airs 9/6): Diamond Dallas Page vs. Joey Maggs", "Result on WorldWide 9/6", ""], ["WorldWide (airs 9/6): Bruise Brothers vs. Hassan Murphy & partner", "Result on WorldWide 9/6", ""], ["WorldWide (airs 9/6): Tom Zenk vs. Duane Gill", "Result on WorldWide 9/6", ""], ["WorldWide (airs 9/6): Big Van Vader vs. Duke Myers", "Result on WorldWide 9/6", ""], ["WorldWide (airs 9/6): Rick Steiner vs. One Man Gang", "Result on WorldWide 9/6", ""]], "n": ["1,500 (sellout) at $12 = $18,000 (estimate). Merchandise $3,750 ($2.50 a head).", "Power Hour Ep 5 exclusives (airs 8/24) and WorldWide Ep 7 (airs 9/6) taped; results go on the air-date entries.", "No injuries, no title changes."], "reads": [["Observer report", "wcw-observer-gainesville-0812"]]};if(i>=0){E[i]=Object.assign({},E[i],o);delete E[i].plan;}else E.push(o);})();
+Object.assign(ARTICLES, {"wcw-observer-gainesville-0812": {"p": "wcw", "series": "observer", "news": 1, "by": "Wrestling Observer Newsletter", "date": "1991-08-12", "region": null, "kicker": "WCW · Gainesville, Ga. · TV taping · 8/12", "title": "Gainesville: A Full House of 1,500", "dek": "WCW fills a 1,500-seat building close to home and tapes two hours of television. The gate doesn't cover the cameras.", "factTitle": "The Numbers", "facts": [["Attendance", "1,500 (sellout, estimate)"], ["Average ticket", "$12.00"], ["Gate", "$18,000"], ["Merchandise", "$3,750"], ["Taped", "Power Hour (8/24), WorldWide (9/6)"]], "body": [["p", "WCW taped at the Georgia Mountains Center in Gainesville on Monday, an hour up the road from the office, and filled it. That's 1,500 people at about $12 for $18,000, with $3,750 in merchandise. After 1,800 in a 10,000-seat building in Roanoke on Sunday, a small full room looks a lot better on television than a big empty one."], ["p", "It still costs about $40,000 to bring the TV crew to a town, so a sellout at this size loses money before anybody in the ring is paid. The month was already well in the red before Monday, and Anderson, South Carolina, is next on Tuesday with more of the same."], ["p", "The taping filled the Power Hour for August 24 and the WorldWide for September 6. Barry Windham and Bobby Eaton were in the featured match for Power Hour, and Rick Steiner and One Man Gang for WorldWide. We'll cover the matches when they air. No injuries."]]}});
+(function(){if(Array.isArray(P.wcw.desk))P.wcw.desk.unshift("Gainesville 8/12 TV taping: 1,500 (sellout) at $12 = $18,000, merch $3,750. Taped Power Hour Ep 5 (airs 8/24) and WorldWide Ep 7 (airs 9/6); results held to the air dates. No injuries. Next: Anderson TV taping 8/13.");})();
+P.wcw.status = P.wcw.status.replace(/ Next: .*$/,"") + " WCW filled the Georgia Mountains Center in Gainesville 8/12 (1,500) for a TV taping; those matches air on 8/24 and 9/6. Next: a TV taping in Anderson 8/13, Fayetteville 8/14, Chattanooga 8/16, Saturday Night live from Chicago 8/17.";
+FINANCE.wcw.rows.push({"d": "1991-08-12", "show": "Gainesville, GA · TV taping (Georgia Mountains Center)", "cls": "TV taping", "gate": 18000, "merch": 3750, "payroll": null, "note": "1,500 (sellout) at $12 (estimate). Merchandise $2.50 a head. Power Hour Ep 5 and WorldWide Ep 7 taped"});
+P.wcw.asOf = "1991-08-12";
