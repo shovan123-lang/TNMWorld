@@ -426,6 +426,15 @@ const CHATTERBOX = [
   dek:"The first issue of the fans' newsletter: the editor's letter, the 'Rasslin' Newsline (the Freebirds turn, Lawler joins the Mafia, Flamingo's wrist, the WWF in Japan, Chicana goes rudo), members' results from six towns, a fan's view of the Greensboro crowd, a letter from Tokyo on the G1 Climax, birthdays, Fan-Land and a look back at the USWA's first year."}
 ];
 
+/* The TNM World Podcast: two hosts (Ray Colfax and Dana Pruitt) debate the week's storylines. Shown on the Newsstand (#newsstand) with a player.
+   Each episode: podcast/<id>.mp3 plus square cover podcast/<id>.webp. ch = topics as [start in seconds, title]. Source: podcast/src/.
+   An episode stays hidden until the World Clock reaches d. Bump v when an episode's files are replaced. Newest first. */
+const PODCAST = [
+ {id:"POD_19910813", issue:"Episode 1 \u00b7 August 13, 1991", title:"The Great Debate", d:"1991-08-13", len:"16 min", v:1,
+  dek:"Ray Colfax and Dana Pruitt agree on almost nothing. Did the Freebirds deserve those cheers? Who should win Gilbert vs. Austin now that Eddie has re-signed? Is Kevin Von Erich's slide Terry Funk's fault or his own? Plus Perfect vs. Tito, New Japan vs. the WWF, WCW's money, Frankie's flattened cage and picks for Reunion Arena.",
+  ch:[[0,"Intro"],[57,"The Freebirds turn"],[185,"Gilbert vs. Austin"],[314,"Kevin Von Erich"],[423,"SummerSlam and the birdcage"],[609,"Tokyo: WWF vs. New Japan"],[739,"WCW's money"],[853,"Lightning round"],[912,"Saturday picks"]]}
+];
+
 /* TNM Wrestling Illustrated: the monthly glossy magazine, written in character (no gates, no backstage). Shown on the Newsstand (#newsstand).
    Each issue: illustrated/<id>.pdf (trimmed screen copy), illustrated/print/<id>-print.pdf (print-ready, 1/8" bleed) and page images
    illustrated/pg/<id>_<n>.webp (pdftoppm -r 150, then WebP). id is ILL_<yyyymm> for the month it covers. d is the 1st of the next month
