@@ -1,0 +1,193 @@
+[theme]
+>wide
+K: Ladies and gentlemen, thank you for waiting. We now begin the G1 Climax press conference. || 皆様、お待たせいたしました。ただいまより、{G1|ジーワン}クライマックス、総括記者会見を始めます。
+>hosts
+K: Good afternoon from Tokyo. It is Monday, August 12th, 1991. My name is Koichi Shirakawa.
+E: And I am Emi Hayasaka. We two will speak English today, for our viewers around the world. The wrestlers will speak whatever language they like. We have learned not to argue with them.
+>trophy
+K: Last night, at the Ryogoku Kokugikan, the first G1 Climax came to an end. Four nights. Eight men. Thirteen matches. And one trophy.
+>pan
+E: All eight of those men are here at this table. We gave some thought to the seating.
+>hosts
+K: So, let us go back to the beginning. How we got here, every match, night by night. And we will hear from the men who fought them.
+[sting] THE ROAD TO THE G1
+>road 1
+K: It begins on July 4th, at Korakuen Hall. Riki Choshu keeps the IWGP Heavyweight title against Bam Bam Bigelow, ^with the Riki lariato, in just under twenty-six minutes. Then he takes the microphone, and he promises us something new. The G1 Climax.
+E: And that same night, he names his next challenger. Masahiro Chono, at Sumo Hall. One day later, in a tag match in Niigata, Chono rolls him up, and pins him.
+>road 2
+K: July 19th, Sapporo. Choshu pins Keiji Mutoh on television. The referee is still raising his hand when ^Chono comes over the barricade, and puts the champion in the STF. It takes four young lions to pull him off.
+>road 3
+E: July 22nd, Sendai. Now Mutoh borrows the hold. ^And he makes Antonio Inoki give up to it.
+>road 4
+K: July 30th. Sumo Hall, sold out. Mutoh pins Inoki with the moonsault, and slaps his hand away. Chono runs in to help him finish the job. And then, ^the lights go out.
+>road 5
+E: When they come back on, Sting is running down the aisle. I was sitting in the fourth row. I could not hear properly until Wednesday.
+>road 6
+K: In the main event, Choshu gets out of the STF two times, and ^beats Chono with the third lariato. Twenty-six minutes, twenty-six seconds. And he tells him: win the G1, and come get me again.
+>two CS
+E: Choshu-san, this tournament was your announcement. And then you put yourself in it. Why?
+>cu CS
+CS: A champion who only sits and watches is no use to anybody. If the man with the belt runs away, it's not a tournament. || 王者が座って見てるだけじゃ、つまらんだろう。ベルトを持ってる人間が逃げたら、大会にならん。
+>two ST
+K: Sting, nobody in that building knew you were there.
+>cu ST
+ST: I was standing back there in the dark, listening to that crowd, and I saw two guys putting the boots to Antonio Inoki. Nobody had to give me a cue, man. I just ran.
+>field 0
+K: So, the field. Eight men, two blocks. In A Block: Chono, Sting, Bigelow, and Choshu himself. In B Block: Mutoh, Scott Norton, Tatsumi Fujinami, and Big Van Vader. Two points for a win, one for a draw, thirty minutes on the clock. And Choshu's title was not at stake.
+>field 1
+E: But on August 1st at Korakuen Hall, Choshu told us that Vader was out. He gave no reason. And he called out the man who would take the place. ^Shinya Hashimoto.
+>cu HA
+HA: At Sumo Hall I listened to the eight names from the back, and mine wasn't there. It hurt. So when he called me, my feet moved before I did. || 両国では、裏で八人の名前を聞いてました。自分の名前はなかった。悔しかったです。だから呼ばれた時は、もう足が先に動いてました。
+>two MU
+E: That same night, Sting and Fujinami met Chono and Mutoh in the main event. And Mutoh-san, Sting made you give up.
+>cu MU
+MU: That hold hurt. The walk back to the dressing room hurt more. || あの技は痛かったです。でも、控室まで歩くほうが、もっと痛かったですね。
+[sting] NIGHT 1 : NAGOYA
+>night 1
+K: August 7th, Nagoya. The Aichi Prefectural Gymnasium. Eleven thousand people came to see how a G1 Climax begins.
+>match 1 1
+E: The first match in G1 history. Hashimoto against Scott Norton. Norton chopped him from one corner to the other. Then came one clothesline, and one ^DDT, and Hashimoto had the first two points anyone ever scored in this tournament.
+>cu SN
+SN: I chopped that kid purple, and he just kept looking at me. I had him in the corner most of the night and I didn't put him away. That one's on me.
+>match 1 2
+K: Mutoh against Fujinami. Fujinami caught him with a lariat, and went for the enzuigiri. Mutoh was not there. ^Moonsault. Sixteen minutes, six seconds. And Nagoya booed him all the way out of the building.
+>two MU
+E: Mutoh-san. Does the booing bother you?
+>cu MU
+MU: Not at all. It's when they go quiet that I get scared. || 全然。お客さんが静かになるほうが、怖いですよ。
+>match 1 3
+E: Chono against Bigelow. For most of seventeen minutes, Bigelow threw him wherever he liked. Then Chono stepped over, sat back, and that was the ^STF.
+>cu BB
+BB: I threw that man all over Nagoya. I had him beat, and I know I had him beat. But all he needs is one leg. You give him one leg, and you're done.
+>match 1 4
+K: And the main event. The champion against Sting. Choshu hit him with the lariato more than a dozen times, and Sting kicked out every time it counted. They went to the floor. The guardrail, the ringpost, the steps. And the referee counted to ^twenty. Both men out, at twenty-six minutes and two seconds. One point each.
+>cu ST
+ST: Somebody told me it was more than a dozen of those lariats. My neck could've told you that for free.
+>cu CS
+CS: He doesn't stay down. It's been a long time since I hit a man like that. || 倒れない男だ。あんな奴を殴ったのは、久しぶりだ。
+>board 1
+E: So after one night, Chono leads A Block alone. And in B Block, Mutoh and Hashimoto are level.
+[sting] NIGHT 2 : KOKUGIKAN
+>night 2
+E: Friday, August 9th. The Ryogoku Kokugikan. Eleven thousand, five hundred.
+>match 2 1
+K: Fujinami against Hashimoto. The veteran, against the young man who came in through the side door. Fourteen minutes. ^Dragon suplex.
+>cu FU
+FU: Hashimoto has become strong. But I'm not giving up my place in line just yet. The Dragon can still fly. || 橋本は強くなりました。でも、まだ順番は譲れません。ドラゴンは、まだ飛べますよ。
+>match 2 2
+E: Mutoh against Norton. Again fourteen minutes. And again, the ^moonsault.
+>cu SN
+SN: You get to be my size, you figure nobody's gonna come down on you from the top rope. He came down on me from the top rope.
+>match 2 3
+K: Sting against Bigelow. Bigelow had him in trouble for ten minutes. And then Bam Bam Bigelow went up for a moonsault of his own, and missed. ^Scorpion Deathlock. Sting's first singles win in New Japan.
+>cu BB
+BB: If that moonsault lands, you're asking me different questions today. It didn't land.
+>match 2 4
+E: And then, the match everyone in this room wrote about. Chono against Choshu, ten days after Sumo Hall. Choshu hit the lariato twice. Chono rolled out of the second cover. And when the third one came, he caught the leg. ^STF. The champion reached for the ropes for nearly a minute. And then the champion gave up.
+>two CS
+K: Choshu-san. I am sorry to ask. What were you thinking, in that minute?
+>cu CS
+CS: Nothing. He got my leg. That's my fault. That's all there is. || 何も考えてない。足を取られた俺が悪い。それだけだ。
+>cu CH
+CH: I was looking at the ropes. They were pretty far away, weren't they, Choshu? || 俺はロープを見てたよ。ずいぶん、遠かったよな。長州。
+>cu CS
+CS: You talk a lot for a man who beat me once. || 一回勝ったくらいで、よく喋るな。
+>hosts
+K: Gentlemen. Please. We only have the room until four o'clock.
+>board 2
+E: After two nights, Chono has four points, and Sting is one behind him. They meet the next day. In B Block, Mutoh has four, and only Hashimoto can still stop him.
+[sting] NIGHT 3 : KOKUGIKAN
+>night 3
+K: Saturday, August 10th. The same building, and another eleven thousand, five hundred. The last night of the blocks.
+>match 3 1
+E: Norton against Fujinami. Norton had no points. Twelve minutes, thirteen seconds later, one ^powerbomb, and he had two.
+>cu SN
+SN: I wasn't getting on that plane with a zero next to my name.
+>cu FU
+FU: I felt that one in my back. Please, no questions about my age. || 腰に響きましたね。すみませんが、年齢の質問は、なしでお願いします。
+>match 3 2
+K: Choshu against Bigelow. The same two men who started all of this, on July 4th. And the same finish. The ^Riki lariato, at sixteen minutes.
+>cu BB
+BB: Oh and three. Go ahead, write it down. But I was in there with Chono, Sting, and the champ, and not one of those guys walked out feeling good.
+>match 3 3
+E: Then, Mutoh against Hashimoto. If Hashimoto wins, he takes the block. Two men from the same dojo, and neither one would stay down. When the ^bell rang at thirty minutes, they were both on their knees. A draw. And the draw sent Mutoh to the final.
+>cu HA
+HA: Ten more seconds. I told myself that all night. But Mutoh had earned it. That's why I raised his hand. || あと十秒。一晩中、そればっかり考えてました。でも、武藤が立派だった。だから、手を上げたんです。
+>cu MU
+MU: Thirty minutes of trying to finish me, and then he's the one who picks me up. That's an old friend for you. || 三十分も俺を潰しにきて、最後に起こしてくれたのも橋本ですから。昔からの仲間って、そういうもんですね。
+>match 3 4
+K: And Chono against Sting. Sting had to win. A draw was enough for Chono. With three minutes left, Sting had him in the Scorpion Deathlock, in the middle of the ring. And Chono dragged himself to the ropes. ^Thirty minutes. Time.
+>two ST
+E: Sting, you offered him your hand. And he slapped it away.
+>cu ST
+ST: Yeah, he did. I could feel him trying to quit. One more minute, and it's me in that final. But he earned that draw, so I put my hand out. I'd do it again right now.
+>cu CH
+CH: I didn't come to shake hands. I came to win. But Sting, you were strong. I'll give you that. || 握手しに来たんじゃない。勝ちに来たんだ。でもな、スティング。お前は強かった。それは認める。
+>cu ST
+ST: That's the nicest thing he's ever said to me.
+>board 3
+E: So the blocks are finished. In A Block, Chono wins it with five, Sting four, Choshu three, Bigelow nothing. In B Block, Mutoh with five, Hashimoto three, Fujinami and Norton two. The final is Chono against Mutoh.
+[sting] THE FINAL
+>night 4
+K: Sunday, August 11th. The Kokugikan, sold out.
+>under
+E: And nobody at this table had the night off. Sting and Kensuke Sasaki beat Mike Rotunda and Hiro Saito. Hashimoto and Junji Hirata kept the IWGP tag team titles against the Samoans. And Choshu and Fujinami beat Bigelow and Norton.
+>match 4 1
+K: And then, the final. Chono and Mutoh. They carried bags together, as young boys in the dojo. Now they were fighting for the first G1 Climax. Twenty-four minutes. Mutoh went to the top for the moonsault, and missed. Chono took the leg. And Mutoh gave up, to the ^STF.
+>cu CH
+CH: I don't remember most of it. I remember the moonsault missing. I thought: it's now or never. || ほとんど覚えてない。覚えてるのは、ムーンサルトが外れたことだけだ。今しかない、と思った。
+>cu MU
+MU: I really thought I'd reach him. I told myself, well, if I have to lose, at least it's Chono. No. That doesn't help at all. || 届くと思ったんですけどね。負けるなら、まあ、蝶野でよかったかなって。いや。やっぱり、よくないですね。
+>three
+K: Chono helped him up. Hashimoto came down to the ring. And the three Musketeers stood together, under the streamers. Then Mutoh raised Chono's hand, and left the ring to him.
+>cu HA
+HA: The three of us, standing there. I'll never forget it. And I thought: next time, I'm the one in the middle. || 三人で並んで立って。一生忘れません。それで、思ったんです。次は、俺が真ん中だって。
+[sting] QUESTIONS FROM THE FLOOR
+>press
+E: We will take a few questions from the floor. Yes, please. In the front.
+>press 1
+P: Shukan Puroresu. A question for Choshu. The title match in the fall. When is it, and where? || 週刊プロレスです。長州選手に質問です。秋のタイトルマッチは、いつ、どこでやるんですか。
+>cu CS
+CS: In the fall. When there's a date, you'll hear it from me. I'm not running, and I'm not hiding. || 秋だ。決まったら、俺の口から言う。逃げも隠れもせん。
+>press 2
+Q: For Sting. You said Chono and Mutoh were the first two names on your list. Where does the list stand?
+>cu ST
+ST: Well, I got Mutoh once, at Korakuen Hall. Chono? From Chono, I've got thirty minutes, and one slapped hand. So no, ma'am. That list isn't finished.
+>press 3
+P: And one for Bigelow and Norton. What will you remember about this tournament? || ビガロ選手とノートン選手に。この大会で、一番心に残ったことは何ですか。
+>cu BB
+BB: Those four crowds. They don't yell at you the whole time like they do back in Jersey. They watch. And when you do something right, boy, you know it.
+>cu SN
+SN: The chops. Mine were better.
+[sting] THE CHAMPION AND THE WINNER
+>face
+K: Which brings us to the two men on either side of that trophy. Last night, Choshu-san came to the ring with the IWGP belt, and he said: You beat me once. Once. In the fall, you get the belt match. Chono-san. Your answer?
+>cu CH
+CH: I beat him once. I know once isn't enough. So I'll do it again. This trophy is heavier than it looks. But I've still got one hand free. || 一回勝った。それで足りないのは、分かってる。だから、もう一回やるんだ。このトロフィー、見た目より重いんだよ。でも、片手はまだ空いてる。
+>cu CS
+CS: The belt is heavier. Come and get it. || ベルトは、もっと重いぞ。取りに来い。
+>face 1
+E: I would like to ask everyone to stay in their chairs.
+>nums
+K: Let us put it in numbers. Four nights. Thirteen matches. Forty-five thousand, five hundred people. Four hours and ten minutes of tournament wrestling. And three men who gave up to the same hold. Bigelow, Choshu, and Mutoh. All to the STF. All to Masahiro Chono.
+>hosts
+E: Before we let you go, one last question for the whole table. One sentence each, please. The G1 Climax, next year.
+>cu SN
+SN: Next year, I don't start at zero.
+>cu BB
+BB: Next year I win one. Then I win the rest of 'em.
+>cu FU
+FU: Next year, I'll still be here. || 来年も、私はここにいます。
+>cu HA
+HA: Next year, they call my name the first time. || 来年は、最初から名前を呼ばせます。
+>cu MU
+MU: Next year, the moonsault lands. || 来年は、当てます。
+>cu ST
+ST: Next year, thirty-one minutes.
+>cu CS
+CS: They say that if you talk about next year, the devil laughs. || 来年の話をすると、鬼が笑うぞ。
+>cu CH
+CH: Let him laugh. Next year, it's me again. || 笑わせとけ。来年も、俺だ。
+>photo
+K: Masahiro Chono, the winner of the first G1 Climax. Ladies and gentlemen, thank you very much for coming today. || {G1|ジーワン}クライマックス、初代優勝者、蝶野正洋選手でした。本日は、誠にありがとうございました。
+[outro]

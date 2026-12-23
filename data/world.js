@@ -432,6 +432,9 @@ const CHATTERBOX = [
    Each episode: podcast/<id>.mp3 plus square cover podcast/<id>.webp. ch = topics as [start in seconds, title]. Source: podcast/src/.
    A video episode has video:1 and uses podcast/<id>.mp4 plus podcast/<id>_poster.webp (16:9) instead of the mp3. An episode stays hidden until the World Clock reaches d. Bump v when an episode's files are replaced. Newest first. */
 const PODCAST = [
+ {id:"NJPW_G1PC91", video:1, p:"njpw", show:"New Japan press room", issue:"Tokyo, August 12, 1991", title:"The G1 Climax Press Conference", d:"1991-08-13", len:"14 min", v:1,
+  dek:"The day after the final, Koichi Shirakawa and Emi Hayasaka sit all eight G1 men at one table and go back through it: the road from Korakuen Hall, all thirteen matches, and Choshu and Chono with the trophy between them. The Japanese wrestlers answer in Japanese, with English subtitles.",
+  ch:[[0,"Intro"],[60,"The road to the G1"],[230,"Night 1: Nagoya"],[347,"Night 2: Kokugikan"],[464,"Night 3: Kokugikan"],[602,"The final"],[683,"Questions from the floor"],[733,"The champion and the winner"]]},
  {id:"POD_19910813V", video:1, issue:"Video special \u00b7 August 13, 1991", title:"The Road to SummerSlam", d:"1991-08-13", len:"14 min", v:1,
   dek:"Ray Colfax and Dana Pruitt, on camera for the first time, go back over the six weeks that built SummerSlam: Sid and the snapped pen, Tito's summer, the 56-minute Death Match, Virgil in the parking lot, Skinner's haircut and what Jake Roberts said to Miss Elizabeth. Then they pick all seven matches.",
   ch:[[0,"Intro"],[53,"Six weeks"],[129,"Hogan vs. Sid"],[233,"Perfect vs. Tito"],[321,"Legion of Doom vs. Nasty Boys"],[387,"DiBiase vs. Piper"],[482,"Hair vs. hair and beard"],[563,"The Jailhouse Match"],[613,"The six-man"],[666,"The wedding"],[723,"Not on the card"],[758,"The picks"]]},

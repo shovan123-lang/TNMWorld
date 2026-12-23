@@ -162,6 +162,9 @@ h3{font-family:var(--cond);font-weight:700;text-transform:uppercase;letter-spaci
 .pfeat li{padding:4px 0;border-top:1px solid #d8d0c0}
 .pfeat li b{display:inline-block;min-width:118px;text-transform:uppercase;font-size:12px;letter-spacing:.08em;color:var(--c)}
 .pfeat .go{display:inline-block;background:var(--ink);color:var(--paper);font-family:var(--cond);font-weight:700;font-size:14px;letter-spacing:.06em;text-transform:uppercase;padding:7px 14px;text-decoration:none}
+.pvid video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000;margin:0 0 12px}
+.pvid-ch{display:flex;flex-wrap:wrap;gap:8px}
+@media(min-width:861px){.pvid.wide .pvid-b{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:24px;align-items:start}.pvid.wide video{margin:0}}
 @media(max-width:700px){.pfeat h3{font-size:26px}.pfeat li b{display:block}}
 .lw .ev.lw-x,#bsalist li.lw-x{display:none}
 #injlist .inj-more{list-style:none;margin:6px 0 0 -18px}
@@ -888,7 +891,7 @@ table.tf-reigns tr.now td{background:color-mix(in srgb,#b8862b 10%,transparent)}
 const P={}, E=[], ARTICLES={}, CONTRACTS={}, FINANCE={}, SITES={}, BANNER_SVG={};
 </script>
 <script src="data/titles.js?v=90679e14"></script>
-<script src="data/world.js?v=028d70ef"></script>
+<script src="data/world.js?v=5c7aadb6"></script>
 <script src="data/around.js?v=4c89bd90"></script>
 <script src="data/births.js?v=0f4fbffa"></script>
 <script src="tools/talent_engine.js?v=61bf1489"></script>
@@ -2989,22 +2992,29 @@ function nsCard(o){const m=o.m,tgt=nsTgt(o);
   return `<div class="mag"><a class="mcov" href="${o.read}"${tgt}><img src="${o.img(1)}" alt="${esc(o.alt)}" loading="lazy"></a>
     <div><div class="mk">${o.kicker}</div><h3>${esc(m.title)}</h3><p>${esc(m.dek)}</p>
     <div class="mact"><a class="mbtn" href="${o.read}"${tgt}>Read it here</a><a class="mbtn" href="${o.pdf}" download="${esc(o.dl)}">Download PDF</a>${o.print?`<a class="mbtn" href="${o.print}" download="${esc(o.dl.replace(/\.pdf$/,' (print).pdf'))}">Print-ready PDF</a>`:''}<span class="mute" style="font-family:var(--cond);font-size:13px">${m.pages} pages</span></div></div></div>`;}
-/* The TNM World Podcast (PODCAST in data/world.js) */
-const podSrc=m=>{const q=m.v?`?v=${m.v}`:'',ext=m.video?'mp4':'mp3';return {ext,file:`podcast/${m.id}.${ext}${q}`,cover:`podcast/${m.id}.webp${q}`,poster:`podcast/${m.id}_poster.webp${q}`,dl:`TNM World Podcast ${m.d}${m.video?' (video)':''}.${ext}`};};
+/* The TNM World Podcast and video specials (PODCAST in data/world.js). show: a program that isn't the podcast; p: the promotion
+   whose page carries it too (promoVideo). */
+const podShow=m=>m.show||'TNM World Podcast';
+const podSrc=m=>{const q=m.v?`?v=${m.v}`:'',ext=m.video?'mp4':'mp3';return {ext,file:`podcast/${m.id}.${ext}${q}`,cover:`podcast/${m.id}.webp${q}`,poster:`podcast/${m.id}_poster.webp${q}`,dl:`${m.show?m.title:`TNM World Podcast ${m.d}${m.video?' (video)':''}`}.${ext}`};};
 const podPlayer=m=>{const s=podSrc(m);return m.video?`<video controls playsinline preload="none" width="1280" height="720" poster="${s.poster}" src="${s.file}" aria-label="Play ${esc(m.title)}"></video>`:`<audio controls preload="none" src="${s.file}" aria-label="Play ${esc(m.title)}"></audio>`;};
 /* Front-page card */
 function podCard(m){const s=podSrc(m);
-  return `<div class="mag pod"><a class="mcov" href="#newsstand"><img src="${s.cover}" alt="TNM World Podcast, ${esc(m.issue)}, cover" loading="lazy"></a>
-    <div><div class="mk">TNM World Podcast · ${esc(m.issue)}</div><h3>${esc(m.title)}</h3><p>${esc(m.dek)}</p>
+  return `<div class="mag pod"><a class="mcov" href="#newsstand"><img src="${s.cover}" alt="${esc(podShow(m))}, ${esc(m.issue)}, cover" loading="lazy"></a>
+    <div><div class="mk">${esc(podShow(m))} · ${esc(m.issue)}</div><h3>${esc(m.title)}</h3><p>${esc(m.dek)}</p>
     ${podPlayer(m)}
     <div class="mact"><a class="mbtn" href="${s.file}" download="${esc(s.dl)}">Download ${s.ext.toUpperCase()}</a><span class="mute" style="font-family:var(--cond);font-size:13px">${esc(m.len)}</span></div></div></div>`;}
+/* The promotion's own video, on its Overview (for 30 days) and on its tournament tab */
+function promoVideo(k,all){const cut=new Date(new Date(WORLD_DATE+'T00:00:00Z')-30*864e5).toISOString().slice(0,10),m=nsPod().find(x=>x.p===k&&x.video&&(all||x.d>=cut));if(!m)return '';
+  return `<section class="pfeat pvid pod${all?' wide':''}" style="--c:${P[k].c}" aria-label="${esc(m.title)}"><div class="kicker" style="--c:${P[k].c}">${esc(podShow(m))} · ${esc(m.issue)}</div><h3>${esc(m.title)}</h3>
+    <div class="pvid-b">${podPlayer(m)}<div><p class="dek">${esc(m.dek)}</p>
+    ${m.ch?`<div class="pvid-ch">${m.ch.map(([t,n])=>`<button type="button" class="ns-btn" data-podt="${t}">${esc(n)}</button>`).join('')}</div>`:''}</div></div></section>`;}
 /* Newsstand deck: one episode loaded, its topics and the other episodes beside it */
 let nsEp=null;
 function podDeck(){const list=nsPod(),m=list.find(x=>x.id===nsEp)||list[0];if(!m)return '';
   const s=podSrc(m),mmss=t=>`${Math.floor(t/60)}:${String(t%60).padStart(2,'0')}`;
   return `<div class="now">${m.video?podPlayer(m)+`<h3>${esc(m.title)}</h3>`:`<div class="aud"><img src="${s.cover}" alt=""><h3>${esc(m.title)}</h3>${podPlayer(m)}</div>`}
     <p>${esc(m.dek)}</p><div class="meta">${esc(m.issue)}, ${esc(m.len)}. <a href="${s.file}" download="${esc(s.dl)}">Download ${s.ext.toUpperCase()}</a></div></div>
-    <div class="side">${list.length>1?`<div><h4>Episodes</h4><div class="ns-eps">${list.map(x=>`<button type="button" class="ns-ep" data-nsep="${x.id}" aria-pressed="${x===m}"><img src="${podSrc(x).cover}" alt="" loading="lazy"><span>${esc(x.title)}<small>${x.video?'Video':'Audio'}, ${esc(x.len)}</small></span></button>`).join('')}</div></div>`:''}
+    <div class="side">${list.length>1?`<div><h4>Choose a program</h4><div class="ns-eps">${list.map(x=>`<button type="button" class="ns-ep" data-nsep="${x.id}" aria-pressed="${x===m}"><img src="${podSrc(x).cover}" alt="" loading="lazy"><span>${esc(x.title)}<small>${x.show?esc(x.show)+', video':x.video?'Video':'Audio'}, ${esc(x.len)}</small></span></button>`).join('')}</div></div>`:''}
     ${m.ch?`<div class="ns-ch"><h4>Jump to a topic</h4>${m.ch.map(([t,n])=>`<button type="button" data-podt="${t}"><b>${mmss(t)}</b>${esc(n)}</button>`).join('')}</div>`:''}</div>`;}
 document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-nsep]');if(!b)return;
   const d=b.closest('.ns-deck');d.querySelectorAll('audio,video').forEach(a=>a.pause());
@@ -3040,7 +3050,7 @@ function viewNewsstand(id){
   const {house,promo,back}=nsSplit(),deck=podDeck();
   return `<h2 class="sec">The Newsstand <small>On sale now</small></h2>
   ${house.length?nsRack(house):'<div class="empty">No issues yet.</div>'}
-  ${deck?`<h2 class="sec">TNM World Podcast <small>With Ray Colfax and Dana Pruitt</small></h2><section class="ns-deck pod" aria-label="TNM World Podcast">${deck}</section>`:''}
+  ${deck?`<h2 class="sec">Watch and listen <small>Video specials and the TNM World Podcast</small></h2><section class="ns-deck pod" aria-label="Watch and listen">${deck}</section>`:''}
   ${promo.length?`<h2 class="sec">From the promotions <small>Tour specials and house magazines</small></h2>${nsRack(promo)}`:''}
   ${back.length?`<h2 class="sec">Back issues <small>${back.length} issue${back.length===1?'':'s'}</small></h2><div id="nsback">${nsBack(back)}</div>`:''}<div class="ns-end"></div>`;}
 function viewIssue(o,all){const m=o.m,run=all.filter(x=>x.t===o.t&&x.name===o.name),i=run.indexOf(o),newer=run[i-1],older=run[i+1];
@@ -3060,7 +3070,7 @@ function newsstandFront(){
   /* at most six cards, so the grid fills its rows: the newest magazines fill whatever the weeklies and monthly leave */
   const mags=nsMags().filter(([k,m])=>m.d>=cut).slice(0,Math.max(0,6-[o,i,t,c,pd].filter(Boolean).length));
   if(!o&&!i&&!t&&!c&&!pd&&!mags.length) return '';
-  const sub=[i?'This month\'s Illustrated':'',o?'This week\'s Observer':'',t?'This week\'s Torch':'',c?'This week\'s Chatterbox':'',pd?'The podcast':'',mags.length?'The promotions\' magazines':''].filter(Boolean).join(' · ');
+  const sub=[i?'This month\'s Illustrated':'',o?'This week\'s Observer':'',t?'This week\'s Torch':'',c?'This week\'s Chatterbox':'',pd?(pd.video?'New on video':'The podcast'):'',mags.length?'The promotions\' magazines':''].filter(Boolean).join(' · ');
   return `<section class="ns-front-wrap"><h2 class="sec">The Newsstand <small>${sub}</small></h2>
   <div class="ns-front">${i?nsCard(nsInfo('ill',i)):''}${o?nsCard(nsInfo('obs',o)):''}${t?nsCard(nsInfo('torch',t)):''}${c?nsCard(nsInfo('chat',c)):''}${pd?podCard(pd):''}${mags.map(([k,m])=>nsCard(nsInfo(k,m))).join('')}</div>
   <p class="more"><a href="#newsstand">Every issue on the Newsstand →</a></p></section>`;}
@@ -3345,6 +3355,7 @@ function viewPromo(k,tab){
     <div class="grid lead col-rule">
       <div>
         <p class="leadstory" style="font-size:18px;font-style:italic;margin:14px 0">${LOGO[k]?`<img class="lead-logo" src="${LOGO[k]}" alt="${esc(p.short)}">`:''}${esc(p.status)}</p>
+        ${promoVideo(k)}
         ${(()=>{/* Feature box: P[k].feature = {id, until}. Shows a published article above Top Storylines, through the 'until' date. */const f=p.feature,a=f&&ARTICLES[f.id];if(!a||(a.date&&a.date>WORLD_DATE)||(f.until&&f.until<WORLD_DATE))return '';const fx=(a.facts||[]).filter(x=>!/^(Also|Tour|Capacity|Presented by|TV)$/i.test(x[0])).slice(0,5);return `<div class="pfeat" style="--c:${p.c}"><div class="kicker" style="--c:${p.c}">${esc(a.kicker||'Feature')}</div><h3><a href="#${f.id}">${esc(a.title)}</a></h3><p class="dek">${esc(a.dek||'')}</p>${fx.length?`<ul>${fx.map(x=>`<li><b>${esc(x[0])}</b> ${esc(x[1])}</li>`).join('')}</ul>`:''}<a class="go" href="#${f.id}">Read the preview →</a></div>`})()}
         <h2 class="sec">Top Storylines</h2>
         ${(()=>{/* Sean, 2026-11-29: only the 5 most recent storylines here; the rest go under Earlier coverage */const sd=st=>{const id=storyId(k,st);return (id&&ARTICLES[id].date)||''};const fid=p.feature&&ARTICLES[p.feature.id]&&(!p.feature.until||p.feature.until>=WORLD_DATE)&&!(ARTICLES[p.feature.id].date>WORLD_DATE)?p.feature.id:null;const ord=p.stories.filter(st=>!fid||storyId(k,st)!==fid).map((st,i)=>[st,i]).sort((a,b)=>sd(b[0]).localeCompare(sd(a[0]))||a[1]-b[1]).map(x=>x[0]);const recent=ord.slice(0,5);p._olderStories=ord.slice(5);const older=p._olderStories.length;return (recent.length?'':`<div class="empty">No storylines yet.</div>`)+recent.map(s=>{const aid=storyId(k,s);return `<div class="story sm" style="margin-bottom:12px"><h4 style="font-size:21px;color:${p.c}">${aid?`<a href="#${aid}" style="text-decoration:none">${esc(s[0])}</a>`:esc(s[0])}</h4><p>${esc(s[1])}${aid?` <a href="#${aid}" style="font-family:var(--cond);font-weight:700;font-size:14px">Read the full story →</a>`:''}</p></div>`}).join('')+(older||pubArticles(k).some(id=>ARTICLES[id].date<LAST_WEEK)?`<p style="font-family:var(--cond);font-weight:700;font-size:14px;margin:4px 0 0"><a href="#${k}/stories">Earlier stories this month →</a></p>`:'')})()}
@@ -3375,7 +3386,7 @@ function viewPromo(k,tab){
   } else if(tab==='finance'){
     body=viewFinance(k);
   } else if(typeof TOURNAMENTS!=='undefined'&&TOURNAMENTS[k]&&tab===TOURNAMENTS[k].tab){
-    body=viewTournament(k);
+    body=promoVideo(k,1)+viewTournament(k);
   } else if(tab==='apuestas'){
     body=viewApuestas(k);
   } else if(tab==='rankings'){
