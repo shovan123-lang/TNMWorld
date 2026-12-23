@@ -538,3 +538,6 @@ P.wwf.stories.unshift(["Typhoon Flattens Frankie's Cage", "Typhoon splashed Koko
 P.wwf.status = "HAIR VS. HAIR AND BEARD. On Prime Time 8/12, the first with a studio audience, Jack Tunney signed Brutus Beefcake vs. Skinner for SummerSlam, and Bobby Heenan and Jimmy Hart argued over why the Mountie can't beat Tito Santana. That night in Davenport (3,000, a sellout, $42,000) Typhoon flattened Koko B. Ware and then Frankie's birdcage, Tito beat the Mountie for the sixth straight time, and Hulk Hogan, Roddy Piper and Road Warrior Hawk won the main event. Next: Montreal 8/16, Landover 8/17. SummerSlam 8/25.";
 FINANCE.wwf.rows.push({"d": "1991-08-12", "show": "Davenport, IA · House show (Palmer Auditorium)", "cls": "", "gate": 42000, "merch": 6000, "payroll": null, "note": "3,000 (sellout) at $14 (estimate); merch $2.00 a head. Card **1/2"});
 P.wwf.asOf = "1991-08-12";
+
+/* Roster update 8/13/1991: Greg Valentine is back (neck, Edmonton 7/9). */
+(function(){const r=(P.wwf.roster||[]).find(x=>x[0]==="Greg Valentine");if(r)r[1]="Back from his neck injury (Edmonton 7/9), cleared 8/13";})();
