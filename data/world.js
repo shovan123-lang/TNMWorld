@@ -372,7 +372,7 @@ const FRONT = {
   "<b>Santo's knee:</b> out until Acapulco 8/28. Do Volador and a substitute defend the tag titles?",
   "<b>Pogo vs. Onita:</b> a street fight at the Tosu festival show 8/17, after Pogo got away in Nagoya.",
   "<b>Which side is Goto on?</b> Tsu cheered him and Nagoya booed him. Goto vs. Big Titan is at Tosu 8/17.",
-  "<b>Perro Aguayo in All Japan:</b> debut and role To establish.",
+  "<b>Perro Aguayo in All Japan:</b> he joins the tour that opens 8/17. First opponent To establish.",
   "<b>Eddie vs. Austin, Loser Leaves Town:</b> Southern title against Eddie's career, Reunion 8/17. Eddie plans time off after it either way.",
   "<b>Canterbury vs. Honky:</b> Canterbury put his boot through the guitar in Louisville. The cage is August 31.",
   "<b>Bret's elbow:</b> about ten dates out. Bret vs. Kerry Iron Man II at Reunion 8/17 depends on it.",
@@ -384,7 +384,7 @@ const FRONT = {
   "<b>GWF tag titles:</b> Walker and G.I. Bro are one apiece. The first tag title card is To establish.",
   "<b>Owen Hart's return:</b> torn right biceps at Rosemont 7/27, return date To establish.",
   "<b>Modest after the loss:</b> he refused Jericho's handshake. Awesome vs. Storm decides the next contender 8/25.",
-  "<b>Triple Crown, fall tour:</b> who challenges Jumbo next, and Ogawa's World Junior shot (champion To confirm).",
+  "<b>All Japan's titles:</b> Jumbo vs. Steve Williams again, Korakuen Hall 8/18. Fuchi vs. Ogawa for the World Junior title, Budokan 9/4.",
   "<b>Octagón's elbow:</b> out until 9/1, so the Street Fight with Masakre at Arena México 8/16 is off.",
   "<b>SummerSlam vs. the Omni:</b> WWF and WCW go head to head again on 8/25."
  ]

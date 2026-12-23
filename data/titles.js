@@ -209,7 +209,7 @@ const TITLE_LEDGER = [
    ["7/17/1991","Kroffat pinned Davey Boy Smith with a tiger driver to beat the British Bulldogs in 15:06.","***1/4"],
    ["7/27/1991","Nippon Budokan (Night 14): Bobby Fulton passed out in Dan Kroffat's Fujiwara armbar in 7:15 to give Can-Am the win over the Fantastics.","**3/4"]]}
  ]},
- {t:"World Junior Heavyweight",note:"To confirm. No title matches in the archive yet."}
+ {t:"World Junior Heavyweight",holder:"Masanobu Fuchi",note:"Announced as champion August 14, 1991. When and how he won the belt: To establish. No title matches in the archive yet."}
 ]},
 {id:"njpw",name:"NJPW",full:"New Japan Pro Wrestling",home:"Tokyo",c:"#f0a800",asof:"8/11/1991",url:"https://shovan123-lang.github.io/NJPW/HTML/WELCOME.HTM",titles:[
  {t:"IWGP Heavyweight",L:[
