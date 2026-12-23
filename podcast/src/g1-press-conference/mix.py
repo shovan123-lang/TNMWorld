@@ -1,4 +1,4 @@
-import numpy as np,soundfile as sf,random,json,re
+import numpy as np,soundfile as sf,random,json,re,os
 from scipy.signal import butter,sosfilt
 from voice import split,V
 S=24000;FPS=30;random.seed(4);rng=np.random.default_rng(2)
@@ -49,6 +49,8 @@ for i,l in enumerate(L):
     elif l[:1]=='>': pend.append(l[1:].split(' ',1))
     elif split(l):
         s,en,jp=split(l);x=lv(trim(rd(f'seg/{i:03d}.wav')))
+        if os.path.exists(f'seg_old/{i:03d}.wav') and s in('SN','ST','BB'): # re-recorded lines keep the slot of the first take
+            n=len(trim(rd(f'seg_old/{i:03d}.wav')));assert len(x)<=n,(i,len(x)/n);x=np.pad(x,(0,n-len(x)))
         gap=0 if prev is None else random.uniform(.25,.45) if s!=prev else random.uniform(.3,.4)
         if s in('CS','MU') and prev and prev!=s: gap+=.35
         p+=int(gap*S)

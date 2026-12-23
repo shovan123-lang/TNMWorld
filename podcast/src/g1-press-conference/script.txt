@@ -48,7 +48,7 @@ K: August 7th, Nagoya. The Aichi Prefectural Gymnasium. Eleven thousand people c
 >match 1 1
 E: The first match in G1 history. Hashimoto against Scott Norton. Norton chopped him from one corner to the other. Then came one clothesline, and one ^DDT, and Hashimoto had the first two points anyone ever scored in this tournament.
 >cu SN
-SN: I chopped that kid purple, and he just kept looking at me. I had him in the corner most of the night and I didn't put him away. That one's on me.
+SN: I chopped that kid purple, and he just kept looking at me. So I chopped him some more. He took the two points. I took the skin off him.
 >match 1 2
 K: Mutoh against Fujinami. Fujinami caught him with a lariat, and went for the enzuigiri. Mutoh was not there. ^Moonsault. Sixteen minutes, six seconds. And Nagoya booed him all the way out of the building.
 >two MU
@@ -77,7 +77,7 @@ FU: Hashimoto has become strong. But I'm not giving up my place in line just yet
 >match 2 2
 E: Mutoh against Norton. Again fourteen minutes. And again, the ^moonsault.
 >cu SN
-SN: You get to be my size, you figure nobody's gonna come down on you from the top rope. He came down on me from the top rope.
+SN: You get to be my size, nobody's dumb enough to come down on you from the top rope. Well, that guy was. I remember it.
 >match 2 3
 K: Sting against Bigelow. Bigelow had him in trouble for ten minutes. And then Bam Bam Bigelow went up for a moonsault of his own, and missed. ^Scorpion Deathlock. Sting's first singles win in New Japan.
 >cu BB
@@ -102,7 +102,7 @@ K: Saturday, August 10th. The same building, and another eleven thousand, five h
 >match 3 1
 E: Norton against Fujinami. Norton had no points. Twelve minutes, thirteen seconds later, one ^powerbomb, and he had two.
 >cu SN
-SN: I wasn't getting on that plane with a zero next to my name.
+SN: I had a zero. Somebody was gonna pay for that.
 >cu FU
 FU: I felt that one in my back. Please, no questions about my age. || 腰に響きましたね。すみませんが、年齢の質問は、なしでお願いします。
 >match 3 2
@@ -158,7 +158,7 @@ P: And one for Bigelow and Norton. What will you remember about this tournament?
 >cu BB
 BB: Those four crowds. They don't yell at you the whole time like they do back in Jersey. They watch. And when you do something right, boy, you know it.
 >cu SN
-SN: The chops. Mine were better.
+SN: Chopping people.
 [sting] THE CHAMPION AND THE WINNER
 >face
 K: Which brings us to the two men on either side of that trophy. Last night, Choshu-san came to the ring with the IWGP belt, and he said: You beat me once. Once. In the fall, you get the belt match. Chono-san. Your answer?
@@ -173,7 +173,7 @@ K: Let us put it in numbers. Four nights. Thirteen matches. Forty-five thousand,
 >hosts
 E: Before we let you go, one last question for the whole table. One sentence each, please. The G1 Climax, next year.
 >cu SN
-SN: Next year, I don't start at zero.
+SN: Next year, somebody gets hurt.
 >cu BB
 BB: Next year I win one. Then I win the rest of 'em.
 >cu FU
