@@ -288,6 +288,13 @@ SHOWS+=[
  dict(p="gwf",d="1991-08-12",show="ESPN · Major League Wrestling Ep 11 (taped 8/9, Dallas Sportatorium)",mult=1,gate=0,logged=3113,  # air slot, no gate; the Patriot's taped insert not paid
   people=["Al Perez","Brian Adias","Chris Walker","Steve Simpson","Pvt. Terry Daniels","Jimmy James","Booker T","Axl Rotten","Doug Somers","Sensational Sherri",
    "Barry Horowitz","Terry Garvin","Stan Lane","Jim Cornette"]),
+ dict(p="uswa",d="1991-08-13",show="Louisville · House show (Louisville Gardens)",mult=1,gate=15000,logged=3135,  # 1,500 at $10 projection (estimate)
+  people=["Eddie Guerrero","Rob Zakowski","Sam Houston","Nightmare Danny Davis","Brian Christopher","Doug Gilbert","Stan Hansen","Dan Spivey","Paul Ellering",
+   "Jim Powers","Scott Taylor","Honky Tonk Man","Robert Fuller","Mark Canterbury","Rex King","Tom Prichard","Kerry Von Erich","Eric Embry","Tojo Yamamoto",
+   "Miss Texas","Terri Power","Ric Flair","Jeff Jarrett","Chris Adams","Kevin Von Erich"]),
+ dict(p="gwf",d="1991-08-13",show="ESPN · Major League Wrestling Ep 12 (taped 8/9, Dallas Sportatorium)",mult=1,gate=0,logged=2638,  # air slot, no gate; Al Perez's taped insert not paid
+  people=["Doug Somers","Sensational Sherri","Gary Young","Stan Lane","Jim Cornette","Jimmy James","Adrian Street","Jerry Lynn","John Hawk","Pvt. Terry Daniels",
+   "The Patriot","Big Bully Busick"]),
  dict(p="fmw",d="1991-08-03",show="Tsu · Summer tour",mult=1,gate=36696,logged=8640,
   people=["Masashi Honda","Yukihide Ueno","Combat Toyoda","Eriko Tsuchiya","Megumi Kudo","Yukie Nabeno",
    "Katsuji Ueda","The Shooter","Leon Spinks","Boris Gogichashvili","Kevin Sullivan","Sambo Asako",

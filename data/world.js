@@ -1,6 +1,6 @@
 /* TNM World Wrestling Report: world-wide data (world date, ticker, talent exchange, arrivals, departures). */
 
-const WORLD_DATE = "1991-08-13";   // move this forward as the world advances
+const WORLD_DATE = "1991-08-14";   // move this forward as the world advances
 
 const SHARED = [["Bruise Brothers (Ron & Don Harris)", "WCW", "TWA", "Working both for now. WCW Dark Circle. Lost to Landell & Armstrong at Super Summer Sizzler '91."], ["Billy Joe Travis", "TWA", "AJPW", "On the AJPW Summer Action Series (7/5–7/27). Out of the TWA for July."], ["Bam Bam Bigelow", "TWA", "NJPW", "TWA main eventer. Signed with NJPW 7/4 and on the Summer Crush tour through 7/30. Back for TWA 8/2."], ["Rick Rude", "WCW", "AJPW", "Works both. AJPW 7/1, 7/5, 7/9, 7/11 so far. Flew back for Richmond 7/7. Greenville 7/13 and the Bash 7/14 next."], ["Abdullah the Butcher", "WCW", "AJPW", "AJPW 7/1, 7/3, 7/5, 7/9, 7/11. ⚠ Conflict: worked WCW Columbus 7/8 and AJPW Kanazawa 7/9. Pulled from the Bash."], ["Stan Hansen", "USWA", "AJPW", "Shuttles between them. Missed AJPW Niigata 7/7 while in USWA."], ["Dan Spivey", "USWA", "AJPW", "Same shuttle as Hansen. Both join Ellering's USWA stable 7/27."], ["Toshiaki Kawada", "AJPW", "USWA", "USWA deal over: wanted to re-sign, but All Japan asked for him back full-time. Turned down Ellering."], ["Eddie Guerrero", "CMLL", "USWA", "4–0 in CMLL. Not on the USWA July plan after 7/3."], ["El Hijo Del Santo", "CMLL", "USWA", "On both rosters."], ["Jushin Liger", "WCW", "NJPW", "Guest in CMLL Acapulco 7/17, so he misses NJPW Fukuoka 7/18. IWGP Junior Champion. ⚠ Worked NJPW 7/5 and 7/6 while booked in WCW Philly and Atlanta. Sumo Hall title defense vs. El Samurai (replacing the injured Pegasus Kid) depends on WCW dates."], ["Brian Pillman", "WCW", "NJPW", "⚠ Worked NJPW 7/4 and 7/6 around WCW Philly 7/5. Kept off NJPW while he has U.S. dates."], ["Mike Rotunda (IRS)", "WWF", "NJPW", "CMLL Acapulco 7/17 vs. Atlantis. ⚠ IRS in the WWF. Worked NJPW Osaka 7/6, the same night as WWF Anaheim."], ["Owen Hart (Blue Blazer)", "WWF", "NJPW", "CMLL Acapulco 7/17 as the Blazer, then WWF Richfield 7/18. ⚠ Blue Blazer in NJPW 7/4, 7/5, 7/10 around WWF Calgary 7/8 and Edmonton 7/9."], ["Sting", "WCW", "Gave notice to WCW 7/18. Going to NJPW full-time at New Japan's request: G1 Climax in August as the top babyface foreigner, building to Wrestle Kingdom (January 4, 1992, Tokyo Dome). WCW agreed. Last WCW date To establish.", "Listed in NJPW as \"Sting 1992.\" No NJPW dates."], ["El Gigante", "WCW", "NJPW", "NJPW 7/4 and 7/5, WCW Atlanta 7/6. Tight but doable."], ["Great Muta", "WCW", "NJPW", "Same man as Keiji Mutoh (one Talent File). Never booked in both at once: in Japan for New Japan 7/29–8/11 (Morioka, Sumo Hall, G1), off WCW from 7/26. Last WCW date before the trip: San Bernardino 7/25."], ["Big Van Vader", "WCW", "NJPW", "On the NJPW roster. No NJPW dates booked."], ["Masanobu Fuchi", "AJPW", "(NJPW, released)", "Worked NJPW 7/4 and 7/5, then released. AJPW only."], ["Toshiyo Yamada", "CMLL", "Joshi", "Touring CMLL. 2–0, beat Ultimo Dragón and La Diabólica."], ["Black Magic", "CMLL", "ASW", "Foreign rudo in CMLL. Unused by ASW so far; keep him off July ASW Wednesdays."], ["The Lightning Kid", "CMLL", "Power Pro", "CMLL debut 7/12. Power Pro's Power Hour is 7/28."], ["Kevin Sullivan", "FMW", "CMLL?", "Walked out of WCW 7/8 and signed with FMW (50 cards). Debuted on the Summer tour in Sagamihara 7/19: tombstoned Yukihide Ueno and Ricky Fuji, then shook Mr. Pogo's hand. Still talking to CMLL about Gran Prix dates; check before booking him past July."]];
 
@@ -68,6 +68,22 @@ const SPOTLIGHT = TALENT_FILES[0];
 // Headline ticker: newest first. The site shows at most 15, keeping every promotion's newest.
 const TICKER = [
  [
+  "<b>USWA</b> Kevin Von Erich lets Adams tap in Louisville",
+  "uswa-louisville-0813"
+ ],
+ [
+  "<b>GWF</b> Street hands Lynn his first loss; four men left for the North American title",
+  "gwf-mlw-ep12-0813"
+ ],
+ [
+  "<b>WCW</b> Anderson sells out for the best gate of August",
+  "wcw-observer-anderson-0813"
+ ],
+ [
+  "<b>USWA</b> Eddie Gilbert plans time off after the Reunion Arena",
+  "uswa-gilbert-time-off-0813"
+ ],
+ [
   "<b>WWF</b> Tunney signs Beefcake vs. Skinner: Hair vs. Hair and Beard at SummerSlam",
   "wwf-observer-primetime-0812"
  ],
@@ -90,22 +106,6 @@ const TICKER = [
  [
   "<b>NJPW</b> Two 30-minute draws: Chono vs. Mutoh in the G1 final",
   "njpw-g1-night3-kokugikan-0810"
- ],
- [
-  "<b>USWA</b> Lawler joins the Mafia; Kevin goes after Flair on his own",
-  "uswa-kevin-on-his-own-0810"
- ],
- [
-  "<b>WWF</b> DiBiase puts Duggan to sleep in Albuquerque",
-  "wwf-dibiase-dream-albuquerque-0810"
- ],
- [
-  "<b>GWF</b> Jerry Lynn goes 5-0 on Red Zone",
-  "gwf-red-zone-ep3-0811"
- ],
- [
-  "<b>NJPW</b> Chono makes Choshu tap at the G1; Sting beats Bigelow",
-  "njpw-g1-night2-kokugikan-0809"
  ],
  [
   "<b>CMLL</b> Sangre Chicana turns; Konnan returns in a five-star main",
@@ -224,19 +224,33 @@ FINANCE._deals = [
 ];
 // Front page: lead, rest of the world, backstage, breaking, booker's desk. Refreshed each time the world clock advances.
 const FRONT = {
- "asOf": "1991-08-13",
+ "asOf": "1991-08-14",
  "lead": {
   "p": "uswa",
-  "kicker": "USWA · Mid-South Coliseum · Memphis",
-  "id": "uswa-coliseum-0812",
-  "title": "Kevin Doesn't Need to Be Told",
-  "dek": "Terry Funk stepped back from Jerry Lawler and Kevin Von Erich kept stomping. By the end of the night Memphis was booing a Von Erich.",
+  "kicker": "USWA · Louisville Gardens · Louisville",
+  "id": "uswa-louisville-0813",
+  "title": "He Could Have Reached Him",
+  "dek": "Ric Flair had Chris Adams in the figure-four, and Kevin Von Erich, Adams' own partner, stood on the apron and watched him give up.",
   "paras": [
-   "Lawler's first King's Court at the head of the Memphis Mafia ended with the King on one knee. He slapped Funk, Funk and Kevin beat him down, and when Funk had seen enough Kevin hadn't. Later he pinned Dirty White Boy with a handful of rope and raised his own hand. In the main event Stan Hansen flattened Jeff Jarrett with the lariat, six days after Jarrett pinned him in Louisville.",
-   "About 2,400 paid $24,000, down 200 from last Monday. Dennis Condrey left the territory on a stretcher board. Now it's five days to Echoes of Glory at the Reunion Arena: Bret Hart and Kerry Von Erich for an hour, and Eddie Gilbert's career in Memphis against Steve Austin's Southern title."
+   "Kevin had Flair in the Claw twice and threw a low blow when the referee wasn't looking, so it wasn't that he couldn't wrestle him. When Adams needed the tag, he got a shove earlier in the match and nothing at the end of it. Flair and Jeff Jarrett won at 15:00. The match of the night belonged to Sam Houston and Nightmare Danny Davis, and Houston walked past Davis's hand when it was over.",
+   "About 1,500 paid $15,000, down 100 from last Tuesday. Rex King pinned Tom Prichard and told the Outlaws \"that's one.\" It's Evansville tonight, and then three days to Echoes of Glory at the Reunion Arena: Bret Hart and Kerry Von Erich for an hour, and Eddie Gilbert against Steve Austin with the loser leaving town."
   ]
  },
  "rest": [
+  [
+   "gwf",
+   "GWF · Major League Wrestling, ESPN",
+   "gwf-mlw-ep12-0813",
+   "Tucked In",
+   "Adrian Street put Jerry Lynn to sleep for his first loss, and Doug Somers got past Gary Young with Sherri on the apron. The Patriot needed four Missiles to keep the TV title."
+  ],
+  [
+   "wcw",
+   "WCW · TV taping, Anderson, S.C.",
+   "wcw-observer-anderson-0813",
+   "The Best House of a Bad Month",
+   "A sellout of 3,950 paid $47,400 on a Tuesday, WCW's best gate of August, and five television shows were taped in one night."
+  ],
   [
    "wwf",
    "WWF · Prime Time Wrestling, USA Network",
@@ -245,55 +259,41 @@ const FRONT = {
    "Jack Tunney signed Beefcake and Skinner for SummerSlam, and Beefcake took the bandana off in front of the new studio audience. Heenan and Jimmy Hart can't agree on whose fault Tito Santana is."
   ],
   [
-   "gwf",
-   "GWF · Major League Wrestling, ESPN",
-   "gwf-mlw-ep11-0812",
-   "Cornette's Racket",
-   "The North American title tournament is under way. Cornette swung at Terry Garvin and hit Stan Lane, and Garvin and Al Perez are in the semifinals."
-  ],
-  [
    "njpw",
    "NJPW · G1 Climax 1991 Final",
    "njpw-g1-final-chono-0811",
    "Chono Wins the First G1",
    "Masahiro Chono made Keiji Mutoh tap to the STF at Sumo Hall on Sunday, and Choshu promised him the IWGP title match in the fall."
-  ],
-  [
-   "wcw",
-   "WCW · Roanoke Civic Center",
-   "wcw-roanoke-koloff-stands-tall-0811",
-   "Koloff Stands Tall",
-   "Koloff finally pinned Luger after Simmons ran off Race and Hughes, and Robert Gibson came back to a five-star match with Morton."
   ]
  ],
  "backstage": [
+  [
+   "uswa",
+   "USWA · Contracts",
+   "uswa-gilbert-time-off-0813",
+   "Gilbert to Take Time Off",
+   "Eddie Gilbert signed a new deal on Saturday and plans a break after Dallas. How long hasn't been decided."
+  ],
+  [
+   "gwf",
+   "GWF · Injury",
+   "gwf-observer-mlw12-0813",
+   "Gary Young Has a Concussion",
+   "He was hurt against Doug Somers and still worked Wichita two days later. He's out about two weeks."
+  ],
+  [
+   "uswa",
+   "USWA · From the road",
+   "uswa-diary-houston-0813",
+   "Laying There",
+   "Sam Houston on Danny Davis, four stomps to the ribs, and why he didn't shake the hand."
+  ],
   [
    "wwf",
    "WWF · Davenport",
    "wwf-davenport-frankies-cage-0812",
    "Typhoon Flattens Frankie's Cage",
    "Koko B. Ware lost the match and then the birdcage. Frankie is fine. A sellout of 3,000 saw Hogan, Piper and Hawk win the main event."
-  ],
-  [
-   "wcw",
-   "WCW · Business",
-   "wcw-observer-gainesville-0812",
-   "A Full House of 1,500",
-   "WCW sold out a small building in Gainesville for a TV taping, and the $18,000 gate still doesn't cover the cameras."
-  ],
-  [
-   "uswa",
-   "USWA · Departure",
-   "uswa-observer-memphis-0812",
-   "Condrey Is Gone",
-   "Doug Gilbert piledrove him twice in his last match. Sam Houston watched it and walked out alone."
-  ],
-  [
-   "gwf",
-   "GWF · Lane and Cornette",
-   "gwf-observer-mlw11-0812",
-   "Trouble in the Corner",
-   "Stan Lane put his own manager into the barricade and then stopped himself. The tournament final is live from the Dome on Friday."
   ],
   [
    "cmll",
@@ -304,17 +304,17 @@ const FRONT = {
   ],
   [
    "uswa",
-   "USWA · Contracts",
-   "uswa-observer-nashville-0810",
-   "Funk and Gilbert Stay",
-   "Terry Funk and Eddie Gilbert both re-signed on Saturday. Funk's elbow was taped again Monday and he was kept out of the ring."
+   "USWA · Departure",
+   "uswa-observer-memphis-0812",
+   "Condrey Is Gone",
+   "Doug Gilbert piledrove him twice in his last match. Sam Houston watched it and walked out alone."
   ],
   [
-   "wwf",
-   "WWF · From the road",
-   "wwf-diary-koko-0812",
-   "It Was Just a Cage",
-   "Koko B. Ware on a hard week, and the ring boy he owes a steak."
+   "wcw",
+   "WCW · Business",
+   "wcw-observer-gainesville-0812",
+   "A Full House of 1,500",
+   "Two sellouts in two nights for WCW, but the $18,000 from Gainesville didn't cover the cameras."
   ],
   [
    "pp",
@@ -326,27 +326,29 @@ const FRONT = {
  ],
  "breaking": [
   [
-   "wwf-observer-primetime-0812",
-   "Beefcake vs. Skinner signed",
-   "Hair vs. Hair and Beard at SummerSlam, by order of Jack Tunney."
+   "uswa-gilbert-time-off-0813",
+   "Gilbert plans time off",
+   "He's re-signed with the USWA, but he'll take a break after the Reunion Arena on Saturday."
   ],
   [
-   "gwf-mlw-ep11-0812",
-   "Garvin and Perez advance",
-   "They're the first two semifinalists in the GWF North American title tournament. The other two quarterfinals are Tuesday."
+   "gwf-mlw-ep12-0813",
+   "The final four are set",
+   "Garvin vs. Street is Thursday on ESPN. Perez vs. Somers and the North American title final are live Friday."
   ]
  ],
  "desk": [
-  "<b>Kevin Von Erich:</b> Funk stopped and he didn't. Memphis booed him Monday. Which side is he on when Kerry wrestles Bret in Dallas?",
+  "<b>Kevin Von Erich:</b> he stood on the apron in Louisville and let Adams tap. Which side is he on when Kerry wrestles Bret in Dallas?",
   "<b>Hair vs. Hair and Beard:</b> Beefcake and Skinner are signed for the Garden. Steamboat, on crutches, told Beefcake to finish it.",
-  "<b>GWF North American title:</b> Garvin and Perez are in the semifinals. Somers vs. Young and Street vs. Lynn on Tuesday, the final live on Friday.",
-  "<b>Lane and Cornette:</b> the racket hit the wrong man and Lane shoved Cornette into the barricade. How long does that last?",
+  "<b>GWF North American title:</b> Garvin vs. Street on Thursday, Perez vs. Somers live on Friday, and the final the same night.",
+  "<b>Jerry Lynn:</b> he isn't unbeaten anymore, and there's still no light heavyweight title for him to chase.",
+  "<b>Kevin and Chris Adams:</b> a shove, and then no save. Does Adams have something to say about it?",
+  "<b>Lane and Cornette:</b> Lane told him to leave the racket in the car and walked out ahead of him. How long does that last?",
   "<b>Tito vs. Perfect:</b> six straight over the Mountie. Heenan blames Jimmy Hart. The IC title match is at the Garden on 8/25.",
   "<b>Koko and Typhoon:</b> Typhoon sat on Frankie's cage in Davenport. Koko says to ask him again next time.",
-  "<b>Lawler vs. Funk:</b> the King slapped him and took a beating for it. DWB and Rex King made the save.",
-  "<b>Hansen and Jarrett:</b> one apiece now. Hansen has the dog collar tag title match at Reunion 8/17, and he let Ellering hold his arm up for a second.",
-  "<b>Sam Houston:</b> he watched the Gilberts piledrive Condrey twice and walked out alone. Flamingo is gone. Who does he get next?",
-  "<b>USWA Women's title:</b> Miss Texas beat Terri Power with her feet on the ropes. The first champion is crowned at the Anniversary 9/2.",
+  "<b>Lawler vs. Funk:</b> Rex King pinned Prichard in Louisville and said \"that's one.\" The Mafia and the Outlaws meet in Dallas.",
+  "<b>Hansen and Jarrett:</b> one apiece. Hansen has the dog collar tag title match at Reunion 8/17, then All Japan. Ellering's hand is still out.",
+  "<b>Sam Houston:</b> he beat Danny Davis, refused the handshake, and he's the one man without a match in Dallas. Who does he get next?",
+  "<b>USWA Women's title:</b> Terri Power pulled Miss Texas off the apron in Louisville and ran her off. The first champion is crowned at the Anniversary 9/2.",
   "<b>Chono vs. Choshu:</b> the G1 winner gets the IWGP title match in the fall. No date yet.",
   "<b>Sting in the G1:</b> unbeaten in the league and he slapped away Chono's handshake. What's next for him in Japan?",
   "<b>Morton vs. Gibson:</b> five stars in Roanoke with York's laptop on camera. Does TV pick it up?",
@@ -371,8 +373,8 @@ const FRONT = {
   "<b>Pogo vs. Onita:</b> a street fight at the Tosu festival show 8/17, after Pogo got away in Nagoya.",
   "<b>Which side is Goto on?</b> Tsu cheered him and Nagoya booed him. Goto vs. Big Titan is at Tosu 8/17.",
   "<b>Perro Aguayo in All Japan:</b> debut and role To establish.",
-  "<b>Eddie vs. Austin, Loser Leaves Town:</b> Southern title against Eddie's career, Reunion 8/17. Diamond Studd pinned Austin and is next in line.",
-  "<b>Canterbury vs. Honky:</b> Canterbury won the dog collar match over Moondog Spot. The cage with Honky is August 31.",
+  "<b>Eddie vs. Austin, Loser Leaves Town:</b> Southern title against Eddie's career, Reunion 8/17. Eddie plans time off after it either way.",
+  "<b>Canterbury vs. Honky:</b> Canterbury put his boot through the guitar in Louisville. The cage is August 31.",
   "<b>Bret's elbow:</b> about ten dates out. Bret vs. Kerry Iron Man II at Reunion 8/17 depends on it.",
   "<b>Toyoda and Tsuchiya:</b> Toyoda walked out on her partner in Tsu. A rematch for the title is being talked about for Tosu 8/17.",
   "<b>Sabu vs. the Sheik:</b> the referee stopped it when the fire came out. Uncle against nephew isn't finished.",
