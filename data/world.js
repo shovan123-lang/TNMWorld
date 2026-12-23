@@ -432,6 +432,9 @@ const CHATTERBOX = [
    Each episode: podcast/<id>.mp3 plus square cover podcast/<id>.webp. ch = topics as [start in seconds, title]. Source: podcast/src/.
    A video episode has video:1 and uses podcast/<id>.mp4 plus podcast/<id>_poster.webp (16:9) instead of the mp3. An episode stays hidden until the World Clock reaches d. Bump v when an episode's files are replaced. Newest first. */
 const PODCAST = [
+ {id:"AJPW_SAS2PC91", video:1, p:"ajpw", show:"All Japan press room", issue:"Tokyo, August 14, 1991", title:"The Summer Action Series II Press Conference", d:"1991-08-14", len:"8 min", v:1,
+  dek:"Three days before Korakuen Hall, Giant Baba and his roster lay out the 19-night tour: Jumbo Tsuruta and Steve Williams over the Triple Crown, Misawa and Kobashi's World Tag shot, Ogawa and Fuchi, the All Asia league and the first look at Perro Aguayo. In Japanese, English and Spanish, with English subtitles.",
+  ch:[[0,"Intro"],[50,"The tour: 19 nights"],[102,"The Triple Crown"],[187,"The World Tag Team titles"],[290,"The junior heavyweights"],[344,"The All Asia league"],[412,"The new man"],[454,"Before the bus leaves"]]},
  {id:"NJPW_G1PC91", video:1, p:"njpw", show:"New Japan press room", issue:"Tokyo, August 12, 1991", title:"The G1 Climax Press Conference", d:"1991-08-13", len:"14 min", v:1,
   dek:"The day after the final, Koichi Shirakawa and Emi Hayasaka sit all eight G1 men at one table and go back through it: the road from Korakuen Hall, all thirteen matches, and Choshu and Chono with the trophy between them. The Japanese wrestlers answer in Japanese, with English subtitles.",
   ch:[[0,"Intro"],[60,"The road to the G1"],[230,"Night 1: Nagoya"],[347,"Night 2: Kokugikan"],[464,"Night 3: Kokugikan"],[602,"The final"],[683,"Questions from the floor"],[733,"The champion and the winner"]]},

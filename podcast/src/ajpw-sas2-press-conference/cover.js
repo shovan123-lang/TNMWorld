@@ -1,0 +1,9 @@
+const pp=require('./nm/node_modules/puppeteer-core'),http=require('http'),fs=require('fs'),path=require('path');
+(async()=>{const root=path.join(__dirname,'v');const srv=http.createServer((q,r)=>{const f=path.join(root,decodeURIComponent(q.url.split('?')[0]));if(!fs.existsSync(f)){r.statusCode=404;return r.end();}r.setHeader('content-type',{'.html':'text/html','.js':'text/javascript','.svg':'image/svg+xml'}[path.extname(f)]||'application/octet-stream');fs.createReadStream(f).pipe(r);}).listen(0);
+const b=await pp.launch({executablePath:'/usr/bin/google-chrome',args:['--no-sandbox','--disable-gpu'],headless:'new'}),p=await b.newPage();p.on('pageerror',e=>console.log(e.message));await p.goto(`http://127.0.0.1:${srv.address().port}/index.html`);await p.evaluate('window.ready');
+const o=await p.evaluate(()=>{TL.lines=[];TL.flash=[];
+draw(496);c.setTransform(1,0,0,1,0,0);G='all';SX=GR.all;view(30,0,20,.8,{gaze:{SW:.1,BA:0,JT:0,MI:0,KO:0}});crowd(5);const A=cv.toDataURL('image/png');
+ cv.width=1500;cv.height=1500;sky(c,0,0,1500,1120,.45,750,1);ell(c,750,520,430,430,'#ffd58a');c.drawImage(I.globeS,470,300,560,420);
+ [['PA',215,560,.95],['OG',1285,560,.95],['MI',300,800,1.15],['KO',1200,800,1.15],['SW',560,850,1.3],['JT',950,850,1.3]].forEach(q=>paper(...q));
+ c.fillStyle=CREAM;c.fillRect(0,1120,1500,380);c.fillStyle=RED;c.fillRect(0,1108,1500,14);txt(c,'SUMMER ACTION SERIES II',750,1300,AN(176),RED,'center',1400);txt(c,'THE TOUR PRESS CONFERENCE',750,1430,AN(96),NAVY,'center',1400);c.fillStyle=NAVY;c.fillRect(0,0,1500,110);txt(c,'ALL JAPAN PRO WRESTLING　巡業開幕記者会見',750,78,NO(56,900),'#fff','center',1400);
+ return[A,cv.toDataURL('image/png')]});fs.writeFileSync('poster.png',Buffer.from(o[0].slice(22),'base64'));fs.writeFileSync('cover.png',Buffer.from(o[1].slice(22),'base64'));await b.close();srv.close();})();

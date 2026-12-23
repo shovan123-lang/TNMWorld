@@ -1,0 +1,131 @@
+[theme]
+>group tc
+>wide
+T: Ladies and gentlemen, thank you for coming. We will now begin. || 皆様、本日はお集まりいただき、ありがとうございます。それでは、始めさせていただきます。
+>lect
+T: Good evening, from Akasaka, in Tokyo. It is Wednesday, August 14th, 1991. I am Tetsuo Kanzaki, and in three days, All Japan Pro Wrestling goes back on the road.
+>rep
+R: And I'm Mika Fujimori, down here with the reporters and the cold barley tea. I'll be asking the questions that Kanzaki-san is too polite to ask.
+>two BA
+T: At the center of the table, as always, the president of All Japan Pro Wrestling. Giant Baba.
+>cu BA
+BA: I would bow, but the doctor has forbidden it. || お辞儀をしたいんですが、医者に止められているんです。
+>map 1
+T: Summer Action Series Two. Nineteen nights, in twenty-two days. We open with two nights at Korakuen Hall. Saturday the 17th, and Sunday the 18th.
+>map 2
+T: Then north. Noda, Ichinoseki, Koriyama, Tsukuba. West, to Fukuchiyama. Back to Tokyo for one night in Ueno. And west again, for Seki, Osaka, Amagasaki, Ogaki, and Toyota.
+>map 3
+T: In September, the Sea of Japan side. Kosugi, and Kashiwazaki. Then Omiya. And on Wednesday, September 4th, the big one. The Nippon ^Budokan.
+>map 4
+R: And it doesn't stop there. Sagamihara on the 6th, and home to Korakuen Hall on the 7th. I have seen the bus. I am taking the train.
+>cu BA
+BA: Nineteen nights. When I was young, people called that a short one. || 十九大会です。私が若い頃は、それでも短いと言われたものですよ。
+[sting] THE TRIPLE CROWN
+>clip os1
+T: First, what happened in July. In Osaka, on the 25th, Steve Williams walked out alone, and gave Jumbo Tsuruta the Doctor Bomb. Twice. The second time, ^on top of the champion's own belts.
+>clip bu1
+R: Two nights later, the Budokan. Fourteen thousand people. Williams tries the Doctor Bomb again. Jumbo throws him over, he lands badly on his ankle, and there it is. The ^Jumbo Knee. It was the first time all tour that anybody pinned Steve Williams.
+>two SW
+R: Mr. Williams. How is the ankle?
+>cu SW
+SW: It's taped. It's ugly. And it's none of Jumbo's business.
+>cu BA
+BA: The doctor said no to Saturday. So I asked him about Sunday. || 医者は、土曜日は駄目だと言いました。それで、日曜日はどうですかと聞いたんです。
+>card tc
+T: So it is official. Sunday, August 18th. Korakuen Hall, the second night. For the Triple Crown Heavyweight Championship. The champion, Jumbo Tsuruta, against ^Steve Williams.
+>cu JT
+JT: I've got nothing against that ankle. But I'm not going to be gentle with it, either. || あの足首に恨みはないよ。でもね、優しくする気もないんだ。
+>cu SW
+SW: You caught me with one knee, Jumbo. One. I put you down on top of those belts in Osaka, and I can still hear the noise it made. Sunday night, I wanna hear it again.
+>belts
+JT: He left one of these on my chest that night. Very kind of him. It saved me the trouble of picking it up. || あの晩、こいつを俺の胸に乗せていったんだよ。親切な男だね。拾う手間が省けた。
+>face
+T: Gentlemen. That tablecloth belongs to the hotel.
+[sting] THE WORLD TAG TEAM TITLES
+>group wt
+>clip yo1
+T: July 23rd, in Yokohama. The Miracle Violence Connection keep the World Tag Team titles. After more than twenty-three minutes, Williams puts Kenta Kobashi down with the ^Doctor Bomb.
+>clip os2
+R: But Mitsuharu Misawa asked for one more. No belts this time. If they won, they would get another title match. And two nights later, in Osaka, Misawa hit the running elbow, and ^pinned Terry Gordy.
+>two MI
+R: Misawa-san. You kept your side of it.
+>cu MI
+MI: We won. So, please give us the match. || 勝ちました。だから、試合をください。
+>cu TG
+TG: I've been hit by a truck. I'd take the truck. That boy can throw an elbow. But there wasn't no gold on the table that night.
+>cu KO
+KO: I'm the one who got pinned in Yokohama. I think about it every morning. When I'm running. When I'm eating. Next time, I will stand up! || 横浜で負けたのは、自分です。毎朝、思い出します。走っている時も。ご飯を食べている時も。次は、絶対に立ちます！
+>cu SW
+SW: The kid's got heart. I felt it go right through the mat.
+>cu BA
+BA: They will have their match on this tour. When the date is settled, I will announce it. Kobashi. Eat your breakfast in peace. || 試合は、このシリーズの中でやります。日にちは、決まり次第、発表します。小橋。朝ごはんは、落ち着いて食べなさい。
+>rep
+R: One more for Misawa-san. Jumbo has beaten Stan Hansen, and he has beaten Steve Williams. Half this room thinks the next name is yours.
+>cu MI
+MI: The tag titles first. After that, I'll look up. || まずは、タッグです。その後で、上を見ます。
+>clip bu2
+R: And at the Budokan, he settled something else. A Texas Death match with Abdullah the Butcher, the man who put Baba-san in that collar. Three falls. Three running elbows. ^Three to nothing.
+>cu BA
+BA: I watched it at home. Two falls would have been enough. I did enjoy the third one, though. || 家で見ていました。二本で十分でしたね。まあ、三本目も、楽しみましたけど。
+[sting] THE JUNIOR HEAVYWEIGHTS
+>group jr
+>clip bu3
+T: Also at the Budokan. Four juniors, and one title shot. Richard Slinger went first. Then Masao Inoue. And eighteen seconds after that, Yoshinari Ogawa folded up Tsuyoshi Kikuchi, and he was the ^last man left.
+>card jr
+T: And this is what he won. Wednesday, September 4th, at the Nippon Budokan. For the World Junior Heavyweight Championship. The champion, Masanobu Fuchi, against ^Yoshinari Ogawa.
+>cu OG
+OG: Everybody tells me I'm small. But for rolling a man up, small is better. || みんな、僕のことを小さいって言うんです。でも、丸め込むには、小さいほうがいいんですよ。
+>cu FC
+FC: He's a clever boy. I like clever boys. They always look so surprised at the end. || 頭のいい子ですよ。頭のいい子は、好きですね。最後に、びっくりした顔をするから。
+>two FC
+R: Fuchi-san. Between now and September 4th, what should he be training?
+>cu FC
+FC: His neck. || 首ですね。
+[sting] THE ALL ASIA LEAGUE
+>group aa
+>league
+T: The All Asia Tag Team Champions are the Can-Am Express, Doug Furnas and Dan Kroffat. Three teams want them. The Malenkos. The Fantastics. And a new team, the Dynamite Kid and Johnny Ace. Everybody meets everybody, twice. Two points for a win. It starts in Noda, on August 19th. And the team on top goes to the ^Budokan, for the titles.
+>two TR
+R: Mr. Rogers. In title matches with Can-Am, the Fantastics have won none, and lost three.
+>cu TR
+TR: Yes, ma'am. I was there for all three. That's why we came to sign up for some more.
+>cu DK
+DK: Davey's gone home, so I needed a partner. I rang Johnny. He said yes before I'd finished asking.
+>cu JA
+JA: I had the best match of my life at the Budokan, and I lost it. People stood up for me, and I still lost it. This time, I'd like to take something home.
+>rep
+R: And a question for Dean Malenko. This summer, your feet spent some time on the ropes.
+>cu DM
+DM: The ropes are part of the ring. We read the rule book. You'd be surprised how few people do.
+>cu DF
+DF: Danny flies in on Friday. I'll tell him there's a league. He'll ask me who we're gonna fight, and I'll tell him it doesn't matter.
+[sting] THE NEW MAN
+>group pa
+>two PA
+T: There is one new face on this tour. He comes to us from Mexico. Please welcome, Perro Aguayo.
+>cu PA
+PA: Good evening, Tokyo. They call me the Dog. This dog doesn't bark. He bites. |es| Buenas noches, Tokio. A mí me dicen el Perro. Este perro no ladra. Muerde.
+>rep
+R: Aguayo-san, who would you like to wrestle first?
+>cu PA
+PA: Whoever hits the hardest. Put him in front of me, and that's all I need. |es| Al que pegue más fuerte. Pónganmelo enfrente, y con eso me basta.
+>cu BA
+BA: I told him that we have several. || 何人もいますよ、と言っておきました。
+>fax
+T: One more item. Stan Hansen and Dan Spivey will join the tour in Ichinoseki, on August 21st. Mr. Hansen has sent us a fax.
+R: What does it say?
+T: It says, Ichinoseki. That is the entire fax.
+[sting] BEFORE THE BUS LEAVES
+>group all
+>rep
+R: Baba-san, the last question. The one everybody came to ask. When will you wrestle again?
+>cu BA
+BA: When I can see my own shoes. || 自分の靴が、見えるようになったらですね。
+>photo
+T: Nineteen nights. The Triple Crown on the second. The Budokan on the seventeenth. If everyone would please take a glass.
+>toast
+BA: Well, then. To a good tour. And one collar is quite enough. Cheers. || では、いいシリーズにしましょう。首のコルセットは、私一人で十分です。乾杯。
+A: Cheers! || かんぱーい！
+>lect
+T: Summer Action Series Two begins on Saturday, at Korakuen Hall. From Akasaka, thank you, and good night. || サマーアクションシリーズ、ツー。土曜日、後楽園ホールで開幕です。本日は、誠にありがとうございました。
+[outro]
