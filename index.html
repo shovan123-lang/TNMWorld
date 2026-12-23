@@ -447,22 +447,65 @@ footer{margin:40px 0 0;border-top:4px double var(--ink);padding:14px 0 30px;font
 .mag details.mprev>summary::-webkit-details-marker{display:none}
 .mag details.mprev>summary::before{content:'▸ Preview the issue'}
 .mag details.mprev[open]>summary::before{content:'▾ Hide the preview'}
-.ns-shelf{margin:8px 0 30px}
-.ns-shelf>h3{font-family:var(--head);font-weight:400;text-transform:uppercase;font-size:30px;line-height:1.05;margin:22px 0 4px;padding-bottom:4px;border-bottom:3px double var(--ink)}
-.ns-shelf>h3 small{font-family:var(--cond);font-size:14px;letter-spacing:.06em;color:var(--mute);margin-left:8px}
-.ns-shelf>p.mute{max-width:780px;margin:6px 0 4px}
-.ns-month{font-family:var(--cond);font-weight:700;font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin:16px 0 2px;padding-top:8px;border-top:1px solid var(--line2,#cfc6b3)}
-.ns-month+.mag{border-top:0}
+/* Newsstand page: covers on a rack, the podcast deck, one line per back issue, and a page for each issue */
+.ns-rack{display:grid;grid-template-columns:repeat(var(--n,4),minmax(0,1fr));gap:26px 30px;background:var(--paper2);border-bottom:10px solid var(--ink);padding:20px 22px 22px;margin:0 0 34px}
+.ns-it{display:flex;flex-direction:column;min-width:0}
+.ns-nm{font-family:var(--head);text-transform:uppercase;font-size:22px;line-height:1.1}
+.ns-when{font-family:var(--cond);font-size:14px;line-height:1.35;color:var(--mute);margin:2px 0 10px}
+.ns-cov{display:block;aspect-ratio:17/22;overflow:hidden;background:#fff;border:2px solid var(--ink);box-shadow:4px 4px 0 rgba(0,0,0,.18)}
+.ns-cov img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+a.ns-cov:hover,a.ns-cov:focus-visible{box-shadow:4px 4px 0 var(--red)}
+.ns-hl{font-family:var(--serif);font-weight:600;font-size:18px;line-height:1.25;margin:14px 0 12px;text-wrap:pretty}
+.ns-hl a,.ns-row .t a{text-decoration:none}.ns-hl a:hover,.ns-row .t a:hover{text-decoration:underline}
+.ns-act{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;align-items:center}
+.ns-btn{font-family:var(--cond);font-size:14px;font-weight:700;line-height:1.2;border:2px solid var(--ink);padding:6px 12px;background:transparent;color:var(--ink);text-decoration:none;cursor:pointer}
+.ns-btn.pri,.ns-btn:hover,.ns-btn[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.ns-btn.pri:hover{background:var(--red);border-color:var(--red)}
+.ns-deck{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);background:var(--ink);color:var(--paper);margin:0 0 34px}
+.ns-deck .now{padding:22px;min-width:0}
+.ns-deck video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000}
+.ns-deck .aud{display:grid;grid-template-columns:200px minmax(0,1fr);gap:20px;align-items:center}
+.ns-deck .aud img{width:100%;height:auto;display:block}
+.ns-deck audio{display:block;width:100%;height:40px}
+.ns-deck h3{font-family:var(--head);font-weight:400;text-transform:uppercase;font-size:28px;line-height:1.1;margin:16px 0 6px}
+.ns-deck .aud{margin-bottom:16px}.ns-deck .aud h3{margin:0}.ns-deck .aud img{grid-row:span 2}
+.ns-deck p{margin:0 0 12px;max-width:65ch}
+.ns-deck .meta,.ns-ep small{font-family:var(--cond);font-size:14px;color:var(--soft)}
+.ns-deck .meta a{color:var(--paper)}
+.ns-deck .side{border-left:1px solid #3a3833;padding:22px 0;min-width:0;display:flex;flex-direction:column;gap:22px}
+.ns-deck h4{font-family:var(--cond);font-size:16px;font-weight:700;margin:0 22px 8px}
+.ns-eps{max-height:300px;overflow-y:auto}
+.ns-ep{display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;align-items:center;width:100%;text-align:left;background:none;border:0;color:inherit;padding:8px 22px;cursor:pointer;font-family:var(--serif);font-size:16px;line-height:1.25}
+.ns-ep img{width:56px;height:56px;display:block}.ns-ep small{display:block;margin-top:2px}
+.ns-ep:hover,.ns-ep[aria-pressed=true],.ns-ch button:hover{background:#34322d}
+.ns-ch button{display:grid;grid-template-columns:46px 1fr;width:100%;text-align:left;background:none;border:0;color:inherit;padding:5px 22px;cursor:pointer;font-family:var(--cond);font-size:16px;line-height:1.3}
+.ns-ch button b{font-weight:400;color:var(--soft);font-variant-numeric:tabular-nums}
+.ns-deck button:focus-visible{outline:2px solid var(--paper);outline-offset:-2px}
+.ns-pick{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 6px}
+.ns-row{display:grid;grid-template-columns:64px 210px minmax(0,1fr) auto;gap:6px 18px;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--soft)}
+.ns-row .d{font-family:var(--cond);font-size:16px;color:var(--mute);font-variant-numeric:tabular-nums}
+.ns-row .n{font-family:var(--cond);font-weight:700;font-size:16px}
+.ns-row .t{font-size:17px;line-height:1.3}
+.ns-row .a{font-family:var(--cond);font-size:16px;white-space:nowrap}.ns-row .a a+a{margin-left:14px}
+.ns-end{height:34px}
+.ns-mon{font-family:var(--head);font-weight:400;font-size:18px;margin:22px 0 0;padding-bottom:6px;border-bottom:2px solid var(--ink)}
+.ns-iss{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:36px;margin:22px 0 34px;align-items:start}
+.ns-iss h2{font-family:var(--head);font-weight:400;text-transform:uppercase;font-size:clamp(28px,3.6vw,42px);line-height:1.12;margin:4px 0 14px;text-wrap:balance}
+.ns-iss p{max-width:65ch;font-size:18px;margin:0 0 20px}
+.ns-turn{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:26px;padding-top:12px;border-top:1px solid var(--soft);font-family:var(--cond);font-size:16px}
+.ns-pages{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:22px}
+.ns-pages a{font-family:var(--cond);font-size:14px;color:var(--mute);text-decoration:none}
+.ns-pages .ns-cov{margin-bottom:6px}
+@media(max-width:860px){.ns-rack{grid-template-columns:repeat(2,minmax(0,1fr))}.ns-deck{grid-template-columns:minmax(0,1fr)}.ns-deck .side{border-left:0;border-top:1px solid #3a3833}
+.ns-row{grid-template-columns:64px minmax(0,1fr)}.ns-row .t,.ns-row .a{grid-column:2}}
+@media(max-width:560px){.ns-rack{gap:28px 16px;padding:16px 14px 18px}.ns-nm{font-size:18px}.ns-hl{font-size:16px}.ns-btn{padding:9px 11px}.ns-deck .now{padding:14px}.ns-deck .side{padding:16px 0}.ns-deck h4,.ns-ep,.ns-ch button{margin-left:0;padding-left:14px;padding-right:14px}.ns-ch button{padding-top:9px;padding-bottom:9px}.ns-deck .aud{grid-template-columns:96px minmax(0,1fr);gap:14px}.ns-deck .aud audio{grid-column:1/-1}
+.ns-iss{grid-template-columns:minmax(0,1fr);gap:20px}.ns-iss>.ns-cov{width:min(240px,72%)}.ns-pages{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}
 .ns-front{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:0 28px}
 .ns-front .mag p{font-size:15px}
 .ns-front .mag{border-top:0}
 .pod video{display:block;width:100%;max-width:760px;height:auto;aspect-ratio:16/9;margin:8px 0 10px;background:#000}
 .ns-front .pod video{max-width:520px}
 .pod audio{display:block;width:100%;max-width:520px;height:40px;margin:8px 0}
-.pod-ch{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 12px}
-.pod-ch button{font-family:var(--cond);font-size:14px;line-height:1.2;padding:6px 9px;border:1px solid var(--line2,#cfc6b3);background:transparent;color:inherit;cursor:pointer}
-.pod-ch button b{color:var(--mute);margin-right:5px}
-.pod-ch button:hover,.pod-ch button:focus-visible{border-color:currentColor}
 .mag .mpages{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;margin-top:12px}
 .mag .mpages a{display:block;border:2px solid var(--ink);line-height:0;background:#fff}
 .mag .mpages img{width:100%;height:auto;display:block}
@@ -2919,67 +2962,97 @@ function bindPromoTalent(k){
 }
 /* The Observer archive on the front page (OBSERVER in data/world.js): every issue up to the World Clock, newest first, collapsed until opened */
 /* ===================== THE NEWSSTAND =====================
-   #newsstand: the weekly TNM Wrestling Observer (OBSERVER), the monthly TNM Wrestling Illustrated (ILLUSTRATED) and each
-   promotion's own magazines (MAGS), all in data/world.js. An issue stays hidden until the World Clock reaches its date d.
-   Adding an issue is a data change only. The front page shows the newest Observer and Illustrated (newsstandFront). */
+   #newsstand: the newest issue of each title on a rack, the podcast deck, the promotions' newest magazines, then every back
+   issue on one line. #newsstand/<id> is the page for one issue: summary, downloads and all its pages.
+   Everything comes from data/world.js (OBSERVER, TORCH, CHATTERBOX, ILLUSTRATED, PODCAST, MAGS). An issue stays hidden until
+   the World Clock reaches its date d. Adding an issue is a data change only: the one it replaces drops to Back issues.
+   The front page shows the newest of each (newsstandFront). */
 const NS_MON=['January','February','March','April','May','June','July','August','September','October','November','December'];
 const nsList=a=>(a||[]).filter(m=>m.d<=WORLD_DATE).sort((x,y)=>y.d.localeCompare(x.d));
 const nsMags=()=>typeof MAGS==='undefined'?[]:ORDER.filter(k=>MAGS[k]&&SITES[k]).flatMap(k=>nsList(MAGS[k]).map(m=>[k,m])).sort((a,b)=>b[1].d.localeCompare(a[1].d));
 const nsObs=()=>nsList(typeof OBSERVER==='undefined'?[]:OBSERVER), nsIll=()=>nsList(typeof ILLUSTRATED==='undefined'?[]:ILLUSTRATED), nsTorch=()=>nsList(typeof TORCH==='undefined'?[]:TORCH), nsChat=()=>nsList(typeof CHATTERBOX==='undefined'?[]:CHATTERBOX), nsPod=()=>nsList(typeof PODCAST==='undefined'?[]:PODCAST);
-function nsCard(m,o,preview){
-  const ext=/^(https?:|[a-z]+\/)/.test(o.read)&&!o.read.startsWith('#');
-  const tgt=ext?' target="_blank" rel="noopener"':'';
+/* The house titles, in rack order */
+const NS_TITLES={
+  obs:{name:'TNM Wrestling Observer',short:'Observer',dir:'observer',when:'Out every Monday',list:nsObs,about:'The insider\'s newsletter: results and star ratings from every show, houses and gates, backstage news, and the Draw Index.'},
+  torch:{name:'TNM Wrestling Torch',short:'Torch',dir:'torch',when:'Out every Tuesday',list:nsTorch,about:'The TV newsletter: full reports on every major wrestling show of the week, the Torch Newswire, a weekly column and house show results.'},
+  chat:{name:'TNM Wrestling Chatterbox',short:'Chatterbox',dir:'chatterbox',when:'Out every Wednesday',list:nsChat,about:'The fans\' newsletter: results sent in by members, the \'Rasslin\' Newsline, fan columns, pen pals, birthdays and Fan-Land.'},
+  ill:{name:'TNM Wrestling Illustrated',short:'Illustrated',dir:'illustrated',when:'Out on the first of every month',list:nsIll,about:'The full-color monthly: the cover story, the Ratings, the title picture, features, interviews and letters.'}};
+/* Where one issue's files are and what it is called: t is a NS_TITLES key, or a promotion key for its own magazines */
+function nsInfo(t,m){const T=NS_TITLES[t],q=m.v?`?v=${m.v}`:'';
+  if(!T){const b=SITES[t].base;return {t,m,name:m.mag,short:`${P[t].short} ${m.mag}`,when:`${P[t].short}, ${m.issue}`,about:'',img:n=>`${b}mag/${m.id}_${n}.webp${q}`,read:`#${t}/page/${m.id}`,pdf:`${b}${m.id}.pdf${q}`,dl:`${(m.mag+' '+m.issue).replace(/[^\w\s'.,-]+/g,'').trim()}.pdf`,alt:`${m.mag} cover`,kicker:`${esc(P[t].short)} · ${esc(m.mag)} · ${esc(m.issue)}${m.cover?` · ${esc(m.cover)}`:''}`};}
+  const pdf=`${T.dir}/${m.id}.pdf${q}`;
+  return {t,m,name:T.name,short:T.short,when:m.issue,about:`${T.about} ${T.when}.`,img:n=>`${T.dir}/pg/${m.id}_${n}.webp${q}`,read:pdf,pdf,print:t==='ill'?`illustrated/print/${m.id}-print.pdf${q}`:'',dl:`${T.name} ${t==='ill'?m.issue:m.d}.pdf`,alt:`${T.name}, ${m.issue}, page 1`,kicker:`${T.name} · ${esc(m.issue)}${m.week?` · ${esc(m.week)}`:''}${m.cover?` · cover date ${esc(m.cover)}`:''}`};}
+const nsTgt=o=>o.read.startsWith('#')?'':' target="_blank" rel="noopener"';
+const nsAll=()=>[...Object.keys(NS_TITLES).flatMap(t=>NS_TITLES[t].list().map(m=>nsInfo(t,m))),...nsMags().map(([k,m])=>nsInfo(k,m))];
+/* Front-page card */
+function nsCard(o){const m=o.m,tgt=nsTgt(o);
   return `<div class="mag"><a class="mcov" href="${o.read}"${tgt}><img src="${o.img(1)}" alt="${esc(o.alt)}" loading="lazy"></a>
     <div><div class="mk">${o.kicker}</div><h3>${esc(m.title)}</h3><p>${esc(m.dek)}</p>
-    <div class="mact"><a class="mbtn" href="${o.read}"${tgt}>Read it here</a><a class="mbtn" href="${o.pdf}" download="${esc(o.dl)}">Download PDF</a>${o.print?`<a class="mbtn" href="${o.print}" download="${esc(o.dl.replace(/\.pdf$/,' (print).pdf'))}">Print-ready PDF</a>`:''}<span class="mute" style="font-family:var(--cond);font-size:13px">${m.pages} pages</span></div></div>
-    ${preview?`<details class="mprev" data-keep><summary class="mbtn"></summary><div class="mpages">${Array.from({length:m.pages},(_,i)=>`<a href="${o.img(i+1)}" target="_blank" rel="noopener"><img src="${o.img(i+1)}" alt="Page ${i+1}" loading="lazy"></a>`).join('')}</div></details>`:''}</div>`;}
-function obsCard(m,preview){const q=m.v?`?v=${m.v}`:'',pdf=`observer/${m.id}.pdf${q}`;
-  return nsCard(m,{img:n=>`observer/pg/${m.id}_${n}.webp${q}`,read:pdf,pdf,dl:`TNM Wrestling Observer ${m.d}.pdf`,alt:`Observer, ${m.issue}, page 1`,kicker:`TNM Wrestling Observer · ${esc(m.issue)} · ${esc(m.week)}`},preview);}
-function torchCard(m,preview){const q=m.v?`?v=${m.v}`:'',pdf=`torch/${m.id}.pdf${q}`;
-  return nsCard(m,{img:n=>`torch/pg/${m.id}_${n}.webp${q}`,read:pdf,pdf,dl:`TNM Wrestling Torch ${m.d}.pdf`,alt:`Torch, ${m.issue}, page 1`,kicker:`TNM Wrestling Torch · ${esc(m.issue)} · ${esc(m.week)}`},preview);}
-function chatCard(m,preview){const q=m.v?`?v=${m.v}`:'',pdf=`chatterbox/${m.id}.pdf${q}`;
-  return nsCard(m,{img:n=>`chatterbox/pg/${m.id}_${n}.webp${q}`,read:pdf,pdf,dl:`TNM Wrestling Chatterbox ${m.d}.pdf`,alt:`Chatterbox, ${m.issue}, cover`,kicker:`TNM Wrestling Chatterbox · ${esc(m.issue)} · ${esc(m.week)}`},preview);}
-/* The TNM World Podcast (PODCAST in data/world.js): cover, player and, on the Newsstand page, buttons that jump to each topic */
-function podCard(m,full){const q=m.v?`?v=${m.v}`:'',ext=m.video?'mp4':'mp3',mp3=`podcast/${m.id}.${ext}${q}`,mmss=t=>`${Math.floor(t/60)}:${String(t%60).padStart(2,'0')}`;
-  return `<div class="mag pod"><a class="mcov" href="${full?mp3:'#newsstand'}"${full?' target="_blank" rel="noopener"':''}><img src="podcast/${m.id}.webp${q}" alt="TNM World Podcast, ${esc(m.issue)}, cover" loading="lazy"></a>
+    <div class="mact"><a class="mbtn" href="${o.read}"${tgt}>Read it here</a><a class="mbtn" href="${o.pdf}" download="${esc(o.dl)}">Download PDF</a>${o.print?`<a class="mbtn" href="${o.print}" download="${esc(o.dl.replace(/\.pdf$/,' (print).pdf'))}">Print-ready PDF</a>`:''}<span class="mute" style="font-family:var(--cond);font-size:13px">${m.pages} pages</span></div></div></div>`;}
+/* The TNM World Podcast (PODCAST in data/world.js) */
+const podSrc=m=>{const q=m.v?`?v=${m.v}`:'',ext=m.video?'mp4':'mp3';return {ext,file:`podcast/${m.id}.${ext}${q}`,cover:`podcast/${m.id}.webp${q}`,poster:`podcast/${m.id}_poster.webp${q}`,dl:`TNM World Podcast ${m.d}${m.video?' (video)':''}.${ext}`};};
+const podPlayer=m=>{const s=podSrc(m);return m.video?`<video controls playsinline preload="none" width="1280" height="720" poster="${s.poster}" src="${s.file}" aria-label="Play ${esc(m.title)}"></video>`:`<audio controls preload="none" src="${s.file}" aria-label="Play ${esc(m.title)}"></audio>`;};
+/* Front-page card */
+function podCard(m){const s=podSrc(m);
+  return `<div class="mag pod"><a class="mcov" href="#newsstand"><img src="${s.cover}" alt="TNM World Podcast, ${esc(m.issue)}, cover" loading="lazy"></a>
     <div><div class="mk">TNM World Podcast · ${esc(m.issue)}</div><h3>${esc(m.title)}</h3><p>${esc(m.dek)}</p>
-    ${m.video?`<video controls playsinline preload="none" width="1280" height="720" poster="podcast/${m.id}_poster.webp${q}" src="${mp3}" aria-label="Play ${esc(m.title)}"></video>`:`<audio controls preload="none" src="${mp3}" aria-label="Play ${esc(m.title)}"></audio>`}
-    ${full&&m.ch?`<div class="pod-ch">${m.ch.map(([t,n])=>`<button type="button" data-podt="${t}"><b>${mmss(t)}</b>${esc(n)}</button>`).join('')}</div>`:''}
-    <div class="mact"><a class="mbtn" href="${mp3}" download="TNM World Podcast ${m.d}${m.video?' (video)':''}.${ext}">Download ${ext.toUpperCase()}</a><span class="mute" style="font-family:var(--cond);font-size:13px">${esc(m.len)}</span></div></div></div>`;}
+    ${podPlayer(m)}
+    <div class="mact"><a class="mbtn" href="${s.file}" download="${esc(s.dl)}">Download ${s.ext.toUpperCase()}</a><span class="mute" style="font-family:var(--cond);font-size:13px">${esc(m.len)}</span></div></div></div>`;}
+/* Newsstand deck: one episode loaded, its topics and the other episodes beside it */
+let nsEp=null;
+function podDeck(){const list=nsPod(),m=list.find(x=>x.id===nsEp)||list[0];if(!m)return '';
+  const s=podSrc(m),mmss=t=>`${Math.floor(t/60)}:${String(t%60).padStart(2,'0')}`;
+  return `<div class="now">${m.video?podPlayer(m)+`<h3>${esc(m.title)}</h3>`:`<div class="aud"><img src="${s.cover}" alt=""><h3>${esc(m.title)}</h3>${podPlayer(m)}</div>`}
+    <p>${esc(m.dek)}</p><div class="meta">${esc(m.issue)}, ${esc(m.len)}. <a href="${s.file}" download="${esc(s.dl)}">Download ${s.ext.toUpperCase()}</a></div></div>
+    <div class="side">${list.length>1?`<div><h4>Episodes</h4><div class="ns-eps">${list.map(x=>`<button type="button" class="ns-ep" data-nsep="${x.id}" aria-pressed="${x===m}"><img src="${podSrc(x).cover}" alt="" loading="lazy"><span>${esc(x.title)}<small>${x.video?'Video':'Audio'}, ${esc(x.len)}</small></span></button>`).join('')}</div></div>`:''}
+    ${m.ch?`<div class="ns-ch"><h4>Jump to a topic</h4>${m.ch.map(([t,n])=>`<button type="button" data-podt="${t}"><b>${mmss(t)}</b>${esc(n)}</button>`).join('')}</div>`:''}</div>`;}
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-nsep]');if(!b)return;
+  const d=b.closest('.ns-deck');d.querySelectorAll('audio,video').forEach(a=>a.pause());
+  nsEp=b.dataset.nsep;d.innerHTML=podDeck();const n=d.querySelector(`[data-nsep="${nsEp}"]`);if(n)n.focus({preventScroll:true});});
 document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-podt]');if(!b)return;
   const a=b.closest('.pod').querySelector('audio,video'),t=+b.dataset.podt,go=()=>{a.currentTime=t;};
   if(a.readyState>0)go();else a.addEventListener('loadedmetadata',go,{once:true});
   a.play().catch(()=>{});});
 document.addEventListener('play',e=>{if(e.target.matches&&e.target.matches('.pod audio,.pod video'))document.querySelectorAll('.pod audio,.pod video').forEach(a=>{if(a!==e.target)a.pause();});},true);
-function illCard(m,preview){const q=m.v?`?v=${m.v}`:'',pdf=`illustrated/${m.id}.pdf${q}`;
-  return nsCard(m,{img:n=>`illustrated/pg/${m.id}_${n}.webp${q}`,read:pdf,pdf,print:`illustrated/print/${m.id}-print.pdf${q}`,dl:`TNM Wrestling Illustrated ${m.issue}.pdf`,alt:`TNM Wrestling Illustrated, ${m.issue}, cover`,kicker:`TNM Wrestling Illustrated · ${esc(m.issue)}${m.cover?` · cover date ${esc(m.cover)}`:''}`},preview);}
-function magCard(k,m,preview=true){const b=SITES[k].base,q=m.v?`?v=${m.v}`:'';
-  return nsCard(m,{img:n=>`${b}mag/${m.id}_${n}.webp${q}`,read:`#${k}/page/${m.id}`,pdf:`${b}${m.id}.pdf${q}`,dl:`${(m.mag+' '+m.issue).replace(/[^\w\s'.,-]+/g,'').trim()}.pdf`,alt:`${m.mag} cover`,kicker:`${esc(P[k].short)} · ${esc(m.mag)} · ${esc(m.issue)}${m.cover?` · ${esc(m.cover)}`:''}`},preview);}
-const nsByMonth=(list,card)=>{const g={};for(const m of list)(g[m.d.slice(0,7)]=g[m.d.slice(0,7)]||[]).push(m);
-  return Object.entries(g).map(([k,ms])=>{const [y,mo]=k.split('-').map(Number);return `<div class="ns-month">${NS_MON[mo-1]} ${y}</div>${ms.map(card).join('')}`;}).join('');};
-function viewNewsstand(){
-  const obs=nsObs(), ill=nsIll(), tor=nsTorch(), cha=nsChat(), pod=nsPod();
-  const mags=nsMags();
-  return `<h2 class="sec">The Newsstand <small>Every issue, newest first</small></h2>
-  <p style="max-width:780px">The weekly <i>TNM Wrestling Observer</i>, <i>TNM Wrestling Torch</i> and <i>TNM Wrestling Chatterbox</i>, the monthly <i>TNM Wrestling Illustrated</i>, and the promotions' own magazines. Read any issue here, look through its pages, or download the PDF.${pod.length?' The <i>TNM World Podcast</i> plays right on this page.':''}</p>
-  ${pod.length?`<section class="ns-shelf"><h3>TNM World Podcast <small>Audio and video · ${pod.length} episode${pod.length===1?'':'s'}</small></h3>
-  <p class="mute">Two hosts, one week, no agreement: Ray Colfax and Dana Pruitt debate the biggest storylines in wrestling.</p>
-  ${nsByMonth(pod,m=>podCard(m,true))}</section>`:''}
-  <section class="ns-shelf"><h3>TNM Wrestling Observer <small>Weekly · ${obs.length} issue${obs.length===1?'':'s'}</small></h3>
-  <p class="mute">The insider's newsletter: results and star ratings from every show, houses and gates, backstage news, and the Draw Index every week. Out every Monday.</p>
-  ${obs.length?nsByMonth(obs,m=>obsCard(m,true)):'<div class="empty">No issues yet.</div>'}</section>
-  <section class="ns-shelf"><h3>TNM Wrestling Torch <small>Weekly · ${tor.length} issue${tor.length===1?'':'s'}</small></h3>
-  <p class="mute">The TV newsletter: full reports on every major wrestling show of the week, the news report, the Torch Newswire, a weekly column and house show results. Out every Tuesday.</p>
-  ${tor.length?nsByMonth(tor,m=>torchCard(m,true)):'<div class="empty">No issues yet.</div>'}</section>
-  <section class="ns-shelf"><h3>TNM Wrestling Chatterbox <small>Weekly · ${cha.length} issue${cha.length===1?'':'s'}</small></h3>
-  <p class="mute">The fans' newsletter: results sent in by members from the shows they went to, the 'Rasslin' Newsline, fan columns, letters from pen pals around the world, birthdays and Fan-Land. Out every Wednesday.</p>
-  ${cha.length?nsByMonth(cha,m=>chatCard(m,true)):'<div class="empty">No issues yet.</div>'}</section>
-  <section class="ns-shelf"><h3>TNM Wrestling Illustrated <small>Monthly · ${ill.length} issue${ill.length===1?'':'s'}</small></h3>
-  <p class="mute">The full-color monthly: the cover story, the Ratings, the title picture, features, interviews and letters. On sale the first of every month.</p>
-  ${ill.length?ill.map(m=>illCard(m,true)).join(''):'<div class="empty">The first issue, covering July 1991, goes on sale August 1.</div>'}</section>
-  ${mags.length?`<section class="ns-shelf"><h3>Promotion Magazines <small>${mags.length} issue${mags.length===1?'':'s'}</small></h3>
-  <p class="mute">Tour specials and house magazines from the promotions themselves. Each one is also on its promotion's Overview.</p>
-  ${mags.map(([k,m])=>magCard(k,m)).join('')}</section>`:''}`;}
+const nsShort=d=>`${NS_MON[+d.slice(5,7)-1].slice(0,3)} ${+d.slice(8)}`;
+function nsRack(items){return `<div class="ns-rack" style="--n:${Math.min(5,Math.max(4,items.length))}">${items.map(o=>`<article class="ns-it"><div class="ns-nm">${esc(o.short)}</div><div class="ns-when">${esc(o.when)}</div>
+    <a class="ns-cov" href="#newsstand/${o.m.id}" aria-label="${esc(o.name)}, ${esc(o.m.issue)}"><img src="${o.img(1)}" alt="${esc(o.alt)}" loading="lazy"></a>
+    <div class="ns-hl"><a href="#newsstand/${o.m.id}">${esc(o.m.title)}</a></div>
+    <div class="ns-act"><a class="ns-btn pri" href="${o.read}"${nsTgt(o)}>Read it</a><a class="ns-btn" href="#newsstand/${o.m.id}">Inside</a></div></article>`).join('')}</div>`;}
+/* Back issues: one line each, by month, filtered by title; the newest NS_ROWS show first */
+const NS_ROWS=20;let nsPick='',nsMore=false;
+function nsBack(back){const key=o=>o.short,names=[...new Set(back.map(key))];if(!names.includes(nsPick))nsPick='';
+  const list=back.filter(o=>!nsPick||key(o)===nsPick).sort((a,b)=>b.m.d.localeCompare(a.m.d)),shown=nsMore?list:list.slice(0,NS_ROWS);let mon='';
+  return `${names.length>1?`<div class="ns-pick" role="group" aria-label="Show back issues of">${['',...names].map(n=>`<button type="button" class="ns-btn" data-nspick="${esc(n)}" aria-pressed="${n===nsPick}">${esc(n||'All titles')}</button>`).join('')}</div>`:''}
+  ${shown.map(o=>{const k=o.m.d.slice(0,7),h=k===mon?'':`<h3 class="ns-mon">${NS_MON[+k.slice(5)-1]} ${k.slice(0,4)}</h3>`;mon=k;
+    return `${h}<div class="ns-row"><span class="d">${nsShort(o.m.d)}</span><span class="n">${esc(o.short)}</span><span class="t"><a href="#newsstand/${o.m.id}">${esc(o.m.title)}</a></span><span class="a"><a href="${o.read}"${nsTgt(o)}>Read</a><a href="${o.pdf}" download="${esc(o.dl)}">Download</a></span></div>`;}).join('')}
+  ${list.length>shown.length?`<p><button type="button" class="ns-btn" data-nsmore>Show ${list.length-shown.length} older issues</button></p>`:''}`;}
+/* The newest issue of each title is on a rack; everything else is a back issue */
+function nsSplit(){const seen=new Set(),now=[],back=[];
+  for(const o of nsAll()){const k=o.t+'|'+o.name;(seen.has(k)?back:now).push(o);seen.add(k);}
+  return {house:now.filter(o=>NS_TITLES[o.t]),promo:now.filter(o=>!NS_TITLES[o.t]),back};}
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-nspick],[data-nsmore]');if(!b)return;
+  const pick=b.dataset.nspick;if(pick===undefined)nsMore=true;else{nsPick=pick;nsMore=false;}
+  const box=$('#nsback');box.innerHTML=nsBack(nsSplit().back);
+  if(pick!==undefined){const n=[...box.querySelectorAll('[data-nspick]')].find(x=>x.dataset.nspick===pick);if(n)n.focus({preventScroll:true});}});
+function viewNewsstand(id){
+  const all=nsAll(),one=id&&all.find(o=>o.m.id===id);if(one)return viewIssue(one,all);
+  const {house,promo,back}=nsSplit(),deck=podDeck();
+  return `<h2 class="sec">The Newsstand <small>On sale now</small></h2>
+  ${house.length?nsRack(house):'<div class="empty">No issues yet.</div>'}
+  ${deck?`<h2 class="sec">TNM World Podcast <small>With Ray Colfax and Dana Pruitt</small></h2><section class="ns-deck pod" aria-label="TNM World Podcast">${deck}</section>`:''}
+  ${promo.length?`<h2 class="sec">From the promotions <small>Tour specials and house magazines</small></h2>${nsRack(promo)}`:''}
+  ${back.length?`<h2 class="sec">Back issues <small>${back.length} issue${back.length===1?'':'s'}</small></h2><div id="nsback">${nsBack(back)}</div>`:''}<div class="ns-end"></div>`;}
+function viewIssue(o,all){const m=o.m,run=all.filter(x=>x.t===o.t&&x.name===o.name),i=run.indexOf(o),newer=run[i-1],older=run[i+1];
+  const lab=x=>esc(x.m.week?nsShort(x.m.d):x.m.issue);
+  return `<h2 class="sec">${esc(NS_TITLES[o.t]?o.name:o.short)} <small><a href="#newsstand">Back to the Newsstand</a></small></h2>
+  <section class="ns-iss"><a class="ns-cov" href="${o.read}"${nsTgt(o)}><img src="${o.img(1)}" alt="${esc(o.alt)}"></a>
+    <div><div class="ns-when">${esc(m.issue)}${m.week?`<br>${esc(m.week)}`:''}</div><h2>${esc(m.title)}</h2><p>${esc(m.dek)}</p>
+    <div class="ns-act"><a class="ns-btn pri" href="${o.read}"${nsTgt(o)}>Read it</a><a class="ns-btn" href="${o.pdf}" download="${esc(o.dl)}">Download PDF</a>${o.print?`<a class="ns-btn" href="${o.print}" download="${esc(o.dl.replace(/\.pdf$/,' (print).pdf'))}">Print-ready PDF</a>`:''}</div>
+    ${older||newer?`<nav class="ns-turn" aria-label="Other issues">${older?`<a href="#newsstand/${older.m.id}">← Previous issue, ${lab(older)}</a>`:''}${newer?`<a href="#newsstand/${newer.m.id}">Next issue, ${lab(newer)} →</a>`:''}</nav>`:''}
+    ${o.about?`<p class="mute" style="font-size:16px;margin:24px 0 0">${esc(o.about)}</p>`:''}</div></section>
+  <h2 class="sec">Inside this issue <small>${m.pages} pages</small></h2>
+  <div class="ns-pages">${Array.from({length:m.pages},(_,n)=>`<a href="${o.img(n+1)}" target="_blank" rel="noopener"><span class="ns-cov"><img src="${o.img(n+1)}" alt="Page ${n+1}" loading="lazy"></span>Page ${n+1}</a>`).join('')}</div><div class="ns-end"></div>`;}
 function newsstandFront(){
   /* newest Illustrated, newest Observer, and each promotion's magazines from the last 30 days */
   const o=nsObs()[0], i=nsIll()[0], t=nsTorch()[0], c=nsChat()[0], pd=nsPod()[0];
@@ -2989,7 +3062,7 @@ function newsstandFront(){
   if(!o&&!i&&!t&&!c&&!pd&&!mags.length) return '';
   const sub=[i?'This month\'s Illustrated':'',o?'This week\'s Observer':'',t?'This week\'s Torch':'',c?'This week\'s Chatterbox':'',pd?'The podcast':'',mags.length?'The promotions\' magazines':''].filter(Boolean).join(' · ');
   return `<section class="ns-front-wrap"><h2 class="sec">The Newsstand <small>${sub}</small></h2>
-  <div class="ns-front">${i?illCard(i,false):''}${o?obsCard(o,false):''}${t?torchCard(t,false):''}${c?chatCard(c,false):''}${pd?podCard(pd,false):''}${mags.map(([k,m])=>magCard(k,m,false)).join('')}</div>
+  <div class="ns-front">${i?nsCard(nsInfo('ill',i)):''}${o?nsCard(nsInfo('obs',o)):''}${t?nsCard(nsInfo('torch',t)):''}${c?nsCard(nsInfo('chat',c)):''}${pd?podCard(pd):''}${mags.map(([k,m])=>nsCard(nsInfo(k,m))).join('')}</div>
   <p class="more"><a href="#newsstand">Every issue on the Newsstand →</a></p></section>`;}
 /* Magazines archive at the bottom of a promotion's Overview (MAGS in data/world.js); issues the world hasn't reached stay hidden */
 function magSection(k){
@@ -3635,7 +3708,7 @@ function route(){
   else if(key==='draws') html=viewDraws();
   else if(key==='talent') html=viewTalent();
   else if(key==='around') html=viewAround();
-  else if(key==='newsstand') html=viewNewsstand();
+  else if(key==='newsstand') html=viewNewsstand(t);
   else if(key==='arrivals') html=viewArrivals();
   else if(key==='departures') html=viewDepartures();
   else if(key==='money') html=viewMoney();
