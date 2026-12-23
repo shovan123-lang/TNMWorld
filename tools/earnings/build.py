@@ -29,6 +29,12 @@ for k in ("wwf","wcw"):
     end=getattr(S,'SALARY_END',{}).get(k,{}).get(n)   # (last day, why) when the salary stopped mid-month
     last=(int(end[0][8:10]) if end[0][:7]==S.MONTH else (S.DAYS_IN_MONTH if end[0][:7]>S.MONTH else 0)) if end else day
     d=max(0,min(day,last)-S.SALARY_START.get(n,1)+1); amt=r*d/S.DAYS_IN_MONTH
+    rb=getattr(S,'RATE_BEFORE',{}).get(k,{}).get(n)   # raise mid-month: the days before it pay the old salary
+    if rb and rb[0][:7]==S.MONTH and rb[0]<=WORLD and not end:
+      rd=int(rb[0][8:10]); d0=max(0,rd-S.SALARY_START.get(n,1)); d1=day-rd+1; amt=(rb[1]*d0+r*d1)/S.DAYS_IN_MONTH
+      p=get(n,k,t); p["salary"]+=amt
+      p["lines"].append(dict(p=k,d=WORLD,what="Salary to date: ${:,} a month × {} of {} days, then ${:,} a month × {} of {} days from {}/{} (raise)".format(rb[1],d0,S.DAYS_IN_MONTH,r,d1,S.DAYS_IN_MONTH,int(rb[0][5:7]),rd),amt=round(amt,2),kind="salary"))
+      continue
     p=get(n,k,t); p["salary"]+=amt
     if end and last<day: what,dd="Salary: ${:,} a month × {} of {} days, to {}/{} ({})".format(r,d,S.DAYS_IN_MONTH,int(end[0][5:7]),last,end[1]),end[0]
     else: what,dd="Salary to date: ${:,} a month × {} of {} days".format(r,d,S.DAYS_IN_MONTH),WORLD
