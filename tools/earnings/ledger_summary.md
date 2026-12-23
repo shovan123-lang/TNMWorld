@@ -1,19 +1,19 @@
-**August 1991, world date 8/14 (rebuilt 2026-12-23):** paid out so far $996,080 · Japan tour fees still due $0 · July projected $996,080 · 456 people.
+**August 1991, world date 8/15 (rebuilt 2026-12-23):** paid out so far $1,064,393 · Japan tour fees still due $0 · July projected $1,064,393 · 457 people.
 
 | # | Name | Promotions | Paid so far | Tour fees due | July projected |
 |---|---|---|---|---|---|
-| 1 | Hulk Hogan | WWF | $69,241 (incl. $12,789 bonus) | — | $69,241 |
-| 2 | The Ultimate Warrior | WWF | $40,645 | — | $40,645 |
-| 3 | Mr. Perfect | WWF | $29,469 (incl. $15,921 bonus) | — | $29,469 |
+| 1 | Hulk Hogan | WWF | $73,273 (incl. $12,789 bonus) | — | $73,273 |
+| 2 | The Ultimate Warrior | WWF | $43,548 | — | $43,548 |
+| 3 | Mr. Perfect | WWF | $30,437 (incl. $15,921 bonus) | — | $30,437 |
 | 4 | Riki Chōshu | NJPW | $26,361 (incl. $16,180 bonus) | — | $26,361 |
-| 5 | Jushin Liger | WCW, NJPW | $25,159 (incl. $16,180 bonus) | — | $25,159 |
+| 5 | Jushin Liger | WCW, NJPW | $25,385 (incl. $16,180 bonus) | — | $25,385 |
 | 6 | Shinya Hashimoto | NJPW | $21,998 (incl. $16,180 bonus) | — | $21,998 |
-| 7 | Roddy Piper | WWF | $18,065 | — | $18,065 |
-| 8 | Sgt. Slaughter | WWF | $18,065 | — | $18,065 |
-| 9 | Sid Justice | WWF | $18,065 | — | $18,065 |
-| 10 | The Undertaker | WWF | $18,065 | — | $18,065 |
-| 11 | Road Warrior Hawk | WWF | $16,988 (incl. $7,053 bonus) | — | $16,988 |
-| 12 | Randy Savage | WWF | $15,806 | — | $15,806 |
-| 13 | Ted DiBiase | WWF | $13,548 | — | $13,548 |
-| 14 | Jake Roberts | WWF | $12,645 | — | $12,645 |
-| 15 | Sting | WCW, NJPW | $11,667 | — | $11,667 |
+| 7 | Roddy Piper | WWF | $19,355 | — | $19,355 |
+| 8 | Sgt. Slaughter | WWF | $19,355 | — | $19,355 |
+| 9 | Sid Justice | WWF | $19,355 | — | $19,355 |
+| 10 | The Undertaker | WWF | $19,355 | — | $19,355 |
+| 11 | Road Warrior Hawk | WWF | $17,698 (incl. $7,053 bonus) | — | $17,698 |
+| 12 | Randy Savage | WWF | $16,935 | — | $16,935 |
+| 13 | Ted DiBiase | WWF | $14,516 | — | $14,516 |
+| 14 | Jake Roberts | WWF | $13,548 | — | $13,548 |
+| 15 | Sting | WCW, NJPW | $12,500 | — | $12,500 |

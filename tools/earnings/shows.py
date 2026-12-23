@@ -288,6 +288,23 @@ SHOWS+=[
  dict(p="gwf",d="1991-08-12",show="ESPN · Major League Wrestling Ep 11 (taped 8/9, Dallas Sportatorium)",mult=1,gate=0,logged=3113,  # air slot, no gate; the Patriot's taped insert not paid
   people=["Al Perez","Brian Adias","Chris Walker","Steve Simpson","Pvt. Terry Daniels","Jimmy James","Booker T","Axl Rotten","Doug Somers","Sensational Sherri",
    "Barry Horowitz","Terry Garvin","Stan Lane","Jim Cornette"]),
+ dict(p="uswa",d="1991-08-14",show="Evansville · Mid-South Showcase Ep 4 (TV taping)",mult=1,gate=13600,logged=4545,  # 1,700 at $8 projection (estimate)
+  people=["Scott Taylor","Stan Hansen","Dan Spivey","Paul Ellering","Rob Zakowski","The Spellbinder","Bill Dundee","Kerry Von Erich","Moondog Rex",
+   "Kevin Von Erich","Terry Funk","Jeff Jarrett","Ric Flair","Scott Steiner","Tully Blanchard","Steve Austin","Missy Hyatt","Eddie Gilbert",
+   "Terri Power","Miss Texas","Eric Embry","Brian Christopher","Jim Powers","Eddie Guerrero","Brickhouse Brown","Diamond Studd"],
+  extra={"Red Tyler":15,"Alan Martin":15}),
+ dict(p="gwf",d="1991-08-14",show="ESPN · Major League Wrestling Ep 13 (taped 8/9, Dallas Sportatorium)",mult=1,gate=0,logged=2688,  # air slot, no gate; Sherri, Somers and Perez's taped inserts not paid
+  people=["Axl Rotten","Randy Rhodes","Stevie Ray","Booker T","Duane Gill","Rip Rogers","Brian Adias","Stan Lane","Jim Cornette","Terry Garvin",
+   "Adrian Street","The Patriot"]),
+ dict(p="asw",d="1991-08-14",show="Ayr · Holiday camp tour, Show 9",mult=1,gate=5000,logged=2060,
+  people=["Tony St. Clair","Hector Guerrero","Doc Dean","Bruce Hart","Dan Kroffat","Dory Funk Jr.","Fit Finlay","Dave Taylor",
+   "Bob Backlund","Johnny Saint","Steve Regal","Kendo Nagasaki","Big Daddy"]),
+ dict(p="cmll",d="1991-08-14",show="Acapulco · Miércoles (Arena Coliseo Acapulco)",mult=1,gate=27000,logged=9500,  # 2,500 at $10.80 (estimate)
+  people=["Toshiyo Yamada","Xóchitl Hamada","La Diabólica","Neftaly","Blue Panther","Negro Casas","Tony Arce","Vulcano","Universo 2000","Ángel Azteca",
+   "Satánico","MS-1","Masakre","El Brazo","Brazo De Oro","Brazo De Plata","Konnan","Atlantis","Rayo De Jalisco Jr","Cien Caras","Máscara Año 2000","Sangre Chicana"]),
+ dict(p="twa",d="1991-08-15",show="Allentown, PA · Title tournament semifinals (Agricultural Hall)",mult=1,gate=10800,logged=3300,  # 900 at $12 (estimate); Malenko and Combs at their FMW rates
+  people=["Mr. Sandman","Billy Joe Travis","Debbie Malenko","Debbie Combs","Chris Candido","Tammy Lynn Sytch","J.T. Smith","Ron Harris","Don Harris",
+   "Bob Armstrong","Buddy Landell","Bam Bam Bigelow","Bunkhouse Buck","Al Snow","Action Jackson"]),
  dict(p="uswa",d="1991-08-13",show="Louisville · House show (Louisville Gardens)",mult=1,gate=15000,logged=3135,  # 1,500 at $10 projection (estimate)
   people=["Eddie Guerrero","Rob Zakowski","Sam Houston","Nightmare Danny Davis","Brian Christopher","Doug Gilbert","Stan Hansen","Dan Spivey","Paul Ellering",
    "Jim Powers","Scott Taylor","Honky Tonk Man","Robert Fuller","Mark Canterbury","Rex King","Tom Prichard","Kerry Von Erich","Eric Embry","Tojo Yamamoto",
