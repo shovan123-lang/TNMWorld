@@ -456,6 +456,8 @@ footer{margin:40px 0 0;border-top:4px double var(--ink);padding:14px 0 30px;font
 .ns-front{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:0 28px}
 .ns-front .mag p{font-size:15px}
 .ns-front .mag{border-top:0}
+.pod video{display:block;width:100%;max-width:760px;height:auto;aspect-ratio:16/9;margin:8px 0 10px;background:#000}
+.ns-front .pod video{max-width:520px}
 .pod audio{display:block;width:100%;max-width:520px;height:40px;margin:8px 0}
 .pod-ch{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 12px}
 .pod-ch button{font-family:var(--cond);font-size:14px;line-height:1.2;padding:6px 9px;border:1px solid var(--line2,#cfc6b3);background:transparent;color:inherit;cursor:pointer}
@@ -843,7 +845,7 @@ table.tf-reigns tr.now td{background:color-mix(in srgb,#b8862b 10%,transparent)}
 const P={}, E=[], ARTICLES={}, CONTRACTS={}, FINANCE={}, SITES={}, BANNER_SVG={};
 </script>
 <script src="data/titles.js?v=90679e14"></script>
-<script src="data/world.js?v=8d1f307d"></script>
+<script src="data/world.js?v=dcf39c96"></script>
 <script src="data/around.js?v=4c89bd90"></script>
 <script src="data/births.js?v=0f4fbffa"></script>
 <script src="tools/talent_engine.js?v=61bf1489"></script>
@@ -2938,17 +2940,17 @@ function torchCard(m,preview){const q=m.v?`?v=${m.v}`:'',pdf=`torch/${m.id}.pdf$
 function chatCard(m,preview){const q=m.v?`?v=${m.v}`:'',pdf=`chatterbox/${m.id}.pdf${q}`;
   return nsCard(m,{img:n=>`chatterbox/pg/${m.id}_${n}.webp${q}`,read:pdf,pdf,dl:`TNM Wrestling Chatterbox ${m.d}.pdf`,alt:`Chatterbox, ${m.issue}, cover`,kicker:`TNM Wrestling Chatterbox · ${esc(m.issue)} · ${esc(m.week)}`},preview);}
 /* The TNM World Podcast (PODCAST in data/world.js): cover, player and, on the Newsstand page, buttons that jump to each topic */
-function podCard(m,full){const q=m.v?`?v=${m.v}`:'',mp3=`podcast/${m.id}.mp3${q}`,mmss=t=>`${Math.floor(t/60)}:${String(t%60).padStart(2,'0')}`;
+function podCard(m,full){const q=m.v?`?v=${m.v}`:'',ext=m.video?'mp4':'mp3',mp3=`podcast/${m.id}.${ext}${q}`,mmss=t=>`${Math.floor(t/60)}:${String(t%60).padStart(2,'0')}`;
   return `<div class="mag pod"><a class="mcov" href="${full?mp3:'#newsstand'}"${full?' target="_blank" rel="noopener"':''}><img src="podcast/${m.id}.webp${q}" alt="TNM World Podcast, ${esc(m.issue)}, cover" loading="lazy"></a>
     <div><div class="mk">TNM World Podcast · ${esc(m.issue)}</div><h3>${esc(m.title)}</h3><p>${esc(m.dek)}</p>
-    <audio controls preload="none" src="${mp3}" aria-label="Play ${esc(m.title)}"></audio>
+    ${m.video?`<video controls playsinline preload="none" width="1280" height="720" poster="podcast/${m.id}_poster.webp${q}" src="${mp3}" aria-label="Play ${esc(m.title)}"></video>`:`<audio controls preload="none" src="${mp3}" aria-label="Play ${esc(m.title)}"></audio>`}
     ${full&&m.ch?`<div class="pod-ch">${m.ch.map(([t,n])=>`<button type="button" data-podt="${t}"><b>${mmss(t)}</b>${esc(n)}</button>`).join('')}</div>`:''}
-    <div class="mact"><a class="mbtn" href="${mp3}" download="TNM World Podcast ${m.d}.mp3">Download MP3</a><span class="mute" style="font-family:var(--cond);font-size:13px">${esc(m.len)}</span></div></div></div>`;}
+    <div class="mact"><a class="mbtn" href="${mp3}" download="TNM World Podcast ${m.d}${m.video?' (video)':''}.${ext}">Download ${ext.toUpperCase()}</a><span class="mute" style="font-family:var(--cond);font-size:13px">${esc(m.len)}</span></div></div></div>`;}
 document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-podt]');if(!b)return;
-  const a=b.closest('.pod').querySelector('audio'),t=+b.dataset.podt,go=()=>{a.currentTime=t;};
+  const a=b.closest('.pod').querySelector('audio,video'),t=+b.dataset.podt,go=()=>{a.currentTime=t;};
   if(a.readyState>0)go();else a.addEventListener('loadedmetadata',go,{once:true});
   a.play().catch(()=>{});});
-document.addEventListener('play',e=>{if(e.target.matches&&e.target.matches('.pod audio'))document.querySelectorAll('.pod audio').forEach(a=>{if(a!==e.target)a.pause();});},true);
+document.addEventListener('play',e=>{if(e.target.matches&&e.target.matches('.pod audio,.pod video'))document.querySelectorAll('.pod audio,.pod video').forEach(a=>{if(a!==e.target)a.pause();});},true);
 function illCard(m,preview){const q=m.v?`?v=${m.v}`:'',pdf=`illustrated/${m.id}.pdf${q}`;
   return nsCard(m,{img:n=>`illustrated/pg/${m.id}_${n}.webp${q}`,read:pdf,pdf,print:`illustrated/print/${m.id}-print.pdf${q}`,dl:`TNM Wrestling Illustrated ${m.issue}.pdf`,alt:`TNM Wrestling Illustrated, ${m.issue}, cover`,kicker:`TNM Wrestling Illustrated · ${esc(m.issue)}${m.cover?` · cover date ${esc(m.cover)}`:''}`},preview);}
 function magCard(k,m,preview=true){const b=SITES[k].base,q=m.v?`?v=${m.v}`:'';
@@ -2960,7 +2962,7 @@ function viewNewsstand(){
   const mags=nsMags();
   return `<h2 class="sec">The Newsstand <small>Every issue, newest first</small></h2>
   <p style="max-width:780px">The weekly <i>TNM Wrestling Observer</i>, <i>TNM Wrestling Torch</i> and <i>TNM Wrestling Chatterbox</i>, the monthly <i>TNM Wrestling Illustrated</i>, and the promotions' own magazines. Read any issue here, look through its pages, or download the PDF.${pod.length?' The <i>TNM World Podcast</i> plays right on this page.':''}</p>
-  ${pod.length?`<section class="ns-shelf"><h3>TNM World Podcast <small>Audio · ${pod.length} episode${pod.length===1?'':'s'}</small></h3>
+  ${pod.length?`<section class="ns-shelf"><h3>TNM World Podcast <small>Audio and video · ${pod.length} episode${pod.length===1?'':'s'}</small></h3>
   <p class="mute">Two hosts, one week, no agreement: Ray Colfax and Dana Pruitt debate the biggest storylines in wrestling.</p>
   ${nsByMonth(pod,m=>podCard(m,true))}</section>`:''}
   <section class="ns-shelf"><h3>TNM Wrestling Observer <small>Weekly · ${obs.length} issue${obs.length===1?'':'s'}</small></h3>

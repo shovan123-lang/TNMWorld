@@ -1,0 +1,195 @@
+[theme]
+>studio title
+R: Good evening, and welcome to the TNM World Podcast. It's Tuesday, August 13th, 1991. I'm Ray Colfax, and for the first time, you can actually see me.
+D: We're sorry about that. I'm Dana Pruitt. They gave us cameras, Ray.
+R: They gave us cameras, and they gave us a desk. And we're using both of them on one show. SummerSlam. Sunday, August 25th, Madison Square Garden. Twelve days from tonight.
+D: Seven matches and a wedding.
+>full weeks 0
+R: And here's the thing. Six weeks ago, not one of those matches existed. So tonight we go back to the start, we walk through how every one of them got made, and then we pick the winners.
+D: And we'll disagree.
+R: I'd be worried if we didn't. Roll it.
+[sting]
+>full weeks 1
+R: Here's your six weeks. Week one, Vancouver. Slaughter and Adnan jump Hulk Hogan, and Sid Justice makes the save. Then he pulls his arm away, and he stares at the belt.
+>full weeks 2
+D: Week two, WrestleFest, in St. Louis. Fifty-one thousand people. Hogan beats Slaughter, and before he can enjoy it, Sid plants him with the powerbomb.
+>full weeks 3
+R: Week three, Philadelphia. The Legion of Doom and the Nasty Boys wrestle for fifty-six minutes, and the tag titles change hands. That same day, Bobby Heenan says Mr. Perfect will take on anybody at SummerSlam.
+>full weeks 4
+D: Remember that word. Anybody. Week four, the Big Boss Man wants the Mountie in a Jailhouse Match, and two nights later, he gets him.
+>full weeks 5
+R: Week five, Jack Tunney signs Hogan and Sid. The next morning, Virgil is out, the Million Dollar Belt is back with DiBiase, and Roddy Piper wants a piece of him.
+>full weeks 6
+D: And week six was the wild one. The Nastys get their rematch. Tito Santana says, I'm not anybody. And Skinner gives Brutus Beefcake a haircut.
+>studio weeks 6
+R: Six of these seven matches weren't official until this month. Is that good planning, or is that a company making it up as it goes?
+D: Both! It's been both all summer. That's what makes it fun.
+[sting]
+>full vs-hogan
+R: The main event. Hulk Hogan, Sid Justice, for the World Wrestling Federation title.
+>full beats-hogan
+R: And give them credit, because this one they took their time on. Sid saves him in Vancouver. Hogan thanks him, and then he picks Jim Duggan to be his enforcer. A week later, Sid powerbombs both of them.
+D: Then Philadelphia. That's my favorite part. Sid's on Slaughter's team, across the ring from Hogan, for fifteen minutes. Slaughter's reaching for the tag. And Sid won't take it. He just stands there and looks at him.
+R: He didn't want to beat Hogan with a partner. He wanted him alone.
+>studio pen
+D: And then the signing. Sid signs, he doesn't say a word, he walks out in the hallway, and he holds out the pen. And Hogan snaps it in half.
+R: Great piece of television. So why were you on this very program telling people it's a poster and not a story?
+D: Because I've seen Sid wrestle, Ray.
+>full stat-sid
+D: Since WrestleFest, he's had one singles match go longer than six minutes. One. It was Dayton, Ohio, with the Boss Man. It went almost eighteen, and it got a star and a quarter.
+R: He's not supposed to go eighteen minutes! He's six foot nine! He's supposed to pick you up and drop you!
+D: And what happens at the Garden when he picks Hogan up, and drops him, and Hogan gets up? What's his second idea?
+>studio legdrops
+R: You heard Heenan last night. Hogan needed two leg drops to put away Slaughter. He needed two to put away Tenryu. One isn't doing it anymore. And Sid can count.
+D: Okay. That was a good line. That's the best argument anybody's made for Sid, and it came from a man who doesn't manage him.
+R: It's the first time in a long time I've looked at a Hogan match and thought, he might be in trouble.
+D: So you're picking Sid?
+R: Oh, no. No, no. I said might.
+[sting]
+>full vs-perfect
+R: Next. The Intercontinental title. Mr. Perfect, with Bobby Heenan, against Tito Santana. And folks, if you heard us earlier today, you know I'm on Tito.
+D: He's got the T-shirt on under that jacket.
+>full beats-perfect
+R: Look at the man's summer. He beats the Mountie at WrestleFest, and it's the best match on the show. He beats the Warlord on Superstars, on the same program where Heenan says, anybody. He wrestles Martel at the Spectrum. Four and a quarter stars. He's been knocking on this door for six weeks.
+D: And the Mountie. And the Mountie. And the Mountie.
+R: Six in a row!
+>studio beats-perfect
+D: So here's Perfect's six weeks. Owen Hart, twice. Dino Bravo. SATO. Shane Douglas. Jake Roberts, twice. Davey Boy Smith. That's eight title defenses, counting WrestleFest, and he's still got the belt.
+R: Heenan's got the belt! Heenan pulled the referee out on Owen. He tripped Bravo. He grabbed SATO's foot. Then he pulled Owen off the top rope, and the kid tore his biceps!
+D: That's what a manager is for.
+R: That's what a police report is for.
+>studio quote-hart
+D: I'll tell you what I like, though. Heenan's rattled. He goes on television for three weeks saying anybody, anybody, anybody, and the anybody turns out to be the one man nobody can slow down. And Jimmy Hart says it right to his face. How come you're sweating?
+R: So change your pick.
+D: No. A sweating Heenan is a dangerous Heenan. That's when he cheats the best.
+[sting]
+>full vs-lod
+R: The tag team titles. The Legion of Doom and the Nasty Boys, part two.
+D: Part one was a movie. Fifty-five minutes and fifty-nine seconds.
+>full stat-lod
+R: Seven falls to four, and Hawk took all seven. Two of them were disqualifications, because Jimmy Hart could not keep that megaphone to himself.
+D: So Hart cost them the belts, and then he goes on television and calls it a robbery.
+R: He wrote Jack Tunney three letters about it!
+D: He did not get to write three letters. He robbed his own team!
+>studio vs-lod
+R: Now here's what worries me. The very next night in Toronto, Animal hurts his elbow. And he hasn't wrestled since. It's been Hawk by himself, or Hawk with whoever's got a clean pair of boots.
+D: And Knobbs hurt his back, and the Nastys lost to the Rockers on Long Island. So it's a sore elbow against a sore back. It's going to look like a waiting room out there.
+R: Can Animal go?
+D: He says he'll be there. His elbow was wrapped up like a Christmas ham when he said it.
+R: Then the Legion win. If he's ninety percent, they win. If he's sixty percent, I want to see that contract.
+[sting]
+>full vs-piper
+D: My favorite villain in the business. Ted DiBiase against Roddy Piper.
+R: And this was never supposed to be Piper's match. This was Virgil's.
+>full beats-piper
+D: It was all Virgil's. He steals the Million Dollar Belt at WrestleFest, Piper saves his neck, and for three weeks, the two of them run Money Inc. around the country. Then Virgil walks out of the company after Long Island. Three weeks before his biggest match!
+R: And Saturday night they're in Indianapolis with no Virgil, and a hole in the card at the Garden. So what do they do?
+D: They send the Beverly Brothers to a parking lot.
+>studio quote-dibiase
+R: They jump him at his car, the Genius takes the belt out of his bag, and by Sunday morning, DiBiase's sitting in a hotel suite with it across his lap. They named their price, and I paid it. Piper, you're next.
+D: That is one day, Ray. They lost a man on Friday, and by Sunday they had a better match than the one they started with. That's the best save of the summer.
+R: Better? You think it's better without Virgil?
+D: It's Piper! Of course it's better! Virgil was a good story. Piper's a fight.
+>studio vs-piper
+R: I'll say this. DiBiase wants no part of it. In Los Angeles, Piper goes for the sleeper, and DiBiase picks up his belt and leaves. Last night in Davenport, he left again.
+D: And in between, in Albuquerque, he put Jim Duggan to sleep in fifteen minutes. He can wrestle when he wants to. He just doesn't want to with Piper.
+R: Because Piper's got the one hold that doesn't take a check.
+D: Oh, that's good. You wrote that down before we started.
+R: I did. I wrote it on the back of my hand.
+[sting]
+>full vs-hair
+D: Here it is. Here's my match. Brutus Beefcake, Skinner. Hair versus hair and beard.
+>full beats-hair
+R: Now, for the people who've only seen the haircut, walk them back. This starts with Ricky Steamboat's knee.
+D: Des Moines, July 5th. Skinner beats Steamboat, and Steamboat's knee is gone. At WrestleFest he comes out on crutches, and Skinner comes out to laugh at him. Beefcake grabs the shears. And Steamboat stops him. He's mine.
+R: And then the doctors tell Steamboat, not until spring.
+D: So he goes back to the Barber Shop, and he gives that promise away. He asks his friend to keep it for him. And I thought that was lovely. And one week later, Skinner hits that friend with his own chair.
+>studio quote-beefcake
+R: And cuts his hair off, and chews on it.
+D: And chews on it! And last night Beefcake takes off the bandana, and nobody's laughing. You took my hair. At SummerSlam, I take yours, and that beard too. Brutus Beefcake, Ray! When did that happen?
+R: He's better when he's mad. But here's my trouble. Skinner's won ten straight singles matches on the road. Ten. You know what I call that?
+D: A coincidence.
+R: I call it a contender. And Beefcake can cut all the hair he wants, but he's got to beat him first.
+D: He's got Steamboat in his corner, on one good leg, and a bald spot over his ear. If that man loses, I'm turning in my microphone.
+R: Can we get that in writing?
+[sting]
+>full vs-jail
+R: The Jailhouse Match. The Big Boss Man, and the Mountie. The loser spends the night behind bars.
+>full beats-jail
+D: Handcuffed him in Calgary. Shocked him in St. Louis. Ran from him in Philadelphia. And the week the Boss Man finally asks for the match, his knee goes out in Amarillo.
+R: He hasn't wrestled since. So you've got a man on one leg, against a man who's lost to Tito Santana so many times, he's got the forearm printed on his chest.
+D: It's a race to the bottom! Who wants it less?
+>studio vs-jail
+R: Don't laugh. I think it sneaks up on people. One of those two is going to jail in New York City on a Sunday night. I'd pay to see the look on the Mountie's face.
+D: What does he say? I'll be the one holding the keys?
+R: He's not going to be holding the keys.
+D: He is not going to be holding the keys.
+[sting]
+>full vs-six
+R: Six-man tag. Slaughter's army. That's the Sarge, Colonel Mustafa, and the Warlord, against Jim Duggan, the British Bulldog, and Dino Bravo.
+D: I have done the homework on this one, and I'd like it back.
+>full stat-duggan
+D: Duggan and Mustafa wrestled six times in eight days. And the best match of the six got three quarters of a star.
+R: And then they went to Rockford and had a four and a quarter!
+D: I don't know what they fed them in Rockford, but ship it to New York.
+>studio vs-six
+R: Look, the Bulldog's been great. He beat the Warlord on Superstars Saturday, and that was four stars. And Bravo surprised me. A month ago he was Jimmy Hart's man. Hart fires him, and he press slams Hart, and now the army's choking him with a flag, and I'm mad about it. Over Dino Bravo!
+D: That I'll give them. They needed six weeks, but they made me care about Dino Bravo.
+R: Put that on the poster.
+[sting]
+>full wedding
+D: And then there's the wedding. Randy Savage and Miss Elizabeth.
+R: You're going to cry.
+D: I'm going to cry, and I'm going to yell, because somebody needs to talk to that man about Jake Roberts.
+>full beats-jake
+D: At WrestleFest, the Undertaker's got the Warrior halfway in a casket, and Jake strolls down there like he's going for the mail. In Philadelphia, Paul Bearer holds up the urn, and Jake gives him a nod.
+R: A nod! You can't convict a man on a nod.
+>studio quote-jake
+D: Then he stops Elizabeth in a hallway. Do you like surprises, Elizabeth? The best gifts are the ones you never see coming. Who talks like that?
+R: Jake Roberts talks like that! He talks like that at the grocery store! The man carries a python around in a bag. That's just his manner.
+D: And Savage goes on television and calls him a class act. And she looks down at her ring, and she doesn't say a thing.
+R: I think you're looking for a story.
+D: I'm looking at her face, Ray. She knows.
+R: Well, I'm buying them a toaster.
+[sting]
+>full missing
+R: Alright. Who's not on this card that ought to be?
+D: The Rockers. It's not even close. They've been carrying these house shows all summer, and every week Shawn Michaels is posing over here, and Shane Douglas is holding up Marty Jannetty's arm over there. And they don't have a match?
+R: I'd say the Undertaker. He put the Ultimate Warrior out at WrestleFest. He's been burying people for a month. And he's got the night off?
+D: Twelve days. There's still time for Jack Tunney to find a pen.
+R: Somebody get him one. Hogan broke the last one.
+[sting]
+>full picks 0
+R: Time to put our names on it. Seven matches. Dana, the six-man.
+D: The army. The Warlord's got to beat the Bulldog sometime.
+R: Does he? I've got Duggan's side.
+>full picks 1
+R: Jailhouse Match.
+D: Boss Man.
+R: Boss Man. Write down the time.
+>full picks 2
+R: Beefcake and Skinner.
+D: Beefcake. And I'm bringing my own clippers.
+R: Skinner. Ten straight. I'm sorry.
+>full picks 3
+D: You will be. DiBiase and Piper. I've got DiBiase, with a foreign object, a manager, and a car running outside.
+R: Piper. There's nowhere to walk to at the Garden.
+>full picks 4
+R: The tag titles. Legion of Doom.
+D: Nasty Boys. That elbow scares me.
+>full picks 5
+D: And I know what you're going to say next.
+R: Tito Santana!
+D: Mr. Perfect. Sweating the whole way.
+>full picks 6
+R: And the big one. Hogan and Sid. I've got Hogan.
+D: Sid Justice.
+>full picks 7
+R: You've been knocking him all night!
+D: He can't wrestle for eighteen minutes, Ray. I don't think he'll have to.
+>studio title
+R: Well, now I'm nervous.
+D: Good. Be nervous. That's what twelve days is for.
+R: That's our show. SummerSlam is Sunday, August 25th, at Madison Square Garden, and we'll be back to find out which one of us has to apologize. For Dana Pruitt, I'm Ray Colfax. This has been the TNM World Podcast.
+D: Watch your hair, everybody.
+[outro]
