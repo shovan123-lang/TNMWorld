@@ -1,6 +1,6 @@
 /* TNM World Wrestling Report: world-wide data (world date, ticker, talent exchange, arrivals, departures). */
 
-const WORLD_DATE = "1991-08-15";   // move this forward as the world advances
+const WORLD_DATE = "1991-08-16";   // move this forward as the world advances
 
 const SHARED = [["Bruise Brothers (Ron & Don Harris)", "WCW", "TWA", "Working both for now. WCW Dark Circle. Lost to Landell & Armstrong at Super Summer Sizzler '91."], ["Billy Joe Travis", "TWA", "AJPW", "On the AJPW Summer Action Series (7/5–7/27). Out of the TWA for July."], ["Bam Bam Bigelow", "TWA", "NJPW", "TWA main eventer. Signed with NJPW 7/4 and on the Summer Crush tour through 7/30. Back for TWA 8/2."], ["Rick Rude", "WCW", "AJPW", "Works both. AJPW 7/1, 7/5, 7/9, 7/11 so far. Flew back for Richmond 7/7. Greenville 7/13 and the Bash 7/14 next."], ["Abdullah the Butcher", "WCW", "AJPW", "AJPW 7/1, 7/3, 7/5, 7/9, 7/11. ⚠ Conflict: worked WCW Columbus 7/8 and AJPW Kanazawa 7/9. Pulled from the Bash."], ["Stan Hansen", "USWA", "AJPW", "Shuttles between them. Missed AJPW Niigata 7/7 while in USWA."], ["Dan Spivey", "USWA", "AJPW", "Same shuttle as Hansen. Both join Ellering's USWA stable 7/27."], ["Toshiaki Kawada", "AJPW", "USWA", "USWA deal over: wanted to re-sign, but All Japan asked for him back full-time. Turned down Ellering."], ["Eddie Guerrero", "CMLL", "USWA", "4–0 in CMLL. Not on the USWA July plan after 7/3."], ["El Hijo Del Santo", "CMLL", "USWA", "On both rosters."], ["Jushin Liger", "WCW", "NJPW", "Guest in CMLL Acapulco 7/17, so he misses NJPW Fukuoka 7/18. IWGP Junior Champion. ⚠ Worked NJPW 7/5 and 7/6 while booked in WCW Philly and Atlanta. Sumo Hall title defense vs. El Samurai (replacing the injured Pegasus Kid) depends on WCW dates."], ["Brian Pillman", "WCW", "NJPW", "⚠ Worked NJPW 7/4 and 7/6 around WCW Philly 7/5. Kept off NJPW while he has U.S. dates."], ["Mike Rotunda (IRS)", "WWF", "NJPW", "CMLL Acapulco 7/17 vs. Atlantis. ⚠ IRS in the WWF. Worked NJPW Osaka 7/6, the same night as WWF Anaheim."], ["Owen Hart (Blue Blazer)", "WWF", "NJPW", "CMLL Acapulco 7/17 as the Blazer, then WWF Richfield 7/18. ⚠ Blue Blazer in NJPW 7/4, 7/5, 7/10 around WWF Calgary 7/8 and Edmonton 7/9."], ["Sting", "WCW", "Gave notice to WCW 7/18. Going to NJPW full-time at New Japan's request: G1 Climax in August as the top babyface foreigner, building to Wrestle Kingdom (January 4, 1992, Tokyo Dome). WCW agreed. Last WCW date To establish.", "Listed in NJPW as \"Sting 1992.\" No NJPW dates."], ["El Gigante", "WCW", "NJPW", "NJPW 7/4 and 7/5, WCW Atlanta 7/6. Tight but doable."], ["Great Muta", "WCW", "NJPW", "Same man as Keiji Mutoh (one Talent File). Never booked in both at once: in Japan for New Japan 7/29–8/11 (Morioka, Sumo Hall, G1), off WCW from 7/26. Last WCW date before the trip: San Bernardino 7/25."], ["Big Van Vader", "WCW", "NJPW", "On the NJPW roster. No NJPW dates booked."], ["Masanobu Fuchi", "AJPW", "(NJPW, released)", "Worked NJPW 7/4 and 7/5, then released. AJPW only."], ["Toshiyo Yamada", "CMLL", "Joshi", "Touring CMLL. 2–0, beat Ultimo Dragón and La Diabólica."], ["Black Magic", "CMLL", "ASW", "Foreign rudo in CMLL. Unused by ASW so far; keep him off July ASW Wednesdays."], ["The Lightning Kid", "CMLL / ASW", "Power Pro", "CMLL debut 7/12. Hired by All Star 8/15 for Halifax 10/16 and Minehead 10/30; keeps his CMLL and Power Pro dates around them."], ["Kevin Sullivan", "FMW", "CMLL?", "Walked out of WCW 7/8 and signed with FMW (50 cards). Debuted on the Summer tour in Sagamihara 7/19: tombstoned Yukihide Ueno and Ricky Fuji, then shook Mr. Pogo's hand. Still talking to CMLL about Gran Prix dates; check before booking him past July."]];
 
@@ -59,7 +59,7 @@ const TALENT_FILES = [
  {"slug": "rick-rude", "name": "Rick Rude", "match": "Rick Rude|\\bRude\\b(?! Awakening)", "earn": "Rick Rude", "record": "5–5", "since": "1991-07-01", "blurb": "The new WCW U.S. Champion. Rude ended Sting's reign in a 27-minute war in Charleston, WV (****3/4) with Paul E. in his corner, beat Doug Furnas in Sapporo with the belt over his shoulder (****), then lost the Inglewood tag with Eaton to Windham & Steiner and laid Windham out after the bell. Budokan and Johnny Ace are next."},
  {"slug": "brian-pillman", "name": "Brian Pillman", "match": "Pillman", "earn": "Brian Pillman", "record": "7–4", "since": "1991-07-04", "blurb": "Flyin' Brian opened July on New Japan's tour, then came home to trade wins with Jushin Liger and won the rubber match in Inglewood 7/23 with a springboard clothesline (***3/4). Now it's Paul E.'s crew: Pillman beat Bobby Eaton by DQ at the San Diego taping 7/24 when Paul E. broke up the count, then lost the rematch in San Bernardino 7/25 to the Alabama Jam after Paul E. came off the apron again (***1/4). The series is 1-1, and the telephone decided both."},
  {"slug": "stan-hansen", "name": "Stan Hansen", "match": "Hansen", "earn": "Stan Hansen", "record": "4–3–1", "since": "1991-07-01", "blurb": "Working the USWA and All Japan at once with Dan Spivey. Misawa pinned him with the Tiger Driver in Sapporo 7/21; two nights later in Yokohama he pinned Akira Taue with the lariat and flattened Jumbo Tsuruta after the bell. One-on-one in a sold-out Osaka 7/25, Jumbo beat him clean with the backdrop driver (***, 18:20), and Hansen walked to the back holding his neck."},
- {"slug": "sting", "name": "Sting", "match": "Sting", "earn": "Sting", "record": "7–3", "since": "1991-07-05", "blurb": "Sting's last month in WCW. He beat Big Van Vader in a five-star main event in Salisbury, then lost the U.S. Title to Rick Rude in Charleston, WV on 7/19, his final WCW date. He's bound for New Japan full-time, with the Tokyo Dome on 1/4/92."},
+ {"slug": "sting", "name": "Sting", "match": "Sting", "earn": "Sting", "since": "1991-07-05", "blurb": "Full-time in New Japan since July 30, when he ran Chono and Mutoh off Antonio Inoki at Sumo Hall. Sting made Mutoh give up to the Scorpion Deathlock in his first match at Korakuen Hall (****), then went unbeaten in the G1 Climax: a double count-out with IWGP champion Riki Chōshu, a win over Bam Bam Bigelow and a 30-minute draw with Masahiro Chono. He left WCW after losing the U.S. Title to Rick Rude in Charleston, WV on 7/19, and he's in the main event at the Tokyo Dome on 1/4/92."},
  {"slug": "huracan-castillo-jr", "name": "Huracan Castillo Jr.", "match": "Huracan Castillo|Huracán Castillo|\\bCastillo\\b|Caribbean Express", "earn": "Huracan Castillo Jr.", "since": "1991-08-03", "blurb": "The flyer of the Caribbean Express, son of the 1970s Puerto Rican star Huracán Castillo. Debuted in 1984, wrestled in All Japan under a mask as El Olímpico in 1987, and toured New Japan with Miguel Pérez Jr. in 1989. With Pérez he held the WWC Caribbean tag titles six times and the WWC World tag titles twice, the last for a week in July 1991. Signed with WCW on 8/3/91 for 40 cards at the top of the C tier. Billed from Bayamón, 5'10\", finishes with the huracanrana. WCW debut To establish."},
  {"slug": "miguel-perez-jr", "name": "Miguel Perez Jr.", "match": "Miguel Perez|Miguel Pérez|Miguelito P|Caribbean Express", "earn": "Miguel Perez Jr.", "since": "1991-08-03", "blurb": "Second-generation Puerto Rican, son of Miguel Pérez Sr., who held the Capitol tag titles with Antonino Rocca. Debuted in 1984 in the Dominican Republic teaming with his father, and in WWC in 1985. One half of the Caribbean Express with Huracán Castillo Jr.: six WWC Caribbean tag title reigns, two WWC World tag title runs, and a New Japan tour in 1989. He did the team's negotiating in the summer of 1991, talking to All Japan, the USWA and the GWF before signing both men with WCW on 8/3/91 for 40 cards. Finishes with the Pérez roll-up. WCW debut To establish."}
 ];
@@ -67,6 +67,14 @@ const SPOTLIGHT = TALENT_FILES[0];
 
 // Headline ticker: newest first. The site shows at most 15, keeping every promotion's newest.
 const TICKER = [
+ [
+  "<b>GWF</b> Garvin makes Street scream into his own pillow and goes to Friday's final",
+  "gwf-mlw-ep14-0815"
+ ],
+ [
+  "<b>ASW</b> The Lightning Kid is hired for Hector Guerrero's October dates",
+  "asw-lightning-kid-hired-0815"
+ ],
  [
   "<b>TWA</b> Snow and Candido win in Allentown and meet for the title 8/31",
   "twa-snow-candido-final-0815"
@@ -108,16 +116,8 @@ const TICKER = [
   "wcw-observer-anderson-0813"
  ],
  [
-  "<b>USWA</b> Eddie Gilbert plans time off after the Reunion Arena",
-  "uswa-gilbert-time-off-0813"
- ],
- [
   "<b>WWF</b> Tunney signs Beefcake vs. Skinner: Hair vs. Hair and Beard at SummerSlam",
   "wwf-observer-primetime-0812"
- ],
- [
-  "<b>USWA</b> Hansen pays back Jarrett; Kevin keeps stomping",
-  "uswa-coliseum-0812"
  ],
  [
   "<b>NJPW</b> Two 30-minute draws: Chono vs. Mutoh in the G1 final",
@@ -224,16 +224,16 @@ FINANCE._deals = [
 ];
 // Front page: lead, rest of the world, backstage, breaking, booker's desk. Refreshed each time the world clock advances.
 const FRONT = {
- "asOf": "1991-08-15",
+ "asOf": "1991-08-16",
  "lead": {
-  "p": "uswa",
-  "kicker": "USWA · Mid-South Showcase · Evansville",
-  "id": "uswa-showcase-evansville-0814",
-  "title": "No, Sir. Nobody Did.",
-  "dek": "Kevin Von Erich put Jeff Jarrett out with the Claw in Evansville and kept squeezing after Terry Funk told him to stop.",
+  "p": "gwf",
+  "kicker": "GWF · Major League Wrestling, ESPN",
+  "id": "gwf-mlw-ep14-0815",
+  "title": "Something to Scream Into",
+  "dek": "Terry Garvin made Adrian Street give up on Thursday, and tonight in Dallas he wrestles for the first North American title.",
   "paras": [
-   "Jarrett had been out of the Claw four times, once after 26 seconds, and the fifth one put him to sleep at 14:00. Funk climbed on the apron to call Kevin off and Kevin didn't look at him. It took Ric Flair to clear him out. \"Nobody told you to do that,\" Flair said, and Kevin agreed with him. It was ****1/4, the best match the Showcase has had.",
-   "About 1,700 paid $13,600. Eddie Marlin signed Terri Power and Miss Texas for the first Women's title on September 2, and Stan Hansen put on the dog collar without waiting for Saturday. It's two days to Echoes of Glory at the Reunion Arena, where 16,000 are expected for Bret Hart and Kerry Von Erich, and Kerry's brother is the one people are talking about."
+   "Street had promised to put Garvin to sleep on a pink satin pillow. He tried for the sleeper three times and never got it on, and when the Garvin-Lock went on, Miss Linda threw him the pillow and he screamed into it. Garvin gave it to a grandmother in the third row. The match was *1/2 and the show 1/2*, but very few people get a bigger reaction than Garvin in that building.",
+   "Al Perez and Doug Somers meet tonight in the other semifinal at the Global Dome, and the winner comes back to face Garvin for the belt. Last Friday drew 1,600 and $11,200, and the office expects to beat it. It's also the night Joe Malenko and Universo 2000 try out, against each other. Jim Cornette still has that shoe box."
   ]
  },
  "rest": [
@@ -243,6 +243,13 @@ const FRONT = {
    "twa-snow-candido-final-0815",
    "Snow and Candido, for the Belt",
    "Al Snow beat Action Jackson in 18 minutes and Chris Candido put away J.T. Smith. They meet for the vacant title at McGonigle Hall on August 31."
+  ],
+  [
+   "uswa",
+   "USWA · Mid-South Showcase · Evansville",
+   "uswa-showcase-evansville-0814",
+   "No, Sir. Nobody Did.",
+   "Kevin Von Erich put Jeff Jarrett out with the Claw and kept squeezing after Terry Funk told him to stop. Echoes of Glory is tomorrow at the Reunion Arena, with 16,000 expected."
   ],
   [
    "asw",
@@ -257,13 +264,6 @@ const FRONT = {
    "cmll-i-won-tonight-0814",
    "I Won Tonight. Did You?",
    "Rayo de Jalisco Jr. pinned Cien Caras in the main event. Universo 2000 had already won by himself, and he waited in the aisle to say so."
-  ],
-  [
-   "gwf",
-   "GWF · Major League Wrestling, ESPN",
-   "gwf-mlw-ep13-0814",
-   "That's How They Do It Where I Come From",
-   "Rip Rogers pulled the pad off the turnbuckle and choked out Brian Adias in his debut. Jim Cornette won't say what's in the shoe box."
   ]
  ],
  "backstage": [
@@ -276,10 +276,10 @@ const FRONT = {
   ],
   [
    "asw",
-   "All Star · Injury",
-   "asw-observer-ayr-0814",
-   "Hector Guerrero Tears Up His Knee",
-   "Hurt in the opener at Ayr. He misses six All Star dates and is due back at Bath on November 2."
+   "All Star · Business",
+   "asw-lightning-kid-hired-0815",
+   "All Star Hires the Lightning Kid",
+   "He takes Hector Guerrero's places at Halifax and Minehead in October. Guerrero's knee keeps him out until November 2."
   ],
   [
    "wcw",
@@ -296,18 +296,18 @@ const FRONT = {
    "The best card the company has run, and the office still can't say whether Austin Idol makes August 31."
   ],
   [
+   "gwf",
+   "GWF · Observer report",
+   "gwf-observer-mlw14-0815",
+   "Garvin Gets There",
+   "The right man won, the undercard was in the minus stars again, and Rip Rogers wants the Patriot. Gary Young is out until about August 27."
+  ],
+  [
    "uswa",
    "USWA · From the road",
    "uswa-diary-taylor-0814",
    "Don't You Ever Do That Again",
    "Scott Taylor on the night Stan Hansen came looking for him in the locker room."
-  ],
-  [
-   "gwf",
-   "GWF · Injury",
-   "gwf-observer-mlw12-0813",
-   "Gary Young Has a Concussion",
-   "He was hurt against Doug Somers and still worked Wichita two days later. He's out about two weeks."
   ],
   [
    "cmll",
@@ -326,24 +326,24 @@ const FRONT = {
  ],
  "breaking": [
   [
+   "gwf-mlw-ep14-0815",
+   "The first North American champion is crowned tonight",
+   "Terry Garvin is in the final. Al Perez and Doug Somers wrestle for the other place at the Global Dome."
+  ],
+  [
    "ajpw-gilbert-signs-0814",
    "Eddie Gilbert signs with All Japan",
    "Twenty-six cards, starting after the Reunion Arena on Saturday. He's still under contract to the USWA."
-  ],
-  [
-   "twa-snow-candido-final-0815",
-   "Snow vs. Candido for the TWA title",
-   "They both won in Allentown on Thursday. The final is August 31 at McGonigle Hall in Philadelphia."
   ]
  ],
  "desk": [
   "<b>Kevin Von Erich:</b> he put Jeff Jarrett out in Evansville and even Terry Funk couldn't call him off. Which side is he on when Kerry wrestles Bret in Dallas?",
   "<b>Hair vs. Hair and Beard:</b> Beefcake and Skinner are signed for the Garden. Steamboat, on crutches, told Beefcake to finish it.",
-  "<b>GWF North American title:</b> Garvin vs. Street is on ESPN this week. Perez vs. Somers is live on Friday, and the final is the same night.",
+  "<b>GWF North American title:</b> Garvin is in the final. Perez and Somers wrestle for the other place tonight, and the winner has to go twice.",
   "<b>Jerry Lynn:</b> he isn't unbeaten anymore, and there's still no light heavyweight title for him to chase.",
   "<b>Kevin and Chris Adams:</b> a shove, and then no save. Does Adams have something to say about it?",
-  "<b>What's in the box?</b> Cornette left the racket in the car and brought a shoe box. Lane shook it and walked out on him.",
-  "<b>Rip Rogers and the Patriot:</b> Rogers took a long look at the TV title and the long way around the man holding it.",
+  "<b>What's in the box?</b> Cornette tried to take it to Garvin on Thursday and Lane marched him to the back. Whose side is Lane on?",
+  "<b>Rip Rogers and the Patriot:</b> Rogers is 2-0 and says the TV title belongs on a professional. Brian Adias wants him first.",
   "<b>Tito vs. Perfect:</b> six straight over the Mountie. Heenan blames Jimmy Hart. The IC title match is at the Garden on 8/25.",
   "<b>Koko and Typhoon:</b> Typhoon sat on Frankie's cage in Davenport. Koko says to ask him again next time.",
   "<b>Lawler vs. Funk:</b> Rex King pinned Prichard in Louisville and said \"that's one.\" The Mafia and the Outlaws meet in Dallas.",
@@ -382,12 +382,13 @@ const FRONT = {
   "<b>Idol vs. Bigelow:</b> Bigelow wants a contract signed in Trenton 8/23. Idol's neck decides it.",
   "<b>Snow vs. Candido:</b> Snow beat him in Philadelphia on 8/3. The rematch on 8/31 is for the TWA title.",
   "<b>Martel and Jimmy Hart:</b> Hart keeps watching Martel's matches. Why is To establish.",
-  "<b>GWF tag titles:</b> Walker and G.I. Bro are one apiece. The first tag title card is To establish.",
+  "<b>GWF tag titles:</b> Walker and Simpson want the third match with the Ebony Experience to be for the belts. The first tag title card is To establish.",
   "<b>Owen Hart's return:</b> torn right biceps at Rosemont 7/27, return date To establish.",
   "<b>Modest after the loss:</b> he refused Jericho's handshake. Awesome vs. Storm decides the next contender 8/25.",
   "<b>All Japan's titles:</b> Jumbo vs. Steve Williams again, Korakuen Hall 8/18. Fuchi vs. Ogawa for the World Junior title, Budokan 9/4.",
   "<b>Octagón's elbow:</b> out until 9/1, so the Street Fight with Masakre at Arena México 8/16 is off.",
-  "<b>SummerSlam vs. the Omni:</b> WWF and WCW go head to head again on 8/25."
+  "<b>SummerSlam vs. the Omni:</b> WWF and WCW go head to head again on 8/25.",
+  "<b>Malenko and Universo in Dallas:</b> they try out for the GWF tonight against each other. Does either one get a deal?"
  ]
 };
 

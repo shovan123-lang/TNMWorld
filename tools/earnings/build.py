@@ -21,6 +21,8 @@ def get(n,k,tier="A"):
   p["promos"].add(k); p["role"]=p["role"] or ROLE.get(tier,"Wrestler"); return p
 tier={(k,r[1]):r[0] for k,c in C.items() for r in c['rows']}
 rate={k:{r[1]:r[2] for r in c['rows']} for k,c in C.items()}
+for k,who in getattr(S,'FORMER_RATES',{}).items():   # off the pay scale, but the dates they worked still pay
+  for n,(t,r) in who.items(): tier.setdefault((k,n),t); rate[k].setdefault(n,r)
 for k in ("wwf","wcw"):
   for t,n,r,note in C[k]['rows']:
     if t=="O": continue

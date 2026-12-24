@@ -296,6 +296,9 @@ SHOWS+=[
  dict(p="gwf",d="1991-08-14",show="ESPN · Major League Wrestling Ep 13 (taped 8/9, Dallas Sportatorium)",mult=1,gate=0,logged=2688,  # air slot, no gate; Sherri, Somers and Perez's taped inserts not paid
   people=["Axl Rotten","Randy Rhodes","Stevie Ray","Booker T","Duane Gill","Rip Rogers","Brian Adias","Stan Lane","Jim Cornette","Terry Garvin",
    "Adrian Street","The Patriot"]),
+ dict(p="gwf",d="1991-08-15",show="ESPN · Major League Wrestling Ep 14 (taped 8/9, Dallas Sportatorium)",mult=1,gate=0,logged=2163,  # air slot, no gate; Adias and Perez's taped inserts not paid
+  people=["Rip Rogers","Billy Black","Rasta the Voodoo Man","Duane Gill","Terry Garvin","Adrian Street","Stan Lane","Jim Cornette",
+   "Chris Walker","Steve Simpson"]),
  dict(p="asw",d="1991-08-14",show="Ayr · Holiday camp tour, Show 9",mult=1,gate=5000,logged=2060,
   people=["Tony St. Clair","Hector Guerrero","Doc Dean","Bruce Hart","Dan Kroffat","Dory Funk Jr.","Fit Finlay","Dave Taylor",
    "Bob Backlund","Johnny Saint","Steve Regal","Kendo Nagasaki","Big Daddy"]),
@@ -360,7 +363,7 @@ SHOWS+=[
 # ---- Salaried promotions (WWF, WCW): salary accrues day by day through the world date.
 MONTH = "1991-07"; DAYS_IN_MONTH = 31
 SALARY_START = {"Tom Zenk": 11, "Colonel Mustafa": 25, "Joey Maggs": 26}   # day of the month a salary starts (signed mid-month)
-# On the pay scale but gone mid-month: the salary stops on this day (the row stays in CONTRACTS).
+# On the pay scale but gone mid-month: the salary stops on this day (keep the row in CONTRACTS until the month is closed).
 SALARY_END = {
  "wcw": {"Sting": ("1991-07-19", "left for New Japan")},   # Sean, 2026-11-26: stop it at 7/19
 }
@@ -378,6 +381,13 @@ SALARY_ENDED = {
 NOT_ON_SCALE = ["Sting (WCW, NJPW): WCW's $25,000 a month stops at 7/19, when he left. He's on his $15,000 Summer Crush tour fee to 7/29. From 7/30 New Japan pays him the same $25,000 a month plus a $10,000 a year talent fee, in place of the tour fee",
  "Kevin Sullivan (WCW): paid his $5,000 a month salary for 7/1 to 7/8, the day he quit",
  "Rob Zakowski (USWA): re-signed 7/22 at $45 an appearance (was $30) with $300 a week guaranteed for 40 cards; a week his USWA pay comes in under $300 is topped up once the week is over"]
+
+# ---- Left a per-appearance promotion: the row is off the pay scale (CONTRACTS), but the dates worked still pay this rate.
+# When somebody leaves, move the row here instead of just deleting it. (tier, rate per appearance)
+FORMER_RATES = {
+ "uswa": {"Dutch Mantell": ("B", 110), "Dennis Condrey": ("C", 85), "Scotty Flamingo": ("C", 75), "Toshiaki Kawada": ("C", 75),
+          "Dick Slater": ("C", 60), "Jamie Dundee": ("D", 50), "Tony Williams": ("E", 30)},
+}
 
 # ---- Rate changes: shows before the date pay the old base rate (CONTRACTS has the new one).
 RATE_BEFORE = {
