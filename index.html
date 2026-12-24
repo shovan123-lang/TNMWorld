@@ -344,6 +344,13 @@ td.neg{color:var(--red)}tr.per-y td.neg{color:#ff9b93}
 
 /* Faction cards */
 .fac{border-left:5px solid var(--c);padding:6px 0 6px 12px;margin-bottom:12px}
+.bcrew{list-style:none;margin:0;padding:0;font-family:var(--cond);font-size:15px}
+.bcrew li{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px dotted var(--soft)}
+.bcrew li span{color:var(--mute);font-size:13px;text-align:right}
+.bshows{margin:12px 0 0;font-family:var(--cond);font-size:14px;line-height:1.35}
+.bshows dt{font-weight:700;margin-top:7px}
+.bshows dt small{font-weight:400;color:var(--mute)}
+.bshows dd{margin:0}
 .fac b{font-family:var(--cond);text-transform:uppercase;letter-spacing:.04em}
 .fac p{margin:2px 0 0;font-size:15px}
 
@@ -892,20 +899,21 @@ const P={}, E=[], ARTICLES={}, CONTRACTS={}, FINANCE={}, SITES={}, BANNER_SVG={}
 </script>
 <script src="data/titles.js?v=63308862"></script>
 <script src="data/world.js?v=894510af"></script>
+<script src="data/broadcast.js?v=b88d38e2"></script>
 <script src="data/around.js?v=4c89bd90"></script>
 <script src="data/births.js?v=0f4fbffa"></script>
 <script src="tools/talent_engine.js?v=61bf1489"></script>
-<script src="data/wcw.js?v=cce06d72"></script>
+<script src="data/wcw.js?v=d94705f9"></script>
 <script src="data/wwf.js?v=c465630f"></script>
-<script src="data/uswa.js?v=b354a763"></script>
+<script src="data/uswa.js?v=90585840"></script>
 <script src="data/pp.js?v=ed7a3c15"></script>
 <script src="data/ajpw.js?v=e3db904f"></script>
 <script src="data/njpw.js?v=3e11584b"></script>
-<script src="data/cmll.js?v=12df5451"></script>
-<script src="data/asw.js?v=315b57c5"></script>
-<script src="data/twa.js?v=002bb907"></script>
+<script src="data/cmll.js?v=4264731a"></script>
+<script src="data/asw.js?v=94aa36e6"></script>
+<script src="data/twa.js?v=993f368b"></script>
 <script src="data/fmw.js?v=b84ab4af"></script>
-<script src="data/gwf.js?v=3190e803"></script>
+<script src="data/gwf.js?v=ad5a5561"></script>
 <script src="data/history.js?v=86229a21"></script>
 <script src="data/fin_archive.js?v=d2640c21"></script>
 <script src="data/earnings.js?v=f6b6ebf9"></script>
@@ -3338,6 +3346,16 @@ async function loadTitleLive(k){const box=$('#tl-live');if(!box)return;const wan
   box.innerHTML=`<div class="box av-live"><div class="kicker">Just in from the ${esc(P[k].short)} site</div><p class="mute">Title results on new show pages that the World Report hasn't written up yet. The histories below catch up when it does.</p>
     ${shown.map(g=>`<div class="av-lv"><a href="${avHash(k,g.id)}"><b>${g.date?fmt(g.date):''}</b> ${esc(g.t)}</a><ul>${g.out.map(o=>`<li>${o.won?'<span class="av-new">New champion</span> ':''}${esc(o.who)} ${o.won?'won':'retained'} the ${esc(o.title)}${o.res?`<span class="mute"> · ${esc(o.res)}</span>`:''}</li>`).join('')}</ul></div>`).join('')}
     ${hid?`<p class="mute">${hid} later show${hid===1?'':'s'} with title results stay hidden until ${hid===1?'it happens':'they happen'} (Show booked finishes to see ${hid===1?'it':'them'}).</p>`:''}</div>`;}
+/* Broadcast team (BROADCAST in data/broadcast.js): short list on the Overview, cards with notes on the Roster page */
+const bcName=n=>{const f=n!=='To establish'&&tfAll().byName.get(n);return f?`<a class="rlink" href="#file/${f.slug}"><b>${esc(n)}</b></a>`:n==='To establish'?`<b class="mute">${esc(n)}</b>`:`<b>${esc(n)}</b>`;};
+function bcShows(b){return b.shows.length?`<dl class="bshows">${b.shows.map(([s,net,who])=>`<dt>${esc(s)} <small>${esc(net)}</small></dt><dd>${esc(who)}</dd>`).join('')}</dl>`:'';}
+function broadcastBox(k){const b=typeof BROADCAST!=='undefined'&&BROADCAST[k];if(!b)return '';
+  return `<div id="bcbox"><h2 class="sec" style="font-size:22px">Broadcast Team <small><a href="#${k}/roster">Bios →</a></small></h2><ul class="bcrew">${b.crew.map(([n,job])=>`<li>${bcName(n)}<span>${esc(job)}</span></li>`).join('')}</ul>${b.crew.some(c=>c[0]!=='To establish')?bcShows(b):''}</div>`;}
+/* Put the box under whichever Overview column is shorter, so neither side leaves a blank stretch */
+function placeBroadcast(){const x=$('#bcbox');if(!x)return;const a=x.parentNode,l=a.previousElementSibling;if(!l||a.offsetTop!==l.offsetTop)return;
+  const end=c=>[...c.children].filter(e=>e!==x).reduce((m,e)=>Math.max(m,e.getBoundingClientRect().bottom),0);if(end(l)<end(a))l.appendChild(x);}
+function broadcastRoster(k){const b=typeof BROADCAST!=='undefined'&&BROADCAST[k];if(!b)return '';
+  return `<h3 class="rhead">Broadcast team <small>${b.crew.filter(c=>c[0]!=='To establish').length||''}</small></h3><div class="roster rgrid">${b.crew.map(([n,job,note])=>`<div data-n="${esc((n+' '+job).toLowerCase())}">${bcName(n)}<span>${esc(job+(note?'. '+note:''))}</span></div>`).join('')}</div>`;}
 function viewPromo(k,tab){
   const p=P[k]; tab=tab||'overview';
   const ev=E.filter(e=>e.p===k).sort((a,b)=>a.d.localeCompare(b.d));
@@ -3367,6 +3385,7 @@ function viewPromo(k,tab){
         <h2 class="sec" style="font-size:22px">Champions${hasTitleHist(k)?` <small><a href="#${k}/titles">Title histories →</a></small>`:''}</h2>
         <div class="grid" style="gap:10px">${p.titles.map(t=>belt(k,t)).join('')}</div>
         ${(()=>{const nx=ev.filter(e=>!pastE(e)).slice(0,5);return `<h2 class="sec" style="font-size:22px">Coming Up</h2>${nx.length?`<ul class="nextup">${nx.map(e=>{const ms=(e.m||[]).filter(m=>!/^(Promo|Interview|Segment|Angle|Closing)/i.test(m[0]));const main=ms.find(m=>/^Main/i.test(m[0]))||ms.find(m=>/Title|Triple Crown|IWGP|Championship/i.test(m[0]))||ms.slice(-1)[0];return `<li class="${e.big?'big':''}"><span class="d">${fmt(e.d)}${isToday(e.d)?' <small>Tonight</small>':''}</span><b>${esc(e.type)}</b><span class="mute">${esc([String(e.city||'').split(',')[0],e.venue].filter(Boolean).join(' · '))}</span>${main?`<span class="mm">${esc(main[0].replace(/^Main( event)?:\s*/i,''))}</span>`:''}</li>`}).join('')}</ul><a class="nextall" href="#${k}/schedule">Full schedule →</a>`:'<div class="empty">Nothing on the calendar yet.</div>'}`})()}
+        ${broadcastBox(k)}
       </aside>
     </div>${magSection(k)}`;
   } else if(tab==='page'){
@@ -3408,6 +3427,7 @@ function viewPromo(k,tab){
       const fcard=([n,note])=>card([n,note],'ma').replace('<span>',`<span><em class="disc">${esc(FT.list[n])}</em> `);
       return groups.length>1?groups.map(([t,c,list,blurb])=>`<h3 class="rhead ${c}">${t} <small>${list.length}</small></h3>${c==='ma'&&FT.blurb?`<p class="mute rblurb">${esc(FT.blurb)}</p>`:blurb?`<p class="mute rblurb">${esc(blurb)}</p>`:''}<div class="roster rgrid ${c}">${list.map(r=>c==='ma'?fcard(r):card(r,c)).join('')}</div>`).join(''):`<div class="roster rgrid">${p.roster.map(r=>card(r,'')).join('')}</div>`})()}`
       : `<div class="empty" style="margin-top:20px">No roster on file. Build it as you go.</div>`;
+    body+=broadcastRoster(k);
     /* Referees (REFEREES in data/world.js, from TNM's REFEREES.DAT) get their own section at the bottom of the roster */
     {const rf=(typeof REFEREES!=='undefined'&&REFEREES[k])||[];if(rf.length)body+=`<h3 class="rhead">Referees <small>${rf.length}</small></h3><div class="roster rgrid">${rf.map(r=>{const [n,bio]=Array.isArray(r)?r:[r,''];return `<div data-n="${esc(n.toLowerCase())}"><b>${esc(n)}</b><span>${esc(bio||'Referee')}</span></div>`}).join('')}</div>`;}
   } else {
@@ -3749,6 +3769,7 @@ function bind(key){
   else if(P[key]&&SITES[key]&&tab==='titles') loadTitleLive(key);
   avLinks($('#view'));avLinks(document.querySelector('nav.main'));
   const as=$('#asearch'); if(as) as.oninput=()=>{const q=as.value.toLowerCase();document.querySelectorAll('#atbl tbody tr,#acareer tbody tr').forEach(r=>r.style.display=r.dataset.n.includes(q)?'':'none')};
+  placeBroadcast();
   const s=$('#rsearch'); if(s) s.oninput=()=>{const q=s.value.toLowerCase();document.querySelectorAll('.rgrid>div').forEach(d=>d.style.display=d.dataset.n.includes(q)?'':'none')};
 }
 function setSpoil(v){spoilers=v;document.body.classList.toggle('spoilers-on',v);$('#spoilBtn').classList.toggle('on',v);$('#spoilBtn').lastChild.textContent=v?'Hide booked finishes':'Show booked finishes';try{localStorage.setItem('tnm-spoil',v?'1':'0')}catch(e){}}
