@@ -35,6 +35,7 @@ const onMatch = new Map();   // match row object -> credit of the episode it air
 const segs = [];             // [normalized segment text, credit]
 for (const ep of T.eps) {
   if (ep.e.d < '1991-07-01') continue;   // this world's TV only, not the archive replays
+  if (ep.show.noDraw) continue;             // rated, but not counted as exposure (data/ratings.js)
   const c = credit(ep);
   for (const m of ep.m || []) {
     if (/^(segment|angle|promo|interview)\b/i.test(m[0]) || /^Ep\s*\d+:\s*(?!.*\bvs\.)/i.test(m[0])) segs.push([' ' + norm(m[0] + ' ' + (m[1] || '')) + ' ', c / 2]);

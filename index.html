@@ -913,13 +913,13 @@ const P={}, E=[], ARTICLES={}, CONTRACTS={}, FINANCE={}, SITES={}, BANNER_SVG={}
 <script src="data/asw.js?v=5cf29713"></script>
 <script src="data/twa.js?v=b27b401e"></script>
 <script src="data/fmw.js?v=b84ab4af"></script>
-<script src="data/gwf.js?v=76e44ca6"></script>
+<script src="data/gwf.js?v=ca6413c0"></script>
 <script src="data/history.js?v=86229a21"></script>
 <script src="data/fin_archive.js?v=d2640c21"></script>
 <script src="data/earnings.js?v=a08bb709"></script>
 <script src="data/apuestas.js?v=524b7ab1"></script>
 <script src="data/tournaments.js?v=198c2450"></script>
-<script src="data/ratings.js?v=af99afbb"></script>
+<script src="data/ratings.js?v=4d50c7bf"></script>
 <script src="data/draw_notes.js?v=15d8c6ab"></script>
 <script src="data/draws.js?v=d779cda0"></script>
 <script src="data/rankings.js?v=ffacc1f4"></script>
@@ -2306,7 +2306,7 @@ function finCharts(k,S){
 /* ---- TV ratings and PPV buys (the model and the shows rated are in data/ratings.js) ---- */
 let _tvr=null;
 const tvr=()=>_tvr||(_tvr=typeof tvRatings==='function'?tvRatings({P,E,CONTRACTS,FINANCE,TEAMS,WORLD_DATE,HIST:typeof HIST!=='undefined'?HIST:[],DRAWS:typeof DRAWS!=='undefined'?DRAWS:null}):{eps:[],byShow:{},unrated:[],ppvs:[],byCard:new Map()});
-const TV_COLORS=['#1f6fd1','#d4561a','#008f73','#a87500'];   /* fixed per show, in RATINGS.shows order; checked for colour-blind separation on the paper */
+const TV_COLORS=['#1f6fd1','#d4561a','#008f73','#6a2fa8','#e0409a'];   /* fixed per show, in RATINGS.shows order; checked for colour-blind separation on the paper */
 const tvShows=k=>typeof RATINGS==='undefined'?[]:RATINGS.shows.filter(s=>s.p===k);
 const tvColor=s=>TV_COLORS[tvShows(s.p).indexOf(s)%TV_COLORS.length];
 const tvUnit=s=>RATINGS.units[s.unit]||{label:'Rating',long:'',pct:0};
@@ -2432,7 +2432,7 @@ let _rResize;window.addEventListener('resize',()=>{clearTimeout(_rResize);_rResi
    shows across markets. #ratings starts at the first month this world has shows of its own; #ratings/all adds the
    archive history (USWA from September 1990). ---- */
 const WR_COLORS={wwf:'#1f6fd1',wcw:'#a87500',uswa:'#008f73',njpw:'#6a4ce2',ajpw:'#d4561a',cmll:'#1c3d8f'};   /* one per promotion; the promotions that share a panel (WWF and WCW, NJPW and AJPW) are checked for colour-blind separation on the paper */
-const WR_MARKS=[['circle',''],['square','6 4'],['triangle','1.5 3.5'],['diamond','8 3 1.5 3']];   /* marker and dash for a promotion's 1st to 4th show, in RATINGS.shows order */
+const WR_MARKS=[['circle',''],['square','6 4'],['triangle','1.5 3.5'],['diamond','8 3 1.5 3'],['down','12 4']];   /* marker and dash for a promotion's 1st to 5th show, in RATINGS.shows order */
 const wrColor=s=>WR_COLORS[s.p]||'#6a645a';
 const wrMark=s=>WR_MARKS[Math.max(0,tvShows(s.p).indexOf(s))%WR_MARKS.length];
 const wrUnits=()=>typeof RATINGS==='undefined'?[]:Object.keys(RATINGS.units).filter(u=>RATINGS.shows.some(s=>s.unit===u));
@@ -2440,6 +2440,7 @@ const fmtY=d=>fmt(d)+(d.slice(0,4)!==WORLD_DATE.slice(0,4)?', '+d.slice(0,4):'')
 function wrDot(shape,cx,cy,c,r){r=r||4.5;const ring=`stroke="var(--paper)" stroke-width="2"`, f=n=>n.toFixed(1);
   if(shape==='square')return `<rect x="${f(cx-r*0.85)}" y="${f(cy-r*0.85)}" width="${f(r*1.7)}" height="${f(r*1.7)}" rx="1" fill="${c}" ${ring}/>`;
   if(shape==='triangle'){const h=r*1.2;return `<path d="M${f(cx)},${f(cy-h)}L${f(cx+h)},${f(cy+h*0.8)}L${f(cx-h)},${f(cy+h*0.8)}Z" fill="${c}" ${ring} stroke-linejoin="round"/>`;}
+  if(shape==='down'){const h=r*1.2;return `<path d="M${f(cx)},${f(cy+h)}L${f(cx+h)},${f(cy-h*0.8)}L${f(cx-h)},${f(cy-h*0.8)}Z" fill="${c}" ${ring} stroke-linejoin="round"/>`;}
   if(shape==='diamond'){const h=r*1.25;return `<path d="M${f(cx)},${f(cy-h)}L${f(cx+h)},${f(cy)}L${f(cx)},${f(cy+h)}L${f(cx-h)},${f(cy)}Z" fill="${c}" ${ring} stroke-linejoin="round"/>`;}
   return `<circle cx="${f(cx)}" cy="${f(cy)}" r="${r}" fill="${c}" ${ring}/>`;}
 const wrKey=s=>{const [sh,da]=wrMark(s),c=wrColor(s);return `<svg class="wkey" width="28" height="14" viewBox="0 0 28 14" aria-hidden="true"><line x1="2" x2="26" y1="7" y2="7" stroke="${c}" stroke-width="2" stroke-dasharray="${da}" stroke-linecap="round"/>${wrDot(sh,14,7,c,3.6)}</svg>`;};

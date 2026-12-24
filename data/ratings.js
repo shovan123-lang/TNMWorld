@@ -6,7 +6,9 @@
    is recomputed from the cards each time the page loads, so a new episode is rated as soon as its results are logged.
 
    Which shows: RATINGS.shows (Sean's list, 2026-11-26): WWF Superstars, Challenge, Prime Time, All American;
-   WCW Pro and Saturday Night; USWA Championship TV and Mid-South Showcase (called Worldwide until WCW's cease-and-desist, 7/22/91); and the Japanese tour nights that are on TV
+   WCW Pro and Saturday Night, plus WorldWide, Power Hour and Main Event from their first episodes (Sean, 2026-12-24;
+   Power Hour and Main Event are rated on the matches they show; the three are marked noDraw, so
+   tools/draw_extra.js doesn't count them as TV exposure in the Draw Index); USWA Championship TV and Mid-South Showcase (called Worldwide until WCW's cease-and-desist, 7/22/91); and the Japanese tour nights that are on TV
    (an NJPW or AJPW card whose type says TV Asahi, World Pro Wrestling, Nippon TV or TV taping); and CMLL on Televisa
    (Sean, 2026-11-27): the Friday card at Arena México, taped for Sunday. A CMLL card is an airing when its type is
    Viernes Espectacular, Verano de Escándalo or says "Televisa taping" (Arena México Fridays only; every other CMLL
@@ -75,6 +77,9 @@ const RATINGS = {
     {id: "aaw", p: "wwf", name: "All American Wrestling", short: "All American", match: /^All American Wrestling\b/i, outlet: "USA Network, Sunday", base: 2.2, min: 1.5, max: 3.0, unit: "nielsen"},
     {id: "saturday", p: "wcw", name: "WCW Saturday Night", short: "Saturday Night", match: /^WCW Saturday Night\b/i, outlet: "TBS, Saturday evening", base: 2.9, min: 2.0, max: 3.8, unit: "nielsen"},
     {id: "pro", p: "wcw", name: "WCW Pro", short: "WCW Pro", match: /^WCW Pro\b/i, outlet: "Syndication, Saturday morning", base: 1.7, min: 1.1, max: 2.5, unit: "nielsen"},
+    {id: "wcwworldwide", p: "wcw", name: "WCW WorldWide", short: "WorldWide", match: /^WCW World ?wide\b/i, outlet: "Syndication, Friday evening", base: 1.8, min: 1.2, max: 2.6, unit: "nielsen", noDraw: 1},
+    {id: "powerhour", p: "wcw", name: "WCW Power Hour", short: "Power Hour", match: /^WCW Power Hour\b/i, outlet: "TBS, Saturday morning", base: 1.6, min: 1.0, max: 2.3, unit: "nielsen", noDraw: 1},
+    {id: "mainevent", p: "wcw", name: "WCW Main Event", short: "Main Event", match: /^WCW Main Event\b/i, outlet: "TBS, Sunday night", base: 2.1, min: 1.4, max: 2.9, unit: "nielsen", noDraw: 1},
     {id: "championship", p: "uswa", name: "USWA Championship TV", short: "Championship TV", match: /^Championship (Wrestling|TV)\b/i, outlet: "WMC-TV Memphis, Saturday morning, live", base: 9.5, min: 6.0, max: 14.0, sameDay: 1, unit: "local"},
     {id: "mlw", p: "gwf", name: "GWF Major League Wrestling", short: "MLW (ESPN)", match: /^GWF Major League Wrestling\b/i, outlet: "ESPN, weekdays 4:00 pm ET (from 7/29/91)", base: 0.9, min: 0.5, max: 1.4, sameDay: 1, unit: "nielsen"},
     {id: "redzone", p: "gwf", name: "GWF Red Zone", short: "Red Zone", match: /^GWF Red Zone\b/i, outlet: "Syndication, Sunday morning (from 7/28/91)", base: 0.8, min: 0.4, max: 1.4, unit: "nielsen"},
