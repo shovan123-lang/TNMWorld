@@ -34,11 +34,27 @@ const BROADCAST = {
   ["Boni Blackstone","Interviewer, Hotline co-host","Has the interview set and co-hosts the Global Wrestling Hotline."],
   ["Joe Pedicino","Hotline co-host","One of the men running the company, and on camera from the Hotline newsroom."]],
   shows:[["Major League Wrestling","ESPN","Craig Johnson, Scott Hudson & Scott Anthony; Boni Blackstone interviews"],["Red Zone","Syndicated","Craig Johnson & Scott Hudson; Boni Blackstone interviews"]]},
- ajpw:{crew:[["Kero Tanaka","Ring announcer",""],["To establish","Nippon TV commentary","The network supplies and pays the booth."],["To establish","Second ring announcer",""]],shows:[["All Japan TV","Nippon TV","To establish"]]},
- njpw:{crew:[["To establish","TV Asahi commentary","The network supplies and pays the booth."],["To establish","Ring announcer",""]],shows:[["New Japan TV","TV Asahi","To establish"]]},
- cmll:{crew:[["To establish","Televisa commentary",""],["To establish","Arena México ring announcer",""]],shows:[["Viernes at Arena México","Televisa","To establish"]]},
+ ajpw:{crew:[
+  ["Kenji Wakabayashi","Play-by-play","Nippon TV's lead voice on All Japan since he took over from Takao Kuramochi in 1990."],
+  ["Akira Fukuzawa","Play-by-play","The younger Nippon TV announcer, on the All Japan broadcasts since April 1989."],
+  ["Kosuke Takeuchi","Color commentary","The wrestling magazine editor has been in the Nippon TV booth since 1978."],
+  ["Ryu Nakata","Ring announcer","Has announced for All Japan since the spring of 1980."],
+  ["To establish","Second ring announcer",""]],
+  shows:[["All Japan Pro Wrestling","Nippon TV","Kenji Wakabayashi or Akira Fukuzawa, with Kosuke Takeuchi"]]},
+ njpw:{crew:[
+  ["Yoshinari Tsuji","Play-by-play","TV Asahi's lead voice on World Pro Wrestling."],
+  ["Kero Tanaka","Ring announcer","Hidekazu Tanaka has introduced New Japan's wrestlers since August 1980."],
+  ["To establish","Color commentary","The network supplies and pays the booth."]],
+  shows:[["World Pro Wrestling","TV Asahi","Yoshinari Tsuji"]]},
+ cmll:{crew:[
+  ["Alfonso Morales","Play-by-play","The Doctor is the steady voice of lucha libre on Televisa."],
+  ["Arturo Rivera","Commentary","El Rudo joined the lucha booth in 1990 and makes no secret of whose side he's on."],
+  ["Miguel Linares","Commentary","Part of the booth alongside Morales."],
+  ["Raúl Sarmiento","Commentary","Part of the booth alongside Morales."],
+  ["To establish","Arena México ring announcer",""]],
+  shows:[["Viernes at Arena México","Televisa","Alfonso Morales & Arturo Rivera, with Miguel Linares and Raúl Sarmiento"]]},
  asw:{crew:[["To establish","MC and ring announcer",""]],shows:[]},
- twa:{crew:[["To establish","Commentary",""],["To establish","Ring announcer",""]],shows:[]},
- fmw:{crew:[["To establish","Ring announcer",""]],shows:[]},
+ twa:{crew:[["Tod Gordon","Ring announcer","The TWA's money partner also handles the ring introductions."],["To establish","Commentary",""]],shows:[]},
+ fmw:{crew:[["Shoichi Arai","Ring announcer","Has been FMW's ring announcer since the promotion opened in 1989."]],shows:[]},
  pp:{crew:[["To establish","Commentary",""],["To establish","Ring announcer",""]],shows:[]}
 };
