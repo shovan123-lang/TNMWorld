@@ -1,0 +1,13 @@
+{
+ "_about": "Roster spellings the Draw Index has to read as the site's own name. '*' applies to every promotion; a promotion folder name (WORLD, ALL1 ...) applies there only. One person under two names goes in SAME_PERSON (data/world.js) instead.",
+ "*": {
+  "Keji Mutoh": "Keiji Mutoh",
+  "Rasta the Voodoo Mon": "Rasta the Voodoo Man",
+  "Terrance Taylor": "Terry Taylor",
+  "Scotty Anthony": "Scott Anthony",
+  "Boris Gogichashivili": "Boris Gogichashvili"
+ },
+ "WORLD": {"Kendo Nagasaki": "Kendo Nagasaki (SWS)"},
+ "ALL1": {"Kendo Nagasaki (UK)": "Kendo Nagasaki"},
+ "_card_only": [["The Love Machine", "cmll"]]
+}

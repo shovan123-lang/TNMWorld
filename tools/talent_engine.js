@@ -32,6 +32,8 @@ function build(P,E,opts){
   // opts.same: {gimmick: main name}. A gimmick is the same person, so it maps to the main name's file
   // and its tokens ("Muta") still find him on that promotion's cards.
   const SAME=opts.same||{};
+  // opts.sameIn: {promotion: {name: who that is there}}, for two people who share a name
+  const SAME_IN={};for(const [k,o] of Object.entries(opts.sameIn||{}))SAME_IN[k]=Object.fromEntries(Object.entries(o).map(([a,b])=>[norm(a),b]));
   for(const [a,m] of Object.entries(SAME)){canon.set(norm(m),canon.get(norm(m))||m);canon.set(norm(a),canon.get(norm(m)));}
   for(const k of ORDER){const p=P[k];if(!p||!p.roster)continue;byPromoTok[k]={};
     for(const [n0,note] of p.roster){
@@ -60,6 +62,7 @@ function build(P,E,opts){
   function seenTok(k){if(seenTokC[k])return seenTokC[k];const o={};for(const n of (seen[k]||[]))for(const t of toks(n))(o[t]=o[t]||new Set()).add(n);return seenTokC[k]=o;}
   function resolveOne(str,k,wholeOnly){
     const s=norm(str.replace(/\(.*?\)/g,''));if(!s)return [];
+    const here=SAME_IN[k]&&SAME_IN[k][s];if(here)return people.has(here)?[here]:[];   // opts.sameIn
     if(exact.has(s))return [exact.get(s)];
     const st=s.replace(/^the /,'');
     if(teamIdx.has(s)||teamIdx.has(st))return (teamIdx.get(s)||teamIdx.get(st)).filter(n=>people.has(n));
@@ -104,6 +107,8 @@ function build(P,E,opts){
     }
     return {names:[...new Set(names)],raw};
   }
+  // One-man TEAMS entries are nicknames ("OMG": One Man Gang)
+  const nick=new Map();for(const [t,ms] of teamIdx)if(ms.length===1)nick.set(ms[0],[...(nick.get(ms[0])||[]),t]);
   function outcome(sides,res){
     if(!res)return null;
     if(DRAW.test(res))return {draw:true};
@@ -111,6 +116,7 @@ function build(P,E,opts){
     sides.forEach((sd,i)=>{
       const keys=new Set();sd.names.forEach(n=>{keys.add(norm(n));toks(n).forEach(t=>keys.add(t))});
       sd.raw.forEach(x=>{const nx=norm(x.replace(/\(.*?\)/g,''));if(nx.length>=3)keys.add(nx);toks(x).forEach(t=>keys.add(t));const lw=nx.split(' ').pop();if(lw&&lw.length>=3&&!['the','and','jr','sr','ii'].includes(lw))keys.add(lw)});
+      sd.names.forEach(n=>(nick.get(n)||[]).forEach(x=>keys.add(x)));   // results say "OMG", "JYD", "Taker"
       sd.names.forEach(n=>{const lw=norm(n).split(' ').pop();if(lw&&lw.length>=3&&!['jr','sr','ii','iii'].includes(lw))keys.add(lw)});
       for(const key of keys){const re=new RegExp('(^|[^a-z0-9])'+key.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'(?:s|es)?(?=[^a-z0-9]|$)');const m=re.exec(r);
         if(m){const pos=m.index+m[1].length;if(!best||pos<best.pos||(pos===best.pos&&key.length>best.len))best={pos,len:key.length+(m[0].length-m[1].length-key.length),side:i};}}
@@ -124,7 +130,7 @@ function build(P,E,opts){
   for(const n of people.keys())files.set(n,{name:n,promos:new Set(people.get(n).promos),notes:people.get(n).notes,run:[],booked:[],w:0,l:0,d:0,u:0});
   const airLater=(m,e)=>{const x=/^Ep\s*\d+\s*\((\d{1,2})\/(\d{1,2})\)/i.exec(m[0]);if(!x)return false;const d=e.d.slice(0,4)+'-'+String(x[1]).padStart(2,'0')+'-'+String(x[2]).padStart(2,'0');return world&&d>world;};
   for(const e of E){for(const m of (e.m||[])){
-    if(!m||!m[0]||SKIP.test(m[0]))continue;
+    if(!m||!m[0]||SKIP.test(m[0])||/^segment\b/i.test(m[1]||''))continue;
     const sd=sidesOf(m[0]);if(!sd)continue;
     const sides=sd.map(s=>membersOf(s,e.p));
     if(opts.unres)sides.forEach((s,i)=>{if(!s.names.length)opts.unres[sd[i]]=(opts.unres[sd[i]]||0)+1});
