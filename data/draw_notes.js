@@ -4,6 +4,32 @@
    title, text. Sections: rise (on the rise), cool (cooling off / lower than the name), watch (ones to watch).
    The numbers on the page (ranks, parts, risers and fallers) come from data/draws.js on their own. */
 const DRAW_NOTES = {
+  "1991-08-12": {
+    title: "Mutoh Is Number One, and the G1 Did It",
+    dek: "Four G1 Climax cards drew 45,500 fans and $1.71 million, and New Japan has two of the top three. Keiji Mutoh leads, Shawn Michaels is second, and Masahiro Chono, who beat Mutoh in the final, goes from 27th to third. Satánico makes the jump of the week.",
+    paras: [
+      "Keiji Mutoh is the new number one at 89.6, up from 11th. He won B Block, went 30 minutes with Shinya Hashimoto on Saturday and submitted to Masahiro Chono's STF in Sunday's final (****1/4). He lost the tournament, but nobody else is this well known on two continents: his work as the Great Muta in WCW counts along with his New Japan matches, and he has the best television score in the world. Chono won the G1 and is third at 87.2, up from 27th. Shawn Michaels is between them after a week of winning on every card he worked.",
+      "Correction: this edition replaces the one first published, which had Chono first and Mutoh third. Some matches had been left off wrestlers' records because the cards list them by a surname, a team name or a second ring name. Every edition back to July 24 has been recounted, and the charts and the weekly moves on this page use the corrected numbers."
+    ],
+    rise: [
+      {n: "Keiji Mutoh", title: "The best-known man in the business", text: "Mutoh beat Tatsumi Fujinami in Nagoya (****) and Scott Norton at Sumo Hall (***3/4), drew with Hashimoto to win his block, and lost a 24-minute final. The last three nights drew 11,500 and $460,000 each."},
+      {n: "Masahiro Chono", title: "The first G1 champion", text: "Chono made Bam Bam Bigelow, IWGP champion Riki Choshu and Mutoh submit to the STF, and went 30 minutes with Sting in between. He headlined all three Sumo Hall nights, and he's 24 places higher than a week ago."},
+      {n: "Satanico", title: "The jump of the week", text: "Satánico goes from 122nd to fourth. He lost the ***** six-man in Friday's main event at Arena México, in front of 15,500 paying $209,250, then won a ****1/4 trios match on Sunday. The crowds are as loud for him as for anyone in Mexico."},
+      {n: "Tracy Smothers", title: "WCW's hardest-working man", text: "Smothers pinned Terrance Taylor in Myrtle Beach (****1/4), took the tag champions to 14 minutes in Charlotte (****1/4) and pinned Butch Reed on Saturday Night. The houses were tiny, but he goes from 32nd to 11th."},
+      {n: "Sting", title: "Undefeated and gone home", text: "Sting went through the G1 without losing: a double count-out with Choshu, a win over Bigelow and a 30-minute draw with Chono. He goes from 115th to 36th."}
+    ],
+    cool: [
+      {n: "Paul Orndorff", title: "Good matches, empty buildings", text: "Orndorff defended the TV title three times, including ****1/2 with Rick Steiner, but in front of 1,000, 980 and 1,800 people. He drops from first to fifth."},
+      {n: "Marty Jannetty", title: "One match while his partner had three", text: "Jannetty's only new match was the tag with Shane Douglas in Yokohama (****1/4, 10,500 fans). Michaels won three times in the States without him. Marty goes from second to 14th."},
+      {n: "The Undertaker", title: "Short nights, small houses", text: "The Undertaker beat Hercules, Koko B. Ware and the Brooklyn Brawler with the Tombstone in about seven minutes or less each. The biggest of those houses was 6,500 in Los Angeles. He falls from eighth to 24th."},
+      {n: "Vampiro Canadiense", title: "Missing since the haircut", text: "Vampiro hasn't been on a card this month, and what he earned at Verano de Escándalo is fading. He drops from 89th to 169th."}
+    ],
+    watch: [
+      {n: "Shinya Hashimoto", title: "Next in line at New Japan", text: "Hashimoto drew with Mutoh over 30 minutes and pinned Kokina the next night to keep the IWGP tag titles. He's 28th, up from 56th."},
+      {n: "Bushwhacker Luke", title: "Losing every night, and louder every night", text: "Luke lost in Rockford, Los Angeles, Albuquerque and Cedar Rapids, and still goes from 178th to 58th. The crowds are with him even when the result isn't."},
+      {n: "Tarzan Goto", title: "FMW is back Saturday", text: "FMW hasn't run since 8/4, and Goto slid from 120th to 198th while it was dark. The Tosu festival on 8/17 is his first chance to get it back."}
+    ]
+  },
   "1991-08-05": {
     title: "Orndorff Is Number One",
     dek: "Paul Orndorff won the TV title and took the top spot the week WCW's houses fell apart. The WWF's Rockers and Beverly Brothers jump into the top 11, Choshu rides Sumo Hall to sixth, and Konnan slips to seventh without doing much wrong.",

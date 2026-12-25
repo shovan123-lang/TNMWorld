@@ -88,6 +88,33 @@ def find(folder, name):
     return None
 
 
+def load_names():
+    """Site names for the roster's spellings. tools/draw_names.json fixes
+    spellings; SAME_PERSON in data/world.js folds a second ring name into the
+    man's own row (Great Muta -> Keiji Mutoh), as on his Talent File.
+    Returns f(name, promotion folder) -> site name."""
+    import json
+    here = os.path.dirname(os.path.abspath(__file__))
+    fix = json.load(open(os.path.join(here, "draw_names.json"),
+                         encoding="utf-8"))
+    same = {}
+    wp = os.path.join(here, "..", "data", "world.js")
+    if os.path.exists(wp):
+        m = re.search(r"^const SAME_PERSON\s*=\s*(\{.*?\});",
+                      open(wp, encoding="utf-8").read(), re.M)
+        if m:
+            same = json.loads(m.group(1))
+    table = lambda d: {norm(k): v for k, v in d.items()}
+    every, main = table(fix["*"]), table(same)
+    local = {k: table(v) for k, v in fix.items() if isinstance(v, dict)}
+
+    def site_name(name, promo=""):
+        n = local.get(promo.upper(), {}).get(norm(name), name)
+        n = every.get(norm(n), n)
+        return main.get(norm(n), n)
+    return site_name
+
+
 def norm(name):
     s = unicodedata.normalize("NFD", name)
     s = "".join(c for c in s if not unicodedata.combining(c))
@@ -401,8 +428,7 @@ def write_js(ranked, path, date):
 def rank(tnm_dir, dumps=None, draws_csv=None, out="draw_index.csv",
          js=None, date="", stars_csv=None, extra_csv=None):
     master = read_master(tnm_dir)
-    draws = read_draws(draws_csv)
-    xdata = read_extra(extra_csv)
+    site_name = load_names()
 
     # Pass 1: gather per-promotion rows for hired wrestlers.
     rows = []  # one per wrestler per promotion
@@ -430,12 +456,21 @@ def rank(tnm_dir, dumps=None, draws_csv=None, out="draw_index.csv",
                      if x is not None]
             mrec = master[w["num"] - 1] if w["num"] <= len(master) else {}
             rows.append({
-                "promo": promo, **w,
+                "promo": promo, **w, "name": site_name(w["name"], promo),
                 "charisma": mrec.get("charisma"),
                 "workrate": mrec.get("workrate"),
                 "heat_score": statistics.mean(parts) if parts else None,
                 "push_score": push_s.get(w["num"]),
             })
+
+    build(rows, dumps, draws_csv, out, js, date, stars_csv, extra_csv)
+
+
+def build(rows, dumps=None, draws_csv=None, out="draw_index.csv", js=None,
+          date="", stars_csv=None, extra_csv=None):
+    """Score and write the index from the per-promotion rows of pass 1."""
+    draws = read_draws(draws_csv)
+    xdata = read_extra(extra_csv)
 
     # Pass 2: combine into one world record per wrestler.
     world = {}
@@ -443,7 +478,8 @@ def rank(tnm_dir, dumps=None, draws_csv=None, out="draw_index.csv",
         key = norm(r["name"])
         rec = world.setdefault(key, {"name": r["name"], "promos": [],
                                      "heat": [], "rows": []})
-        rec["promos"].append(r["promo"])
+        if r["promo"] not in rec["promos"]:
+            rec["promos"].append(r["promo"])
         rec["rows"].append(r)
         if r["heat_score"] is not None:
             rec["heat"].append(r["heat_score"])
@@ -539,9 +575,24 @@ def rank(tnm_dir, dumps=None, draws_csv=None, out="draw_index.csv",
             ])
 
     report(ranked)
+    name_check(world, draws, star_data, xdata)
     print(f"\nWrote {out} ({len(ranked)} wrestlers)")
     if js:
         write_js(ranked, js, date)
+
+
+def name_check(world, draws, stars, xdata):
+    """A roster name that isn't spelled like the site's gets no TV, record,
+    gates or match ratings, and he ranks far too low. List every one."""
+    if not xdata:
+        return
+    lost = sorted(r["name"] for k, r in world.items() if k not in xdata)
+    busy = sorted(k for k, x in xdata.items() if k not in world
+                  and x["worked"] and (k in draws or len(stars.get(k, [])) > 2))
+    print("\nNAME CHECK (fix in tools/draw_names.json or SAME_PERSON)")
+    print("  on a roster, no Talent File: " + (", ".join(lost) or "none"))
+    print("  worked cards, not on any roster (left, or misspelled): "
+          + (", ".join(busy) or "none"))
 
 
 def report(ranked):

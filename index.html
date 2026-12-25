@@ -898,11 +898,11 @@ table.tf-reigns tr.now td{background:color-mix(in srgb,#b8862b 10%,transparent)}
 const P={}, E=[], ARTICLES={}, CONTRACTS={}, FINANCE={}, SITES={}, BANNER_SVG={};
 </script>
 <script src="data/titles.js?v=63308862"></script>
-<script src="data/world.js?v=8b766c00"></script>
+<script src="data/world.js?v=15183436"></script>
 <script src="data/broadcast.js?v=7c240f48"></script>
 <script src="data/around.js?v=4c89bd90"></script>
 <script src="data/births.js?v=0f4fbffa"></script>
-<script src="tools/talent_engine.js?v=61bf1489"></script>
+<script src="tools/talent_engine.js?v=f497afe9"></script>
 <script src="data/wcw.js?v=7a4e8095"></script>
 <script src="data/wwf.js?v=c465630f"></script>
 <script src="data/uswa.js?v=9d581863"></script>
@@ -920,8 +920,8 @@ const P={}, E=[], ARTICLES={}, CONTRACTS={}, FINANCE={}, SITES={}, BANNER_SVG={}
 <script src="data/apuestas.js?v=524b7ab1"></script>
 <script src="data/tournaments.js?v=198c2450"></script>
 <script src="data/ratings.js?v=4d50c7bf"></script>
-<script src="data/draw_notes.js?v=15d8c6ab"></script>
-<script src="data/draws.js?v=d779cda0"></script>
+<script src="data/draw_notes.js?v=4f83b3b1"></script>
+<script src="data/draws.js?v=15dc869b"></script>
 <script src="data/rankings.js?v=ffacc1f4"></script>
 <script src="data/photos.js?v=086d2aee"></script>
 <script>
@@ -1224,7 +1224,7 @@ const tfFA=f=>f&&f.fa!=null?`<span class="pc" style="--c:var(--mute)" title="Fre
 function tfAll(){
   if(_TF) return _TF;
   const extra=TalentEngine.extras(P,typeof CONTRACTS!=='undefined'?CONTRACTS:{},typeof TALENT_EXTRA!=='undefined'?TALENT_EXTRA:[],ORDER,typeof FREE_AGENTS!=='undefined'?FREE_AGENTS:[]);
-  const built=TalentEngine.build(P,(typeof HIST!=='undefined'?HIST:[]).concat(E),{order:ORDER,past:pastE,world:WORLD_DATE,teams:typeof TEAMS!=='undefined'?TEAMS:{},extra,same:TF_SAME});
+  const built=TalentEngine.build(P,(typeof HIST!=='undefined'?HIST:[]).concat(E),{order:ORDER,past:pastE,world:WORLD_DATE,teams:typeof TEAMS!=='undefined'?TEAMS:{},extra,same:TF_SAME,sameIn:typeof SAME_IN!=='undefined'?SAME_IN:{}});
   const byName=new Map(), list=[];
   for(const x of built.values()){
     const cur=TFILES.find(f=>f.name===x.name);
@@ -1836,7 +1836,7 @@ function viewDraws(){
     return d>0?`<span class="di-chg" style="color:var(--green,#2e7d32)">▲ ${d}</span>`:d<0?`<span class="di-chg" style="color:var(--red)">▼ ${-d}</span>`:'<span class="di-chg mute">–</span>';};
   const PARTS=[['b','Gate','Box office'],['t','TV','TV'],['c','Crowd','Crowd'],['s','Star','Star power'],['r','Ring','Ring']].filter(([k])=>k!=='t'||rows.some(r=>r.t!=null));
   const bars=r=>`<div class="di-parts">${PARTS.map(([k,l,t])=>`<div class="di-part" title="${t}: ${r[k]==null?'no record yet':r[k]}">${l}<i>${r[k]!=null?`<b style="width:${r[k]}%"></b>`:''}</i></div>`).join('')}</div>`;
-  const ed=Object.keys(typeof DRAW_NOTES!=='undefined'?DRAW_NOTES:{}).filter(d=>d<=WORLD_DATE).sort().pop(), N=ed?DRAW_NOTES[ed]:null;
+  const ed=Object.keys(typeof DRAW_NOTES!=='undefined'?DRAW_NOTES:{}).filter(d=>d<=WORLD_DATE).sort().pop(), N=ed===DRAWS.world?DRAW_NOTES[ed]:null;   // only this edition's write-up: an older one would contradict the table
   const noteCards=list=>`<div class="di-notes">${(list||[]).map(x=>{const k=tfNorm(x.n), r=DRAWS.rows[k], f=byKey.get(k);
     return `<div class="di-note"><div class="who">${f?`<a href="#file/${f.slug}">${esc(x.n)}</a>`:esc(x.n)}${r?` · #${r.rank} · ${r.idx.toFixed(1)}`:''}</div><h4>${esc(x.title)}</h4><p>${esc(x.text)}</p></div>`}).join('')}</div>`;
   // movers against the previous edition

@@ -16,16 +16,8 @@
 //           Budokan / Sumo Hall / Tokyo Dome cards) count the same way; see BIG_SIZE below.
 //   ppv_on  the PPV or big show that gives most of it
 // Usage: node tools/draw_extra.js > extra.csv
-const fs = require('fs'), vm = require('vm'), path = require('path');
-const ROOT = path.join(__dirname, '..');
-const ctx = {P: {}, E: [], ARTICLES: {}, CONTRACTS: {}, FINANCE: {}, SITES: {}, BANNER_SVG: {}, console}; vm.createContext(ctx);
-for (const f of fs.readdirSync(path.join(ROOT, 'data'))) if (f.endsWith('.js'))
-  vm.runInContext(fs.readFileSync(path.join(ROOT, 'data', f), 'utf8').replace(/^const (\w+)\s*=/mg, 'globalThis.$1 ='), ctx);
-vm.runInContext(fs.readFileSync(path.join(__dirname, 'talent_engine.js'), 'utf8'), ctx);
-const W = ctx.WORLD_DATE, P = ctx.P, TEAMS = ctx.TEAMS || {};
-const past = e => e.ran ? true : (P[e.p] && P[e.p].asOf ? e.d <= P[e.p].asOf : e.d < W);
-const extra = ctx.TalentEngine.extras(P, ctx.CONTRACTS, ctx.TALENT_EXTRA || [], Object.keys(P));
-const files = ctx.TalentEngine.build(P, (ctx.HIST || []).concat(ctx.E), {past, world: W, teams: TEAMS, extra});
+const {load} = require('./draw_people.js');
+const {ctx, files, past, canon, W, P} = load(), TEAMS = ctx.TEAMS || {};
 const T = ctx.tvRatings({P, E: ctx.E, CONTRACTS: ctx.CONTRACTS, FINANCE: ctx.FINANCE, TEAMS, WORLD_DATE: W, HIST: [], DRAWS: null});
 
 const REACH = {nielsen: 1.0, vr: 0.9, mx: 0.9, local: 0.5};
@@ -46,7 +38,7 @@ for (const ep of T.eps) {
 const holders = {};
 for (const k in P) for (const t of (P[k].titles || [])) {
   const h = String(t[1] || ''); if (!h || /vacant|to establish/i.test(h)) continue;
-  for (const n of (TEAMS[h] || h.split(/\s*&\s*/))) holders[norm(n)] = (holders[norm(n)] || 0) + 1;
+  for (const n of (TEAMS[h] || h.split(/\s*&\s*/))) {const c = norm(canon(n)); holders[c] = (holders[c] || 0) + 1;};
 }
 // surnames nobody else shares
 const lastBy = {};
