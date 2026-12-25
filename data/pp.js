@@ -74,3 +74,6 @@ for(const [d,id,name] of C){
   newestFirst?L.unshift([label,id]):L.push([label,id]);
 }})();
 /* archive-auto:end */
+
+/* 2026-12-25 (8/17 advance): the Lightning Kid's CMLL date 8/17. */
+FINANCE.pp.other.push({"d": "1991-08-17", "stream": "Talent loan fees", "amt": 100, "note": "Lightning Kid, CMLL Arena México (National Lightweight title match)"});

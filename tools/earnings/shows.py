@@ -358,6 +358,20 @@ SHOWS+=[
   people=["Ace Steel","Tony DeVito","Devon Hughes","Brian Armstrong","Glenn Gilbertti","Simon Diamond","Johnny B. Badd","Judge Dread",
    "Leatherface","Paul Bearer","Bart Gunn","Mike Awesome","Buzz Sawyer","Lance Storm","Tatanka","Brad Armstrong","Bobby Duncum Jr.",
    "Chris Jericho","Michael Modest","Bill Watts","Rocky Johnson"]),
+ dict(p="cmll",d="1991-08-16",show="Mexico City · Viernes Espectacular, Televisa taping (Arena México)",mult=1,gate=189000,logged=12100,  # 14,000 at $13.50 (estimate); Satánico paid for the main event angle
+  people=["Mascarita Sagrada","Octagoncito","Misteriosito","Espectrito","Piratita Morgan","Pequeño Cobarde",
+   "Toshiyo Yamada","Xóchitl Hamada","Pantera Sureña","La Diabólica","Cien Caras","Brazo De Oro",
+   "Eddie Guerrero","Chavo Guerrero","Fuerza Guerrera","Blue Panther","Negro Casas","Felino",
+   "Ángel Azteca","Volador","Ultimo Dragón","Sangre Chicana","Jerry Estrada","Pierroth Jr",
+   "Vampiro Canadiense","Art Barr","Black Magic","Konnan","Atlantis","Rayo De Jalisco Jr","Satánico"]),
+ dict(p="cmll",d="1991-08-17",show="Mexico City · Sábados (Arena México)",mult=1,gate=94500,logged=12885,  # 10,500 at $9 (estimate)
+  people=["Xóchitl Hamada","Lady Apache","La Diabólica","Neftaly",*BRAZOS,"Espectro Jr","Jaque Mate","Javier Cruz",
+   "Ultimo Dragón","Ángel Azteca","Pierroth Jr","Jerry Estrada","Chavo Guerrero",
+   "Negro Casas","Volador","Felino","Fuerza Guerrera","The Lightning Kid","Atlantis",
+   "Blue Panther","Rayo De Jalisco Jr","Satánico","Vampiro Canadiense","Art Barr","Black Magic"],
+  extra={"Jushin Liger":2835},extra_label="guest fee, 3% of the $94,500 gate"),
+ dict(p="gwf",d="1991-08-16",show="ESPN · Major League Wrestling Ep 15 (taped 8/9, Dallas Sportatorium)",mult=1,gate=0,logged=1075,  # air slot, no gate; Sherri, Somers and Perez's taped inserts not paid
+  people=["Rasta the Voodoo Man","The Zebra Kid","The Patriot","John Hawk","Rip Rogers"]),
 ]
 
 # ---- Salaried promotions (WWF, WCW): salary accrues day by day through the world date.
