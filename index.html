@@ -212,6 +212,9 @@ tr.big td{font-weight:700}
 .di-part i b{position:absolute;left:0;top:0;bottom:0;background:var(--ink)}
 .di-ppv{font-family:var(--cond);font-size:11px;font-weight:700;color:var(--red);white-space:nowrap;letter-spacing:.03em}
 .di-chg{font-family:var(--cond);font-weight:700;white-space:nowrap}
+@media(max-width:640px){.di-top table,.di-top tbody{display:block;min-width:0}.di-top thead{display:none}
+  .di-top tr{display:grid;grid-template-columns:30px minmax(0,1fr) auto 46px;align-items:start;padding:8px 0;border-bottom:1px solid var(--soft)}
+  .di-top td{border:0;padding:0 6px 0 0;min-width:0}.di-top td:nth-child(4){grid-column:2/-1;grid-row:2;padding:6px 0 0}.di-top td:nth-child(5){padding:0;text-align:right}}
 .di-notes{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px;margin:8px 0 18px}
 .di-note{border:2px solid var(--ink);background:var(--paper);padding:10px 12px}
 .di-note h4{font-family:var(--cond);font-size:18px;margin:2px 0 6px;line-height:1.15}
@@ -1866,7 +1869,7 @@ function viewDraws(){
   <ul>
    <li><b>Box office (30%).</b> When he's in the main event, how much money is in the building? Mostly the dollars themselves (a full Budokan or a $200,000 Arena México beats a sold-out bingo hall), and some of how the house compares with what that promotion usually does.</li>
    <li><b>Television (25%).</b> Every week he's on a television show, and how that episode rated. National TV counts most: TBS, USA Network and the syndicated shows in America, TV Asahi and Nippon TV in Japan, Televisa in Mexico. Regional TV counts half. Wrestling on the show counts in full; an interview, an angle or standing at ringside counts half. A wrestler nobody sees on TV can't be a star outside the building he works in.</li>
-   <li><b>Crowd (20%).</b> How loud the building gets when he comes through the curtain, as our correspondents report it, plus where he stands in his own promotion's rankings.</li>
+   <li><b>Crowd (20%).</b> How loud the building gets when he comes through the curtain, as our correspondents report it.</li>
    <li><b>Star power (15%).</b> Charisma and presence, momentum (fans rally behind a winner, and a man who keeps losing cools off), the gold around his waist, and the number of promotions he's actually working for.</li>
    <li><b>Ring (10%).</b> The average star rating of his last ten matches. Great matches keep a draw drawing, but they don't make anyone famous by themselves.</li>
   </ul>
