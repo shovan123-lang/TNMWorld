@@ -380,7 +380,7 @@ const FRONT = {
   "<b>Perro Aguayo in All Japan:</b> he joins the tour that opens 8/17. First opponent To establish.",
   "<b>Eddie vs. Austin, Loser Leaves Town:</b> Southern title against Eddie's career, Reunion 8/17. Eddie is off to All Japan after it either way.",
   "<b>Canterbury vs. Honky:</b> Canterbury put his boot through the guitar in Louisville. The cage is August 31.",
-  "<b>Bret's elbow:</b> about ten dates out. Bret vs. Kerry Iron Man II at Reunion 8/17 depends on it.",
+  "<b>Bret's elbow:</b> out 15 days, back 8/17. Bret vs. Kerry Iron Man II at Reunion 8/17 depends on it.",
   "<b>Toyoda and Tsuchiya:</b> Toyoda walked out on her partner in Tsu. A rematch for the title is being talked about for Tosu 8/17.",
   "<b>Sabu vs. the Sheik:</b> the referee stopped it when the fire came out. Uncle against nephew isn't finished.",
   "<b>Idol vs. Bigelow:</b> Bigelow wants a contract signed in Trenton 8/23. Idol's neck decides it.",

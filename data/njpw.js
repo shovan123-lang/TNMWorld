@@ -220,3 +220,8 @@ P.njpw.status = "CHONO WINS THE FIRST G1. Masahiro Chono made Keiji Mutoh tap to
 FINANCE.njpw.rows.push({"d": "1991-08-11", "show": "Tokyo, Ryogoku Kokugikan · G1 Climax Final", "cls": "big", "gate": 460000, "merch": 17250, "payroll": null, "note": "11,500 at $40 (sellout, estimate); merch $1.50 a head. Card ****. Chono wins the G1"});
 (FINANCE.njpw.other=FINANCE.njpw.other||[]).push({"d": "1991-08-11", "stream": "Programs & magazines", "amt": 11500, "est": 1, "note": "G1 Climax program, Kokugikan final: $1 a head x 11,500"});
 P.njpw.asOf = "1991-08-11";
+/* Injuries in days out and return dates (Sean, 1991-08-17 clock). Format: "INJ:<injury> (<where> m/d), out N days. Returns m/d/yyyy, City · <rest>". index.html adds the days left. */
+(function(){const s=(n,t)=>{const r=P.njpw.roster.find(x=>x[0]===n);if(r)r[1]=t;};
+s("Pegasus Kid","INJ:Neck (Hiroshima 7/14), out 42 days. Returns 8/25/1991");
+s("The Blue Blazer","INJ:Owen Hart tore his right biceps (WWF Rosemont 7/27), out 76 days. Returns 10/11/1991 · also WWF");
+})();

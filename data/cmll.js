@@ -296,3 +296,11 @@ E.forEach(e=>{if(e.p==="cmll"&&M[e.d]&&!e.ran&&!(e.m&&e.m.length)){e.m=M[e.d];e.
 FINANCE.cmll.other.push({"d": "1991-08-02", "stream": "Programs & magazines", "amt": 7000, "est": 1, "note": "Programs, Arena México: $0.50 a head x 14,000"});
 FINANCE.cmll.other.push({"d": "1991-08-09", "stream": "Programs & magazines", "amt": 7750, "est": 1, "note": "Programs, Arena México: $0.50 a head x 15,500"});
 FINANCE.cmll.other.push({"d": "1991-08-11", "stream": "Programs & magazines", "amt": 4750, "est": 1, "note": "Programs, Arena México: $0.50 a head x 9,500"});
+/* Injuries in days out and return dates (Sean, 1991-08-17 clock). Format: "INJ:<injury> (<where> m/d), out N days. Returns m/d/yyyy, City · <rest>". index.html adds the days left. */
+(function(){const s=(n,t)=>{const r=P.cmll.roster.find(x=>x[0]===n);if(r)r[1]=t;};
+s("El Dandy","INJ:Neck (Arena México 8/9, main event), out 124 days. Returns 12/11/1991 · 2–3 · Light Heavyweight Champion. Joined Los Infernales");
+s("El Hijo Del Santo","INJ:Torn left meniscus (Arena Coliseo 8/4), out 24 days. Returns 8/28/1991, Acapulco · 5–1 · Tag Champion. Also USWA. Tercias finalist");
+s("Lola González","INJ:Back (Arena México 8/9), out 21 days. Returns 8/30/1991 · 0–4–1 · Winless in July");
+s("Octagón","INJ:Elbow (Arena México 8/11), out 21 days. Returns 9/1/1991 · 4–0 · Made Masakre submit 7/21; wants his mask");
+s("The Blue Blazer","INJ:Owen Hart tore his right biceps (WWF Rosemont 7/27), out 76 days. Returns 10/11/1991 · Re-signed for 45 shows (Neza 7/28)");
+})();

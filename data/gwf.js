@@ -379,3 +379,9 @@ P.gwf.stories.unshift(["The Professional Is Filing His Nails", "The Patriot kept
 (function(){if(Array.isArray(P.gwf.desk))P.gwf.desk.unshift("MLW Ep 15 aired 8/16 (taped Dallas 8/9; 1/2*; 0.9 on ESPN; payroll $1,075). Patriot d. Hawk **3/4 (fifth defense). No injuries. The Dome taping 8/16 airs on Red Zone 8/18: Perez-Somers, then the North American title final with Garvin.");})();
 P.gwf.status = "SUNDAY, A CHAMPION. The Global Dome hosted the last two matches of the North American title tournament on 8/16, Al Perez against Doug Somers and the winner against Terry Garvin, and they air Sunday 8/18 on Red Zone. On MLW 8/16 the Patriot beat John Hawk for his fifth Television title defense while Rip Rogers filed his nails in the aisle. Jim Cornette still has the shoe box. Gary Young (concussion) is out until about 8/27.";
 P.gwf.asOf = "1991-08-16";
+/* Injuries in days out and return dates (Sean, 1991-08-17 clock). Format: "INJ:<injury> (<where> m/d), out N days. Returns m/d/yyyy, City · <rest>". index.html adds the days left. */
+(function(){const s=(n,t)=>{const r=P.gwf.roster.find(x=>x[0]===n);if(r)r[1]=t;};
+s("Gary Young","INJ:Concussion (MLW Ep. 12 8/13, vs. Somers), out 14 days. Returns 8/27/1991 · 52 cards left");
+s("Makhan Singh","INJ:Neck (TV Title semifinal, MLW Ep. 4 8/1), out 57 days. Returns 9/27/1991 · 52 cards left · The Cartel");
+s("Scott Anthony","INJ:Broken right wrist (after the bell vs. Adias, 8/2 taping), out 74 days. Returns 10/15/1991 · 52 cards left · The Cartel · released by the USWA 8/7");
+})();

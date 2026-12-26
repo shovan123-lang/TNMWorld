@@ -328,3 +328,7 @@ P.uswa.stories.unshift(["No, Sir. Nobody Did.", "Kevin Von Erich put Jeff Jarret
 P.uswa.status = "NO, SIR. NOBODY DID. In Evansville 8/14 (1,700, $13,600) Kevin Von Erich put Jeff Jarrett out with the Claw and wouldn't let go, and Terry Funk never told him to do it. Eddie Marlin signed Terri Power vs. Miss Texas for the first Women's title at the Anniversary Show 9/2, with Eric Embry barred from ringside. Stan Hansen put on the dog collar three days early. Next: Memphis TV on the morning of 8/17, then Echoes of Glory at the Reunion Arena that night: Bret and Kerry for an hour, Hansen and Spivey vs. Calculated Force in the dog collars, and Eddie Gilbert vs. Steve Austin, loser leaves town.";
 P.uswa.asOf = "1991-08-14";
 FINANCE.uswa.rows.push({"d": "1991-08-14", "show": "Evansville · Mid-South Showcase Ep 4 (TV taping)", "cls": "", "gate": 13600, "att": 1700, "merch": 850, "payroll": 4545, "note": "1,700 at $8, the projection (estimate; no Observer figure). Merch 50 cents a head; concessions 1,700 x $5 x 7% = $595. Payroll incl. local fees for Red Tyler and Alan Martin ($15 each). Card **1/2"});
+/* Injuries in days out and return dates (Sean, 1991-08-17 clock). Format: "INJ:<injury> (<where> m/d), out N days. Returns m/d/yyyy, City · <rest>". index.html adds the days left. */
+(function(){const s=(n,t)=>{const r=P.uswa.roster.find(x=>x[0]===n);if(r)r[1]=t;};
+s("Bret Hart","INJ:Right elbow (Dallas 8/2), out 15 days. Returns 8/17/1991, Reunion Arena");
+})();

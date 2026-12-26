@@ -184,3 +184,8 @@ for(const [d,id,name] of C){
   newestFirst?L.unshift([label,id]):L.push([label,id]);
 }})();
 /* archive-auto:end */
+/* Injuries in days out and return dates (Sean, 1991-08-17 clock). Format: "INJ:<injury> (<where> m/d), out N days. Returns m/d/yyyy, City · <rest>". index.html adds the days left. */
+(function(){const s=(n,t)=>{const r=P.fmw.roster.find(x=>x[0]===n);if(r)r[1]=t;};
+s("Grigory Verichev","INJ:Elbow (Haibara 7/30), out 26 days. Returns 8/25/1991 · Soviet team; 50 cards left");
+s("Eiji Ezaki","INJ:Neck (Fukui 7/31), out 30 days. Returns 8/30/1991 · Rookie; 50 cards left");
+})();
