@@ -530,4 +530,4 @@ const t=E.find(x=>x.p==="wcw"&&x.d==="1991-07-31"&&/Main Event/.test(x.type||"")
 const a=SITES.wcw.arch.find(x=>x[0]==="WCW Main Event");if(a&&!a[1].some(l=>l[1]==="WCW_ME_910818"))a[1].push(["Ep 4 · 8.18 (taped New Orleans 7.31)","WCW_ME_910818"]);})();
 
 /* 2026-12-26: WorldWide Ep 4 (aired 8/16, taped San Diego 7/24) is on the archive. */
-(function(){const e=E.find(x=>x.p==="wcw"&&x.d==="1991-08-16"&&/WorldWide, Ep 4/i.test(x.type||"")),a=SITES.wcw.arch.find(x=>x[0]==="WCW Worldwide");if(!e||!a||e.link)return;e.link="WCW_WO-3";if(!a[1].some(x=>x[1]==="WCW_WO-3"))a[1].push(["Ep 4 · 8.16 (taped San Diego 7.24)","WCW_WO-3"]);})();
+(function(){const e=E.find(x=>x.p==="wcw"&&x.d==="1991-08-16"&&/WorldWide, Ep 4/i.test(x.type||"")),a=SITES.wcw.arch.find(x=>x[0]==="WCW Worldwide");if(!e||!a||e.link)return;e.link="WCW_WO-3";e.type+=" (taped San Diego 7/24)";if(!a[1].some(x=>x[1]==="WCW_WO-3"))a[1].push(["Ep 4 · 8.16 (taped San Diego 7.24)","WCW_WO-3"]);})();
