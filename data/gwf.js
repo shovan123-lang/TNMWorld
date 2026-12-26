@@ -406,3 +406,8 @@ P.gwf.asOf = "1991-08-18";
 FINANCE.gwf.rows.push({"d": "1991-08-16", "show": "Dallas, TX · Global Dome TV taping, Week 4 (Dallas Sportatorium)", "cls": "TV taping", "gate": 13300, "merch": 950, "att": 1900, "payroll": 2525, "note": "1,900 at $7 (estimate); merch 50 cents a head. Tryout pay of $150 each for Universo 2000 and Joe Malenko. Card *"});
 FINANCE.gwf.rows.push({"d": "1991-08-17", "show": "Ada, OK · House show (Kerr Activities Center)", "cls": "", "gate": 5600, "att": 700, "merch": 350, "payroll": 4288, "note": "700 at $8 (estimate); merch 50 cents a head. Card *"});
 (function(){const a=SITES.gwf.arch.find(x=>x[0]==="GWF Red Zone");if(a&&!a[1].some(x=>x[1]==="GWF_RZ_910818"))a[1].push(["Ep 4 · 8.18 (taped Dallas 8.16)","GWF_RZ_910818"]);})();
+
+/* 2026-12-26: the 8/16 Dome card is on the archive as its own page; the 8/18 Red Zone entry keeps the episode page. */
+(function(){const t=SITES.gwf.arch.find(x=>x[0]==="TV Tapings"),r=t&&t[1].find(x=>x[0]==="Syndication · 8.18");if(!r)return;r[0]="Dallas, TX · Dallas Sportatorium (Global Dome) · 8.16";const e=E.find(x=>x.p==="gwf"&&x.d==="1991-08-16"&&/TV taping, Week 4/.test(x.type||""));if(e)e.link=r[1];})();
+/* 2026-12-26: MLW Ep 15 was listed twice on 8/16 (old schedule row plus the results). Keep the results, with the archive link. */
+(function(){const p=E.findIndex(x=>x.p==="gwf"&&x.d==="1991-08-16"&&/Ep 15/.test(x.type||"")&&!x.ran),r=E.find(x=>x.p==="gwf"&&x.d==="1991-08-16"&&/Ep 15/.test(x.type||"")&&x.ran);if(p<0||!r)return;r.link=r.link||E[p].link;E.splice(p,1);})();

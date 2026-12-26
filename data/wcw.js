@@ -528,3 +528,6 @@ FINANCE.wcw.rows.push({"d": "1991-08-17", "show": "Chicago, IL · Saturday Night
 "n":["Tony Schiavone hosts from the arena floor; Gordon Solie at the WNN desk. Matches taped 7/31 in New Orleans (crowd counted on the taping). Highlights from Saturday Night Chicago. Next week: the Freebirds vs. the Junk Yard Dog & Joey Maggs, and Simmons & El Gigante vs. Luger & Hughes."]});delete e.plan;}
 const t=E.find(x=>x.p==="wcw"&&x.d==="1991-07-31"&&/Main Event/.test(x.type||""));if(t)t.m.forEach(r=>{if(/airs 8\/18\): Paul Orndorff/.test(r[0])){r[1]="Orndorff (piledriver), 8:46";r[2]="*1/4";}if(/airs 8\/18\): Lex Luger/.test(r[0])){r[1]="Luger (roll-up, feet on the ropes), 14:07. Race interfered";r[2]="****";}});
 const a=SITES.wcw.arch.find(x=>x[0]==="WCW Main Event");if(a&&!a[1].some(l=>l[1]==="WCW_ME_910818"))a[1].push(["Ep 4 · 8.18 (taped New Orleans 7.31)","WCW_ME_910818"]);})();
+
+/* 2026-12-26: WorldWide Ep 4 (aired 8/16, taped San Diego 7/24) is on the archive. */
+(function(){const e=E.find(x=>x.p==="wcw"&&x.d==="1991-08-16"&&/WorldWide, Ep 4/i.test(x.type||"")),a=SITES.wcw.arch.find(x=>x[0]==="WCW Worldwide");if(!e||!a||e.link)return;e.link="WCW_WO-3";if(!a[1].some(x=>x[1]==="WCW_WO-3"))a[1].push(["Ep 4 · 8.16 (taped San Diego 7.24)","WCW_WO-3"]);})();
