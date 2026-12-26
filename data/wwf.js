@@ -562,3 +562,39 @@ s("Owen Hart","INJ:Torn right biceps (Rosemont 7/27), out 76 days. Returns 10/11
 s("The Ultimate Warrior","INJ:Neck (WrestleFest 7/14), out 40 days. Returns 8/23/1991");
 s("Ricky Steamboat","INJ:Right knee surgery, torn ACL (7/5), out 259 days. Returns 3/20/1992");
 })();
+/* WWF second-crew house shows, October to December 1991, from the WWF booking sheet. Skips any date and city already listed. */
+[
+["1991-10-06", "Toledo, OH", "Sports Arena", "House show"],
+["1991-10-19", "Landover, MD", "Capital Centre", "House show"],
+["1991-10-23", "Beaumont, TX", "To establish", "House show"],
+["1991-10-24", "Tucson, AZ", "Tucson Convention Center", "House show"],
+["1991-10-26", "Dallas, TX", "Reunion Arena", "House show"],
+["1991-10-27", "Montreal, Quebec", "Forum", "House show"],
+["1991-10-28", "Portland, ME", "Cumberland County Civic Center", "House show"],
+["1991-11-01", "Las Vegas, NV", "To establish", "House show"],
+["1991-11-03", "Champaign, IL", "Assembly Hall", "House show"],
+["1991-11-04", "Salt Lake City, UT", "Salt Palace", "House show"],
+["1991-11-14", "Providence, RI", "Civic Center", "House show"],
+["1991-11-15", "Hershey, PA", "Hersheypark Arena", "House show"],
+["1991-11-16", "Anaheim, CA", "Convention Center", "House show"],
+["1991-11-16", "Landover, MD", "Capital Centre", "House show"],
+["1991-11-16", "Allentown, PA", "To establish", "House show"],
+["1991-11-17", "Syracuse, NY", "Onondaga War Memorial", "House show"],
+["1991-11-17", "Albany, NY", "Knickerbocker Arena", "House show"],
+["1991-11-22", "Orlando, FL", "Arena", "House show"],
+["1991-11-24", "West Palm Beach, FL", "Auditorium", "House show"],
+["1991-11-28", "Winnipeg, Manitoba", "Winnipeg Arena", "House show"],
+["1991-11-30", "Philadelphia, PA", "Spectrum", "Premier house show (Spectrum, matinee)"],
+["1991-11-30", "London, Ontario", "London Gardens", "House show"],
+["1991-12-06", "Houston, TX", "Summit", "House show"],
+["1991-12-07", "Denver, CO", "Coliseum", "House show"],
+["1991-12-08", "Cape Girardeau, MO", "Show Me Center", "House show"],
+["1991-12-08", "Los Angeles, CA", "Sports Arena", "House show"],
+["1991-12-08", "Sacramento, CA", "Arco Arena", "House show"],
+["1991-12-14", "Boston, MA", "Boston Garden", "House show"],
+["1991-12-26", "Niagara Falls", "To establish", "House show"],
+["1991-12-26", "Landover, MD", "Capital Centre", "House show"],
+["1991-12-26", "Hershey, PA", "Hersheypark Arena", "House show"],
+["1991-12-28", "Cleveland, OH", "To establish", "House show"],
+["1991-12-29", "Auburn Hills, MI", "The Palace", "House show"]
+].forEach(([d,city,venue,type])=>{if(!E.some(e=>e.p==="wwf"&&e.d===d&&e.city===city))E.push({d,p:"wwf",city,venue,type});});
