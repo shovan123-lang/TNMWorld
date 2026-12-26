@@ -82,3 +82,6 @@ FINANCE.pp.other.push({"d": "1991-08-17", "stream": "Talent loan fees", "amt": 1
 s("Marcus Alexander Bagwell","INJ:Neck (Power Hour 7/28), out 161 days. Returns 1/5/1992 · 1–2");
 s("Steven Dunn","INJ:Neck (Power Hour 7/28), out 28 days. Returns 8/25/1991 · 0–1");
 })();
+
+/* 2026-12-26 (8/18 advance): the Lightning Kid's CMLL date 8/18. */
+FINANCE.pp.other.push({"d": "1991-08-18", "stream": "Talent loan fees", "amt": 100, "note": "Lightning Kid, CMLL Monterrey"});

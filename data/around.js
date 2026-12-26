@@ -36,7 +36,7 @@ const AROUND = [
     "tag": "Shoot",
     "title": "Backlund Signs with UWF International",
     "body": [
-     "Bob Backlund will work UWFI shows on 9/26 and 11/7, and Gary Albright debuts against Yoji Anjo on 8/24. Akira Maeda's RINGS heads to Osaka on 8/1 with Maeda against Dirk Leon-Vrij."
+     "Bob Backlund will work UWFI shows on 9/26 and 11/7. Akira Maeda's RINGS heads to Osaka on 8/1 with Maeda against Dirk Leon-Vrij."
     ]
    },
    {
@@ -216,7 +216,7 @@ const AROUND = [
     "tag": "Shoot",
     "title": "UWF International Gets a Bankroll",
     "body": [
-     "UWFI sold out 4,300 in Shizuoka on 8/24, where Gary Albright beat Yoji Anjo in his debut. Behind the scenes the group ran out of money on one show a month, and Takada brought in SWS owner Hachiro Tanaka to bankroll it. Tanaka may own four promotions by next year, and Koji Kitao's \"retirement\" looks like the start of his own shoot-style group in March. UWFI has booked Sumo Hall for 12/22.",
+     "UWFI sold out 4,300 in Shizuoka on 8/24. Behind the scenes the group ran out of money on one show a month, and Takada brought in SWS owner Hachiro Tanaka to bankroll it. Tanaka may own four promotions by next year, and Koji Kitao's \"retirement\" looks like the start of his own shoot-style group in March. UWFI has booked Sumo Hall for 12/22.",
      "Fujiwara Gumi sold out 5,240 in Sapporo on 8/23, and Ken Shamrock upset Masakatsu Funaki with a full nelson suplex. RINGS has a January 25 date at NK Hall with Maeda against Dirk Leon-Vrij."
     ]
    },
@@ -281,7 +281,7 @@ const AROUND = [
     "tag": "Shoot",
     "title": "Takada vs. Backlund in Sapporo",
     "body": [
-     "UWFI's 9/26 Sapporo card has Nobuhiko Takada against Bob Backlund, Albright against Shigeo Miyato and Kazuo Yamazaki against Yoji Anjo."
+     "UWFI's 9/26 Sapporo card has Nobuhiko Takada against Bob Backlund and Kazuo Yamazaki against Yoji Anjo."
     ]
    },
    {
@@ -748,7 +748,7 @@ const AROUND = [
     "tag": "Shoot",
     "title": "Maeda Brings Seven Soviets to Ariake",
     "body": [
-     "RINGS runs Ariake Coliseum on 12/7 with seven Soviet sambo and freestyle fighters. Maeda faces former sambo champion Magomedkhan Gamzatkhanov in the main event. Gary Albright, who works for UWFI, is coaching the heavyweights at the University of Nebraska."
+     "RINGS runs Ariake Coliseum on 12/7 with seven Soviet sambo and freestyle fighters. Maeda faces former sambo champion Magomedkhan Gamzatkhanov in the main event."
     ]
    },
    {
@@ -838,7 +838,7 @@ const AROUND = [
     "tag": "Shoot",
     "title": "Takada Taps Backlund in Osaka",
     "body": [
-     "UWFI drew a near-sellout 6,200 in Osaka on 11/7. Takada made Bob Backlund submit to an armlock, Kazuo Yamazaki beat Billy Scott, and Gary Albright put Tatsuo Nakano to sleep. Kiyoshi Tamura's improvement has made him a name in Tokyo. The October Korakuen show sold out in 15 minutes.",
+     "UWFI drew a near-sellout 6,200 in Osaka on 11/7. Takada made Bob Backlund submit to an armlock, and Kazuo Yamazaki beat Billy Scott. Kiyoshi Tamura's improvement has made him a name in Tokyo. The October Korakuen show sold out in 15 minutes.",
      "Fujiwara and Minoru Suzuki went to a 30-minute draw on 11/3, Funaki knocked out Duane Koslowski, and Ken Shamrock, the group's top star, crushed Kazuo Takahashi. RINGS's Ariake card has Maeda against Volk Han, a Soviet sambo fighter, and Chris Dolman in action."
     ]
    },

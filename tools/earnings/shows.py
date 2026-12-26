@@ -372,6 +372,20 @@ SHOWS+=[
   extra={"Jushin Liger":2835},extra_label="guest fee, 3% of the $94,500 gate"),
  dict(p="gwf",d="1991-08-16",show="ESPN · Major League Wrestling Ep 15 (taped 8/9, Dallas Sportatorium)",mult=1,gate=0,logged=1075,  # air slot, no gate; Sherri, Somers and Perez's taped inserts not paid
   people=["Rasta the Voodoo Man","The Zebra Kid","The Patriot","John Hawk","Rip Rogers"]),
+ # 2026-12-26 (8/18 advance)
+ dict(p="uswa",d="1991-08-17",show="Memphis · Championship Wrestling (WMC-TV studio, live)",mult=1,gate=0,logged=3820,
+  people=["Nightmare Danny Davis", "Nightmare Ken Wayne", "Rob Zakowski", "The Spellbinder", "Jimmy Valiant", "The Masked Avenger", "Moondog Rex", "Moondog Spot", "Oliver Peters", "Alan Martin", "Mark Canterbury", "Sweet Daddy Falcone", "Doug Gilbert", "Brickhouse Brown", "Chris Adams", "Jim Powers", "Steve Austin", "Missy Hyatt", "Eddie Gilbert", "Terri Power", "Honky Tonk Man", "Robert Fuller", "Ronnie P. Gossett", "Jerry Lawler", "Dirty White Boy", "Rex King", "The Dirty White Girl", "Sam Houston", "Brian Christopher", "Bill Dundee", "Scott Steiner", "Tully Blanchard", "Jeff Jarrett", "Ric Flair"]),
+ dict(p="uswa",d="1991-08-17",show="Dallas · Echoes of Glory (Reunion Arena)",mult=3,gate=320000,logged=76035,
+  main=[(0.12, ['Bret Hart', 'Kerry Von Erich'])],semi=[(0.06, ['Scott Steiner', 'Tully Blanchard', 'Stan Hansen', 'Dan Spivey'])],
+  people=["Eddie Guerrero", "Scott Taylor", "Diamond Studd", "Brickhouse Brown", "Rob Zakowski", "The Spellbinder", "Sam Houston", "Doug Gilbert", "Mark Canterbury", "Robert Fuller", "Moondog Rex", "Moondog Spot", "Honky Tonk Man", "Eric Embry", "Tom Prichard", "Miss Texas", "Tojo Yamamoto", "Rex King", "Dirty White Boy", "Ronnie P. Gossett", "The Dirty White Girl", "Brian Christopher", "Bill Dundee", "Ric Flair", "Jeff Jarrett", "Terry Funk", "Kevin Von Erich", "Steve Austin", "Missy Hyatt", "Eddie Gilbert", "Scott Steiner", "Tully Blanchard", "Stan Hansen", "Dan Spivey", "Paul Ellering", "Andre the Giant", "Bret Hart", "Kerry Von Erich"]),
+ dict(p="fmw",d="1991-08-17",show="Tosu · FMW & Rock in Tosu (whole festival)",mult=1,gate=578652,logged=8190,
+  people=["Masashi Honda", "Koba Kurtanidze", "Akihito Ichihara", "Yukihide Ueno", "Kevin Sullivan", "Mark Starr", "Sabu", "Ricky Fuji", "Mitsuhiro Matsunaga", "The Sheik", "Katsuji Ueda", "Leon Spinks", "Combat Toyoda", "Eriko Tsuchiya", "Tarzan Goto", "Big Titan", "Atsushi Onita", "Mr. Pogo"]),
+ dict(p="cmll",d="1991-08-18",show="Monterrey · Supercard (Arena Monterrey)",mult=1,gate=96000,logged=12130,
+  people=["Octagoncito", "Aguilita Solitaria", "Pierrothito", "Pequeño Goliath", "Toshiyo Yamada", "Neftaly", "Blue Panther", "Negro Casas", "Felino", "Masakre", "MS-1", "Espectro Jr", "Volador", "Jerry Estrada", "Pierroth Jr", "Eddie Guerrero", "Chavo Guerrero", "Fuerza Guerrera", "Ultimo Dragón", "The Lightning Kid", "Konnan", "Cien Caras", "Máscara Año 2000", "Universo 2000"],extra={"Jushin Liger": 2880},extra_label="guest fee, 3% of the $96,000 gate"),
+ dict(p="gwf",d="1991-08-16",show="Dallas · Global Dome TV taping (Red Zone Ep 4: North American title final)",mult=1,gate=13300,logged=2525,
+  people=["Universo 2000", "Joe Malenko", "Jerry Lynn", "Randy Rhodes", "Big Bully Busick", "Pvt. Terry Daniels", "Chris Walker", "Steve Simpson", "Jimmy James", "The Zebra Kid", "Al Perez", "Doug Somers", "Sensational Sherri", "Terry Garvin"]),
+ dict(p="gwf",d="1991-08-17",show="Ada · House show (Kerr Activities Center)",mult=1,gate=5600,logged=4288,
+  people=["Brian Adias", "Barry Horowitz", "Big Bully Busick", "Jimmy James", "Jerry Lynn", "Adrian Street", "Doug Somers", "Sensational Sherri", "Pvt. Terry Daniels", "Booker T", "Randy Rhodes", "Stan Lane", "Jim Cornette", "John Hawk", "Chris Walker", "Stevie Ray", "Terry Garvin", "The Patriot", "Rip Rogers", "Al Perez"]),
 ]
 
 # ---- Salaried promotions (WWF, WCW): salary accrues day by day through the world date.
@@ -593,6 +607,11 @@ NIGHT_TOURS = {"njpw": ("G1 Climax 1991 tour fee", 11, {
   "1991-08-10": ["Mil Mascaras","Kuniaki Kobayashi","El Samurai","Jushin Liger","Gran Hamada","Hiroyoshi Tenzan","Kengo Kimura","Tiger Jeet Singh",
                  "Tony Halme","Samu","Kokina","Kensuke Sasaki","Hiroshi Hase","Scott Norton","Tatsumi Fujinami","Bam Bam Bigelow","Riki Chōshu",
                  "Keiji Mutoh","Shinya Hashimoto","Masahiro Chono"],
+}),
+ # Summer Action Series II, 19 nights from 8/17/91 to 9/7/91: the tour fee ÷ 19 for each night worked. Giant Baba is the
+ # promoter and is paid every night whether he wrestles or not, so list him on every date.
+ "ajpw": ("Summer Action Series II tour fee", 19, {
+  "1991-08-17": ["Doug Furnas", "Dan Kroffat", "Dory Funk Jr.", "Richard Slinger", "Dynamite Kid", "Johnny Ace", "Bobby Fulton", "Tommy Rogers", "Dean Malenko", "Tsuyoshi Kikuchi", "Perro Aguayo", "Rusher Kimura", "Haruka Eigen", "Abdullah the Butcher", "Giant Kimala II", "Terry Gordy", "Masanobu Fuchi", "Too Cold Scorpio", "Jumbo Tsuruta", "Akira Taue", "Yoshinari Ogawa", "Mitsuharu Misawa", "Kenta Kobashi", "Masao Inoue", "Giant Baba"],
 })}
 
 # ---- Month switch (8/1/1991 clock advance). July 1991 is filed in lifetime.json; the July lists above stay as the

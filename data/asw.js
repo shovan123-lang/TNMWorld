@@ -136,3 +136,7 @@ if(Array.isArray(P.asw.desk))P.asw.desk.unshift("Hired 8/15: the Lightning Kid, 
 (function(){const s=(n,t)=>{const r=P.asw.roster.find(x=>x[0]===n);if(r)r[1]=t;};
 s("Hector Guerrero","INJ:Knee ligament tear (Ayr 8/14, vs. St. Clair), out 80 days. Returns 11/2/1991, Bath");
 })();
+
+/* 2026-12-26 (8/18 advance): Gary Albright also works for CMLL. */
+(function(){const r=CONTRACTS.asw.rows.find(r=>r[1]==="Gary Albright");if(r)r[3]="Import. Also CMLL";})();
+(function(){const r=P.asw.roster.find(x=>x[0]==="Gary Albright");if(r)r[1]="43 cards · 2–2 · Also CMLL (10 shows from 8/24)";else P.asw.roster.push(["Gary Albright","43 cards · 2–2 · Also CMLL (10 shows from 8/24)"]);})();
