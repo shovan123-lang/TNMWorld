@@ -598,3 +598,7 @@ s("Ricky Steamboat","INJ:Right knee surgery, torn ACL (7/5), out 259 days. Retur
 ["1991-12-28", "Cleveland, OH", "To establish", "House show"],
 ["1991-12-29", "Auburn Hills, MI", "The Palace", "House show"]
 ].forEach(([d,city,venue,type])=>{if(!E.some(e=>e.p==="wwf"&&e.d===d&&e.city===city))E.push({d,p:"wwf",city,venue,type});});
+/* Dates corrected from the WWF booking sheet: Louisville ran 11/9, and the European tour played Brussels 10/6 and Birmingham 10/8. */
+(function(){const f=(d,c)=>E.find(e=>e.p==="wwf"&&e.d===d&&e.city===c);let e=f("1991-11-08","Louisville, KY");if(e)e.d="1991-11-09";
+e=f("1991-10-08","England");if(e){e.city="Birmingham, England";e.venue="NEC";}
+e=f("1991-10-06","Birmingham, England");if(e){e.city="Brussels, Belgium";e.venue="Forest National";e.type="European tour";}})();
