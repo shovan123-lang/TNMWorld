@@ -404,7 +404,8 @@ MONTHLY_DEALS = {
 }
 # Salaries that ended mid-month (quit or released): no longer on the pay scale, paid day by day to the last day.
 SALARY_ENDED = {
- "wcw": {"Kevin Sullivan": dict(rate=5000, tier="C", last="1991-07-08", why="quit after Columbus")},   # Sean, 2026-11-26
+ "wcw": {"Kevin Sullivan": dict(rate=5000, tier="C", last="1991-07-08", why="quit after Columbus"),
+         "Black Bart": dict(rate=3000, tier="D", last="1991-08-18", why="contract not renewed")},   # Sean, 2026-11-26
 }
 NOT_ON_SCALE = ["Sting (WCW, NJPW): WCW's $25,000 a month stops at 7/19, when he left. He's on his $15,000 Summer Crush tour fee to 7/29. From 7/30 New Japan pays him the same $25,000 a month plus a $10,000 a year talent fee, in place of the tour fee",
  "Kevin Sullivan (WCW): paid his $5,000 a month salary for 7/1 to 7/8, the day he quit",
@@ -612,6 +613,7 @@ NIGHT_TOURS = {"njpw": ("G1 Climax 1991 tour fee", 11, {
  # promoter and is paid every night whether he wrestles or not, so list him on every date.
  "ajpw": ("Summer Action Series II tour fee", 19, {
   "1991-08-17": ["Doug Furnas", "Dan Kroffat", "Dory Funk Jr.", "Richard Slinger", "Dynamite Kid", "Johnny Ace", "Bobby Fulton", "Tommy Rogers", "Dean Malenko", "Tsuyoshi Kikuchi", "Perro Aguayo", "Rusher Kimura", "Haruka Eigen", "Abdullah the Butcher", "Giant Kimala II", "Terry Gordy", "Masanobu Fuchi", "Too Cold Scorpio", "Jumbo Tsuruta", "Akira Taue", "Yoshinari Ogawa", "Mitsuharu Misawa", "Kenta Kobashi", "Masao Inoue", "Giant Baba"],
+  "1991-08-18": ["Masao Inoue", "Richard Slinger", "Too Cold Scorpio", "Billy Joe Travis", "Yoshinari Ogawa", "Tsuyoshi Kikuchi", "Dean Malenko", "Joe Malenko", "Akira Taue", "Masanobu Fuchi", "Tommy Rogers", "Bobby Fulton", "Abdullah the Butcher", "Giant Kimala II", "Rusher Kimura", "Perro Aguayo", "Dan Kroffat", "Doug Furnas", "Johnny Ace", "Dynamite Kid", "Mitsuharu Misawa", "Kenta Kobashi", "Dory Funk Jr.", "Terry Gordy", "Jumbo Tsuruta", "Steve Williams", "Giant Baba"],
 })}
 
 # ---- Month switch (8/1/1991 clock advance). July 1991 is filed in lifetime.json; the July lists above stay as the

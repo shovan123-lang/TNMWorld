@@ -4,6 +4,80 @@
    title, text. Sections: rise (on the rise), cool (cooling off / lower than the name), watch (ones to watch).
    The numbers on the page (ranks, parts, risers and fallers) come from data/draws.js on their own. */
 const DRAW_NOTES = {
+  "1991-08-19": {
+   "title": "Shawn Michaels Takes Over, and Negro Casas Is Coming",
+   "dek": "Michaels moves up to number one in a week when most of the top 10 traded places by a point or two. Negro Casas won a title and goes from 13th to third. All Japan opened its tour with two sellouts, and four of its men made big jumps.",
+   "paras": [
+    "Shawn Michaels leads the Draw Index at 91.0, up from second. Keiji Mutoh is right behind him at 89.4. Mutoh didn't lose any ground. New Japan was simply off all week, and Michaels was on television Monday and Sunday and in front of 6,000 people in Landover. His partner, Marty Jannetty, is 11th.",
+    "The bigger news is third place. Negro Casas is at 87.9 after winning the vacant Mexican National Lightweight title at Arena México on Saturday, and Konnan is fourth at 87.7. That puts two men from Mexico in the top five. Saturday drew 10,500, Friday drew 14,000, and Monterrey drew 8,000, and Casas was on all three cards. In Tokyo, All Japan sold out Korakuen Hall on Saturday and Sunday, and Jumbo Tsuruta, Kenta Kobashi and Mitsuharu Misawa all moved up more than 30 places."
+   ],
+   "rise": [
+    {
+     "n": "Negro Casas",
+     "title": "A title and three big houses",
+     "text": "Casas pinned Fuerza Guerrera with La Casita to win the vacant National Lightweight title (****1/4). He won all four of his matches this week, and three of them were in front of 8,000 or more. He's up 10 places."
+    },
+    {
+     "n": "Masao Inoue",
+     "title": "The biggest jump of the week",
+     "text": "Inoue lost the main event Saturday when Jumbo pinned him, and won the opener on Sunday with a roll-up. Two full houses at Korakuen Hall and two nights on Nippon TV took him from 202nd to 74th."
+    },
+    {
+     "n": "Jumbo Tsuruta",
+     "title": "Champion on both nights",
+     "text": "Jumbo won the main event Saturday and kept the Triple Crown from Steve Williams on Sunday (****1/4). He was 93rd while All Japan was between tours. He's 48th now."
+    },
+    {
+     "n": "Rick Martel",
+     "title": "Best week, worst ending",
+     "text": "Martel main-evented the Montreal Forum on Friday and went ***3/4 with Tito Santana in Landover on Saturday. He's up from 86th to 38th, and he won't be there long. He tore his quadriceps in that match and is out until November 23."
+    },
+    {
+     "n": "Dino Bravo",
+     "title": "Montreal loves him, and it counts",
+     "text": "Bravo beat Martel in the main event in front of 6,500 at the Forum. The match was one star, but the crowd was with him the whole way. He goes from 116th to 53rd."
+    }
+   ],
+   "cool": [
+    {
+     "n": "Satanico",
+     "title": "Two wins and a bad week",
+     "text": "Satánico won in Acapulco and made Black Magic give up in Saturday's main event. The matches were *1/2 and **1/4, though, and the ***** six-man that put him in the top five is ten days old now. He goes from fourth to 18th."
+    },
+    {
+     "n": "One Man Gang",
+     "title": "Standing in the aisle",
+     "text": "He was on two WCW shows this weekend and spent both of them watching the Bruise Brothers. His only match with a result was a *1/4 tag in Chattanooga. He falls from 47th to 102nd."
+    },
+    {
+     "n": "Rick Rude",
+     "title": "Pinned clean on live television",
+     "text": "Barry Windham beat him with the superplex in Chicago. Rude drew Windham at ****1/4 the night before, but the houses were 1,400, 2,500, 1,500 and 750. He drops from ninth to 16th."
+    },
+    {
+     "n": "El Hijo Del Santo",
+     "title": "Home with his knee",
+     "text": "Santo hasn't wrestled since he tore his meniscus on August 4, and he's down from 35th to 47th. Acapulco gets him back on August 28."
+    }
+   ],
+   "watch": [
+    {
+     "n": "Kerry Von Erich",
+     "title": "He lost and went up",
+     "text": "Kerry came within 15 seconds of a draw with Bret Hart in front of 16,000 at the Reunion Arena, the biggest house of the week that came only for wrestling. He's up nine places to 28th."
+    },
+    {
+     "n": "Terry Garvin",
+     "title": "The man who should have won",
+     "text": "Garvin lost the North American title final to Al Perez's feet on the ropes and still ranks ahead of him, 88th to 125th. He was 106th a week ago."
+    },
+    {
+     "n": "Universo 2000",
+     "title": "One date in Dallas, a brother in trouble",
+     "text": "Universo is 73rd. He won a tryout match in Dallas on Friday and refused to help Cien Caras in Monterrey on Sunday. Mexico and Texas would both like to know what he does next."
+    }
+   ]
+  },
   "1991-08-12": {
     title: "Mutoh Is Number One, and the G1 Did It",
     dek: "Four G1 Climax cards drew 45,500 fans and $1.71 million, and New Japan has two of the top three. Keiji Mutoh leads, Shawn Michaels is second, and Masahiro Chono, who beat Mutoh in the final, goes from 27th to third. Satánico makes the jump of the week.",
