@@ -88,7 +88,9 @@ for k,(lab,nfee,nights) in getattr(S,'NIGHT_TOURS',{}).items():
     for n in who:
       if n in S.PER_NIGHT.get(k,{}) or n in getattr(S,'MONTHLY_DEALS',{}).get(k,{}): continue
       if n not in fee: print("NIGHT_TOURS: no",k,"contract for",n); continue
-      t,r=fee[n]; p=get(n,k,t); amt=r/nfee
+      t,r=fee[n]; rb=getattr(S,'RATE_BEFORE',{}).get(k,{}).get(n)
+      if rb and d<rb[0]: r=rb[1]   # nights before a raise pay the old fee
+      p=get(n,k,t); amt=r/nfee
       p["shows"]+=amt; p["apps"]+=1
       p["lines"].append(dict(p=k,d=d,what="{}: ${:,} ÷ {} nights, for this night".format(lab,r,nfee),amt=round(amt,2),kind="tour"))
 for k,who in getattr(S,'MONTHLY_DEALS',{}).items():

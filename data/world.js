@@ -1,6 +1,6 @@
 /* TNM World Wrestling Report: world-wide data (world date, ticker, talent exchange, arrivals, departures). */
 
-const WORLD_DATE = "1991-08-19";   // move this forward as the world advances
+const WORLD_DATE = "1991-08-20";   // move this forward as the world advances
 
 const SHARED = [["Bruise Brothers (Ron & Don Harris)", "WCW", "TWA", "Working both for now. WCW Dark Circle. Lost to Landell & Armstrong at Super Summer Sizzler '91."], ["Billy Joe Travis", "TWA", "AJPW", "On the AJPW Summer Action Series (7/5–7/27). Out of the TWA for July."], ["Bam Bam Bigelow", "TWA", "NJPW", "TWA main eventer. Signed with NJPW 7/4 and on the Summer Crush tour through 7/30. Back for TWA 8/2."], ["Rick Rude", "WCW", "AJPW", "Works both. AJPW 7/1, 7/5, 7/9, 7/11 so far. Flew back for Richmond 7/7. Greenville 7/13 and the Bash 7/14 next."], ["Abdullah the Butcher", "WCW", "AJPW", "AJPW 7/1, 7/3, 7/5, 7/9, 7/11. ⚠ Conflict: worked WCW Columbus 7/8 and AJPW Kanazawa 7/9. Pulled from the Bash."], ["Stan Hansen", "USWA", "AJPW", "Shuttles between them. Missed AJPW Niigata 7/7 while in USWA."], ["Dan Spivey", "USWA", "AJPW", "Same shuttle as Hansen. Both join Ellering's USWA stable 7/27."], ["Toshiaki Kawada", "AJPW", "USWA", "USWA deal over: wanted to re-sign, but All Japan asked for him back full-time. Turned down Ellering."], ["Eddie Guerrero", "CMLL", "USWA", "4–0 in CMLL. Not on the USWA July plan after 7/3."], ["El Hijo Del Santo", "CMLL", "USWA", "On both rosters."], ["Jushin Liger", "WCW", "NJPW", "Guest in CMLL Acapulco 7/17, so he misses NJPW Fukuoka 7/18. IWGP Junior Champion. ⚠ Worked NJPW 7/5 and 7/6 while booked in WCW Philly and Atlanta. Sumo Hall title defense vs. El Samurai (replacing the injured Pegasus Kid) depends on WCW dates."], ["Brian Pillman", "WCW", "NJPW", "⚠ Worked NJPW 7/4 and 7/6 around WCW Philly 7/5. Kept off NJPW while he has U.S. dates."], ["Mike Rotunda (IRS)", "WWF", "NJPW", "CMLL Acapulco 7/17 vs. Atlantis. ⚠ IRS in the WWF. Worked NJPW Osaka 7/6, the same night as WWF Anaheim."], ["Owen Hart (Blue Blazer)", "WWF", "NJPW", "CMLL Acapulco 7/17 as the Blazer, then WWF Richfield 7/18. ⚠ Blue Blazer in NJPW 7/4, 7/5, 7/10 around WWF Calgary 7/8 and Edmonton 7/9."], ["Sting", "WCW", "Gave notice to WCW 7/18. Going to NJPW full-time at New Japan's request: G1 Climax in August as the top babyface foreigner, building to Wrestle Kingdom (January 4, 1992, Tokyo Dome). WCW agreed. Last WCW date To establish.", "Listed in NJPW as \"Sting 1992.\" No NJPW dates."], ["El Gigante", "WCW", "NJPW", "NJPW 7/4 and 7/5, WCW Atlanta 7/6. Tight but doable."], ["Great Muta", "WCW", "NJPW", "Same man as Keiji Mutoh (one Talent File). Never booked in both at once: in Japan for New Japan 7/29–8/11 (Morioka, Sumo Hall, G1), off WCW from 7/26. Last WCW date before the trip: San Bernardino 7/25."], ["Big Van Vader", "WCW", "NJPW", "On the NJPW roster. No NJPW dates booked."], ["Masanobu Fuchi", "AJPW", "(NJPW, released)", "Worked NJPW 7/4 and 7/5, then released. AJPW only."], ["Toshiyo Yamada", "CMLL", "Joshi", "Touring CMLL. 2–0, beat Ultimo Dragón and La Diabólica."], ["Black Magic", "CMLL", "ASW", "Foreign rudo in CMLL. Unused by ASW so far; keep him off July ASW Wednesdays."], ["The Lightning Kid", "CMLL / ASW", "Power Pro", "CMLL debut 7/12. Hired by All Star 8/15 for Halifax 10/16 and Minehead 10/30; keeps his CMLL and Power Pro dates around them."], ["Kevin Sullivan", "FMW", "CMLL?", "Walked out of WCW 7/8 and signed with FMW (50 cards). Debuted on the Summer tour in Sagamihara 7/19: tombstoned Yukihide Ueno and Ricky Fuji, then shook Mr. Pogo's hand. Still talking to CMLL about Gran Prix dates; check before booking him past July."]];
 
@@ -70,12 +70,32 @@ const SPOTLIGHT = TALENT_FILES[0];
 // Headline ticker: newest first. The site shows at most 15, keeping every promotion's newest.
 const TICKER = [
  [
-  "<b>AJPW</b> Jumbo keeps the Triple Crown; Misawa comes down for a look",
-  "ajpw-korakuen-jumbo-williams-0818"
+  "<b>USWA</b> Lawler beats Embry in his first match back; Funk jumps him",
+  "uswa-coliseum-lawler-returns-0819"
  ],
  [
-  "<b>WWF</b> Tito Santana says Bobby Heenan is afraid",
-  "wwf-challenge5-tito-heenan-afraid-0818"
+  "<b>WWF</b> The Warlord is hurt and out of SummerSlam",
+  "wwf-observer-rochester-0819"
+ ],
+ [
+  "<b>WCW</b> Koloff pins Rude in Danville, champion against champion",
+  "wcw-danville-koloff-rude-0819"
+ ],
+ [
+  "<b>AJPW</b> The Fantastics win the first match of the contenders league",
+  "ajpw-noda-fantastics-league-0819"
+ ],
+ [
+  "<b>GWF</b> Tony Williams signs for 39 weeks",
+  "gwf-tony-williams-signs-0819"
+ ],
+ [
+  "<b>ASW</b> Dennis Condrey signs for 30 dates",
+  "asw-condrey-signs-0819"
+ ],
+ [
+  "<b>NJPW</b> Kokina re-signs with New Japan",
+  "njpw-kokina-resigns-0819"
  ],
  [
   "<b>WCW</b> Koloff gets up, pins Arn Anderson in Milwaukee",
@@ -86,48 +106,28 @@ const TICKER = [
   "wcw-black-bart-done-0818"
  ],
  [
+  "<b>AJPW</b> Jumbo keeps the Triple Crown; Misawa comes down for a look",
+  "ajpw-korakuen-jumbo-williams-0818"
+ ],
+ [
+  "<b>WWF</b> Tito Santana says Bobby Heenan is afraid",
+  "wwf-challenge5-tito-heenan-afraid-0818"
+ ],
+ [
   "<b>USWA</b> Bret beats Kerry, five falls to four, with 15 seconds left",
   "uswa-reunion-ironman-0817"
- ],
- [
-  "<b>GWF</b> Al Perez is the first North American Heavyweight Champion",
-  "gwf-red-zone-ep4-0818"
- ],
- [
-  "<b>WCW</b> Luger piledrives Koloff on the World title belt in Chicago",
-  "wcw-chicago-piledriver-0817"
  ],
  [
   "<b>CMLL</b> Konnan makes Cien Caras submit in Monterrey while Universo watches",
   "cmll-konnan-caras-monterrey-0818"
  ],
  [
-  "<b>WWF</b> Tenryu beats Perfect by count-out in Landover; Martel out until 11/23",
-  "wwf-landover-tenryu-perfect-0817"
- ],
- [
-  "<b>AJPW</b> Malenko and Kikuchi go five stars on opening night",
-  "ajpw-korakuen-fuchi-scorpio-0817"
- ],
- [
   "<b>FMW</b> Onita vs. Pogo at Kawasaki 9/23: barbed wire, a cage and explosives",
   "fmw-tosu-onita-cage-0817"
  ],
  [
-  "<b>WWF</b> The Barbarian walks out on Bobby Heenan",
-  "wwf-superstars-barbarian-heenan-0817"
- ],
- [
-  "<b>ASW</b> The Lightning Kid is hired for Hector Guerrero's October dates",
-  "asw-lightning-kid-hired-0815"
- ],
- [
   "<b>TWA</b> Snow and Candido win in Allentown and meet for the title 8/31",
   "twa-snow-candido-final-0815"
- ],
- [
-  "<b>NJPW</b> Two 30-minute draws: Chono vs. Mutoh in the G1 final",
-  "njpw-g1-night3-kokugikan-0810"
  ]
 ];
 
@@ -226,55 +226,97 @@ FINANCE._deals = [
 ];
 // Front page: lead, rest of the world, backstage, breaking, booker's desk. Refreshed each time the world clock advances.
 const FRONT = {
- "asOf": "1991-08-19",
+ "asOf": "1991-08-20",
  "lead": {
-  "p": "ajpw",
-  "kicker": "AJPW · Triple Crown · Korakuen Hall",
-  "id": "ajpw-korakuen-jumbo-williams-0818",
-  "title": "Jumbo Keeps the Crown, and Misawa Comes to Look at It",
-  "dek": "Steve Williams lasted 22 minutes on a bad ankle and waved off the stretcher. Then Mitsuharu Misawa walked down to the ring and didn't say a word.",
+  "p": "uswa",
+  "kicker": "USWA · Mid-South Coliseum · Memphis",
+  "id": "uswa-coliseum-lawler-returns-0819",
+  "title": "The King Wipes His Boots",
+  "dek": "Jerry Lawler beat Eric Embry in his first match back. He put both feet on the ropes to do it, and Memphis stood up and cheered.",
   "paras": [
-   "Williams went into the steps and the ringpost, threw one referee over the top rope, and thought three times that he had Jumbo Tsuruta beaten. The backdrop driver finished him at 22:10. He got up the aisle with one arm around Terry Gordy, and all 2,000 people in Korakuen Hall clapped him to the curtain.",
-   "Misawa was at the foot of the steps when the champion turned around. He looked at the three belts, bowed about an inch and left. Kenta Kobashi was louder about it, and he asked Gordy and Williams to put up the World Tag Team titles. All Japan did $120,000 over the two nights and goes to Noda tonight, where the All Asia contenders league opens."
+   "Lawler went after Embry before the bell and they traded punches for twelve minutes in a ****1/2 match. The fistdrop finished it. The referee missed the feet and nearly everybody else in the building saw them. Embry took the last one in the throat and is out until September 2.",
+   "Terry Funk and Kevin Von Erich were on Lawler before he could enjoy it, and the Dirty White Boy and Rex King came over the top rope to get them off. Ric Flair stood by the curtain and watched. The Coliseum drew 2,900 for $29,000, up 500 people on last Monday."
   ]
  },
  "rest": [
   [
-   "uswa",
-   "USWA · Reunion Arena",
-   "uswa-reunion-ironman-0817",
-   "Five Falls, Four Falls, One Foot",
-   "Bret Hart beat Kerry Von Erich with fifteen seconds left in the hour and Kerry's foot on the rope. Jerry Lawler gets Eric Embry in Memphis tonight."
-  ],
-  [
    "wcw",
-   "WCW · Milwaukee",
-   "wcw-milwaukee-koloff-arn-0818",
-   "Koloff Gets Up",
-   "A night after Lex Luger left him on top of his own belt, the World Champion took two more piledrivers and pinned Arn Anderson anyway."
+   "WCW · Danville",
+   "wcw-danville-koloff-rude-0819",
+   "One Champion Too Many",
+   "Nikita Koloff pinned Rick Rude, champion against champion with neither belt up. Cactus Jack and One Man Gang had a word with Ozz."
   ],
   [
-   "wwf",
-   "WWF · Wrestling Challenge",
-   "wwf-challenge5-tito-heenan-afraid-0818",
-   "\"I Saw a Man Who Was Afraid\"",
-   "Tito Santana has quit looking at Mr. Perfect and started looking at Bobby Heenan. SummerSlam is Sunday."
+   "ajpw",
+   "AJPW · Noda",
+   "ajpw-noda-fantastics-league-0819",
+   "Two Points for the Fantastics",
+   "Tommy Rogers couldn't see Johnny Ace, so he rolled up whatever was in front of him. The All Asia contenders league is under way."
   ],
   [
    "gwf",
-   "GWF · Red Zone",
-   "gwf-red-zone-ep4-0818",
-   "Two Feet on the Ropes",
-   "Al Perez is the first North American Heavyweight Champion. Terry Garvin showed the referee how he did it, and it didn't help."
+   "GWF · Major League Wrestling",
+   "gwf-mlw-ep16-0819",
+   "It Says Al Perez",
+   "The North American champion had his name read off the belt. Doug Somers beat Brian Adias and backed away from Sherri's shoe."
+  ],
+  [
+   "wwf",
+   "WWF · Prime Time",
+   "wwf-primetime-shawns-question-0819",
+   "Shawn Has a Question",
+   "Shawn Michaels asked Marty Jannetty about Shane Douglas, and the handshake at the end took a while to arrive."
   ]
  ],
  "backstage": [
   [
    "wcw",
    "WCW · Observer report",
-   "wcw-observer-milwaukee-0818",
-   "Milwaukee: 750 People Saw a Great Opener",
-   "The smallest crowd of the month paid $9,000. Robert Gibson and Richard Morton gave them ****3/4 before most of them had sat down."
+   "wcw-observer-danville-0819",
+   "Danville: Twice the Crowd, Still 1,500 People",
+   "It was double Milwaukee at $18,000. Windham and Arn Anderson went ***3/4, and Lex Luger had the night off."
+  ],
+  [
+   "uswa",
+   "USWA · Observer report",
+   "uswa-observer-memphis-0819",
+   "Lawler Is Back, and Embry Can't Talk About It",
+   "The best Monday of the month at the Coliseum. The Diamond Studd and Scott Steiner are both down to their last few dates."
+  ],
+  [
+   "ajpw",
+   "AJPW · Observer report",
+   "ajpw-observer-noda-0819",
+   "Noda: Inoue Is Learning From the Right Man",
+   "Dory Funk Jr. and Masao Inoue went **** in ten minutes. Fuchi's deal runs out before his Budokan title defense."
+  ],
+  [
+   "gwf",
+   "GWF · Signings",
+   "gwf-tony-williams-signs-0819",
+   "Tony Williams Lands in Dallas",
+   "He made $30 a night in Memphis. The Global Wrestling Federation is paying him $150."
+  ],
+  [
+   "asw",
+   "ASW · Signings",
+   "asw-condrey-signs-0819",
+   "All Star Signs Dennis Condrey",
+   "Dennis Condrey left Memphis on the wrong end of two piledrivers. He has 30 dates with All Star Wrestling now."
+  ],
+  [
+   "njpw",
+   "NJPW · Contracts",
+   "njpw-kokina-resigns-0819",
+   "Kokina Re-signs",
+   "Kokina is staying with New Japan for 26 more cards, with a 5% raise."
+  ],
+  [
+   "cmll",
+   "CMLL · Monterrey",
+   "cmll-konnan-caras-monterrey-0818",
+   "Two Brothers, One Pair of Folded Arms",
+   "Konnan made Cien Caras submit in front of 8,000. Universo 2000 watched from the apron, and the Gran Prix is Saturday."
   ],
   [
    "wwf",
@@ -282,90 +324,51 @@ const FRONT = {
    "wwf-observer-toronto-gate-0818",
    "Toronto: 9,000 Fewer Than Last Month",
    "Maple Leaf Gardens did 5,000 for Hogan and Slaughter, down from 14,000 in July. The matches air on TSN this Saturday."
-  ],
-  [
-   "cmll",
-   "CMLL · Monterrey",
-   "cmll-konnan-caras-monterrey-0818",
-   "Two Brothers, One Pair of Folded Arms",
-   "Konnan made Cien Caras submit in front of 8,000. Caras called for the family, and Universo 2000 watched from the apron."
-  ],
-  [
-   "wwf",
-   "WWF · Capital Centre",
-   "wwf-landover-tenryu-perfect-0817",
-   "Ten and Out",
-   "Genichiro Tenryu beat Mr. Perfect by count-out in Landover. Rick Martel tore his quadriceps and is out until November 23."
-  ],
-  [
-   "fmw",
-   "FMW · Tosu",
-   "fmw-tosu-onita-cage-0817",
-   "Onita Names the Cage",
-   "Onita beat Pogo at a rock festival, and then asked for barbed wire and explosives at Kawasaki Stadium on September 23."
-  ],
-  [
-   "cmll",
-   "CMLL · Contracts",
-   "cmll-albright-signs-0818",
-   "Albright Gets Ten Dates in Mexico",
-   "Gary Albright signed at $450 a night and starts on Vampiro's team at the Gran Prix. The UWFI won't be getting him this month."
-  ],
-  [
-   "uswa",
-   "USWA · Memphis TV",
-   "uswa-memphis-tv-lawler-0817",
-   "Any Texan Will Do",
-   "Jerry Lawler asked for an Outlaw at the Coliseum and got Eric Embry. Ronnie P. Gossett had a word with Sweet Daddy Falcone."
-  ],
-  [
-   "wcw",
-   "WCW · WCW Pro",
-   "wcw-pro6-morton-tights-0818",
-   "A Handful of Tights",
-   "Richard Morton is the first man into the Clash semifinals for the new Light Heavyweight title. There's still a blank line on the bracket."
   ]
  ],
  "breaking": [
   [
-   "wcw-black-bart-done-0818",
-   "WCW lets Black Bart go",
-   "His contract ran out after Milwaukee and it wasn't renewed. He'll still turn up on WorldWide on August 30, in a match taped two weeks ago."
+   "wwf-observer-rochester-0819",
+   "The Warlord is out of SummerSlam",
+   "He hurt his larynx in a dark match in Rochester and is out until September 10. Slaughter and Mustafa need a partner by Sunday."
   ],
   [
-   "wcw-milwaukee-koloff-arn-0818",
-   "Six days to the Omni",
-   "Koloff is on his feet and pinning people. Lex Luger made the Junk Yard Dog give up to the Torture Rack on the same card. The World title match is Sunday."
+   "uswa-observer-memphis-0819",
+   "Eric Embry out until September 2",
+   "It's his larynx too. Jerry Lawler's fistdrop caught him in the throat, and he's due back the day of the Anniversary show."
   ]
  ],
  "desk": [
   "<b>Kevin Von Erich:</b> he wouldn't let go of Jeff Jarrett in Dallas either, and Dallas booed him for it. Who's left to talk to him?",
-  "<b>Kobashi and Misawa vs. Gordy and Williams:</b> \"Just say what town,\" said Gordy. The World Tag Team titles, somewhere on this tour.",
+  "<b>The SummerSlam six-man:</b> the Warlord is hurt. Who teams with Sergeant Slaughter and Colonel Mustafa on Sunday?",
+  "<b>All Asia contenders league:</b> the Fantastics have 2 points. They get the Malenkos in Koriyama on Thursday.",
+  "<b>Fuchi's contract:</b> three dates left, and he's supposed to defend the World Junior title against Ogawa at the Budokan 9/4.",
+  "<b>Kobashi and Misawa vs. Gordy and Williams:</b> \"Just say what town,\" said Gordy. Williams is due back in Ichinoseki tomorrow.",
   "<b>The eighth man:</b> WCW's Light Heavyweight bracket has seven names on it. Pillman vs. Taylor is the next quarterfinal.",
   "<b>The Barbarian:</b> he's out of the Heenan Family and Worcester cheered him. Haku still works for Heenan.",
-  "<b>Vader vs. Simmons:</b> signed for the Omni. Vader flattened him in the aisle in Chicago to get it started.",
-  "<b>Ozz and the candle:</b> he took it from Cactus Jack and carried it away. What does he owe for it?",
+  "<b>Vader vs. Simmons:</b> signed for the Omni. They stared at each other across the building in Danville until Harley Race broke it up.",
+  "<b>Ozz and the candle:</b> Cactus Jack and One Man Gang walked him to the back in Danville. What did they say to him?",
   "<b>Satánico:</b> he hates the foreigners more than he hates Konnan. How long does that last?",
   "<b>Casas's first challenger:</b> Felino asked first, and he was Casas's partner again in Monterrey. When does he ask twice?",
   "<b>Hair vs. Hair and Beard:</b> Beefcake and Skinner are signed for the Garden. Steamboat, on crutches, told Beefcake to finish it.",
-  "<b>GWF North American title:</b> Al Perez has it, and his feet were on the ropes. Does Garvin get the first shot, or the Patriot?",
+  "<b>GWF North American title:</b> it says Al Perez. Does Garvin get the first shot, or the Patriot?",
   "<b>Jerry Lynn:</b> he beat Randy Rhodes on Red Zone and paid back Adrian Street in Ada. There's still no light heavyweight title.",
-  "<b>Kevin and Chris Adams:</b> Adams beat Jim Powers in Memphis and stayed there while the Outlaws went to Dallas.",
+  "<b>Kevin and Chris Adams:</b> Adams wasn't in the building when Kevin and Funk went after Lawler. Where was he?",
   "<b>What's in the box?</b> Cornette held on to it with one hand and John Hawk's foot with the other in Ada.",
-  "<b>Rip Rogers and the Patriot:</b> Rogers quit to the Garvin-Lock in Ada. He gets the Patriot for the TV title on Friday.",
+  "<b>Rogers and the elbow pad:</b> Adias is bringing his own string tonight on ESPN. Rogers gets the Patriot for the TV title on Friday.",
   "<b>Tito vs. Perfect:</b> Tito says Bobby Heenan looked afraid. The Intercontinental title match is at the Garden on Sunday.",
   "<b>Koko and Typhoon:</b> Koko rolled him up in Landover and got flattened for it.",
-  "<b>Lawler vs. Embry:</b> Lawler asked for any Outlaw and got the one with the flag. Mid-South Coliseum, tonight.",
-  "<b>Hansen and Spivey:</b> Andre's boot cost them the tag titles in Dallas. They join All Japan on Wednesday.",
-  "<b>Sam Houston:</b> he left Doug Gilbert's hand hanging on TV and bulldogged him that night.",
+  "<b>Lawler and Funk:</b> Terry Funk jumped him as soon as the match was over. What was Ric Flair doing in the aisle?",
+  "<b>Hansen and Spivey:</b> Andre's boot cost them the tag titles in Dallas. They join All Japan tomorrow.",
+  "<b>Sam Houston:</b> he beat Doug Gilbert in Dallas and lost to Steve Austin in Memphis when Missy Hyatt grabbed his foot.",
   "<b>USWA Women's title:</b> Terri Power vs. Miss Texas is signed for the Anniversary 9/2, with Eric Embry barred from ringside.",
   "<b>Chono vs. Choshu:</b> the G1 winner gets the IWGP title match in the fall. No date yet.",
   "<b>Sting in the G1:</b> unbeaten in the league and he slapped away Chono's handshake. What's next for him in Japan?",
   "<b>Morton vs. Gibson:</b> ****3/4 in Milwaukee for 750 people. Morton is in the Clash semifinals. When does TV get the match?",
   "<b>The Freebirds and FLYIN' Z:</b> Hayes and Garvin saved them in Chicago. \"We still don't like you.\" How long does it hold?",
-  "<b>Windham vs. Rude:</b> Windham finally has a clean pin on him. The Omni is for the U.S. title.",
+  "<b>Windham vs. Rude:</b> Windham beat Arn Anderson in Danville with the same superplex. The Omni is for the U.S. title.",
   "<b>Samurai vs. Liger:</b> Samurai pinned the IWGP Junior Champion in a G1 tag. Title match next?",
-  "<b>Koloff vs. Luger:</b> two piledrivers in two nights, and Koloff still pinned Arn Anderson the night after. The Omni is Sunday.",
+  "<b>Koloff vs. Luger:</b> Koloff has pinned Arn Anderson and Rick Rude since the piledriver on the belt. Luger rested. The Omni is Sunday.",
   "<b>Chicana and Azteca:</b> it's signed. Azteca's mask against Chicana's hair at the Gran Prix 8/24.",
   "<b>Universo vs. Cien Caras:</b> Caras called for him in Monterrey and he folded his arms. On Saturday he's on Konnan's team.",
   "<b>El Dandy's neck:</b> hurt in the Arena México main 8/9. The Light Heavyweight title and Panther's shot wait on it.",
@@ -373,27 +376,27 @@ const FRONT = {
   "<b>Hogan and Tenryu:</b> they shook hands in Yokohama. Is there a rematch in Tokyo?",
   "<b>Paul Roma:</b> Hercules is out until March, and Roma lost to Shane Douglas on TV and Greg Valentine in Landover on the same day.",
   "<b>The Cartel:</b> Singh (neck) and Anthony (wrist) are both hurt, and the man who runs it is still unnamed.",
-  "<b>Brian Christopher, TV champion:</b> he won it off the stage in Dallas. Bill Dundee isn't likely to leave it there.",
-  "<b>Mid-Heavyweight tournament:</b> Saint, Regal and Dean are through. Hamada vs. Black Magic at Camber Sands 8/21 decides the last man.",
+  "<b>Brian Christopher, TV champion:</b> first defense in Evansville tomorrow. Bill Dundee has started watching his matches.",
+  "<b>Mid-Heavyweight tournament:</b> Saint, Regal and Dean are through. Hamada vs. Black Magic at Camber Sands tomorrow decides the last man.",
   "<b>Nagasaki vs. Backlund:</b> Backlund named Skegness 8/28 and asked for the lights to stay on. Nagasaki only pointed. And what does Regal have to say to him?",
   "<b>Orndorff vs. Gibson:</b> Orndorff asked who was next and Robert Gibson walked out on two good knees. TV title, the Omni 8/25.",
   "<b>Piper vs. DiBiase:</b> signed for SummerSlam. Virgil is out with a neck injury and the Million Dollar Belt is back with DiBiase.",
   "<b>Santo's knee:</b> out until Acapulco 8/28. Do Volador and a substitute defend the tag titles?",
   "<b>Pogo vs. Onita:</b> Kawasaki Stadium 9/23, a barbed wire cage with explosives on it.",
   "<b>Which side is Goto on?</b> he beat Big Titan with a handful of tights and Tosu booed him too.",
-  "<b>Aguayo and Abdullah:</b> Abdullah got the win on Sunday, but Aguayo got the fork and chased him out with it.",
-  "<b>Eddie Gilbert:</b> he lost and he has to leave the USWA. All Japan has him for 26 cards. When does he come back?",
-  "<b>Canterbury vs. Honky:</b> Canterbury put his boot through the guitar in Louisville. The cage is August 31.",
-  "<b>Bret and Kerry:</b> Kerry's foot was on the rope. He hasn't said a word about it yet.",
+  "<b>Aguayo and Abdullah:</b> they fought through the curtain in Noda. Does either one of them know the match is over?",
+  "<b>Eddie Gilbert:</b> he starts with All Japan tomorrow in Ichinoseki. When does he come back to Memphis?",
+  "<b>Canterbury vs. Honky:</b> Canterbury and Fuller beat the Moondogs at the Coliseum. The cage is August 31.",
+  "<b>Bret and Kerry:</b> Bret says he'll look at the tape. Kerry still hasn't said a word about his foot.",
   "<b>Toyoda and Kudo:</b> Toyoda finished with Tsuchiya in Tosu, and Megumi Kudo came out for a look at the belt.",
   "<b>Sabu vs. the Sheik:</b> Sabu won in Tosu and his uncle threw another fireball at him.",
   "<b>Idol vs. Bigelow:</b> Bigelow wants a contract signed in Trenton 8/23. Idol's neck decides it.",
   "<b>Snow vs. Candido:</b> Snow beat him in Philadelphia on 8/3. The rematch on 8/31 is for the TWA title.",
   "<b>Jimmy Hart's folder:</b> Martel is out until 11/23 with a torn quadriceps. Whose name goes on it now?",
-  "<b>GWF tag titles:</b> Walker and Simpson want the third match with the Ebony Experience to be for the belts. The first tag title card is To establish.",
+  "<b>GWF tag titles:</b> the Ebony Experience asked the office for a title match with Walker and Simpson. \"They didn't say no.\"",
   "<b>Owen Hart's return:</b> torn right biceps at Rosemont 7/27, and he's due back October 11.",
   "<b>Modest after the loss:</b> he refused Jericho's handshake. Awesome vs. Storm decides the next contender 8/25.",
-  "<b>Misawa and the Triple Crown:</b> he looked at Jumbo's belts and bowed. When does he ask? Fuchi gets Ogawa at the Budokan 9/4.",
+  "<b>Misawa and the Triple Crown:</b> he looked at Jumbo's belts and bowed. When does he ask?",
   "<b>Octagón's elbow:</b> out until 9/1, so Masakre has to wait for his mask match.",
   "<b>SummerSlam vs. the Omni:</b> WWF and WCW go head to head again on 8/25.",
   "<b>Malenko and Universo in Dallas:</b> Malenko has five dates with the GWF. Universo won the match and doesn't have a deal."

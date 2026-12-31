@@ -225,3 +225,9 @@ P.njpw.asOf = "1991-08-11";
 s("Pegasus Kid","INJ:Neck (Hiroshima 7/14), out 42 days. Returns 8/25/1991");
 s("The Blue Blazer","INJ:Owen Hart tore his right biceps (WWF Rosemont 7/27), out 76 days. Returns 10/11/1991 · also WWF");
 })();
+
+/* 1991-08-19: Kokina re-signs (Sean, 2026-12-30): 26 cards, 5% raise. */
+(function(){const r=P.njpw.roster.find(x=>x[0]==="Kokina");if(r)r[1]="The Samoans · Re-signed 8/19: 26 cards, 5% raise";
+const c=CONTRACTS.njpw.rows.find(x=>x[1]==="Kokina");if(c&&c[2]===5000){c[2]=5250;c[3]="The Samoans. Re-signed 8/19, 5% raise";CONTRACTS.njpw.total+=250;}
+if(Array.isArray(P.njpw.desk))P.njpw.desk.unshift("Re-signed 8/19: Kokina, 26 cards with a 5% raise. The Samoans stay together.");})();
+Object.assign(ARTICLES, {"njpw-kokina-resigns-0819": {"p": "njpw", "news": 1, "by": "Newsletter staff", "date": "1991-08-19", "region": "Japan Report", "kicker": "New Japan · Backstage", "title": "Kokina Re-signs", "dek": "He was down to his last date. The new deal is for 26 cards, with a 5% raise.", "factTitle": "The Deal", "facts": [["Wrestler", "Kokina"], ["Signed", "August 19, 1991"], ["Length", "26 cards"], ["Raise", "5%"]], "body": [["p", "Kokina has re-signed with New Japan. The new deal is for 26 cards and comes with a 5% raise. He had one date left on the old one."], ["p", "It keeps the Samoans together. Samu is signed for about the same stretch. They've had two shots at Junji Hirata and Shinya Hashimoto for the IWGP Tag Team titles, at Sumo Hall on July 30 and in the Kokugikan on August 11, and Hashimoto pinned Kokina with the DDT both times."]]}});

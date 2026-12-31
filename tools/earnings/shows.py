@@ -386,6 +386,11 @@ SHOWS+=[
   people=["Universo 2000", "Joe Malenko", "Jerry Lynn", "Randy Rhodes", "Big Bully Busick", "Pvt. Terry Daniels", "Chris Walker", "Steve Simpson", "Jimmy James", "The Zebra Kid", "Al Perez", "Doug Somers", "Sensational Sherri", "Terry Garvin"]),
  dict(p="gwf",d="1991-08-17",show="Ada · House show (Kerr Activities Center)",mult=1,gate=5600,logged=4288,
   people=["Brian Adias", "Barry Horowitz", "Big Bully Busick", "Jimmy James", "Jerry Lynn", "Adrian Street", "Doug Somers", "Sensational Sherri", "Pvt. Terry Daniels", "Booker T", "Randy Rhodes", "Stan Lane", "Jim Cornette", "John Hawk", "Chris Walker", "Stevie Ray", "Terry Garvin", "The Patriot", "Rip Rogers", "Al Perez"]),
+ # 2026-12-31 (8/20 advance)
+ dict(p="uswa",d="1991-08-19",show="Memphis · Coliseum card (Mid-South Coliseum)",mult=1,gate=29000,logged=4685,
+  people=["Eddie Guerrero", "Rob Zakowski", "Diamond Studd", "Brickhouse Brown", "Jim Powers", "The Spellbinder", "Brian Christopher", "Scott Taylor", "Bill Dundee", "Mark Canterbury", "Robert Fuller", "Moondog Rex", "Moondog Spot", "Honky Tonk Man", "Dirty White Boy", "Rex King", "Ronnie P. Gossett", "The Dirty White Girl", "Nightmare Danny Davis", "Nightmare Ken Wayne", "Scott Steiner", "Tully Blanchard", "Bret Hart", "Doug Gilbert", "Steve Austin", "Missy Hyatt", "Sam Houston", "Jeff Jarrett", "Jimmy Valiant", "Jerry Lawler", "Eric Embry", "Miss Texas", "Tojo Yamamoto", "Terry Funk", "Kevin Von Erich", "Ric Flair"]),
+ dict(p="gwf",d="1991-08-19",show="ESPN · Major League Wrestling Ep 16 (taped 8/16, Dallas Sportatorium)",mult=1,gate=0,logged=1925,  # air slot, no gate; Perez's taped insert not paid; Cory Guthrie isn't on the pay scale
+  people=["The Patriot", "Jimmy James", "Adrian Street", "Pvt. Terry Daniels", "Booker T", "Stevie Ray", "Duane Gill", "Doug Somers", "Sensational Sherri", "Brian Adias"]),
 ]
 
 # ---- Salaried promotions (WWF, WCW): salary accrues day by day through the world date.
@@ -423,6 +428,7 @@ RATE_BEFORE = {
  "uswa": {"Rob Zakowski": ("1991-07-22", 30),   # re-signed 7/22/91 at $45 (was $30). Sean, 2026-11-26.
           "Terry Funk": ("1991-08-11", 275), "Eddie Gilbert": ("1991-08-11", 175)},   # re-signed after Memphis TV 8/10/91, 52 cards, $600 = just under Flair's $625 (Sean, 2026-12-19)
  "wcw": {"Big Josh": ("1991-08-13", 3000)},   # re-signed 8/13/91, 45 cards, 3% raise to $3,090 a month (Sean, 2026-12-22)
+ "njpw": {"Kokina": ("1991-08-19", 5000)},   # re-signed 8/19/91, 26 cards, 5% raise to $5,250 (Sean, 2026-12-30)
  "fmw": {"Combat Toyoda": ("1991-07-27", 400)},   # gave notice; the office doubled her pay to $800 to keep her, from 7/27. Sean, 2026-11-30.
 }
 
@@ -614,6 +620,7 @@ NIGHT_TOURS = {"njpw": ("G1 Climax 1991 tour fee", 11, {
  "ajpw": ("Summer Action Series II tour fee", 19, {
   "1991-08-17": ["Doug Furnas", "Dan Kroffat", "Dory Funk Jr.", "Richard Slinger", "Dynamite Kid", "Johnny Ace", "Bobby Fulton", "Tommy Rogers", "Dean Malenko", "Tsuyoshi Kikuchi", "Perro Aguayo", "Rusher Kimura", "Haruka Eigen", "Abdullah the Butcher", "Giant Kimala II", "Terry Gordy", "Masanobu Fuchi", "Too Cold Scorpio", "Jumbo Tsuruta", "Akira Taue", "Yoshinari Ogawa", "Mitsuharu Misawa", "Kenta Kobashi", "Masao Inoue", "Giant Baba"],
   "1991-08-18": ["Masao Inoue", "Richard Slinger", "Too Cold Scorpio", "Billy Joe Travis", "Yoshinari Ogawa", "Tsuyoshi Kikuchi", "Dean Malenko", "Joe Malenko", "Akira Taue", "Masanobu Fuchi", "Tommy Rogers", "Bobby Fulton", "Abdullah the Butcher", "Giant Kimala II", "Rusher Kimura", "Perro Aguayo", "Dan Kroffat", "Doug Furnas", "Johnny Ace", "Dynamite Kid", "Mitsuharu Misawa", "Kenta Kobashi", "Dory Funk Jr.", "Terry Gordy", "Jumbo Tsuruta", "Steve Williams", "Giant Baba"],
+  "1991-08-19": ["Joe Malenko", "Dean Malenko", "Richard Slinger", "Yoshinari Ogawa", "Billy Joe Travis", "Dory Funk Jr.", "Masao Inoue", "Tommy Rogers", "Bobby Fulton", "Dynamite Kid", "Johnny Ace", "Perro Aguayo", "Haruka Eigen", "Abdullah the Butcher", "Giant Kimala II", "Terry Gordy", "Dan Kroffat", "Doug Furnas", "Jumbo Tsuruta", "Akira Taue", "Masanobu Fuchi", "Mitsuharu Misawa", "Kenta Kobashi", "Tsuyoshi Kikuchi", "Giant Baba"],
 })}
 
 # ---- Month switch (8/1/1991 clock advance). July 1991 is filed in lifetime.json; the July lists above stay as the
