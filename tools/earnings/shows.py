@@ -391,6 +391,15 @@ SHOWS+=[
   people=["Eddie Guerrero", "Rob Zakowski", "Diamond Studd", "Brickhouse Brown", "Jim Powers", "The Spellbinder", "Brian Christopher", "Scott Taylor", "Bill Dundee", "Mark Canterbury", "Robert Fuller", "Moondog Rex", "Moondog Spot", "Honky Tonk Man", "Dirty White Boy", "Rex King", "Ronnie P. Gossett", "The Dirty White Girl", "Nightmare Danny Davis", "Nightmare Ken Wayne", "Scott Steiner", "Tully Blanchard", "Bret Hart", "Doug Gilbert", "Steve Austin", "Missy Hyatt", "Sam Houston", "Jeff Jarrett", "Jimmy Valiant", "Jerry Lawler", "Eric Embry", "Miss Texas", "Tojo Yamamoto", "Terry Funk", "Kevin Von Erich", "Ric Flair"]),
  dict(p="gwf",d="1991-08-19",show="ESPN · Major League Wrestling Ep 16 (taped 8/16, Dallas Sportatorium)",mult=1,gate=0,logged=1925,  # air slot, no gate; Perez's taped insert not paid; Cory Guthrie isn't on the pay scale
   people=["The Patriot", "Jimmy James", "Adrian Street", "Pvt. Terry Daniels", "Booker T", "Stevie Ray", "Duane Gill", "Doug Somers", "Sensational Sherri", "Brian Adias"]),
+ # 2027-01-02 (8/21 advance)
+ dict(p="uswa",d="1991-08-20",show="Louisville · House show (Louisville Gardens)",mult=1,gate=17000,logged=4230,
+  people=["Eddie Guerrero", "Scott Taylor", "Nightmare Danny Davis", "Nightmare Ken Wayne", "The Spellbinder", "Rob Zakowski", "Sam Houston", "Sweet Daddy Falcone", "Moondog Rex", "Moondog Spot", "Honky Tonk Man", "Mark Canterbury", "Robert Fuller", "Chris Adams", "Jimmy Valiant", "Steve Austin", "Missy Hyatt", "Doug Gilbert", "Bret Hart", "Jim Powers", "Ric Flair", "Jeff Jarrett", "Brickhouse Brown", "Diamond Studd", "Jerry Lawler", "Dirty White Boy", "Rex King", "Ronnie P. Gossett", "The Dirty White Girl", "Terry Funk", "Kevin Von Erich", "Tom Prichard", "Miss Texas"]),
+ dict(p="twa",d="1991-08-20",show="Philadelphia, PA · Spot show (Original Sports Bar)",mult=1,gate=1600,logged=3650,  # Idol paid for the angle
+  people=["Bob Armstrong", "Bunkhouse Buck", "Reggie Bennett", "Debbie Combs", "J.T. Smith", "Buddy Landell", "Al Snow", "Mr. Sandman", "Bam Bam Bigelow", "Bad News Brown", "Austin Idol", "Chris Candido", "Tammy Lynn Sytch", "Action Jackson"]),
+ dict(p="gwf",d="1991-08-20",show="ESPN · Major League Wrestling Ep 17 (taped 8/16, Dallas Sportatorium)",mult=1,gate=0,logged=1588,  # air slot, no gate; taped inserts not paid; Edward James isn't on the pay scale
+  people=["Barry Horowitz", "Randy Rhodes", "Stan Lane", "Jim Cornette", "Billy Black", "Axl Rotten", "Brian Adias", "Rip Rogers"]),
+ dict(p="gwf",d="1991-08-21",show="ESPN · Major League Wrestling Ep 18 (taped 8/16, Dallas Sportatorium)",mult=1,gate=0,logged=1325,  # air slot, no gate; taped inserts and local talent not paid
+  people=["John Hawk", "Adrian Street", "Barry Horowitz", "Chris Walker", "Steve Simpson", "Booker T", "Stevie Ray"]),
 ]
 
 # ---- Salaried promotions (WWF, WCW): salary accrues day by day through the world date.
